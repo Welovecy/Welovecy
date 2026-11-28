@@ -1,0 +1,55 @@
+# Winter import 2026-11-28
+
+72 items from 140 rows. Skipped 51.
+
+- WIN27-006: Avakas Gorge: closure notice: text not found on the source page
+- WIN27-026: Christmas choral morning: text not found on the source page
+- WIN27-051: Artemis Trail: recommended season: source page could not be fetched
+- WIN27-052: Artemis Trail: weather check: source page could not be fetched
+- WIN27-053: Artemis Trail: drinking water: source page could not be fetched
+- WIN27-054: Melomakarona: source page could not be fetched
+- WIN27-055: Kourabiedes: source page could not be fetched
+- WIN27-056: New Year cake: source page could not be fetched
+- WIN27-057: Agrelia: source page could not be fetched
+- WIN27-059: Kourion Archaeological Site: winter admission hours: source page could not be fetched
+- WIN27-061: Playplanet Bowling: weekdays: text not found on the source page
+- WIN27-066: Community New Year’s pie cutting: text not found on the source page
+- WIN27-069: Cyprus Museum: hours already on our page
+- WIN27-070: Cyprus Museum: hours already on our page
+- WIN27-071: Cyprus Museum: hours already on our page
+- WIN27-072: Cyprus Museum: hours already on our page
+- WIN27-079: Pafos (Paphos) Castle: hours already on our page
+- WIN27-080: Pafos (Paphos) Castle: hours already on our page
+- WIN27-081: Maa - Palaeokastro Archaeological Site and Museum: hours already on our page
+- WIN27-082: Maa - Palaeokastro Archaeological Site and Museum: hours already on our page
+- WIN27-083: Maa - Palaeokastro Archaeological Site and Museum: hours already on our page
+- WIN27-084: Agios Neophytos Monastery: hours already on our page
+- WIN27-085: Agios Neophytos Monastery: hours already on our page
+- WIN27-086: Byzantine Museum of Arsinoe: hours already on our page
+- WIN27-087: Byzantine Museum of Arsinoe: hours already on our page
+- WIN27-088: Byzantine Museum of Arsinoe: hours already on our page
+- WIN27-100: Hala Sultan Tekke: hours already on our page
+- WIN27-101: Hala Sultan Tekke: hours already on our page
+- WIN27-102: Pierides Museum - Bank of Cyprus Cultural Foundation: hours already on our page
+- WIN27-103: Pierides Museum - Bank of Cyprus Cultural Foundation: hours already on our page
+- WIN27-104: Pierides Museum - Bank of Cyprus Cultural Foundation: hours already on our page
+- WIN27-105: Pierides Museum - Bank of Cyprus Cultural Foundation: hours already on our page
+- WIN27-109: Cyprus Postal Museum: hours already on our page
+- WIN27-110: Cyprus Postal Museum: hours already on our page
+- WIN27-111: Cyprus Postal Museum: hours already on our page
+- WIN27-112: Cyprus Postal Museum: hours already on our page
+- WIN27-113: Museum on the History of Cypriot Coinage: hours already on our page
+- WIN27-114: Museum on the History of Cypriot Coinage: hours already on our page
+- WIN27-115: Amathous Archaeological Site: hours already on our page
+- WIN27-116: Amathous Archaeological Site: hours already on our page
+- WIN27-117: Archaeological Park of Kato Pafos (Paphos): hours already on our page
+- WIN27-118: Archaeological Park of Kato Pafos (Paphos): hours already on our page
+- WIN27-124: Kition Archaeological Site: hours already on our page
+- WIN27-125: Kition Archaeological Site: hours already on our page
+- WIN27-126: Kition Archaeological Site: hours already on our page
+- WIN27-127: Choirokoitia Archaeological Site (Neolithic Settlement): hours already on our page
+- WIN27-128: Choirokoitia Archaeological Site (Neolithic Settlement): hours already on our page
+- WIN27-129: Tombs of the Kings: hours already on our page
+- WIN27-130: Tombs of the Kings: hours already on our page
+- WIN27-138: Winter driving: check mountain roads before departure: source page could not be fetched
+- WIN27-139: Loumata ton Aeton Trail: winter river section: source page could not be fetched
