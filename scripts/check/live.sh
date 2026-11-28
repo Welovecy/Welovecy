@@ -90,6 +90,8 @@ page /places/nissi | grep -q 'class="ask-about"' && ok "beach page has the Ask A
 ask "Is Coral Bay Beach good for kids?" "Coral Bay"
 ask "How do I get to Nissi Beach without a car?" "bus"
 ask "How do I get from the airport to Vassos Nissi Plage?" "Larnaca"
+page /places/tombs-kings | grep -q "16 Sep to 15 Apr daily 08:30" && ok "research hours show on Tombs of the Kings" || no "research hours missing on Tombs of the Kings"
+c=$(curl -s -o /dev/null -w "%{http_code}" -L "$B/listing/att-cosmoport"); [ "$c" = 200 ] && ok "indoor places are live" || no "indoor place page returned $c"
 ok_page(){ page /know-before-you-go | grep -q "Lara and Toxeftra" && ok "know page has facts" || no "know page missing facts"; }; ok_page
 page /beaches | grep -q "Find your beach" && ok "new beaches page is live" || no "beaches page not updated"
 page /places/makronissos | grep -q "03_Cyprus_beach_-_Makronissos_Beach" && ok "Makronissos Beach shows the shoreline photo" || no "Makronissos photo not updated"
