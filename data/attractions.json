@@ -3628,6 +3628,269 @@
    ]
   },
   {
+   "i": "att-play4kidz",
+   "k": "family",
+   "cat": "Indoor play",
+   "n": "Play4Kidz",
+   "alt": "Play 4 Kidz",
+   "ll": [
+    35.12316,
+    33.376655
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": "https://play4kidz.com.cy/en/",
+   "a": "231 Lemesou Avenue, Strovolos",
+   "ph": "+357 22320000",
+   "osm": "w1041793395",
+   "inside": [],
+   "desc": "An indoor play centre for children on Lemesou Avenue, Strovolos, with separate times for its different areas.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://play4kidz.com.cy/en/"
+    },
+    {
+     "t": "Play4Kidz: about",
+     "u": "https://play4kidz.com.cy/en/about/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1041793395"
+    }
+   ]
+  },
+  {
+   "i": "att-kykkos-bowling",
+   "k": "activity",
+   "cat": "Bowling",
+   "n": "Kykkos Bowling",
+   "alt": "Kykko Bowling",
+   "ll": [
+    35.162132,
+    33.32656
+   ],
+   "pr": "osm",
+   "ent": true,
+   "web": null,
+   "a": "3 Theodosi Pieridi Street, Engomi",
+   "ph": "+357 22350085",
+   "osm": "w709898184",
+   "inside": [],
+   "desc": "Bowling and billiards in Engomi, Nicosia.",
+   "srcs": [
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/de/activities-for-families/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/709898184"
+    }
+   ],
+   "hrs": "Bowling Mon–Fri 16:00–01:00, weekends 15:00–01:00; billiards daily 08:00–01:00 (Visit Cyprus)"
+  },
+  {
+   "i": "att-arc-nicosia",
+   "k": "activity",
+   "cat": "Trampoline park",
+   "n": "ARC Alternative Recreational Center",
+   "alt": "ARC Nicosia; ARC trampoline park",
+   "ll": [
+    35.132344,
+    33.201445
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": null,
+   "a": "81 Archbishop Makariou Avenue",
+   "ph": "+357 70001199",
+   "osm": "w781857648",
+   "inside": [],
+   "desc": "An indoor trampoline and parkour arena near Paliometocho, Nicosia.",
+   "srcs": [
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/de/activities-for-families/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/781857648"
+    }
+   ],
+   "hrs": "Mon–Fri 17:00–23:00, Sat–Sun 12:00–23:00 (Visit Cyprus)"
+  },
+  {
+   "i": "att-escape-the-room",
+   "k": "activity",
+   "cat": "Escape rooms",
+   "n": "Escape the Room Cyprus",
+   "alt": "Escape the Room Nicosia",
+   "ll": [
+    35.168851,
+    33.368626
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": "https://escapetheroom.com.cy/",
+   "a": "3AB Theokritou, Nicosia",
+   "ph": "+357 22433353",
+   "osm": "n12410022528",
+   "inside": [],
+   "desc": "Escape rooms you book by session, on Theokritou Street in Nicosia.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://escapetheroom.com.cy/"
+    },
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/de/activities-for-families/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/12410022528"
+    }
+   ]
+  },
+  {
+   "i": "att-playplanet-bowling",
+   "k": "activity",
+   "cat": "Bowling",
+   "n": "Playplanet Bowling",
+   "alt": "Alien Bowling; My Mall bowling",
+   "ll": [
+    34.652822,
+    32.997434
+   ],
+   "pr": "osm",
+   "ent": true,
+   "web": "https://www.mymall.com.cy",
+   "a": "Fragklinou Rousvelt 285 Limassol",
+   "ph": null,
+   "osm": "w24158409",
+   "inside": [],
+   "desc": "Bowling inside My Mall Limassol, in Zakaki.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://www.mymall.com.cy"
+    },
+    {
+     "t": "My Mall Limassol: Alien Bowling",
+     "u": "https://www.mymall.com.cy/store/alien-bowling/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/24158409"
+    }
+   ],
+   "hrs": "Mon–Fri 10:00–22:00, Sat–Sun 10:00–23:00 (My Mall)",
+   "pinNote": "Inside My Mall Limassol: the pin is the mall, from OpenStreetMap."
+  },
+  {
+   "i": "att-bubble-park",
+   "k": "family",
+   "cat": "Indoor play",
+   "n": "Bubble Park",
+   "alt": "Bubble Park Limassol",
+   "ll": [
+    34.671704,
+    33.035658
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": "https://bubblepark.com.cy/",
+   "a": "Djelal Bayar 13",
+   "ph": "+357 70008586",
+   "osm": "n4275775891",
+   "inside": [],
+   "desc": "An indoor playground with slides and trampolines in Limassol, near Agios Antonios church towards the new port.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://bubblepark.com.cy/"
+    },
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/de/activities-for-families/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/4275775891"
+    }
+   ],
+   "hrs": "Tue–Fri 15:30–21:00, weekends 10:30–21:00 (Visit Cyprus)"
+  },
+  {
+   "i": "att-cosmoport",
+   "k": "family",
+   "cat": "Indoor play",
+   "n": "Cosmoport",
+   "alt": "",
+   "ll": [
+    34.672858,
+    33.044308
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": "https://cosmoport.eu/",
+   "a": "2 Coumandarias, Limassol",
+   "ph": "+357 25000140",
+   "osm": "n12988259797",
+   "inside": [],
+   "desc": "A space-themed indoor family centre at 2 Coumandarias, Limassol.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://cosmoport.eu/"
+    },
+    {
+     "t": "Cosmoport",
+     "u": "https://cosmoport.eu/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/12988259797"
+    }
+   ],
+   "hrs": "Daily 10:00–22:00 (Cosmoport)"
+  },
+  {
+   "i": "att-fun-factory",
+   "k": "family",
+   "cat": "Indoor play",
+   "n": "Fun Factory Playground",
+   "alt": "Fun Factory Larnaca",
+   "ll": [
+    34.930039,
+    33.625367
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": "https://www.funfactorylarnaca.com",
+   "a": "65 Spyrou Kyprianou, Larnaca",
+   "ph": "+357 70004095",
+   "osm": "w535718710",
+   "inside": [],
+   "desc": "An indoor playground on Spyrou Kyprianou Avenue, Larnaca.",
+   "srcs": [
+    {
+     "t": "Official website",
+     "u": "https://www.funfactorylarnaca.com"
+    },
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/de/activities-for-families/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/535718710"
+    }
+   ],
+   "hrs": "Mon–Thu 10:00–21:00, Fri–Sun 09:30–22:00 (Visit Cyprus)"
+  },
+  {
    "inside": [
     "cy-01501",
     "cy-01558",
