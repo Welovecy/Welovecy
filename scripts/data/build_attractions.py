@@ -344,6 +344,31 @@ B3 = [
 ]
 SPEC += [(i, oid, k, cat, n, al, [], web, d, src, x) for i, oid, k, cat, n, al, web, d, src, x in B3]
 FD_TRAILS |= {i for i, *_ in B2}
+
+# Batch 4 (28 Nov 2026): indoor family places for rainy days, from the 28 Nov research sheet, each checked on its source page.
+VC_FAM = ("Visit Cyprus: activities for families", "https://www.visitcyprus.com/de/activities-for-families/")
+B4 = [
+    ("att-play4kidz", "w1041793395", "family", "Indoor play", "Play4Kidz", ["Play 4 Kidz"], "https://play4kidz.com.cy/en/",
+     "An indoor play centre for children on Lemesou Avenue, Strovolos, with separate times for its different areas.", ("Play4Kidz: about", "https://play4kidz.com.cy/en/about/"), {"ph": "+357 22320000", "a": "231 Lemesou Avenue, Strovolos"}),
+    ("att-kykkos-bowling", "w709898184", "activity", "Bowling", "Kykkos Bowling", ["Kykko Bowling"], None,
+     "Bowling and billiards in Engomi, Nicosia.", VC_FAM, {"ph": "+357 22350085", "a": "3 Theodosi Pieridi Street, Engomi", "hrs": "Bowling Mon–Fri 16:00–01:00, weekends 15:00–01:00; billiards daily 08:00–01:00 (Visit Cyprus)"}),
+    ("att-arc-nicosia", "w781857648", "activity", "Trampoline park", "ARC Alternative Recreational Center", ["ARC Nicosia", "ARC trampoline park"], None,
+     "An indoor trampoline and parkour arena near Paliometocho, Nicosia.", VC_FAM, {"ph": "+357 70001199", "hrs": "Mon–Fri 17:00–23:00, Sat–Sun 12:00–23:00 (Visit Cyprus)"}),
+    ("att-escape-the-room", "n12410022528", "activity", "Escape rooms", "Escape the Room Cyprus", ["Escape the Room Nicosia"], "https://escapetheroom.com.cy/",
+     "Escape rooms you book by session, on Theokritou Street in Nicosia.", VC_FAM, {"ph": "+357 22433353", "a": "3AB Theokritou, Nicosia"}),
+    ("att-playplanet-bowling", "w24158409", "activity", "Bowling", "Playplanet Bowling", ["Alien Bowling", "My Mall bowling"], None,
+     "Bowling inside My Mall Limassol, in Zakaki.", ("My Mall Limassol: Alien Bowling", "https://www.mymall.com.cy/store/alien-bowling/"),
+     {"hrs": "Mon–Fri 10:00–22:00, Sat–Sun 10:00–23:00 (My Mall)", "pinNote": "Inside My Mall Limassol: the pin is the mall, from OpenStreetMap."}),
+    ("att-bubble-park", "n4275775891", "family", "Indoor play", "Bubble Park", ["Bubble Park Limassol"], "https://bubblepark.com.cy/",
+     "An indoor playground with slides and trampolines in Limassol, near Agios Antonios church towards the new port.", VC_FAM,
+     {"ph": "+357 70008586", "hrs": "Tue–Fri 15:30–21:00, weekends 10:30–21:00 (Visit Cyprus)"}),
+    ("att-cosmoport", "n12988259797", "family", "Indoor play", "Cosmoport", [], "https://cosmoport.eu/",
+     "A space-themed indoor family centre at 2 Coumandarias, Limassol.", ("Cosmoport", "https://cosmoport.eu/"), {"ph": "+357 25000140", "a": "2 Coumandarias, Limassol", "hrs": "Daily 10:00–22:00 (Cosmoport)"}),
+    ("att-fun-factory", "w535718710", "family", "Indoor play", "Fun Factory Playground", ["Fun Factory Larnaca"], "https://www.funfactorylarnaca.com",
+     "An indoor playground on Spyrou Kyprianou Avenue, Larnaca.", VC_FAM, {"ph": "+357 70004095", "a": "65 Spyrou Kyprianou, Larnaca", "hrs": "Mon–Thu 10:00–21:00, Fri–Sun 09:30–22:00 (Visit Cyprus)"}),
+]
+SPEC += [(i, oid, k, cat, n, al, [], web, d, src, x) for i, oid, k, cat, n, al, web, d, src, x in B4]
+
 EXTRA += [
     {"i": "att-trail-araka-agiasmati", "k": "nature", "cat": "Nature trail", "n": "Panagia tou Araka to Stavros tou Agiasmati Nature Trail", "alt": "Araka Agiasmati trail; painted churches walk",
      "ll": [34.96544, 33.0072], "pr": "osm", "place": "panagia-tou-araka", "len": "7 km", "grade": 3, "time": "3 hours",
