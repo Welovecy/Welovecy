@@ -14,10 +14,11 @@ The We Love Cyprus guide. Republic of Cyprus only, never the north. Owner: Dami 
 - Fast lane, goes live without asking, listed in a daily changelog to Dami: bug fixes; official-source facts for records we already have (opening hours, access, event dates); photos that pass the Commons licence check; changes to check scripts. Undo is one Vercel rollback.
 - Approval lane, waits for "go live": anything visual or design, partners and anything commercial, new kinds of pages, anything about money. Batch these into one preview, one screenshot sheet and one go live a day where possible.
 - Research from ChatGPT arrives as a staging sheet (Staging id, Category, Matched site record, Evidence URL, details). Import matched official rows with a script and list the rest for review; never hand-edit row by row.
+- Releases: batch approval-lane work into one or two releases a day; urgent fixes go straight out. Vercel only builds `main` and `design-*` branches (project setting "Ignored Build Step"), so data and check branches (livecheck, image-audit, research-check, bus-feeds, partner-images, osm-lookup, overture, shots) cost no builds. Keep Vercel under $40 a month.
 - Other boat operators stay off the site while CY Cruises is our boat partner, unless Dami says otherwise.
 
 ## Stack
-Next.js 15 App Router, React 19, TypeScript, Vitest. Static pages (about 3,000) plus ISR for the homepage and duty pharmacy pages (revalidate 600). No database. Vercel Pro, Web Analytics (custom events), Speed Insights. Installable web app (`src/app/manifest.ts`, `public/sw.js`).
+Next.js 15 App Router, React 19, TypeScript, Vitest. Static pages (about 3,000) plus ISR for the homepage and duty pharmacy pages (revalidate 600). No database. Vercel Pro, Web Analytics (custom events), Speed Insights. Installable web app (`src/app/manifest.ts`, `public/sw.js`: pages from the network, or the saved copy if the network takes over 1.5 s; iPhone start-up screens in `public/splash`, listed in `layout.tsx`).
 
 ## Data (all in `data/`)
 - `businesses.json`: every licensed business from the official registers, plus `extra_businesses.json` (our own additions, ids `wlc-0001`…; merged by `scripts/data/apply_pins.py`). Fields: `ll` pin, `ls` pin source (ov/osm/us), `pr` precision (approx/area; area pins are kept out of "what's around"), `vt` venue type, `cz` cuisines, `in`/`fl`/`hrs` for venues inside a hotel.

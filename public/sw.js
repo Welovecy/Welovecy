@@ -1,5 +1,7 @@
 /* We Love Cyprus service worker: pages network-first with an offline fallback, static files cache-first. */
-const VERSION = "wlc-v2";
+const VERSION = "wlc-v3";
+/** How long to wait for the network before showing the copy already on the phone. */
+const WAIT = 1500;
 const OFFLINE = "/offline";
 const PRECACHE = [OFFLINE, "/img/aphrodite-rock.jpg", "/icons/icon-192.png"];
 
@@ -19,14 +21,20 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  // Pages: fresh from the network, but if that takes longer than WAIT and we have this page saved, show the saved copy
+  // straight away (the fresh one still lands in the cache for next time). Offline: saved copy or the offline page.
   if (req.mode === "navigate") {
+    const net = fetch(req).then((res) => {
+      if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
+      return res;
+    });
+    e.waitUntil(net.catch(() => {}));
     e.respondWith(
-      fetch(req)
-        .then((res) => {
-          if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
-          return res;
-        })
-        .catch(() => caches.match(req).then((hit) => hit || caches.match(OFFLINE)))
+      caches.match(req).then((hit) => {
+        if (!hit) return net.catch(() => caches.match(OFFLINE));
+        const slow = new Promise((ok) => setTimeout(() => ok(hit), WAIT));
+        return Promise.race([net.catch(() => hit), slow]);
+      })
     );
     return;
   }

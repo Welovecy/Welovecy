@@ -21,7 +21,14 @@ export const metadata: Metadata = {
   title: { default: `${SITE_NAME}: a guide to the Republic of Cyprus`, template: `%s · ${SITE_NAME}` },
   description: "Beaches, must-see places and what's around your hotel, from the island's largest community.",
   applicationName: SITE_NAME,
-  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
+  // Start-up screens, so the iPhone app opens on our logo instead of a blank screen while the first page loads.
+  appleWebApp: {
+    capable: true, title: SITE_NAME, statusBarStyle: "default",
+    startupImage: ([[430, 932, 3], [393, 852, 3], [402, 874, 3], [440, 956, 3], [390, 844, 3], [428, 926, 3], [375, 812, 3], [414, 896, 2], [414, 896, 3], [375, 667, 2]] as const).map(([w, h, r]) => ({
+      url: `/splash/${w * r}x${h * r}.png`,
+      media: `(device-width: ${w}px) and (device-height: ${h}px) and (-webkit-device-pixel-ratio: ${r}) and (orientation: portrait)`,
+    })),
+  },
   openGraph: ogMeta("/"),
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
