@@ -25,7 +25,16 @@ export default function Petrol() {
         <FuelPrices week={week} dayLabel={dayText(week.date)} />
         <div className="fp-more">
           <p>{FUEL.areas.t}</p>
-          <p>We can&apos;t show each station&apos;s own price yet. The observatory keeps those behind a government login, and we&apos;re asking for access. Until then, here are the stations nearest you.</p>
+          <div className="fp-check">
+            <p className="fp-check-h">Prices move every day</p>
+            <p>These are last week&apos;s figures, so the pump may be a little different today. To see today&apos;s price at each station, use the government&apos;s fuel price observatory:</p>
+            <ol>
+              <li>Open the <a href={FUEL.check.u} target="_blank" rel="noopener noreferrer">fuel price observatory</a>.</li>
+              <li>Sign in with CY Login. It&apos;s free to <a href={FUEL.check.register} target="_blank" rel="noopener noreferrer">register</a>.</li>
+              <li>Look up today&apos;s prices for the stations near you.</li>
+            </ol>
+            <p className="small">We&apos;re working on showing station prices right here, next to the stations nearest you.</p>
+          </div>
           <p className="tag">Prices: {week.src.map((s, i) => <span key={s.u}>{i ? " · " : ""}<a href={s.u} target="_blank" rel="noopener noreferrer">{s.t}</a></span>)}. Areas: <a href={FUEL.areas.src.u} target="_blank" rel="noopener noreferrer">{FUEL.areas.src.t}</a>.</p>
         </div>
       </div>
