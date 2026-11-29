@@ -4,7 +4,7 @@ import { PageHead } from "@/components/Bits";
 import { ExperienceCard } from "@/components/Cards";
 import { StoriesSoon } from "@/components/StoriesSoon";
 
-export const metadata: Metadata = { title: "Stories", description: "The people, traditions and small businesses that give Cyprus its character." };
+export const metadata: Metadata = { title: "Cyprus stories: people, traditions and small businesses", description: "The people, traditions and small businesses that give Cyprus its character." };
 
 export default function Stories() {
   return (

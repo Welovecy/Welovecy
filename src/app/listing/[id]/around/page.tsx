@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const id = decodeURIComponent((await params).id);
   const n = getBusiness(id)?.n || getPoi(id)?.n;
-  return n ? { title: `What's around ${n}`, description: `Beaches, sights, food and essentials near ${n}, with walking times and taxi estimates.` } : {};
+  return n ? { title: `What's around ${n}`, description: `Beaches, sights, food and essentials near ${n}, with walking times and taxi estimates.` , robots: { index: false, follow: true } } : {};
 }
 
 export default async function ListingAround({ params }: P) {

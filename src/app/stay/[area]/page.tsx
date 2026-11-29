@@ -1,3 +1,4 @@
+import { areaShort } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -15,7 +16,7 @@ export function generateStaticParams() { return DESTINATIONS.map((d) => ({ area:
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const d = getDest((await params).area);
-  return d ? { title: `Where to stay in ${d.name}`, description: `Licensed hotels and apartments in ${d.name}, ranked by distance to the sea where mapped.` } : {};
+  return d ? { title: `Where to stay in ${areaShort(d.id)}, Cyprus: hotels and apartments`, description: `Licensed hotels and apartments in ${d.name}, ranked by distance to the sea where mapped.` } : {};
 }
 
 export default async function StayArea({ params }: P) {

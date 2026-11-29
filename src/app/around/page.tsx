@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { DESTINATIONS, DEST_CENTRE, photoFor } from "@/lib/data";
 import { AroundHome, type Town } from "@/components/AroundHome";
 
-export const metadata: Metadata = { openGraph: ogMeta("/around"), title: "Around you", description: "Find your hotel and see what's around it: beaches, sights, food, pharmacies and supermarkets, with distances." };
+export const metadata: Metadata = { openGraph: ogMeta("/around"), title: "What's around your hotel in Cyprus", description: "Find your hotel and see what's around it: beaches, sights, food, pharmacies and supermarkets, with distances." };
 
 const card = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/500px-") : u);
 

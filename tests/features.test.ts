@@ -71,3 +71,17 @@ describe("fuel prices", () => {
     expect(cents(1.782 - 1.525)).toBe(25.7);
   });
 });
+
+import { bizTitle, bizSummary, poiTitle, where } from "@/lib/seo";
+import { BUSINESSES as ALLB, POIS as ALLP } from "@/lib/data";
+describe("search titles", () => {
+  it("say what and where, with no dashes", () => {
+    for (const b of ALLB.slice(0, 400)) { const t = bizTitle(b); expect(t).toContain(b.n); expect(t).not.toMatch(/—|undefined|null|  /); }
+    for (const r of ALLP) { const t = poiTitle(r); expect(t).not.toMatch(/—|undefined|null|, ,|,\s*$/); }
+  });
+  it("only calls register businesses registered", () => {
+    const own = ALLB.find((b) => b.i.startsWith("wlc-"));
+    if (own) expect(bizSummary(own)).not.toContain("register");
+  });
+  it("does not repeat the area", () => { expect(where("Larnaca", "larnaca")).toBe("Larnaca"); expect(where(undefined, "akamas")).toBe("Akamas"); });
+});

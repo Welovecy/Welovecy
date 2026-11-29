@@ -5,7 +5,7 @@ import { AppHead } from "@/components/Bits";
 import { RouteRow } from "@/components/Buses";
 import { BusFinder, type LiteRoute } from "@/components/BusFinder";
 
-export const metadata: Metadata = { title: "Buses", description: "Every scheduled bus route in the Republic of Cyprus, plus buses and shuttles to Larnaca and Paphos airports." };
+export const metadata: Metadata = { title: "Buses in Cyprus: routes, stops, airport buses and next bus times", description: "Every scheduled bus route in the Republic of Cyprus, plus buses and shuttles to Larnaca and Paphos airports." };
 
 const AREAS = ["Ayia Napa, Protaras and Paralimni", "Paphos", "Limassol", "Larnaca", "Nicosia", "Intercity"];
 const byNum = (a: { r: string }, b: { r: string }) => a.r.localeCompare(b.r, "en", { numeric: true });

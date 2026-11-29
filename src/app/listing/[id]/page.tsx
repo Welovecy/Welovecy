@@ -1,5 +1,7 @@
 import { AskAbout } from "@/components/AskAbout";
 import { ogMeta } from "@/lib/og";
+import { cuisineLabel } from "@/lib/going";
+import { bizLead, bizSummary, bizTitle, poiSummary, poiTitle, quietPoi, QUIET, where } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -35,8 +37,8 @@ function find(id: string) {
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { b, r } = find((await params).id);
-  if (b) return { title: b.n, description: `${bizSub(b)}. Address, contact details and what's around.`, alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)) };
-  if (r) return { title: r.n, description: `${poiSub(r)}${r.tw ? ` in ${r.tw}` : ""}. Details, directions and what's around.`, alternates: { canonical: listingHref(r.i) }, openGraph: ogMeta(listingHref(r.i)) };
+  if (b) return { title: bizTitle(b), description: bizSummary(b), alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)) };
+  if (r) return { title: poiTitle(r), description: poiSummary(r), alternates: { canonical: listingHref(r.i) }, openGraph: ogMeta(listingHref(r.i)), ...(quietPoi(r) ? { robots: QUIET } : {}) };
   return {};
 }
 
@@ -57,11 +59,25 @@ export default async function ListingPage({ params }: P) {
   const tel = b.p ? telOf(String(b.p).split(/[,/]/)[0]) : undefined;
   const host = b.in ? getBusiness(b.in) : undefined;
   const inside = b.at ? getPoi(b.at) : undefined;
+  const m = /^(\d)\*$/.exec(b.c ?? "");
+  const ldType = stay ? (b.g === "hotel" ? "Hotel" : "LodgingBusiness") : b.g === "night" ? "BarOrPub" : b.g === "cafe" ? "CafeOrCoffeeShop" : "Restaurant";
+  const ld = {
+    "@context": "https://schema.org", "@type": ldType, name: b.n, url: absolute(href), description: bizSummary(b),
+    ...(photo ? { image: photo.u } : {}),
+    address: { "@type": "PostalAddress", ...(b.a ? { streetAddress: b.a } : {}), addressLocality: where(b.tw, b.d), addressCountry: "CY" },
+    ...(b.ll && !b.pr ? { geo: { "@type": "GeoCoordinates", latitude: b.ll[0], longitude: b.ll[1] } } : {}),
+    ...(tel ? { telephone: tel } : {}),
+    ...(m ? { starRating: { "@type": "Rating", ratingValue: Number(m[1]) } } : {}),
+    ...(b.w ? { sameAs: [b.w] } : {}),
+    ...(b.cz?.length ? { servesCuisine: b.cz.map(cuisineLabel) } : {}),
+  };
   return (
     <>
+      <JsonLd data={ld} />
       <DetailHero photo={photo} ll={b.ll} tint={stay ? "#3F5E7A" : "#8A4B3C"} eyebrow={bizSub(b)} title={b.n} kind={stay ? "stay" : b.g === "night" ? "night" : "eat"} />
       <div className="wrap dwrap">
         <Crumbs items={[["Home", "/"], [stay ? "Where to stay" : d.name, stay ? `/stay/${d.id}` : `/destinations/${d.id}`], [b.n]]} />
+        {!host ? <p className="dlead">{bizLead(b)}</p> : null}
         {host ? <p className="dlead">{b.fl ? `${b.fl} of ` : "Inside "}<Link href={listingHref(host.i)}>{host.n}</Link></p> : null}
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />

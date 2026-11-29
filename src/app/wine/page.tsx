@@ -5,7 +5,7 @@ import { ListRow } from "@/components/ListRow";
 import { placeRow } from "@/lib/views";
 import { searchMaps } from "@/lib/geo";
 
-export const metadata: Metadata = { title: "Wine routes", description: "All seven official Cyprus wine routes, with selected wineries and how to reach them." };
+export const metadata: Metadata = { title: "Cyprus wine routes and wineries", description: "All seven official Cyprus wine routes, with selected wineries and how to reach them." };
 
 export default function Wine() {
   return (

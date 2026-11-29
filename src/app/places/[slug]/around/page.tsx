@@ -8,7 +8,7 @@ export function generateStaticParams() { return PLACES.filter((p) => p.ll).map((
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPlace((await params).slug);
-  return p ? { title: `What's around ${p.name}`, description: `Beaches, sights, food and essentials near ${p.name}, with distances.` } : {};
+  return p ? { title: `What's around ${p.name}`, description: `Beaches, sights, food and essentials near ${p.name}, with distances.` , robots: { index: false, follow: true } } : {};
 }
 
 export default async function PlaceAround({ params }: { params: Promise<{ slug: string }> }) {

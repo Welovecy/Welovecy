@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHead, Sources } from "@/components/Bits";
 
-export const metadata: Metadata = { title: "Practical info", description: "Emergency numbers, helplines and urban taxi fares in the Republic of Cyprus." };
+export const metadata: Metadata = { title: "Cyprus emergency numbers, helplines and taxi fares", description: "Emergency numbers, helplines and urban taxi fares in the Republic of Cyprus." };
 
 const NUMBERS: [string, string, string][] = [
   ["Emergency, any service", "112 or 199", "Police, fire, ambulance"],

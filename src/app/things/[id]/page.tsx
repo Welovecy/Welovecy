@@ -11,7 +11,7 @@ export const dynamicParams = false;
 export function generateStaticParams() { return INTERESTS.map((i) => ({ id: i.id })); }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const i = getInterest((await params).id);
-  return i ? { title: i.name, description: i.line } : {};
+  return i ? { title: `${i.name} in Cyprus`, description: i.line } : {};
 }
 
 export default async function Interest({ params }: P) {

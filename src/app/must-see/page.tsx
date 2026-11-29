@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AppHead } from "@/components/Bits";
 import { ListingSection } from "@/components/Listing";
 
-export const metadata: Metadata = { openGraph: ogMeta("/must-see"), title: "Must-see", description: "The sights, views and days out worth planning around, area by area." };
+export const metadata: Metadata = { openGraph: ogMeta("/must-see"), title: "Must-see Cyprus: sights and days out, area by area", description: "The sights, views and days out worth planning around, area by area." };
 
 const big = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/960px-") : u);
 const SHORT: Record<string, string> = { ayianapa: "Ayia Napa", protaras: "Protaras", paphos: "Paphos", akamas: "Polis & Akamas", limassol: "Limassol", larnaca: "Larnaca", nicosia: "Nicosia", troodos: "Troodos" };
