@@ -96,6 +96,8 @@ page /winter | grep -q "Christmas villages and markets" && ok "winter page is li
 curl -s "$B/data/bus/bus-4-8017.json" | grep -q "\"d0\"" && ok "bus timetable files are live" || no "bus timetable file missing"
 page /buses/stop/bus-4-8017 | grep -q "Next buses" && ok "next buses on stop page" || no "next buses missing on stop page"
 page / | grep -q "wstrip" && ok "homepage winter card is live" || no "homepage winter card missing"
+page /petrol | grep -q "Same litre, different price" && ok "fuel prices are live" || no "fuel prices missing"
+c=$(curl -s "$B/api/bus-live" | head -c 12); echo "$c" | grep -q "\"t\":[1-9]" && ok "live bus feed answering" || ask_note=1
 ok_page(){ page /know-before-you-go | grep -q "Lara and Toxeftra" && ok "know page has facts" || no "know page missing facts"; }; ok_page
 page /beaches | grep -q "Find your beach" && ok "new beaches page is live" || no "beaches page not updated"
 page /places/makronissos | grep -q "03_Cyprus_beach_-_Makronissos_Beach" && ok "Makronissos Beach shows the shoreline photo" || no "Makronissos photo not updated"
