@@ -59,12 +59,14 @@ def main(folder):
     days = (end - start).days + 1
     mask = {k: "".join("1" if start + timedelta(i) in v else "0" for i in range(days)) for k, v in svc_dates.items()}
 
+    route_names = {}
     out = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # stop -> (route,to,op,col) -> svc -> [mins]
     for n in FEEDS:
         z = zipfile.ZipFile(f"{folder}/gtfs_{n}.zip")
         stops = {r["stop_id"]: r for r in read(z, "stops.txt")}
         sid = {k: match(n, v) for k, v in stops.items()}
         routes = {r["route_id"]: r for r in read(z, "routes.txt")}
+        for k, r in routes.items(): route_names[k] = r["route_short_name"]
         trips = {r["trip_id"]: r for r in read(z, "trips.txt")}
         by_trip = defaultdict(list)
         for r in read(z, "stop_times.txt"):
@@ -101,6 +103,7 @@ def main(folder):
     raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode()
     with open("data/bus_times.json.gz", "wb") as f:
         f.write(gzip.compress(raw, compresslevel=9, mtime=0))
+    json.dump(dict(sorted(route_names.items())), open("data/bus_routes.json", "w"), separators=(",", ":"))
     print(f"stops with departures {len(stops_out)} of {len(ours)} · services {len(mask)} · days {days} from {start} · {len(raw)//1024} KB raw")
 
 

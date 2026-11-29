@@ -101,7 +101,7 @@ export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL
           })}
         </div>
       )}
-      {groups.length ? <p className="nb-note" style={{ marginTop: 12 }}>Next bus times come from the official timetable. Buses can run a few minutes late.</p> : null}
+      {groups.length ? <p className="nb-note" style={{ marginTop: 12 }}>Next bus times come from the official timetable, with live delays where the bus is reporting.</p> : null}
       <p className="muted small" style={{ marginTop: 14 }}><Link href="/buses">All bus routes and airport transfers</Link></p>
     </section>
   );
