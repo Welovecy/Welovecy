@@ -1312,3 +1312,9 @@ details.fold[open] summary{display:none}
 .nb-empty{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--muted)}
 .nb-note{margin:0;font-size:12px;color:var(--muted)}
 .nb-sec{padding-block:8px 24px}
+.nb-right{display:grid;justify-items:end;line-height:1.15}
+.nb-live{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);white-space:nowrap}
+.nb-live i{width:7px;height:7px;border-radius:50%;background:#2F9E5B;box-shadow:0 0 0 3px rgba(47,158,91,.18);animation:nbpulse 2s ease-in-out infinite}
+.nb-live.late{color:var(--k-health)}
+@keyframes nbpulse{50%{box-shadow:0 0 0 5px rgba(47,158,91,0)}}
+@media (prefers-reduced-motion:reduce){.nb-live i{animation:none}}

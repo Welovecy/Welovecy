@@ -24,9 +24,9 @@ jobs:
         run: python3 scripts/bus/build_times.py /tmp/gtfs
       - name: Commit if changed
         run: |
-          if git diff --quiet data/bus_times.json.gz; then echo "Timetable unchanged"; exit 0; fi
+          if git diff --quiet data/bus_times.json.gz data/bus_routes.json; then echo "Timetable unchanged"; exit 0; fi
           git config user.name "We Love Cyprus"
           git config user.email "welovecy@users.noreply.github.com"
-          git add data/bus_times.json.gz
+          git add data/bus_times.json.gz data/bus_routes.json
           git commit -m "Bus timetables: weekly refresh from the official feeds"
           git push
