@@ -19,11 +19,11 @@
     "gray-matter": "4.0.3",
     "maplibre-gl": "5.23.0",
     "marked": "18.1.2",
-    "next": "15.5.28",
+    "next": "15.5.29",
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "server-only": "0.0.1",
-    "sharp": "0.34.5"
+    "sharp": "0.35.5"
   },
   "devDependencies": {
     "@types/node": "22.15.30",

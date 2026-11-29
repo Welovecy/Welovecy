@@ -27,7 +27,7 @@ export default function Petrol() {
           <p>{FUEL.areas.t}</p>
           <div className="fp-check">
             <p className="fp-check-h">Prices move every day</p>
-            <p>These are last week&apos;s figures, so the pump may be a little different today. The government&apos;s fuel price observatory shows today&apos;s price at every station, in English or Greek, with no sign-in:</p>
+            <p>These figures are from {dayText(week.date)}, so the pump may be a little different today. The government&apos;s fuel price observatory shows today&apos;s price at every station, in English or Greek, with no sign-in:</p>
             <ol>
               <li>Open the <a href={FUEL.check.u} target="_blank" rel="noopener noreferrer">fuel price observatory</a>.</li>
               <li>Choose your fuel, your district and the areas near you.</li>

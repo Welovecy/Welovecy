@@ -1,6 +1,15 @@
 "use client";
 import { useEffect, useState } from "react";
-import { cyClock, lateText, liveMap, nextDepartures, whenText, type Departure, type LiveRow, type StopTimes } from "@/lib/busTimes";
+import { covers, cyClock, lateText, liveMap, nextDepartures, whenText, type Departure, type LiveRow, type StopTimes } from "@/lib/busTimes";
+
+/** One live request per 25 seconds for the whole page, however many stop cards are showing. */
+let shared: { at: number; p: Promise<Map<string, number> | undefined> } | null = null;
+function liveDelays() {
+  if (!shared || Date.now() - shared.at > 25_000) {
+    shared = { at: Date.now(), p: fetch("/api/bus-live").then((r) => (r.ok ? r.json() : null)).then((j: { t: number; u: LiveRow[] } | null) => (j?.t ? liveMap(j.u) : undefined)).catch(() => undefined) };
+  }
+  return shared.p;
+}
 
 /**
  * Next scheduled buses from one stop or a pair of stops. Rows have a fixed height and the list keeps
@@ -24,9 +33,7 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
     // live delays, refreshed every 30 seconds while the page is on screen
     const pull = () => {
       if (document.visibilityState !== "visible") return;
-      fetch("/api/bus-live").then((r) => (r.ok ? r.json() : null)).then((j: { t: number; u: LiveRow[] } | null) => {
-        if (live && j) setLive(j.t ? liveMap(j.u) : undefined);
-      }).catch(() => {});
+      liveDelays().then((m) => { if (live) setLive(m); });
     };
     pull();
     setClock(cyClock());
@@ -37,6 +44,8 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
 
   const deps: Departure[] = data && clock ? nextDepartures(data, clock.date, clock.mins, limit, 18 * 60, live) : [];
   const ready = !!(data && clock);
+  // after the published timetable ends, say so rather than "no buses"
+  const outOfDate = ready && !Object.values(data!).some((st) => covers(st, clock!.date));
   const rows = Array.from({ length: limit });
 
   return (
@@ -55,7 +64,7 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
               </li>
             ))
           : ready || failed
-            ? <li className="nb-empty">{failed ? "No departures listed for this stop." : "No buses due from here for a while. Check the timetable for tomorrow."}</li>
+            ? <li className="nb-empty">{failed ? "No departures listed for this stop." : outOfDate ? "We're updating the timetable. Check the operator's timetable for now." : "No buses due from here for a while. Check the timetable for tomorrow."}</li>
             : rows.map((_, i) => <li key={i} className="nb-row nb-ghost" aria-hidden="true"><span className="busnum nb-num" /><span className="nb-to" /><span className="nb-when" /></li>)}
       </ol>
       {note ? <p className="nb-note">Times from the official timetable, with live delays where the bus is reporting. Buses can still run late.</p> : null}
