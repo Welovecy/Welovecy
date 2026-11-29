@@ -1,8 +1,11 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { track } from "@vercel/analytics";
 import { covers, cyClock, lateText, liveMap, nextDepartures, whenText, type Departure, type LiveRow, type StopTimes } from "@/lib/busTimes";
 
 /** One live request per 25 seconds for the whole page, however many stop cards are showing. */
+/** One "Next buses" analytics event per page view, however many stop cards are showing. */
+let seenOn = "";
 let shared: { at: number; p: Promise<Map<string, number> | undefined> } | null = null;
 function liveDelays() {
   if (!shared || Date.now() - shared.at > 25_000) {
@@ -42,6 +45,12 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
+  const sent = useRef(false);
+  useEffect(() => {
+    if (sent.current || !data || !clock || seenOn === location.pathname) return;
+    sent.current = true; seenOn = location.pathname;
+    try { track("Next buses", { page: location.pathname.split("/")[1] || "home", live: live?.size ? "yes" : "no" }); } catch {}
+  }, [data, clock, live]);
   const deps: Departure[] = data && clock ? nextDepartures(data, clock.date, clock.mins, limit, 18 * 60, live) : [];
   const ready = !!(data && clock);
   // after the published timetable ends, say so rather than "no buses"

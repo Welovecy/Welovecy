@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@vercel/analytics";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { LL } from "@/lib/types";
@@ -26,8 +27,8 @@ export function PetrolFinder({ stations, areas }: { stations: Station[]; areas: 
     if (!navigator.geolocation) { setMe("denied"); return; }
     setMe("busy");
     navigator.geolocation.getCurrentPosition(
-      (p) => { setPick({ id: "me", label: "you", ll: [p.coords.latitude, p.coords.longitude] }); setMe("idle"); },
-      () => setMe("denied"), { timeout: 10000, maximumAge: 300000 },
+      (p) => { setPick({ id: "me", label: "you", ll: [p.coords.latitude, p.coords.longitude] }); setMe("idle"); try { track("Petrol near me"); } catch {} },
+      () => { setMe("denied"); try { track("Petrol near me", { result: "denied" }); } catch {} }, { timeout: 10000, maximumAge: 300000 },
     );
   };
   // the fuel prices card asks for location through this event

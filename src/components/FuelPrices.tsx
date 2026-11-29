@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import { cents, euro, FUEL_NAME, saving, type FuelKey, type FuelWeek } from "@/lib/fuel";
 
 const LITRES: Record<FuelKey, number[]> = { u95: [40, 50, 60], diesel: [40, 50, 60], heating: [500, 1000] };
@@ -17,12 +18,14 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
   const pos = (v: number) => `${((v - f.min) / (f.max - f.min)) * 100}%`;
   const change = f.prev ? cents(f.avg - f.prev) : null;
 
-  const pick = (x: FuelKey) => { setK(x); setLitres(x === "heating" ? 500 : 50); };
+  const t = (name: string, data?: Record<string, string | number>) => { try { track(name, data); } catch {} };
+  const pick = (x: FuelKey) => { setK(x); setLitres(x === "heating" ? 500 : 50); t("Fuel tab", { fuel: x }); };
   const share = async () => {
     const u95 = week.fuels.u95;
     const text = `Fuel in Cyprus, week of ${short(week.date)}: unleaded 95 averaged ${euro(u95.avg, 3)} a litre, but pumps ranged from ${euro(u95.min, 3)} to ${euro(u95.max, 3)}. That's up to ${euro(saving(u95, 50))} on a 50 litre tank.`;
     const url = `${location.origin}/petrol`;
     try {
+      t("Fuel share", { how: "share" in navigator ? "share" : "copy" });
       if (navigator.share) { await navigator.share({ title: "Fuel prices in Cyprus", text, url }); return; }
       await navigator.clipboard.writeText(`${text} ${url}`);
       setMsg("Copied");
@@ -49,7 +52,7 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
         <p className="fp-big">{euro(save)}</p>
         <p className="fp-big-sub">between the cheapest and dearest {k === "heating" ? "price" : "pump"} on {litres} litres of {FUEL_NAME[k].toLowerCase()}</p>
         <div className="fp-litres" role="group" aria-label="Litres">
-          {LITRES[k].map((l) => <button key={l} type="button" className={l === litres ? "on" : ""} onClick={() => setLitres(l)}>{l} L</button>)}
+          {LITRES[k].map((l) => <button key={l} type="button" className={l === litres ? "on" : ""} onClick={() => { setLitres(l); t("Fuel litres", { fuel: k, litres: l }); }}>{l} L</button>)}
         </div>
         <div className="fp-bar" aria-hidden="true">
           <span className="fp-track" />
@@ -62,7 +65,7 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
           <span className="mid"><b>{euro(f.avg, 3)}</b>average</span>
           <span className="end"><b>{euro(f.max, 3)}</b>dearest</span>
         </div>
-        <button type="button" className="fp-near" onClick={() => { document.getElementById("near")?.scrollIntoView({ behavior: "smooth", block: "start" }); window.dispatchEvent(new Event("wlc-locate")); }}>Stations near me</button>
+        <button type="button" className="fp-near" onClick={() => { t("Stations near me"); document.getElementById("near")?.scrollIntoView({ behavior: "smooth", block: "start" }); window.dispatchEvent(new Event("wlc-locate")); }}>Stations near me</button>
         <p className="fp-note">
           {vsAvg > 0 ? <>Cheapest beats the average by {euro(vsAvg)}. </> : null}
           {change !== null && f.prevDate ? <>The average is {change < 0 ? "down" : "up"} {Math.abs(change)} cents a litre since {short(f.prevDate)}.</> : null}
