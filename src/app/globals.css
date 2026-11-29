@@ -1352,3 +1352,12 @@ details.fold[open] summary{display:none}
 .fp-check-h{font-weight:700;font-size:17px}
 .fp-check ol{margin:0;padding-left:20px;display:grid;gap:4px}
 .wx-link:empty{display:none}
+/* laptop and desktop: one reading column (760px) for single-column lists and text, bigger app titles.
+   Grids, maps, tables and feature cards keep the full 1180px. Phones are untouched. */
+@media (min-width:900px){
+  .app-title{font-size:52px}
+  .app-sub{font-size:15px}
+  .stop-routes,.around-head,.btn.wide,.busroute,.bus-search,.bus-areas,.app-page .app-head .picker,.busfind,.bus-tip,.bus-card,.nb,.nb-sec>*,.wn-list,.know-list,.history,.ex-ev,.ex-wk,.mpick,.fp,.fp-more,
+  .near-group,.rows,.panel,.clim-tip,.sources,.ask-about,.faqs,.duty-list,.petrol-list,.bx-list,.bx-ask,
+  main p.tag,main p.hint,main p.lead,main p.muted.small,main p.nb-note{max-width:760px}
+}

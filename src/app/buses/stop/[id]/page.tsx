@@ -43,7 +43,7 @@ export default async function BusStopPage({ params }: P) {
       </section>
       <section className="wrap" aria-labelledby="h-routes">
         <h2 id="h-routes" style={{ fontSize: 28, marginBottom: 8 }}>Routes from this stop</h2>
-        <div>{routes.map((r) => <RouteRow key={r.a + r.r} r={r} />)}</div>
+        <div className="stop-routes">{routes.map((r) => <RouteRow key={r.a + r.r} r={r} />)}</div>
       </section>
       <AroundBlock ll={s.ll} skip={s.i} title="Near this stop" />
     </>
