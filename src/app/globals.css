@@ -1318,3 +1318,32 @@ details.fold[open] summary{display:none}
 .nb-live.late{color:var(--k-health)}
 @keyframes nbpulse{50%{box-shadow:0 0 0 5px rgba(47,158,91,0)}}
 @media (prefers-reduced-motion:reduce){.nb-live i{animation:none}}
+/* fuel prices */
+.fp{display:grid;gap:12px;padding:20px;border-radius:24px;background:var(--card);border:1px solid var(--line);min-width:0}
+.fp-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.fp-tag{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--k-fuel);background:color-mix(in srgb,var(--k-fuel) 12%,transparent);padding:5px 10px;border-radius:999px;min-width:0}
+.fp-tag i{width:7px;height:7px;border-radius:50%;background:var(--k-fuel);flex:none}
+.fp-share{font:inherit;font-size:14px;font-weight:600;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;flex:none}
+.fp h2{margin:4px 0 0;font-size:30px;letter-spacing:-0.02em;line-height:1.05;text-wrap:balance}
+.fp-lead{margin:0;color:var(--muted);font-size:15px}
+.fp-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.fp-seg button{font:inherit;font-size:14px;font-weight:600;padding:9px 4px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer}
+.fp-seg button.on{background:var(--card);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.fp-card{display:grid;gap:10px;min-width:0}
+.fp-big{margin:6px 0 0;font-family:var(--display);font-size:52px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;color:var(--k-fuel)}
+.fp-big-sub{margin:0;font-size:15px}
+.fp-litres{display:flex;gap:6px;flex-wrap:wrap}
+.fp-litres button{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.fp-litres button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.fp-bar{position:relative;height:14px;margin:10px 7px 0}
+.fp-track{position:absolute;left:0;right:0;top:5px;height:4px;border-radius:2px;background:linear-gradient(90deg,#2F9E5B,#E0A030,var(--k-health))}
+.fp-dot{position:absolute;top:0;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--card);border:3px solid var(--fg);transition:left .3s}
+.fp-dot.lo{border-color:#2F9E5B}.fp-dot.hi{border-color:var(--k-health)}
+.fp-scale{display:grid;grid-template-columns:1fr 1fr 1fr;font-size:12px;color:var(--muted)}
+.fp-scale span{display:grid}
+.fp-scale b{font-size:15px;color:var(--fg);font-variant-numeric:tabular-nums}
+.fp-scale .mid{text-align:center}.fp-scale .end{text-align:right}
+.fp-note{margin:0;font-size:14px;min-height:2.6em}
+.fp-more{display:grid;gap:8px;margin-top:14px;font-size:15px}
+.fp-more p{margin:0}
+.fp-seg button{white-space:nowrap}

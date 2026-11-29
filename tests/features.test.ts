@@ -57,3 +57,17 @@ describe("quiz", () => {
     expect(text).not.toMatch(/north cyprus|northern cyprus|trnc|kyrenia|famagusta(?! gate)/i);
   });
 });
+
+import { FUEL, saving, cents } from "@/lib/fuel";
+describe("fuel prices", () => {
+  it("every week has sources and sane ranges", () => {
+    for (const w of FUEL.weeks) {
+      expect(w.src.length).toBeGreaterThan(0);
+      for (const f of Object.values(w.fuels)) { expect(f.min).toBeLessThanOrEqual(f.avg); expect(f.avg).toBeLessThanOrEqual(f.max); }
+    }
+  });
+  it("works out a tank saving", () => {
+    expect(saving({ min: 1.525, avg: 1.617, max: 1.782 }, 50)).toBe(12.85);
+    expect(cents(1.782 - 1.525)).toBe(25.7);
+  });
+});
