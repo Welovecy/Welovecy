@@ -15,6 +15,7 @@ import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { HomeHero, QuickLinks, RightNow } from "@/components/HomeHero";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
 import { AskBar } from "@/components/Ask";
+import { WinterStrip } from "@/components/WinterStrip";
 
 /** Rebuilt every 10 minutes so tonight's pharmacy count is always today's. */
 export const revalidate = 600;
@@ -105,6 +106,7 @@ export default function Home() {
           <QuickLinks />
         </HomeHero>
         <AskBar />
+        <WinterStrip />
       </div>
       <HomeBase />
       <section className="wrap" aria-label="What's around your hotel" style={{ paddingTop: 28 }}>
