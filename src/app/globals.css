@@ -1281,3 +1281,18 @@ details.fold[open] summary{display:none}
 .wn-date small{font-size:11.5px;color:var(--muted)}
 .wn-skel{height:220px;border-radius:16px;background:var(--surface)}
 .wn-src{padding:0}
+
+/* Homepage: This winter card */
+.wstrip{position:relative;display:block;margin-top:16px;min-height:200px;border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;background:#2E4A5E;transition:transform var(--fast)}
+.wstrip:active{transform:scale(.985)}
+.wstrip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wstrip::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,.78) 100%)}
+.wstrip-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:18px;min-height:200px;align-content:end}
+.wstrip-eye{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.wstrip b{font-family:var(--display);font-size:28px;letter-spacing:-0.02em;line-height:1.05}
+.wstrip-line{font-size:15px;opacity:.95}
+.wstrip-next{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.wstrip-next>span{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0;padding:5px 10px 5px 6px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wstrip-next i{font-style:normal;font-weight:700;padding:2px 7px;border-radius:999px;background:#fff;color:#1d2a33;font-size:12px}
+.wstrip-next i{flex:none}
+.wstrip-next em{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}
