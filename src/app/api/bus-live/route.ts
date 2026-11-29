@@ -24,7 +24,7 @@ export async function GET() {
     // a feed older than 10 minutes is treated as off
     const fresh = t && Date.now() / 1000 - t < 600;
     const rows = fresh
-      ? u.filter((x) => NAMES[x.route] && Math.abs(x.delay) < 3 * 3600).map((x) => [x.stop, NAMES[x.route], cyClock(new Date(x.sched * 1000)).mins, x.delay])
+      ? u.filter((x) => NAMES[x.route] && Math.abs(x.delay) < 3600).map((x) => [x.stop, NAMES[x.route], cyClock(new Date(x.sched * 1000)).mins, x.delay])
       : [];
     const body = JSON.stringify({ t: fresh ? t : 0, u: rows });
     memo = { at: Date.now(), body };
