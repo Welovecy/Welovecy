@@ -1347,3 +1347,4 @@ details.fold[open] summary{display:none}
 .fp-more{display:grid;gap:8px;margin-top:14px;font-size:15px}
 .fp-more p{margin:0}
 .fp-seg button{white-space:nowrap}
+.fp-near{font:inherit;font-size:15px;font-weight:600;padding:12px 16px;border-radius:14px;border:0;background:var(--k-fuel);color:var(--card);cursor:pointer}

@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { LL } from "@/lib/types";
 import { directionsTo, driveMinutes, fmtD, km } from "@/lib/geo";
@@ -30,6 +30,12 @@ export function PetrolFinder({ stations, areas }: { stations: Station[]; areas: 
       () => setMe("denied"), { timeout: 10000, maximumAge: 300000 },
     );
   };
+  // the fuel prices card asks for location through this event
+  useEffect(() => {
+    const h = () => locate();
+    window.addEventListener("wlc-locate", h);
+    return () => window.removeEventListener("wlc-locate", h);
+  });
   return (
     <div className="petrol">
       <div className="going-from" role="group" aria-label="Measure from">

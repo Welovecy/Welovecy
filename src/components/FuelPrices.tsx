@@ -62,6 +62,7 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
           <span className="mid"><b>{euro(f.avg, 3)}</b>average</span>
           <span className="end"><b>{euro(f.max, 3)}</b>dearest</span>
         </div>
+        <button type="button" className="fp-near" onClick={() => { document.getElementById("near")?.scrollIntoView({ behavior: "smooth", block: "start" }); window.dispatchEvent(new Event("wlc-locate")); }}>Stations near me</button>
         <p className="fp-note">
           {vsAvg > 0 ? <>Cheapest beats the average by {euro(vsAvg)}. </> : null}
           {change !== null && f.prevDate ? <>The average is {change < 0 ? "down" : "up"} {Math.abs(change)} cents a litre since {short(f.prevDate)}.</> : null}

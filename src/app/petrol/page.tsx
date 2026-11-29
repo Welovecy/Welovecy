@@ -29,7 +29,7 @@ export default function Petrol() {
           <p className="tag">Prices: {week.src.map((s, i) => <span key={s.u}>{i ? " · " : ""}<a href={s.u} target="_blank" rel="noopener noreferrer">{s.t}</a></span>)}. Areas: <a href={FUEL.areas.src.u} target="_blank" rel="noopener noreferrer">{FUEL.areas.src.t}</a>.</p>
         </div>
       </div>
-      <section className="wrap pad-top">
+      <section className="wrap pad-top" id="near" style={{ scrollMarginTop: 80 }}>
         <h2 style={{ fontSize: 28, marginBottom: 12 }}>Nearest stations</h2>
         <PetrolFinder stations={stations} areas={areas} />
         <p className="small" style={{ marginTop: 18 }}>Every station by area: {DESTINATIONS.map((d, i) => <span key={d.id}>{i ? " · " : ""}<Link href={`/essentials/${d.id}/fuel`}>{d.name}</Link></span>)}</p>
