@@ -1294,3 +1294,5 @@ details.fold[open] summary{display:none}
 .wstrip-next{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .wstrip-next>span{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0;padding:5px 10px 5px 6px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wstrip-next i{font-style:normal;font-weight:700;padding:2px 7px;border-radius:999px;background:#fff;color:#1d2a33;font-size:12px}
+.wstrip-next i{flex:none}
+.wstrip-next em{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}

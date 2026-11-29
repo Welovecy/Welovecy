@@ -22,7 +22,7 @@ export function WinterStrip() {
         <span className="wstrip-line">Christmas villages, snow on Troodos and what to do when it rains</span>
         {next.length ? (
           <span className="wstrip-next">
-            {next.map((x) => <span key={x.key}><i>{x.start <= today ? "Now" : short(x.start)}</i>{x.n}</span>)}
+            {next.map((x) => <span key={x.key}><i>{x.start <= today ? "Now" : short(x.start)}</i><em>{x.n}</em></span>)}
           </span>
         ) : null}
       </span>
