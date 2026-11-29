@@ -1296,3 +1296,19 @@ details.fold[open] summary{display:none}
 .wstrip-next i{font-style:normal;font-weight:700;padding:2px 7px;border-radius:999px;background:#fff;color:#1d2a33;font-size:12px}
 .wstrip-next i{flex:none}
 .wstrip-next em{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}
+/* next buses */
+.nb{display:grid;gap:6px;min-width:0}
+.nb-title{margin:0;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nb-list{list-style:none;margin:0;padding:0;display:grid;align-content:start}
+.nb-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;height:44px;border-bottom:1px solid var(--line)}
+.nb-row:last-child{border-bottom:0}
+.nb-num{min-width:44px;height:28px;font-size:14px;padding:0 8px;color:var(--card)}
+.nb-to{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.nb-when{font-variant-numeric:tabular-nums;font-size:15px;font-weight:600;white-space:nowrap}
+.nb-when.soon{color:var(--k-bus)}
+.nb-ghost .nb-num{background:var(--line)}
+.nb-ghost .nb-to{height:12px;border-radius:6px;background:var(--line);width:70%}
+.nb-ghost .nb-when{height:12px;width:44px;border-radius:6px;background:var(--line)}
+.nb-empty{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--muted)}
+.nb-note{margin:0;font-size:12px;color:var(--muted)}
+.nb-sec{padding-block:8px 24px}

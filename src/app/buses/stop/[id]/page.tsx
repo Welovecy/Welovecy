@@ -7,6 +7,7 @@ import { RouteRow } from "@/components/Buses";
 import { AroundBlock } from "@/components/AroundBlock";
 import { FromBase } from "@/components/FromBase";
 import { directionsTo } from "@/lib/geo";
+import { NextBuses } from "@/components/NextBuses";
 
 type P = { params: Promise<{ id: string }> };
 /** 4,800 stops: each page renders on first visit, then stays cached. */
@@ -36,6 +37,10 @@ export default async function BusStopPage({ params }: P) {
           </div>
         </div>
       </div>
+      <section className="wrap nb-sec" aria-labelledby="h-next">
+        <h2 id="h-next" style={{ fontSize: 28, marginBottom: 8 }}>Next buses</h2>
+        <NextBuses ids={[s.i]} limit={6} />
+      </section>
       <section className="wrap" aria-labelledby="h-routes">
         <h2 id="h-routes" style={{ fontSize: 28, marginBottom: 8 }}>Routes from this stop</h2>
         <div>{routes.map((r) => <RouteRow key={r.a + r.r} r={r} />)}</div>

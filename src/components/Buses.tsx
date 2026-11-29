@@ -3,6 +3,7 @@ import type { BusRoute, LL } from "@/lib/types";
 import { BUS, busRoutesAt, getBusStop, spots } from "@/lib/data";
 import { nearestOf } from "@/lib/around";
 import { directionsTo, howFar } from "@/lib/geo";
+import { NextBuses } from "./NextBuses";
 
 const AIRPORT: Record<string, string> = { LCA: "Larnaca Airport", PFO: "Paphos Airport" };
 
@@ -59,13 +60,13 @@ function joinWords(list: string[]) {
 export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL; here?: string; title?: string }) {
   const near = nearestOf(ll, spots(), "bus", 8).filter((n) => n.d <= 1.2);
   // the same stop on both sides of the road counts once
-  const groups: { name: string; d: number; ll: LL; keys: string[] }[] = [];
+  const groups: { name: string; d: number; ll: LL; keys: string[]; ids: string[] }[] = [];
   for (const n of near) {
     const s = getBusStop(n.s.key);
     if (!s) continue;
     const g = groups.find((x) => x.name === s.n && n.d - x.d < 0.15);
-    if (g) g.keys = [...new Set([...g.keys, ...s.rk])];
-    else groups.push({ name: s.n, d: n.d, ll: s.ll, keys: [...s.rk] });
+    if (g) { g.keys = [...new Set([...g.keys, ...s.rk])]; g.ids.push(s.i); }
+    else groups.push({ name: s.n, d: n.d, ll: s.ll, keys: [...s.rk], ids: [s.i] });
   }
   return (
     <section className="wrap" id="buses" aria-labelledby="h-buses">
@@ -90,6 +91,7 @@ export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL
                   </a>
                 </div>
                 {places.length ? <p className="stop-to">Buses to {joinWords(places)}</p> : null}
+                <NextBuses ids={g.ids} limit={3} title="Next buses" note={false} />
                 <details className="more-routes">
                   <summary>See routes ({routes.length})</summary>
                   <div>{routes.map((r) => <RouteRow key={r.a + r.r} r={r} />)}</div>
@@ -99,6 +101,7 @@ export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL
           })}
         </div>
       )}
+      {groups.length ? <p className="nb-note" style={{ marginTop: 12 }}>Next bus times come from the official timetable. Buses can run a few minutes late.</p> : null}
       <p className="muted small" style={{ marginTop: 14 }}><Link href="/buses">All bus routes and airport transfers</Link></p>
     </section>
   );

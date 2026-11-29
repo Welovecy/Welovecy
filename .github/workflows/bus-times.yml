@@ -1,0 +1,32 @@
+name: Bus timetables
+# Weekly: download the official GTFS timetables and rebuild data/bus_times.json.gz.
+# Commits to main only when the timetable actually changed, so most weeks cost no build.
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download feeds
+        run: |
+          mkdir -p /tmp/gtfs
+          for n in 2 4 5 6 9 10 11; do
+            curl -fsSL --retry 3 -A "welovecy.com bus timetables (welovecy@users.noreply.github.com)" \
+              -o /tmp/gtfs/gtfs_$n.zip "https://motionbuscard.org.cy/opendata/downloadfile?file=GTFS%5C${n}_google_transit.zip&rel=True"
+            unzip -tq /tmp/gtfs/gtfs_$n.zip
+          done
+      - name: Build
+        run: python3 scripts/bus/build_times.py /tmp/gtfs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet data/bus_times.json.gz; then echo "Timetable unchanged"; exit 0; fi
+          git config user.name "We Love Cyprus"
+          git config user.email "welovecy@users.noreply.github.com"
+          git add data/bus_times.json.gz
+          git commit -m "Bus timetables: weekly refresh from the official feeds"
+          git push
