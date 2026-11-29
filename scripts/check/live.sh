@@ -19,6 +19,8 @@ for p in /places/waterworld /listing/att-trail-trooditissa-foini /stay/ayianapa 
 
 ASKED=0
 ask(){ # question, expected partner or NONE
+  # the daily run (DAILY=1) asks Aphrodite only the first 3 questions, to keep the cost tiny
+  if [ "${DAILY:-}" = 1 ] && [ $ASKED -ge 3 ]; then return; fi
   ASKED=$((ASKED+1)); if [ $ASKED -gt 14 ]; then echo "      (waiting 10 minutes: Aphrodite allows 15 questions per 10 minutes per visitor)"; sleep 610; ASKED=1; fi
   r=$(curl -s --max-time 40 -X POST "$B/api/ask" -H "content-type: application/json" -H "x-wlc-test: 1" -A "welovecy-livecheck" -d "{\"messages\":[{\"role\":\"user\",\"text\":\"$1\"}],\"page\":\"/\"}")
   ans=$(echo "$r" | jq -r '.answer' | tr '\n' ' ')
@@ -115,3 +117,16 @@ for q in "%2F" "%2Flisting%2Fbea-00986" "%2Fpartners%2Fcy-cruises" "%2Flisting%2
 page /destinations/ayianapa | grep -q "Featured spot" && no "destination still shows empty featured block" || ok "destination: no empty featured block"
 page /essentials | grep -q "duty pharmacies" && ok "essentials links to tonight's rota" || no "essentials missing duty link"
 page /petrol | grep -q "Pharmacies on duty tonight" && no "footer still has duty link" || ok "footer has no duty link"
+
+# --- daily health: live buses and timetable coverage
+hr=$(TZ=Asia/Nicosia date +%H)
+if [ "$hr" -ge 7 ] && [ "$hr" -le 21 ]; then
+  t=$(curl -s --max-time 20 "$B/api/bus-live" | jq -r '.t // 0')
+  [ "${t:-0}" -gt 0 ] && ok "live bus feed answering" || no "live bus feed quiet in the daytime"
+fi
+end=$(curl -s --max-time 20 "$B/data/bus/bus-4-8017.json" | jq -r '.d0 as $d | ([.svc[] | length] | max) as $n | ($d + "T00:00:00Z" | fromdate) + $n*86400 | strftime("%Y-%m-%d")')
+soon=$(date -u -d "+14 days" +%Y-%m-%d)
+[[ "$end" > "$soon" ]] && ok "bus timetable runs to $end" || no "bus timetable ends $end, new feed needed"
+fw=$(page /petrol | grep -o 'w=20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]' | head -1 | cut -c3-)
+old=$(date -u -d "-10 days" +%Y-%m-%d)
+if [ -z "$fw" ]; then no "fuel week not found on /petrol"; elif [[ "$fw" > "$old" ]]; then ok "fuel figures are from $fw"; else no "fuel figures from $fw are over 10 days old"; fi
