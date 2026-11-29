@@ -1,0 +1,1327 @@
+{
+ "note": "This winter in Cyprus, from the research sheet, each row checked against its source page. Built by scripts/research/import_winter.py.",
+ "season": [
+  "2026-12-01",
+  "2027-03-31"
+ ],
+ "items": [
+  {
+   "id": "win27-001",
+   "cat": "carnival",
+   "n": "Epiphany blessing of the waters",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "times": [
+    "09:30 to 10:30"
+   ],
+   "why": "Attend the blessing at the medieval bridge on Epiphany morning.",
+   "addr": "Medieval bridge",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kalopanayiotis-christmas-programme-2026-2027_en-1.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-002",
+   "cat": "carnival",
+   "n": "Limassol Grand Carnival Parade",
+   "town": "Limassol",
+   "rec": null,
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "times": [],
+   "why": "Plan around the finale. The regional board confirms the date but gives no start time or route.",
+   "addr": null,
+   "src": {
+    "t": "Limassol Tourism Board",
+    "u": "https://www.limassoltourism.com/events/carnival-2026/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-003",
+   "cat": "christmas",
+   "n": "Daily opening across the official Christmas villages",
+   "town": "Nine participating villages",
+   "rec": null,
+   "start": "2026-12-21",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "All nine villages operate daily in this part of the season. Check each village programme for hours.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas-villages-of-cyprus/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-004",
+   "cat": "food",
+   "n": "Cyprus Wine Run and post-race tasting",
+   "town": "Letymbou",
+   "rec": null,
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "times": [
+    "10:00"
+   ],
+   "why": "The run starts at the village cultural centre. The organiser offers traditional food and wine tasting to finishers.",
+   "addr": "Cultural Centre, Letymbou Village",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/event/cyprus-wine-run-2-3-2027/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-005",
+   "cat": "christmas",
+   "n": "Cap St Georges: Christmas lights switch-on",
+   "town": "Agios Georgios, Pegeia",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "17:30"
+   ],
+   "why": "The resort publishes a specific switch-on time.",
+   "addr": "Cap St Georges Square, beside Agios Georgios church",
+   "src": {
+    "t": "capstgeorges.com",
+    "u": "https://www.capstgeorges.com/el/ta-christoygenna-erchontai-sto-cap-st-georges-hotel-amp-resort-2/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-007",
+   "cat": "carnival",
+   "n": "Limassol Carnival",
+   "town": "Limassol",
+   "rec": null,
+   "start": "2027-03-04",
+   "end": "2027-03-14",
+   "times": [],
+   "why": "Festival dates for planning a stay in Limassol.",
+   "addr": null,
+   "src": {
+    "t": "Limassol Tourism Board",
+    "u": "https://www.limassoltourism.com/events/carnival-2026/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-008",
+   "cat": "christmas",
+   "n": "Lofou Christmas Village",
+   "town": "Lofou",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/lofouvillage/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-009",
+   "cat": "christmas",
+   "n": "Statos-Agios Fotios Christmas Village",
+   "town": "Statos-Agios Fotios",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/statos-agios-fotios/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-010",
+   "cat": "christmas",
+   "n": "Agros Christmas Village",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/agros/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-011",
+   "cat": "christmas",
+   "n": "Kakopetria Christmas Village",
+   "town": "Kakopetria",
+   "rec": "place-kakopetria",
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/kakopetria/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-012",
+   "cat": "christmas",
+   "n": "Lefkara Christmas Village",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/lefkara/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-013",
+   "cat": "christmas",
+   "n": "Deryneia Christmas Village",
+   "town": "Deryneia",
+   "rec": "place-deryneia",
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/deryneia/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-014",
+   "cat": "christmas",
+   "n": "Kalopanayiotis Christmas Village",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/kalopanayiotis/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-015",
+   "cat": "christmas",
+   "n": "Kyperounta Christmas Village",
+   "town": "Kyperounta",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/kyperounta/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-016",
+   "cat": "christmas",
+   "n": "Fikardou Christmas Village",
+   "town": "Fikardou",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Official village season begins 21 November. Dates show the part inside this guide. Selected opening days before 21 December.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/christmas/fikardou/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-017",
+   "cat": "christmas",
+   "n": "Kalopanayiotis Christmas Village: Friday opening",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "times": [
+    "16:00 to 20:00"
+   ],
+   "why": "Evening opening on the two Fridays named in the village programme.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kalopanayiotis-christmas-programme-2026-2027_en-1.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-018",
+   "cat": "christmas",
+   "n": "Kalopanayiotis Christmas Village: Friday opening",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "times": [
+    "16:00 to 20:00"
+   ],
+   "why": "Evening opening on the two Fridays named in the village programme.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kalopanayiotis-christmas-programme-2026-2027_en-1.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-019",
+   "cat": "christmas",
+   "n": "Kalopanayiotis Christmas Village: holiday opening",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "times": [
+    "15:00 to 22:00"
+   ],
+   "why": "Christmas Day and New Year’s Day have a later start and finish.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kalopanayiotis-christmas-programme-2026-2027_en-1.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-020",
+   "cat": "christmas",
+   "n": "Kalopanayiotis Christmas Village: holiday opening",
+   "town": "Kalopanayiotis",
+   "rec": "place-kalopanagiotis",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "times": [
+    "15:00 to 22:00"
+   ],
+   "why": "Christmas Day and New Year’s Day have a later start and finish.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kalopanayiotis-christmas-programme-2026-2027_en-1.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-021",
+   "cat": "christmas",
+   "n": "Handmade in Cyprus Christmas Market",
+   "town": "Nicosia",
+   "rec": null,
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "times": [
+    "11:00 to 20:00"
+   ],
+   "why": "Municipal market timetable for Eleftheria Square.",
+   "addr": "Eleftheria Square",
+   "src": {
+    "t": "nicosia.org.cy",
+    "u": "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22884-%287%29/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-022",
+   "cat": "christmas",
+   "n": "Handmade in Cyprus Christmas Market",
+   "town": "Nicosia",
+   "rec": null,
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "times": [
+    "11:00 to 20:00"
+   ],
+   "why": "Municipal market timetable for Eleftheria Square.",
+   "addr": "Eleftheria Square",
+   "src": {
+    "t": "nicosia.org.cy",
+    "u": "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22884-%287%29/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-023",
+   "cat": "christmas",
+   "n": "Handmade in Cyprus Christmas Market",
+   "town": "Nicosia",
+   "rec": null,
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "times": [
+    "17:00 to 21:00"
+   ],
+   "why": "Municipal market timetable for Eleftheria Square.",
+   "addr": "Eleftheria Square",
+   "src": {
+    "t": "nicosia.org.cy",
+    "u": "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22884-%287%29/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-024",
+   "cat": "christmas",
+   "n": "Handmade in Cyprus Christmas Market",
+   "town": "Nicosia",
+   "rec": null,
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "times": [
+    "11:00 to 20:00"
+   ],
+   "why": "Municipal market timetable for Eleftheria Square.",
+   "addr": "Eleftheria Square",
+   "src": {
+    "t": "nicosia.org.cy",
+    "u": "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22884-%287%29/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-025",
+   "cat": "christmas",
+   "n": "Handmade in Cyprus Christmas Market",
+   "town": "Nicosia",
+   "rec": null,
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "times": [
+    "11:00 to 20:00"
+   ],
+   "why": "Municipal market timetable for Eleftheria Square.",
+   "addr": "Eleftheria Square",
+   "src": {
+    "t": "nicosia.org.cy",
+    "u": "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22884-%287%29/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-027",
+   "cat": "christmas",
+   "n": "Ayia Napa Marina Christmas Village",
+   "town": "Ayia Napa",
+   "rec": null,
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "Season begins 28 November. Dates cover the part inside this guide. Consult the programme for individual activities.",
+   "addr": "Ayia Napa Marina",
+   "src": {
+    "t": "marinaayianapa.com",
+    "u": "https://marinaayianapa.com/christmas-village-at-ayia-napa-marina/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-028",
+   "cat": "christmas",
+   "n": "The Little Prince: Christmas cinema",
+   "town": "Ayia Napa",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "17:00 to 19:00"
+   ],
+   "why": "A scheduled festive film at Ayia Napa Marina.",
+   "addr": "Ayia Napa Marina",
+   "src": {
+    "t": "marinaayianapa.com",
+    "u": "https://marinaayianapa.com/christmas-cinema-festive-movie-magic-with-starlit-screens/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-029",
+   "cat": "christmas",
+   "n": "The Holiday: Christmas cinema",
+   "town": "Ayia Napa",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "19:00 to 21:00"
+   ],
+   "why": "A scheduled festive film at Ayia Napa Marina.",
+   "addr": "Ayia Napa Marina",
+   "src": {
+    "t": "marinaayianapa.com",
+    "u": "https://marinaayianapa.com/christmas-cinema-festive-movie-magic-with-starlit-screens/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-030",
+   "cat": "christmas",
+   "n": "Klaus: Christmas cinema",
+   "town": "Ayia Napa",
+   "rec": null,
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "times": [
+    "17:00 to 19:00"
+   ],
+   "why": "A scheduled festive film at Ayia Napa Marina.",
+   "addr": "Ayia Napa Marina",
+   "src": {
+    "t": "marinaayianapa.com",
+    "u": "https://marinaayianapa.com/christmas-cinema-festive-movie-magic-with-starlit-screens/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-031",
+   "cat": "christmas",
+   "n": "Home Alone: Christmas cinema",
+   "town": "Ayia Napa",
+   "rec": null,
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "times": [
+    "19:00 to 21:00"
+   ],
+   "why": "A scheduled festive film at Ayia Napa Marina.",
+   "addr": "Ayia Napa Marina",
+   "src": {
+    "t": "marinaayianapa.com",
+    "u": "https://marinaayianapa.com/christmas-cinema-festive-movie-magic-with-starlit-screens/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-032",
+   "cat": "christmas",
+   "n": "Christmas songs with Duo Celeste",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "times": [
+    "17:00 to 19:00"
+   ],
+   "why": "Catch a scheduled performance in the village square.",
+   "addr": "Kaouras square",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-033",
+   "cat": "christmas",
+   "n": "Live music with Chrystalla Polydorou",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "times": [
+    "17:00 to 19:00"
+   ],
+   "why": "Catch a scheduled performance in the village square.",
+   "addr": "Kaouras square",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-034",
+   "cat": "christmas",
+   "n": "Live music with Sotiris Petsas",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "times": [
+    "16:00 to 18:00"
+   ],
+   "why": "Catch a scheduled performance in the village square.",
+   "addr": "Kaouras square",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-035",
+   "cat": "christmas",
+   "n": "Christmas melodies with the Cyprus Police Band",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "times": [
+    "18:15 to 19:15"
+   ],
+   "why": "Catch a scheduled performance in the village square.",
+   "addr": "Kaouras square",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-036",
+   "cat": "christmas",
+   "n": "Lefkaritiko embroidery workshop",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "times": [
+    "11:00 to 13:00"
+   ],
+   "why": "Part of the 12 December Christmas Village programme.",
+   "addr": "Handicraft Centre",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Santa_Lefkara_Christmas_Village_Programme_2026-2027-ENGLISH.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-037",
+   "cat": "christmas",
+   "n": "Christmas songs with the Armenian choir",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "times": [
+    "15:30 to 16:00"
+   ],
+   "why": "Part of the 12 December Christmas Village programme.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Santa_Lefkara_Christmas_Village_Programme_2026-2027-ENGLISH.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-038",
+   "cat": "christmas",
+   "n": "Greek folk music with Paspartoy",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "times": [
+    "17:00 to 19:00"
+   ],
+   "why": "Part of the 12 December Christmas Village programme.",
+   "addr": "Square dimarcheioy",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Santa_Lefkara_Christmas_Village_Programme_2026-2027-ENGLISH.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-039",
+   "cat": "christmas",
+   "n": "Paphos Flute Choir",
+   "town": "Statos-Agios Fotios",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "16:00 to 17:00"
+   ],
+   "why": "Scheduled activity at the village Christmas festival.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-040",
+   "cat": "christmas",
+   "n": "Swing It Back with Catalina and Ines",
+   "town": "Statos-Agios Fotios",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "17:00 to 18:30"
+   ],
+   "why": "Scheduled activity at the village Christmas festival.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-041",
+   "cat": "food",
+   "n": "Christmas biscuit-making workshop",
+   "town": "Statos-Agios Fotios",
+   "rec": null,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "times": [
+    "11:30 to 13:30"
+   ],
+   "why": "Scheduled activity at the village Christmas festival.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-042",
+   "cat": "life",
+   "n": "New Year’s Day: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-043",
+   "cat": "life",
+   "n": "Epiphany: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-044",
+   "cat": "life",
+   "n": "Green Monday: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2027-03-15",
+   "end": "2027-03-15",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-045",
+   "cat": "life",
+   "n": "Greek Independence Day: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-046",
+   "cat": "life",
+   "n": "Christmas Day: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-%202026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-047",
+   "cat": "life",
+   "n": "Boxing Day: bank holiday",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "times": [],
+   "why": "The Central Bank lists this holiday. Plan branch transactions around the closure.",
+   "addr": null,
+   "src": {
+    "t": "Central Bank of Cyprus",
+    "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-%202026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-048",
+   "cat": "snow",
+   "n": "Mount Olympus ski lifts",
+   "town": "Troodos",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "winter operating hours: 09:00 to 16:00"
+   ],
+   "why": "Use the federation’s piste report before travelling. These hours apply when lifts operate. Season opening and closing dates are unconfirmed.",
+   "addr": null,
+   "src": {
+    "t": "Cyprus Ski Federation",
+    "u": "https://cyprusski.com/piste-road-conditions"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-049",
+   "cat": "snow",
+   "n": "Snow controls on the three Troodos approaches",
+   "town": "Troodos",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "A January 2026 police bulletin illustrates a chains or four-wheel-drive restriction on the Karvounas, Platres and Prodromos approaches. Check the current bulletin before driving.",
+   "addr": null,
+   "src": {
+    "t": "cypruspolicenews.com",
+    "u": "https://www.cypruspolicenews.com/archives/51339"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-050",
+   "cat": "walks",
+   "n": "Larnaca Salt Lake",
+   "town": "Larnaca",
+   "rec": "place-salt-lake",
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "Follow the designated lakeside nature trail towards Kamares for winter birdwatching. Sightings vary.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-058",
+   "cat": "life",
+   "n": "Shop closing deadline on Christmas Eve and New Year’s Eve",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "18:00"
+   ],
+   "why": "The tourism authority gives a recurring closing deadline. Individual shops can close earlier. A 2026-specific announcement was not verified.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-060",
+   "cat": "rain",
+   "n": "Cyprus On Ice",
+   "town": "Limassol",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "daily sessions: 10:00 to 21:00"
+   ],
+   "why": "Indoor ice skating at MYMALL. Check holiday exceptions with the rink.",
+   "addr": "MYMALL, Zakaki",
+   "src": {
+    "t": "mymall.com.cy",
+    "u": "https://www.mymall.com.cy/store/cyprus-on-ice/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-062",
+   "cat": "rain",
+   "n": "Playplanet Bowling",
+   "town": "Limassol",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "weekends: 10:00 to 23:00"
+   ],
+   "why": "The bowling alley takes walk-ins for regular visits.",
+   "addr": "MYMALL basement, 285 Franklin Roosevelt",
+   "src": {
+    "t": "mymall.com.cy",
+    "u": "https://www.mymall.com.cy/store/alien-bowling/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-063",
+   "cat": "rain",
+   "n": "Rockstar Climbing",
+   "town": "Nicosia",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "Wednesday and Thursday: 10:00 to 21:00",
+    "Saturday: 10:00 to 14:00"
+   ],
+   "why": "Indoor climbing in Dasoupoli. Sunday is reserved for pre-booked parties and events.",
+   "addr": "Andrea Avraamidi 26, Dasoupoli, 2024",
+   "src": {
+    "t": "rockstarclimbing.cy",
+    "u": "https://rockstarclimbing.cy/contact-us/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-065",
+   "cat": "christmas",
+   "n": "New Year’s Eve: Greek live music",
+   "town": "Agros",
+   "rec": null,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "times": [
+    "16:00 to 18:00"
+   ],
+   "why": "Afternoon bouzouki and guitar performance in the village square.",
+   "addr": "Kaouras square",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-067",
+   "cat": "food",
+   "n": "Lefkaritiko tava cooking workshop",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "times": [
+    "15:00 to 17:00"
+   ],
+   "why": "Learn to make the village dish on Epiphany. The programme requires advance registration.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Santa_Lefkara_Christmas_Village_Programme_2026-2027-ENGLISH.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-068",
+   "cat": "christmas",
+   "n": "New Year’s Eve: smili-hook keyring workshop",
+   "town": "Lefkara",
+   "rec": "place-lefkara",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "times": [
+    "15:00 to 17:00"
+   ],
+   "why": "A hands-on afternoon craft activity on New Year’s Eve.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Santa_Lefkara_Christmas_Village_Programme_2026-2027-ENGLISH.pdf"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-073",
+   "cat": "rain",
+   "n": "The Leventis Municipal Museum of Nicosia",
+   "town": "Nicosia",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "10:00 to 16:30"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "15-17 Ippokratous, Laiki Geitonia, 1011 Nicosia",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-075",
+   "cat": "rain",
+   "n": "Ethnographic Museum of Cyprus",
+   "town": "Nicosia",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "10:00 to 14:00",
+    "09:00 to 16:00",
+    "09:00 to 13:00"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Plateia Archiepiskopou Kyprianou (within the old Archbishopric)",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/ethnographic-museum-of-cyprus/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-089",
+   "cat": "rain",
+   "n": "Lemesos (Limassol) Medieval Castle",
+   "town": "Limassol",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "09:00 to 17:00",
+    "10:00 to 13:00"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Richardou & Berengarias, near the Old Port",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lemesos-limassol-medieval-castle/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-092",
+   "cat": "rain",
+   "n": "Archaeological Museum of the Lemesos (Limassol) District",
+   "town": "Limassol",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "08:00 to 15:30"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Anastasi Sioukri & Vyronos, 5 (near the Municipal Gardens)",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-lemesos-limassol-district/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-095",
+   "cat": "rain",
+   "n": "Deryneia Folkloric Museum / Open Air Museum for Traditional Professions -Ammochostos district",
+   "town": "Deryneia",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "09:00 to 13:00 / 15:00 to 17:00"
+   ],
+   "why": "Winter hours include a midday break. The listing covers the folklore museum and open-air exhibits.",
+   "addr": "Demetri Liberti 2 & 3, Deryneia village",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/rural/museums-galleries-rural/deryneia-folkloric-museum-open-air-museum-for-traditional-professions-2/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-098",
+   "cat": "rain",
+   "n": "The Avgorou Ethnographic Museum",
+   "town": "Avgorou",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Leoforos Karyon, 52, Avgorou village",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/the-avgorou-ethnographic-museum/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-106",
+   "cat": "life",
+   "n": "Kalavasos - Tenta Archaeological Site",
+   "town": "Kalavasos",
+   "rec": "place-kalavasos-tenta",
+   "start": null,
+   "end": null,
+   "times": [
+    "08:30 to 16:00"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Kalavasos village, 40km from Larnaka, 2,5km off the Lefkosia (Nicosia) – Lemesos (Limassol) motorway.",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kalavasos-tenta-archaeological-site/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-119",
+   "cat": "rain",
+   "n": "Archaeological Museum of the Pafos (Paphos) District",
+   "town": "Paphos",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "09:00 to 16:30"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Griva Digeni Avenue, 43",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-pafos-paphos-district/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-122",
+   "cat": "rain",
+   "n": "Archaeological Museum of the Larnaka (Larnaca) District",
+   "town": "Larnaca",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "09:00 to 16:30"
+   ],
+   "why": "Use the published hours to plan a visit.",
+   "addr": "Plateia Kalograion",
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-larnaka-larnaca-district/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-131",
+   "cat": "rain",
+   "n": "Cyprus Railways Museum",
+   "town": "Evrychou",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "08:30 to 16:00"
+   ],
+   "why": "The railway museum’s regional listing publishes these winter hours for 16 September to 15 April.",
+   "addr": "Old train station, Evrychou",
+   "src": {
+    "t": "visitnicosia.com.cy",
+    "u": "https://visitnicosia.com.cy/museums/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-132",
+   "cat": "christmas",
+   "n": "Cap St Georges Christmas market and village",
+   "town": "Agios Georgios, Pegeia",
+   "rec": null,
+   "start": "2026-12-04",
+   "end": "2027-01-03",
+   "times": [],
+   "why": "The organiser lists a market, performances and activities during this period.",
+   "addr": "Cap St Georges Square, beside Agios Georgios church",
+   "src": {
+    "t": "capstgeorges.com",
+    "u": "https://www.capstgeorges.com/el/ta-christoygenna-erchontai-sto-cap-st-georges-hotel-amp-resort-2/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-133",
+   "cat": "christmas",
+   "n": "Minthis Christmas gathering and tree lighting",
+   "town": "Tsada",
+   "rec": null,
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "times": [
+    "16:00 to 18:00"
+   ],
+   "why": "The organiser gives the two-hour gathering window. A separate switch-on minute is unspecified.",
+   "addr": "Plateia, Minthis Resort, Minthis Street, 8540",
+   "src": {
+    "t": "minthisresort.com",
+    "u": "https://www.minthisresort.com/events/minthis-christmas-gathering/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-134",
+   "cat": "food",
+   "n": "Almond blossom festivals: February planning window",
+   "town": "Limnatis, Giolou and Salamiou",
+   "rec": null,
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "times": [],
+   "why": "The European Travel Commission calendar gives a February 2027 window. Each village’s event day still needs organiser confirmation.",
+   "addr": null,
+   "src": {
+    "t": "visiteurope.com",
+    "u": "https://visiteurope.com/event/almond-tree-blossom-festivals"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-135",
+   "cat": "rain",
+   "n": "Little Den Playroom",
+   "town": "Paphos",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [
+    "afternoon sessions: 15:00 to 19:00"
+   ],
+   "why": "The playroom lists the same afternoon hours for weekdays and weekends.",
+   "addr": "Ikariu Parodos, 3, shop 3, 8041 Paphos",
+   "src": {
+    "t": "littleden.cy",
+    "u": "https://littleden.cy/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-136",
+   "cat": "rain",
+   "n": "Logiccastle Escape Room",
+   "town": "Larnaca",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "Book ahead for the Dhekelia Road escape room. Its usual schedule may change during festive periods.",
+   "addr": "Dhekelia Road",
+   "src": {
+    "t": "logiccastle.com",
+    "u": "https://www.logiccastle.com/"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-137",
+   "cat": "rain",
+   "n": "Lockdown Paphos",
+   "town": "Paphos",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "Reserve a timed game through the operator before travelling.",
+   "addr": null,
+   "src": {
+    "t": "lockdownpaphos.com",
+    "u": "https://lockdownpaphos.com/index.html"
+   },
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "win27-140",
+   "cat": "food",
+   "n": "Lagana for the Green Monday picnic",
+   "town": "Republic-wide",
+   "rec": null,
+   "start": null,
+   "end": null,
+   "times": [],
+   "why": "Look for this traditional bread for a Lenten picnic. The Central Bank calendar separately confirms 15 March 2027.",
+   "addr": null,
+   "src": {
+    "t": "Visit Cyprus",
+    "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/koulouri-bread/"
+   },
+   "checked": "2026-11-28"
+  }
+ ]
+}
