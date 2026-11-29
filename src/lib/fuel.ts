@@ -6,7 +6,7 @@ export type FuelWeek = {
   fuels: Record<FuelKey, { avg: number; min: number; max: number; prev?: number; prevDate?: string }>;
   src: { t: string; u: string }[];
 };
-export const FUEL = fuelJson as unknown as { weeks: FuelWeek[]; areas: { t: string; src: { t: string; u: string } }; check: { u: string; register: string } };
+export const FUEL = fuelJson as unknown as { weeks: FuelWeek[]; areas: { t: string; src: { t: string; u: string } }; check: { u: string } };
 export const fuelWeek = () => FUEL.weeks[0];
 export const FUEL_NAME: Record<FuelKey, string> = { u95: "Unleaded 95", diesel: "Diesel", heating: "Heating oil" };
 

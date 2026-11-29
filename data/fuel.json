@@ -46,7 +46,6 @@
     }
   },
   "check": {
-    "u": "https://eforms.eservices.cyprus.gov.cy/MCIT/MCIT/PetroleumPrices",
-    "register": "https://cge.cyprus.gov.cy/cyloginregistration/register"
+    "u": "https://petroleumprices.meci.gov.cy/"
   }
 }
