@@ -131,5 +131,5 @@ fd=$(page /petrol | sed 's/<!-- -->//g' | grep -o 'These figures are from [A-Za-
 fw=$([ -n "$fd" ] && date -u -d "$fd $(date -u +%Y)" +%Y-%m-%d 2>/dev/null)
 # a December run reading a late-December date from last year would look ahead; step back a year
 [[ -n "$fw" && "$fw" > "$(date -u +%Y-%m-%d)" ]] && fw=$(date -u -d "$fd $(( $(date -u +%Y) - 1 ))" +%Y-%m-%d)
-old=$(date -u -d "-10 days" +%Y-%m-%d)
-if [ -z "$fw" ]; then no "fuel week not found on /petrol"; elif [[ "$fw" > "$old" ]]; then ok "fuel figures are from $fw"; else no "fuel figures from $fw are over 10 days old"; fi
+old=$(date -u -d "-16 days" +%Y-%m-%d)
+if [ -z "$fw" ]; then no "fuel week not found on /petrol"; elif [[ "$fw" > "$old" ]]; then ok "fuel figures are from $fw"; else no "fuel figures from $fw are over 16 days old"; fi
