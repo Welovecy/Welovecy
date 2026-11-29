@@ -25,7 +25,17 @@ export default function Petrol() {
         <FuelPrices week={week} dayLabel={dayText(week.date)} />
         <div className="fp-more">
           <p>{FUEL.areas.t}</p>
-          <p>We can&apos;t show each station&apos;s own price yet. The observatory keeps those behind a government login, and we&apos;re asking for access. Until then, here are the stations nearest you.</p>
+          <div className="fp-check">
+            <p className="fp-check-h">Prices move every day</p>
+            <p>These are last week&apos;s figures, so the pump may be a little different today. The government&apos;s fuel price observatory shows today&apos;s price at every station, in English or Greek, with no sign-in:</p>
+            <ol>
+              <li>Open the <a href={FUEL.check.u} target="_blank" rel="noopener noreferrer">fuel price observatory</a>.</li>
+              <li>Choose your fuel, your district and the areas near you.</li>
+              <li>Type the verification code and tap Search.</li>
+            </ol>
+            <p>You&apos;ll see the district&apos;s average, lowest and highest price, then every station with its brand, address, phone and price. Stations shown in red are offline, so their price may differ.</p>
+            <p className="small">We&apos;re working on showing station prices right here, next to the stations nearest you.</p>
+          </div>
           <p className="tag">Prices: {week.src.map((s, i) => <span key={s.u}>{i ? " · " : ""}<a href={s.u} target="_blank" rel="noopener noreferrer">{s.t}</a></span>)}. Areas: <a href={FUEL.areas.src.u} target="_blank" rel="noopener noreferrer">{FUEL.areas.src.t}</a>.</p>
         </div>
       </div>
