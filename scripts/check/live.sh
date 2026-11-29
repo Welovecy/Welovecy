@@ -127,6 +127,9 @@ fi
 end=$(curl -s --max-time 20 "$B/data/bus/bus-4-8017.json" | jq -r '.d0 as $d | ([.svc[] | length] | max) as $n | ($d + "T00:00:00Z" | fromdate) + $n*86400 | strftime("%Y-%m-%d")')
 soon=$(date -u -d "+14 days" +%Y-%m-%d)
 [[ "$end" > "$soon" ]] && ok "bus timetable runs to $end" || no "bus timetable ends $end, new feed needed"
-fw=$(page /petrol | grep -o 'w=20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]' | head -1 | cut -c3-)
+fd=$(page /petrol | sed 's/<!-- -->//g' | grep -o 'These figures are from [A-Za-z]* [0-9]* [A-Za-z]*' | head -1 | sed 's/These figures are from [A-Za-z]* //')
+fw=$([ -n "$fd" ] && date -u -d "$fd $(date -u +%Y)" +%Y-%m-%d 2>/dev/null)
+# a December run reading a late-December date from last year would look ahead; step back a year
+[[ -n "$fw" && "$fw" > "$(date -u +%Y-%m-%d)" ]] && fw=$(date -u -d "$fd $(( $(date -u +%Y) - 1 ))" +%Y-%m-%d)
 old=$(date -u -d "-10 days" +%Y-%m-%d)
 if [ -z "$fw" ]; then no "fuel week not found on /petrol"; elif [[ "$fw" > "$old" ]]; then ok "fuel figures are from $fw"; else no "fuel figures from $fw are over 10 days old"; fi
