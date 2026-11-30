@@ -31,3 +31,16 @@ for i in range(0, len(titles), 20):
         time.sleep(0.3)
 json.dump(out, open("commons_check/info.json", "w"), indent=1, ensure_ascii=False)
 print(len(out), "files", sum(1 for v in out.values() if v.get("missing")), "missing")
+
+# Optional: check that exact image URLs load (one per line in scripts/content/url_check.txt).
+if os.path.exists("scripts/content/url_check.txt"):
+    res = {}
+    for u in [l.strip() for l in open("scripts/content/url_check.txt") if l.strip()]:
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60)
+            res[u] = f"{r.status} {r.headers.get('Content-Type')} {len(r.read())} bytes"
+        except Exception as e:
+            res[u] = f"ERR {e}"
+        time.sleep(2)
+    json.dump(res, open("commons_check/url_check.json", "w"), indent=1)
+    print(res)
