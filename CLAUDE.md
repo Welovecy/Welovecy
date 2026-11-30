@@ -19,6 +19,14 @@ The We Love Cyprus guide. Republic of Cyprus only, never the north. Owner: Dami 
 - Releases: batch approval-lane work into one or two releases a day; urgent fixes go straight out. Vercel only builds `main` and `design-*` branches (project setting "Ignored Build Step"), so data and check branches (livecheck, image-audit, research-check, bus-feeds, partner-images, osm-lookup, overture, shots) cost no builds. Keep Vercel under $40 a month.
 - Other boat operators stay off the site while CY Cruises is our boat partner, unless Dami says otherwise.
 
+## How we decide (agreed 30 Nov 2026)
+Every approval-lane proposal (design, new pages, partners, money, Aphrodite's behaviour, growth) goes through the panel before it reaches Dami. Claude leads and makes the call; the four voices are composite expert lenses, not real people.
+- Maya, travel behaviour researcher: "Who is this for, on which day of their trip?"
+- Dev, AI product engineer: "What can only we answer?" (data, cost, what scales)
+- Lena, product designer, Apple school: "What does it feel like in the first three seconds?"
+- Sam, growth and community strategist: "Where does the next thousand people come from?"
+How: research first (sources listed, official first; open-source on GitHub before building anything unfamiliar), each voice gives its view, the strongest disagreement is named, then one recommendation with what we'd measure. Keep it short in the proposal: a line per voice, the debate, the call. Fast-lane fixes skip the panel. The full panel write-up lives in the four-way review doc (https://claude.ai/artifact/3M8tJfBokv6g9WtarHfJ7o).
+
 ## Stack
 Next.js 15 App Router, React 19, TypeScript, Vitest. Static pages (about 3,000) plus ISR for the homepage and duty pharmacy pages (revalidate 600). No database. Vercel Pro, Web Analytics (custom events), Speed Insights. Installable web app (`src/app/manifest.ts`, `public/sw.js`: pages from the network, or the saved copy if the network takes over 1.5 s; iPhone start-up screens in `public/splash`, listed in `layout.tsx`).
 
