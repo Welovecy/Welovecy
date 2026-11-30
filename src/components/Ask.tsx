@@ -64,54 +64,85 @@ function starters(path: string, base: { n: string } | null): string[] {
 }
 
 /* ---------- Text: links, bold, lists and phone numbers. Nothing else becomes markup. ---------- */
-function inline(text: string, key: string, onNav: () => void): ReactNode[] {
+/** Streaming: each word gets the next index, so the answer resolves in reading order (transitions.dev "streaming text"). */
+type Stream = { n: number } | undefined;
+const words = (t: string, key: string, st: Stream): ReactNode[] =>
+  !st ? [t] : t.split(/(\s+)/).map((w, j) => (!w.trim() ? w : <span key={`${key}w${j}`} className="t-stream-w" style={{ ["--i" as string]: st.n++ }}>{w}</span>));
+const unit = (node: ReactNode, key: string, st: Stream): ReactNode => (!st ? node : <span key={`${key}u`} className="t-stream-w" style={{ ["--i" as string]: st.n++ }}>{node}</span>);
+function inline(text: string, key: string, onNav: () => void, st?: Stream): ReactNode[] {
   const out: ReactNode[] = [];
   const re = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*|(\+357[\d\s]{8,12}\d)/g;
   let last = 0, m: RegExpExecArray | null, i = 0;
   while ((m = re.exec(text))) {
-    if (m.index > last) out.push(text.slice(last, m.index));
+    if (m.index > last) out.push(...words(text.slice(last, m.index), `${key}t${i}`, st));
     const k = `${key}-${i++}`;
     if (m[1]) {
       let u: URL | null = null;
       try { u = new URL(m[2]); } catch {}
       const own = u && /(^|\.)welovecy\.com$/.test(u.hostname);
-      out.push(own ? <Link key={k} href={u!.pathname + u!.search} onClick={onNav}>{m[1]}</Link> : <a key={k} href={m[2]} target="_blank" rel="noopener">{m[1]}</a>);
-    } else if (m[3]) out.push(<strong key={k}>{m[3]}</strong>);
-    else if (m[4]) out.push(<a key={k} href={`tel:${m[4].replace(/\s/g, "")}`}>{m[4]}</a>);
+      out.push(unit(own ? <Link key={k} href={u!.pathname + u!.search} onClick={onNav}>{m[1]}</Link> : <a key={k} href={m[2]} target="_blank" rel="noopener">{m[1]}</a>, k, st));
+    } else if (m[3]) out.push(unit(<strong key={k}>{m[3]}</strong>, k, st));
+    else if (m[4]) out.push(unit(<a key={k} href={`tel:${m[4].replace(/\s/g, "")}`}>{m[4]}</a>, k, st));
     last = re.lastIndex;
   }
-  if (last < text.length) out.push(text.slice(last));
+  if (last < text.length) out.push(...words(text.slice(last), `${key}e`, st));
   return out;
 }
-function Rich({ text, onNav }: { text: string; onNav: () => void }) {
+function Rich({ text, onNav, st }: { text: string; onNav: () => void; st?: Stream }) {
   const blocks: ReactNode[] = [];
   let list: ReactNode[] = [];
   const flush = () => { if (list.length) { blocks.push(<ul key={`u${blocks.length}`}>{list}</ul>); list = []; } };
   text.split("\n").forEach((line, n) => {
     const li = /^\s*(?:[-*•]|\d+\.)\s+(.*)/.exec(line);
-    if (li) { list.push(<li key={n}>{inline(li[1], `l${n}`, onNav)}</li>); return; }
+    if (li) { list.push(<li key={n}>{inline(li[1], `l${n}`, onNav, st)}</li>); return; }
     flush();
-    if (line.trim()) blocks.push(<p key={n}>{inline(line.replace(/^#+\s*/, ""), `p${n}`, onNav)}</p>);
+    if (line.trim()) blocks.push(<p key={n}>{inline(line.replace(/^#+\s*/, ""), `p${n}`, onNav, st)}</p>);
   });
   flush();
   return <>{blocks}</>;
 }
 
-/** Her words arrive a few at a time, like she's speaking. Respects reduced motion. */
-function useReveal(text: string, on: boolean, done: () => void) {
-  const [n, setN] = useState(on ? 0 : text.length);
+/** How long a fresh answer takes to resolve: about 60ms a word, never more than about 1.6 seconds in all. */
+function streamGap(text: string) {
+  const n = text.split(/\s+/).length;
+  return Math.max(8, Math.min(60, Math.round(1600 / Math.max(1, n))));
+}
+
+/** While she works: a short status line that shimmers, then swaps to the next step (transitions.dev "thinking states"). */
+function thinkingSteps(q: string): string[] {
+  const t = q.toLowerCase();
+  const topic =
+    /pharmac|chemist|medicine/.test(t) ? "Checking the pharmacy rota" :
+    /\bbus|airport|transfer|taxi/.test(t) ? "Reading the bus timetables" :
+    /fuel|petrol|diesel/.test(t) ? "Checking this week's fuel figures" :
+    /weather|rain|warm|swim|forecast|wind/.test(t) ? "Checking the forecast" :
+    /weekend|event|festival|what's on|whats on|christmas/.test(t) ? "Checking what's on" :
+    /eat|food|dinner|lunch|restaurant|taverna|meze|cafe|coffee|bar/.test(t) ? "Looking through licensed restaurants" :
+    /beach|sea|cove/.test(t) ? "Looking through the beaches" :
+    /hotel|stay|apartment/.test(t) ? "Looking through licensed hotels" :
+    "Looking through our guide";
+  return ["Reading your question", topic, "Checking the sources", "Putting it together"];
+}
+function Thinking({ q }: { q: string }) {
+  const steps = thinkingSteps(q);
+  const [i, setI] = useState(0);
+  const [prev, setPrev] = useState<number | null>(null);
   useEffect(() => {
-    if (!on) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setN(text.length); done(); return; }
-    let i = 0;
-    const t = setInterval(() => {
-      i = Math.min(text.length, text.indexOf(" ", i + 6) < 0 ? text.length : text.indexOf(" ", i + 6));
-      setN(i);
-      if (i >= text.length) { clearInterval(t); done(); }
-    }, 28);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const t = setInterval(() => setI((n) => { if (n >= steps.length - 1) return n; setPrev(n); return n + 1; }), 1600);
     return () => clearInterval(t);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  return text.slice(0, n);
+  }, [steps.length]);
+  useEffect(() => { if (prev === null) return; const t = setTimeout(() => setPrev(null), 200); return () => clearTimeout(t); }, [prev]);
+  const longest = steps.reduce((a, b) => (b.length > a.length ? b : a));
+  return (
+    <div className="aph-msg assistant aph-think" role="status" aria-label="Aphrodite is working on it">
+      <span className="t-think">
+        <span className="t-think-sizer" aria-hidden="true">{longest}</span>
+        {prev !== null ? <span key={`p${prev}`} className="t-think-text is-exit" aria-hidden="true" data-text={steps[prev]}>{steps[prev]}</span> : null}
+        <span key={`c${i}`} className="t-think-text is-enter" data-text={steps[i]}>{steps[i]}</span>
+      </span>
+    </div>
+  );
 }
 
 const Icon = {
@@ -160,10 +191,16 @@ function CardView({ c, baseId, onNav }: { c: Card; baseId?: string; onNav: () =>
 
 function Answer({ m, baseId, onNav, onAsk, onDone }: { m: Msg; baseId?: string; onNav: () => void; onAsk: (q: string) => void; onDone: () => void }) {
   const [ready, setReady] = useState(!m.fresh);
-  const shown = useReveal(m.text, !!m.fresh, () => { setReady(true); onDone(); });
+  const gap = streamGap(m.text);
+  useEffect(() => {
+    if (!m.fresh) return;
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const t = setTimeout(() => { setReady(true); onDone(); }, still ? 0 : m.text.split(/\s+/).length * gap + 350);
+    return () => clearTimeout(t);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="aph-turn">
-      <div className="aph-msg assistant"><Rich text={shown} onNav={onNav} /></div>
+      <div className={`aph-msg assistant${m.fresh ? " t-stream" : ""}`} style={m.fresh ? { ["--stream-gap" as string]: `${gap}ms` } : undefined}><Rich text={m.text} onNav={onNav} st={m.fresh ? { n: 0 } : undefined} /></div>
       {ready && m.cards?.length ? <div className="aph-cards">{m.cards.map((c, i) => <CardView key={i} c={c} baseId={baseId} onNav={onNav} />)}</div> : null}
       {ready && m.follow?.length ? <div className="aph-follow">{m.follow.map((f) => <button key={f} onClick={() => onAsk(f)}>{f}</button>)}</div> : null}
     </div>
@@ -183,6 +220,7 @@ export function Ask() {
   const path = usePathname();
   const base = useBase();
   const [open, setOpen] = useState(false);
+  const [closing, setClosing] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
@@ -269,7 +307,14 @@ export function Ask() {
     try { track("Ask open", { page: path.slice(0, 100) }); } catch {}
     if (window.matchMedia("(min-width: 641px)").matches) setTimeout(() => field.current?.focus(), 300);
   }
-  const close = () => { if (msgs.length) saveLast(msgs); setOpen(false); };
+  // The sheet leaves the way it came (transitions.dev panel reveal: quicker out than in).
+  const close = () => {
+    if (msgs.length) saveLast(msgs);
+    if (closing) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setOpen(false); return; }
+    setClosing(true);
+    setTimeout(() => { setOpen(false); setClosing(false); }, 260);
+  };
   const restore = () => {
     if (!prev) return;
     setMsgs(prev.msgs.map((m) => ({ ...m, fresh: false })));
@@ -303,7 +348,7 @@ export function Ask() {
         </button>
       )}
       {open && (
-        <div className="aph-wrap" onClick={(e) => e.target === e.currentTarget && close()}>
+        <div className={`aph-wrap${closing ? " is-closing" : ""}`} onClick={(e) => e.target === e.currentTarget && close()}>
           <section ref={sheet} className="aph" role="dialog" aria-modal="true" aria-label="Aphrodite, your Cyprus guide">
             <header className="aph-head" onPointerDown={onStart} onPointerMove={onMove} onPointerUp={onEnd} onPointerCancel={onEnd}>
               <span className="aph-grab" aria-hidden="true" />
@@ -336,7 +381,7 @@ export function Ask() {
               {msgs.map((m, i) => m.role === "user"
                 ? <div key={i} className="aph-msg user">{m.text}</div>
                 : <Answer key={i} m={m} baseId={base?.id} onNav={close} onAsk={send} onDone={i === lastFresh ? scrollDown : () => {}} />)}
-              {busy && <div className="aph-msg assistant aph-dots" aria-label="Aphrodite is thinking"><i /><i /><i /></div>}
+              {busy && <Thinking q={[...msgs].reverse().find((m) => m.role === "user")?.text ?? ""} />}
             </div>
             <form className="aph-form" onSubmit={(e) => { e.preventDefault(); send(q); }}>
               <textarea ref={field} rows={1} value={q} maxLength={500} placeholder="Ask Aphrodite" aria-label="Your question" enterKeyHint="send"

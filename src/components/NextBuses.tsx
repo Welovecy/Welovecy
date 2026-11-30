@@ -63,11 +63,11 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
       <ol className="nb-list" style={{ minHeight: limit * 44 }} aria-live="polite" aria-busy={!ready && !failed}>
         {ready && deps.length
           ? deps.map((d) => (
-              <li key={d.route + d.to + d.at} className="nb-row">
+              <li key={d.route + d.to + d.at} className="nb-row t-reveal">
                 <span className="busnum nb-num">{d.route}</span>
                 <span className="nb-to">{d.to}</span>
                 <span className="nb-right">
-                  <span className={`nb-when${d.at + (d.late ?? 0) - clock!.mins < 60 ? " soon" : ""}`}>{whenText(d.at + (d.late ?? 0), clock!.mins)}</span>
+                  <span className={`nb-when${d.at + (d.late ?? 0) - clock!.mins < 60 ? " soon" : ""}`}><span key={whenText(d.at + (d.late ?? 0), clock!.mins)} className="t-subtle">{whenText(d.at + (d.late ?? 0), clock!.mins)}</span></span>
                   {d.late !== undefined ? <span className={`nb-live${d.late >= 3 ? " late" : ""}`}><i aria-hidden="true" />{lateText(d.late)}</span> : null}
                 </span>
               </li>

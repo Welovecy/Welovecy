@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { track } from "@vercel/analytics";
+import { SlidePill } from "./SlidePill";
 import { cents, euro, FUEL_NAME, saving, type FuelKey, type FuelWeek } from "@/lib/fuel";
 
 const LITRES: Record<FuelKey, number[]> = { u95: [40, 50, 60], diesel: [40, 50, 60], heating: [500, 1000] };
@@ -42,7 +43,8 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
       <h2 id="h-fuel" title={`Prices for ${dayLabel}`}>Same litre, different price.</h2>
       <p className="fp-lead">The gap between the cheapest and dearest pump in Cyprus last week, from the government&apos;s fuel price observatory.</p>
 
-      <div className="fp-seg" role="tablist" aria-label="Fuel">
+      <div className="fp-seg t-pills" role="tablist" aria-label="Fuel">
+        <SlidePill k={k} />
         {(Object.keys(FUEL_NAME) as FuelKey[]).map((x) => (
           <button key={x} type="button" role="tab" aria-selected={k === x} className={k === x ? "on" : ""} onClick={() => pick(x)}>{TAB[x]}</button>
         ))}

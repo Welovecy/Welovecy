@@ -1,4 +1,6 @@
 "use client";
+import { SlidePill } from "./SlidePill";
+import { DOTS } from "./SaveButton";
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { track } from "@vercel/analytics";
@@ -19,7 +21,7 @@ const I = {
   share: "M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6",
   ask: "M4 5h16v11H9l-5 4Z",
 };
-function Act({ href, icon, label, onClick, on, ev, external, children }: { href?: string; icon: string; label: string; onClick?: () => void; on?: boolean; ev?: string; external?: boolean; children?: ReactNode }) {
+function Act({ href, icon, label, onClick, on, ev, external, children, extra = "" }: { href?: string; icon: string; label: string; onClick?: () => void; on?: boolean; ev?: string; external?: boolean; children?: ReactNode; extra?: string }) {
   const inner = (
     <>
       <span className="act-ic">{children ?? <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={icon} /></svg>}</span>
@@ -27,13 +29,19 @@ function Act({ href, icon, label, onClick, on, ev, external, children }: { href?
     </>
   );
   if (href) return <a className="act" href={href} data-ev={ev} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{inner}</a>;
-  return <button className="act" type="button" onClick={onClick} aria-pressed={on}>{inner}</button>;
+  return <button className={`act${extra}`} type="button" onClick={onClick} aria-pressed={on}>{inner}</button>;
 }
 
 export function ActionBar({ dir, around, tel, web, save, ask }: { dir?: string; around?: string; tel?: string; web?: string; save: SavedItem; ask?: string }) {
   const saved = useSaved();
   const on = saved.some((x) => x.key === save.key);
   const [shared, setShared] = useState("");
+  const [burst, setBurst] = useState(false);
+  const toggle = () => {
+    const now = toggleSaved(save);
+    setBurst(!!now);
+    if (now) setTimeout(() => setBurst(false), 700);
+  };
   const share = async () => {
     const url = window.location.href;
     try {
@@ -48,8 +56,11 @@ export function ActionBar({ dir, around, tel, web, save, ask }: { dir?: string; 
       {around ? <Act href={around} icon={I.map} label="Around" /> : null}
       {tel ? <Act href={`tel:${tel}`} icon={I.call} label="Call" ev="Call" /> : null}
       {web && !tel ? <Act href={web} icon={I.web} label="Website" ev="Outbound" external /> : null}
-      <Act icon="" label={on ? "Saved" : "Save"} on={on} onClick={() => toggleSaved(save)}>
-        <svg viewBox="0 0 24 24" width="20" height="20" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" /></svg>
+      <Act icon="" label={on ? "Saved" : "Save"} on={on} onClick={toggle} extra={` t-like${burst ? " is-bursting" : ""}`}>
+        <span className="t-like-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" /></svg>
+          <span className="t-like-particles" aria-hidden="true">{DOTS.map((d, i) => <i key={i} style={d} />)}</span>
+        </span>
       </Act>
       <Act icon={I.share} label={shared || "Share"} onClick={share} />
       {ask && [dir, around, tel || web].filter(Boolean).length < 3 ? <Act icon={I.ask} label="Ask" onClick={() => openAphrodite(ask)} /> : null}
@@ -85,7 +96,8 @@ export function NearbyTabs({ groups }: { groups: { k: AroundKind; label: string;
   return (
     <div className="ntabs">
       {groups.length > 1 ? (
-        <div className="seg" role="tablist" aria-label="Nearby">
+        <div className="seg t-pills" role="tablist" aria-label="Nearby">
+          <SlidePill k={g.k} />
           {groups.map((x) => <button key={x.k} role="tab" type="button" aria-selected={x.k === g.k} onClick={() => setCur(x.k)}>{x.label}</button>)}
         </div>
       ) : <h3 className="dsec-sub">{g.label} nearby</h3>}

@@ -26,11 +26,14 @@ const t = (name: string, data?: Record<string, string>) => { try { track(name, d
 export function HomeAsk() {
   const [q, setQ] = useState("");
   const [i, setI] = useState(0);
+  const [prev, setPrev] = useState<number | null>(null);
   useEffect(() => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = setInterval(() => setI((n) => (n + 1) % EXAMPLES.length), 3500);
+    const id = setInterval(() => setI((n) => { setPrev(n); return (n + 1) % EXAMPLES.length; }), 3500);
     return () => clearInterval(id);
   }, []);
+  // the outgoing example leaves as the next one arrives (transitions.dev "text states swap")
+  useEffect(() => { if (prev === null) return; const id = setTimeout(() => setPrev(null), 200); return () => clearTimeout(id); }, [prev]);
 
   const ask = (text: string, how: string) => {
     const s = text.trim();
@@ -44,15 +47,23 @@ export function HomeAsk() {
       <p className="hask-hi"><Orb size={44} /><span>I&apos;m Aphrodite, your local guide. Ask me about beaches, buses, food or tonight&apos;s pharmacies.</span></p>
       <h1 className="vhero-title">Ask Cyprus anything.</h1>
       <form className="hask-box" onSubmit={submit} role="search" aria-label="Ask Aphrodite">
-        <input
-          type="text"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder={EXAMPLES[i]}
-          aria-label="Your question"
-          enterKeyHint="send"
-          autoComplete="off"
-        />
+        <span className="hask-field">
+          <input
+            type="text"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder=""
+            aria-label="Your question"
+            enterKeyHint="send"
+            autoComplete="off"
+          />
+          {!q ? (
+            <span className="hask-ph" aria-hidden="true">
+              {prev !== null ? <span key={`p${prev}`} className="hask-ph-t is-exit">{EXAMPLES[prev]}</span> : null}
+              <span key={`c${i}`} className={`hask-ph-t${prev !== null ? " is-enter" : ""}`}>{EXAMPLES[i]}</span>
+            </span>
+          ) : null}
+        </span>
         <button type="submit" aria-label="Ask">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
         </button>
