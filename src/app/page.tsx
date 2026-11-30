@@ -12,17 +12,14 @@ import { BUS, BUSINESSES, POIS, getBusiness, getDest, isStay, listingHref, spots
 import { essentials } from "@/lib/around";
 import { WALK_MAX_KM, driveMinutes, walkMinutes } from "@/lib/geo";
 import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
-import { HomeHero, QuickLinks, RightNow } from "@/components/HomeHero";
+import { HomeHero, NowTiles, QuickLinks } from "@/components/HomeHero";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
-import { AskBar } from "@/components/Ask";
+import { HomeAsk } from "@/components/HomeAsk";
+import { euro, fuelWeek } from "@/lib/fuel";
 import { WinterStrip } from "@/components/WinterStrip";
 
 /** Rebuilt every 10 minutes so tonight's pharmacy count is always today's. */
 export const revalidate = 600;
-
-/** The opening line. Swap here to test another headline. */
-const HEADLINE = "Know Cyprus like a local.";
-const LEAD = "Visiting or living here? Where to go, what's nearby, how to get there. And much more.";
 
 /** Real hotels in each holiday area, in the order guests ask about them. [id, name to type] */
 const SHOWCASE: [string, string][] = [
@@ -98,14 +95,14 @@ export default function Home() {
   return (
     <>
       <div className="wrap">
-        <HomeHero>
-          <p className="eyebrow">From the We Love Cyprus community</p>
-          <h1 className="vhero-title">{HEADLINE}</h1>
-          <p className="vhero-lead">{LEAD}</p>
-          <RightNow pharmacies={DISTRICTS.reduce((n, d) => n + (dutyOn(d.id, cyToday())?.length ?? 0), 0)} />
-          <QuickLinks />
+        <HomeHero still className="vhero-ask">
+          <HomeAsk />
         </HomeHero>
-        <AskBar />
+        <div className="home-below">
+          <NowTiles pharmacies={DISTRICTS.reduce((n, d) => n + (dutyOn(d.id, cyToday())?.length ?? 0), 0)} fuel={euro(fuelWeek().fuels.u95.avg, 3)} />
+          <QuickLinks />
+          <p className="home-note">Answers come from our guide and official sources, with links to the pages behind them.</p>
+        </div>
         <WinterStrip />
       </div>
       <HomeBase />

@@ -16,7 +16,7 @@ const V = {
  * Opening screen: Nissi Beach at sunrise. A still shows at once; the muted loop fades in once it can play.
  * No video with reduced motion or Data Saver, and a pause button for everyone else.
  */
-export function HomeHero({ children }: { children: ReactNode }) {
+export function HomeHero({ children, still = false, className = "" }: { children: ReactNode; still?: boolean; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [src, setSrc] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
@@ -25,9 +25,9 @@ export function HomeHero({ children }: { children: ReactNode }) {
   useEffect(() => {
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const save = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
-    if (reduce || save) return;
+    if (reduce || save || still) return;
     setSrc(matchMedia(TALL).matches ? V.tall.src : V.wide.src);
-  }, []);
+  }, [still]);
 
   const toggle = () => {
     const v = ref.current;
@@ -36,7 +36,7 @@ export function HomeHero({ children }: { children: ReactNode }) {
   };
 
   return (
-    <div className="vhero">
+    <div className={`vhero ${className}`.trim()}>
       <picture>
         <source media={TALL} srcSet={V.tall.poster} />
         <img className="vhero-media" src={V.wide.poster} alt="" fetchPriority="high" />
@@ -103,6 +103,19 @@ const ICON: Record<string, ReactNode> = {
   bus: <path d="M6 4h12a2 2 0 0 1 2 2v10H4V6a2 2 0 0 1 2-2zm-2 8h16M7 16v3m10-3v3M8 13.5h.01M16 13.5h.01" />,
   pharmacy: <path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" />,
 };
+
+/** Under the homepage photo: tonight's pharmacies, today's sunset and this week's unleaded average. */
+export function NowTiles({ pharmacies, fuel }: { pharmacies: number; fuel: string }) {
+  const [sunset, setSunset] = useState<string | null>(null);
+  useEffect(() => { setSunset(cyTime(sunTimes(new Date(), DEST_CENTRE.ayianapa).set)); }, []);
+  return (
+    <ul className="now-tiles" aria-label="Cyprus right now">
+      {pharmacies > 0 ? <li><Link href="/pharmacies-on-duty"><small>Tonight</small><strong>{pharmacies}</strong><span>pharmacies</span></Link></li> : null}
+      <li><Link href="/weather"><small>Sunset</small><strong>{sunset ?? "\u00a0"}</strong><span>Ayia Napa</span></Link></li>
+      <li><Link href="/petrol"><small>Unleaded</small><strong>{fuel}</strong><span>week average</span></Link></li>
+    </ul>
+  );
+}
 
 /** The four things people look for first. One row on a phone, no sideways scrolling. */
 export function QuickLinks() {

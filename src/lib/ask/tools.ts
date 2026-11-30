@@ -18,6 +18,7 @@ const ALIAS = (aliasJson as { aliases: Record<string, string[]> }).aliases;
 import { EVENTS, datesTbc, overlaps, whenText } from "../events";
 import { addDays as addD } from "../duty";
 import { isIndoor } from "../indoor";
+import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
 import { KNOW_CHECKED, KNOW_HREF, KNOW_SECTIONS, searchFacts } from "../knowledge";
 import { ACTIVE as ACTIVE_PARTNERS, PARTNERS, PARTNER_LABEL, covers, offersFor, partnerFor, partnerForGuide, partnerHref, type PartnerService, type Stay } from "../partners";
 
@@ -90,6 +91,11 @@ export const TOOLS = [
       type: "object",
       properties: { place: { type: "string", description: "Place name or 'my base'." }, airport: { type: "boolean", description: "True for airport bus services." } },
     },
+  },
+  {
+    name: "fuel_prices",
+    description: "This week's island-wide pump prices (average, cheapest, dearest) for unleaded 95, diesel and heating oil, from the government's fuel price observatory, plus how to check each station's price today. Use for petrol or diesel prices and where fuel is cheaper. For stations near a place use find_places with kind fuel.",
+    input_schema: { type: "object", properties: {} },
   },
   {
     name: "events",
@@ -339,6 +345,16 @@ function sitePages(a: Args) {
   return { results: hits.slice(0, 6).map((h) => ({ page: h.x.words || "home", link: url(h.x.path) })) };
 }
 
+function fuelPrices() {
+  const w = fuelWeek();
+  const fuels = (Object.keys(FUEL_NAME) as FuelKey[]).map((k) => ({ fuel: FUEL_NAME[k], average: w.fuels[k].avg, cheapest: w.fuels[k].min, dearest: w.fuels[k].max, unit: "euro a litre" }));
+  return {
+    week_of: w.date, fuels,
+    note: "Island-wide figures for that week. Prices change daily and differ by station. For a station's price today, the observatory site lists every station (free, no sign-in, a verification code per search).",
+    check_today: FUEL.check.u, link: "/petrol",
+  };
+}
+
 function events(a: Args) {
   const iso = (v: unknown) => (/^\d{4}-\d{2}-\d{2}$/.test(S(v)) ? S(v) : "");
   const from = iso(a.from) || cyToday();
@@ -367,6 +383,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "know": return know(args);
     case "site_pages": return sitePages(args);
     case "events": return events(args);
+    case "fuel_prices": return fuelPrices();
     case "transfer_partner": return transferPartner(args, ctx);
     case "boat_trips": return boatTrips(args, ctx);
     default: return { error: "unknown tool" };
