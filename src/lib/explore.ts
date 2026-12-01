@@ -49,7 +49,7 @@ export const FEATURES: Feature[] = [
     cta: "See every market",
     img: "/img/explore/feature-christmas.jpg",
     small: "/img/explore/feature-christmas-900.jpg",
-    alt: "The giant lit Christmas tree at the Paralimni Christmas market at night",
+    alt: "The giant lit Christmas tree in Paralimni square at night",
     pos: "50% 22%",
     tone: "#1F3B2D",
     until: "2027-01-06",
