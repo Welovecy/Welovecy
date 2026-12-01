@@ -1,4 +1,5 @@
 import { AskAbout } from "@/components/AskAbout";
+import { DirectBuses } from "@/components/DirectBuses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
 import { bizLead, bizSummary, bizTitle, poiSummary, poiTitle, quietPoi, QUIET, where } from "@/lib/seo";
@@ -143,6 +144,7 @@ function PoiView({ id }: { id: string }) {
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>
         ) : null}
         {r.k === "health" ? <p className="dnote">In an emergency call <strong>112</strong> or <strong>199</strong>.</p> : null}
+        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <DirectBuses ll={r.ll} name={r.n} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
         <InfoList rows={facts} title={isBeach ? "Good to know" : "Details"} />
         {near ? <Link className="dcard" href={hotelsNearHref(near.slug)}><b>Hotels near {r.n}</b><span>Places to stay within an easy walk</span><i aria-hidden="true">›</i></Link> : null}

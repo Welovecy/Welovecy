@@ -45,6 +45,8 @@ export interface Place {
   alt?: string[];
   /** owning locality page, "region/locality" */
   locality?: string;
+  /** our own page: when and from what it was last checked */
+  checked?: string;
 }
 
 export type UnescoId = "paphos" | "choirokoitia" | "troodos";

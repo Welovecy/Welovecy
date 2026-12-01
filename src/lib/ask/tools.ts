@@ -19,6 +19,9 @@ import { EVENTS, datesTbc, overlaps, whenText } from "../events";
 import { addDays as addD } from "../duty";
 import { isIndoor } from "../indoor";
 import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
+import { clockText, cyClock, nextDepartures, type StopTimes } from "../busTimes";
+import { directBuses, stopsNear } from "../direct";
+import { stopTimes, towards } from "../stopDir";
 import { KNOW_CHECKED, KNOW_HREF, KNOW_SECTIONS, searchFacts } from "../knowledge";
 import { ACTIVE as ACTIVE_PARTNERS, PARTNERS, PARTNER_LABEL, covers, offersFor, partnerFor, partnerForGuide, partnerHref, type PartnerService, type Stay } from "../partners";
 
@@ -86,10 +89,14 @@ export const TOOLS = [
   },
   {
     name: "buses",
-    description: "Bus stops near a place and the routes that call there (operator, route name, timetable link). Also airport bus services.",
+    description: "Bus stops near a place, which way each stop's buses go, and the next departures from the official timetable (Cyprus time), plus the routes that call there. With `to`, the direct buses (no change) from the place to that destination: where to board, departure time, scheduled ride time and where to get off. Also airport bus services.",
     input_schema: {
       type: "object",
-      properties: { place: { type: "string", description: "Place name or 'my base'." }, airport: { type: "boolean", description: "True for airport bus services." } },
+      properties: {
+        place: { type: "string", description: "Where they start: a place name, or 'my base' for their hotel or starting point." },
+        to: { type: "string", description: "Optional destination, for direct buses from place to there." },
+        airport: { type: "boolean", description: "True for airport bus services." },
+      },
     },
   },
   {
@@ -150,7 +157,7 @@ export const TOOLS = [
   },
 ] as const;
 
-export interface Ctx { base?: { n: string; ll: LL; href: string } | null; page?: string; /** earlier answers in this conversation, so a partner is recommended once */ earlier?: string }
+export interface Ctx { base?: { n: string; ll: LL; href: string; kind?: "start" } | null; page?: string; /** earlier answers in this conversation, so a partner is recommended once */ earlier?: string }
 type Args = Record<string, unknown>;
 const S = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 const url = (href: string) => `https://welovecy.com${href}`;
@@ -300,12 +307,37 @@ function buses(a: Args, ctx: Ctx) {
   }
   const at = resolve(S(a.place), ctx);
   if (!at) return { error: "Which hotel, beach or town?", link: url("/buses") };
+  const c = cyClock();
+  if (a.to) {
+    const dest = resolve(S(a.to), { ...ctx, base: null });
+    if (!dest) return { error: "Where do they want to go?", link: url("/buses") };
+    const entries = BUS.stops.map((s) => [s.i, s.ll[0], s.ll[1], s.n, towards(s.i)] as [string, number, number, string, string]);
+    const from = stopsNear(at.ll, entries, 1.0, 5, true), to = stopsNear(dest.ll, entries, 0.8, 6, false);
+    const data = Object.fromEntries([...from, ...to].map((s) => [s.id, stopTimes(s.id)]).filter((e) => e[1])) as Record<string, StopTimes>;
+    const list = km(at.ll, dest.ll) <= 0.8 ? [] : directBuses(from, to, data, c.date, c.mins, 3);
+    return {
+      from: at.n, to: dest.n, now: clockText(c.mins),
+      ...(km(at.ll, dest.ll) <= 0.8 ? { note: `It's about ${fmtD(km(at.ll, dest.ll))}, a short walk.` } : {}),
+      direct: list.map((x) => ({
+        route: x.route, final_stop: x.to, operator: x.op, board_at: x.from.n, walk_to_stop: near(x.from.ll, x.from.d).getting_there,
+        leaves: clockText(x.at) + (x.at >= 1440 ? " tomorrow" : ""), ride: x.ride ? `about ${x.ride} min (timetable)` : "to the end of the line",
+        get_off: x.off.n, then_walk: fmtD(x.off.d), stop_link: url(`/buses/stop/${x.from.id}`),
+      })),
+      ...(list.length ? {} : { none: "No direct bus in the next few hours. They may need to change buses: suggest the route pages, a taxi range, or ask what time they want to travel." }),
+      dest_link: url(dest.href), source: BUS.source.t,
+    };
+  }
   const stops = nearestOf(at.ll, spots(), "bus", 3, at.key);
   const keys = [...new Set(stops.flatMap(({ s }) => BUS.stops.find((x) => x.i === s.key)?.rk ?? []))];
   return {
-    from: at.n,
-    stops: stops.map(({ s, d }) => ({ n: s.n, ...near(s.ll, d), routes: s.rt, link: url(s.href) })),
+    from: at.n, now: clockText(c.mins),
+    stops: stops.map(({ s, d }) => {
+      const st = stopTimes(s.key);
+      const next = st ? nextDepartures({ [s.key]: st }, c.date, c.mins, 4, 18 * 60) : [];
+      return { n: s.n, direction: towards(s.key) || "Buses end here", ...near(s.ll, d), routes: s.rt, next: next.map((x) => `${x.route} to ${x.to} at ${clockText(x.at)}${x.at >= 1440 ? " tomorrow" : ""}`), link: url(s.href) };
+    }),
     routes: busRoutesAt(keys).slice(0, 8).map((r) => ({ route: r.r, name: r.l, operator: r.op, timetable: r.web })),
+    note: "Next times are the official timetable at that stop. The stop page shows live delays where buses report them.",
     source: BUS.source.t,
   };
 }
@@ -545,7 +577,8 @@ export function cardsFrom(name: string, out: unknown): Card[] {
     case "whats_near":
       return list("results").map((r) => placeCard(r, [r.distance, String(r.getting_there ?? "").replace(/ \(estimate\)/g, "")].filter(Boolean).join(" · ")));
     case "buses":
-      return list("stops").map((s) => ({ k: "bus", n: String(s.n), sub: `Routes ${(s.routes as string[] | undefined)?.slice(0, 6).join(", ") ?? ""}`, meta: String(s.getting_there ?? "").replace(/ \(estimate\)/g, ""), href: own(s.link) }));
+      if (Array.isArray(o.direct)) return list("direct").map((x) => ({ k: "bus", n: `${x.route} to ${x.final_stop}`, sub: `From ${x.board_at}, leaves ${x.leaves}`, meta: `Get off at ${x.get_off}`, href: own(x.stop_link) }));
+      return list("stops").map((s) => ({ k: "bus", n: String(s.n), sub: String(s.direction ?? `Routes ${(s.routes as string[] | undefined)?.slice(0, 6).join(", ") ?? ""}`), meta: (s.next as string[] | undefined)?.[0] ? `Next: ${(s.next as string[])[0]}` : String(s.getting_there ?? "").replace(/ \(estimate\)/g, ""), href: own(s.link) }));
     case "guides":
     case "boat_trips":
     case "transfer_partner": {

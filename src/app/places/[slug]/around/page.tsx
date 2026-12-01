@@ -14,5 +14,5 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function PlaceAround({ params }: { params: Promise<{ slug: string }> }) {
   const p = getPlace((await params).slug);
   if (!p || !p.ll) notFound();
-  return <AroundPage ll={p.ll} name={p.name} sub={p.cat} back={placeHref(p.slug)} skip={`place-${p.slug}`} />;
+  return <AroundPage ll={p.ll} name={p.name} sub={p.cat} back={placeHref(p.slug)} skip={`place-${p.slug}`} start={{ id: `place-${p.slug}`, n: p.name, ll: p.ll, href: placeHref(p.slug), around: `${placeHref(p.slug)}/around`, area: p.dest }} />;
 }

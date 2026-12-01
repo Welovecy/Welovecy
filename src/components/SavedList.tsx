@@ -85,7 +85,7 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
       <span className="base-pic">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {baseImg ? <img src={baseImg} alt="" /> : <KindIcon k="stay" size={48} />}
-        <span className="base-eye">Where I&apos;m staying</span>
+        <span className="base-eye">{base.kind === "start" ? "My starting point" : "Where I'm staying"}</span>
       </span>
       <span className="base-body">
         <b>{base.n}</b>

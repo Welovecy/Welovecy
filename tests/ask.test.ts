@@ -81,3 +81,17 @@ describe("diving", () => {
     expect(r.results.length).toBe(5);
   });
 });
+
+describe("buses tool: next times and direct buses", () => {
+  it("gives the direction and next departures at the nearest stops", async () => {
+    const r = (await runTool("buses", { place: "Troodos Square" }, {})) as { stops: { n: string; direction: string; next: string[] }[] };
+    expect(r.stops[0].n).toMatch(/Troodos/);
+    expect(r.stops[0].direction).toMatch(/^Towards|Buses end here/);
+    console.log(JSON.stringify(r.stops[0]));
+  });
+  it("finds a direct bus from Lidl Paralimni to Konnos Bay", async () => {
+    const r = (await runTool("buses", { place: "Lidl Paralimni", to: "Konnos Bay" }, {})) as { from: string; to: string; direct: { route: string; board_at: string; leaves: string }[] };
+    console.log(r.from, "->", r.to, JSON.stringify(r.direct));
+    expect(r.to).toMatch(/Konnos/);
+  });
+});

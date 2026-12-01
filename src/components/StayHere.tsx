@@ -17,3 +17,21 @@ export function StayHere({ base }: { base: Base }) {
     </button>
   );
 }
+
+/** Any place as the starting point: what's around, buses and distances across the site are measured from it. */
+export function StartHere({ base }: { base: Base }) {
+  const cur = useBase();
+  if (cur?.id === base.id) {
+    return (
+      <span className="actions" style={{ alignItems: "center" }}>
+        <span className="flag flag-accent">Your starting point</span>
+        <button className="btn btn-ghost" type="button" onClick={() => setBase(null)}>Clear</button>
+      </span>
+    );
+  }
+  return (
+    <button className="btn btn-primary" type="button" onClick={() => setBase({ ...base, kind: "start" })}>
+      Start from here
+    </button>
+  );
+}

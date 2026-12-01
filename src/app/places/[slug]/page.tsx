@@ -9,6 +9,7 @@ import { PLACES, PLACE_BEACH, getDest, getPlace, linkedToPlace, photoFor, placeH
 import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
+import { DirectBuses } from "@/components/DirectBuses";
 import { KindIcon } from "@/components/KindIcon";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -76,6 +77,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           {p.before ? <div className="dnote"><b>Before you go.</b> {p.before}</div> : null}
           {p.unesco ? <p className="dfine">One of the sites in the <Link href={`/unesco#${p.unesco}`}>{UNESCO_NAMES[p.unesco]}</Link> World Heritage property.</p> : null}
         </div>
+        {p.ll ? <DirectBuses ll={p.ll} name={p.name} /> : null}
         {beach ? <Facilities list={beach.fac ?? []} /> : null}
         {beach ? <InfoList rows={beachFacts(beach).filter(([l]) => l !== "Facilities" && l !== "Blue Flag" && l !== "Shore")} title="Good to know" /> : null}
         <InfoList rows={beach ? p.practical.filter(([l]) => !["Facilities", "Lifeguards", "Accessibility"].includes(l)) : p.practical} title="Practical" />
@@ -113,7 +115,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           </div>
         </section>
       ) : null}
-      <AboutInfo sources={p.sources} reviewed={p.how ? "visitor guide, 22 November 2026. Check opening, access and return transport before you travel." : undefined}
+      <AboutInfo sources={p.sources} reviewed={p.checked ? p.checked : p.how ? "visitor guide, 22 November 2026. Check opening, access and return transport before you travel." : undefined}
         reportHref={reportMail(p.name, href)} name={p.name}
         extra={beach ? { title: "Beach sources", list: [beach.info ? { t: "Official beach page", u: beach.info } : null, beach.bw ? { t: "Bathing water profile (Department of Environment)", u: beach.bw } : null].filter(Boolean) as { t: string; u: string }[], note: "Facilities can change by season." } : undefined} />
     </>

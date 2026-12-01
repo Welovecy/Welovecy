@@ -30,7 +30,7 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
     Promise.all(ids.map((id) => fetch(`/data/bus/${id}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)))
       .then((list) => {
         if (!live) return;
-        const got = Object.fromEntries(list.map((x, i) => [ids[i], x]).filter((e) => e[1]));
+        const got = Object.fromEntries(list.map((x, i) => [ids[i], x]).filter((e) => e[1]?.r?.length));
         if (Object.keys(got).length) setData(got); else setFailed(true);
       });
     // live delays, refreshed every 30 seconds while the page is on screen

@@ -4,7 +4,9 @@ import type { LL } from "./types";
 
 /** Device-only storage. Works without it (private windows, blocked storage) by keeping state in memory. */
 export interface SavedItem { key: string; n: string; href: string; sub?: string }
-export interface Base { id: string; n: string; ll: LL; href: string; around: string; area?: string }
+export interface Base { id: string; n: string; ll: LL; href: string; around: string; area?: string; /** "start": a place chosen as the starting point, not a hotel */ kind?: "start" }
+/** "Staying at" for a hotel, "Starting from" for any other place. */
+export const baseVerb = (b: Base) => (b.kind === "start" ? "Starting from" : "Staying at");
 
 const KEYS = { saved: "wlc-saved-v2", base: "wlc-base-v2" } as const;
 type Key = keyof typeof KEYS;

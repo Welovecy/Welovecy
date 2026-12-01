@@ -20,10 +20,13 @@ export default async function ListingAround({ params }: P) {
   const b = getBusiness(id);
   if (b?.ll) {
     const href = listingHref(b.i);
-    const stay = isStay(b) ? { id: b.i, n: b.n, ll: b.ll, href, around: `${href}/around`, area: b.d } : undefined;
-    return <AroundPage ll={b.ll} name={b.n} sub={bizSub(b)} back={href} skip={b.i} stay={stay} />;
+    const base = { id: b.i, n: b.n, ll: b.ll, href, around: `${href}/around`, area: b.d };
+    return <AroundPage ll={b.ll} name={b.n} sub={bizSub(b)} back={href} skip={b.i} stay={isStay(b) ? base : undefined} start={isStay(b) ? undefined : base} />;
   }
   const r = getPoi(id);
-  if (r?.ll) return <AroundPage ll={r.ll} name={r.n} sub={poiSub(r)} back={listingHref(r.i)} skip={r.i} />;
+  if (r?.ll) {
+    const href = listingHref(r.i);
+    return <AroundPage ll={r.ll} name={r.n} sub={poiSub(r)} back={href} skip={r.i} start={r.pr === "approx" ? undefined : { id: r.i, n: r.n, ll: r.ll, href, around: `${href}/around`, area: r.d }} />;
+  }
   notFound();
 }
