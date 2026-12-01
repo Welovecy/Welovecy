@@ -2,7 +2,18 @@
 Reads scripts/content/commons_check.txt (one File: title per line), writes commons_check/info.json and previews."""
 import json, os, re, time, urllib.parse, urllib.request
 UA = {"User-Agent": "welovecy.com image check (welovecy@users.noreply.github.com)"}
-titles = [l.strip() for l in open("scripts/content/commons_check.txt") if l.strip()]
+lines = [l.strip() for l in open("scripts/content/commons_check.txt") if l.strip()]
+# "geo:lat|lng|radius_m" finds Commons files whose camera position is within the radius, then checks them like any title
+titles = []
+for l in lines:
+    if l.startswith("geo:"):
+        lat, lng, r = l[4:].split("|")
+        q = {"action": "query", "format": "json", "list": "geosearch", "gscoord": f"{lat}|{lng}", "gsradius": r, "gsnamespace": "6", "gslimit": "40"}
+        j = json.load(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q), headers=UA), timeout=60))
+        titles += [g["title"] for g in j.get("query", {}).get("geosearch", [])]
+        time.sleep(1)
+    else:
+        titles.append(l)
 os.makedirs("commons_check/prev", exist_ok=True)
 strip = lambda s: re.sub(r"<[^>]+>", "", s or "").strip()
 out = {}
