@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { BusesNearMe } from "@/components/BusesNearMe";
 import { BUS } from "@/lib/data";
 import { AppHead } from "@/components/Bits";
 import { RouteRow } from "@/components/Buses";
@@ -21,13 +21,7 @@ export default function Buses() {
     <div className="app-page">
       <AppHead title="Buses" crumbs={[["Home", "/"], ["Buses"]]} />
       <div className="wrap bus-wrap">
-        <Link href="/around" className="bus-tip">
-          <span className="bus-tip-ic" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11ZM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" /></svg>
-          </span>
-          <span><b>Buses near your hotel</b><small>Pick where you&apos;re staying to see the closest stops and where they go</small></span>
-          <span className="chev" aria-hidden="true">›</span>
-        </Link>
+        <BusesNearMe />
 
         <section id="airport" aria-labelledby="h-air" className="bus-air">
           <h2 id="h-air" className="sheet-h">To and from the airports</h2>

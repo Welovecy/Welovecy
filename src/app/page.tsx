@@ -15,6 +15,7 @@ import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { HomeHero, NowTiles, QuickLinks } from "@/components/HomeHero";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
 import { HomeAsk } from "@/components/HomeAsk";
+import { HereCard } from "@/components/HereCard";
 import { euro, fuelWeek } from "@/lib/fuel";
 import { WinterStrip } from "@/components/WinterStrip";
 
@@ -99,6 +100,7 @@ export default function Home() {
           <HomeAsk />
         </HomeHero>
         <div className="home-below">
+          <HereCard districts={Object.fromEntries(DISTRICTS.flatMap((d) => d.dests.map((a) => [a, d.id] as [string, string])).reverse())} />
           <NowTiles pharmacies={DISTRICTS.reduce((n, d) => n + (dutyOn(d.id, cyToday())?.length ?? 0), 0)} fuel={euro(fuelWeek().fuels.u95.avg, 3)} />
           <QuickLinks />
           <p className="home-note">Answers come from our guide and official sources, with links to the pages behind them.</p>

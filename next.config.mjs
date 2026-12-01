@@ -11,7 +11,7 @@ const nextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   // Fonts the share image route reads from disk
-  outputFileTracingIncludes: { "/api/og": ["./src/app/api/og/fonts/**"] },
+  outputFileTracingIncludes: { "/api/og": ["./src/app/api/og/fonts/**"], "/buses/stop/[id]": ["./data/bus_times.json.gz"], "/listing/[id]/around": ["./data/bus_times.json.gz"] },
   async headers() {
     return [
       { source: "/(.*)", headers: securityHeaders },

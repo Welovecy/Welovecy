@@ -1,0 +1,41 @@
+import "server-only";
+import fs from "fs";
+import path from "path";
+import zlib from "zlib";
+
+/**
+ * Which way a stop's buses go, in plain words: the two final stops that most departures here head for.
+ * "Towards Ag. Theklas - Waterpark and Konnos Beach". Read once from the official timetable file at build.
+ */
+type Row = [string, string, string, string, Record<string, string>];
+let cache: Map<string, string[]> | null = null;
+
+function load(): Map<string, string[]> {
+  if (cache) return cache;
+  cache = new Map();
+  try {
+    const raw = zlib.gunzipSync(fs.readFileSync(path.join(process.cwd(), "data/bus_times.json.gz")));
+    const doc = JSON.parse(raw.toString()) as { stops: Record<string, Row[]> };
+    for (const [stop, rows] of Object.entries(doc.stops)) {
+      const count = new Map<string, number>();
+      for (const [, to, , , svcs] of rows) {
+        // departures on the busiest service day stand in for "how often"
+        const n = Math.max(0, ...Object.values(svcs).map((s) => s.split(" ").length));
+        count.set(to, (count.get(to) ?? 0) + n);
+      }
+      cache.set(stop, [...count.entries()].sort((a, b) => b[1] - a[1]).map(([to]) => to));
+    }
+  } catch {}
+  return cache;
+}
+
+/** The final stops this stop's buses head for, busiest first. */
+export function headsFor(stopId: string): string[] {
+  return load().get(stopId) ?? [];
+}
+
+/** "Towards A and B", or "" when the timetable has no departures here. */
+export function towards(stopId: string, max = 2): string {
+  const h = headsFor(stopId).slice(0, max);
+  return !h.length ? "" : `Towards ${h.length > 1 ? `${h.slice(0, -1).join(", ")} and ${h.at(-1)}` : h[0]}`;
+}

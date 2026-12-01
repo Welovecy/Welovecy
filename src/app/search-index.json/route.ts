@@ -29,6 +29,19 @@ export function GET() {
       h: b.ll ? `${listingHref(b.i)}/around` : listingHref(b.i), q: norm(`${b.n} ${b.tw} ${(ALIAS[b.i] ?? []).join(" ")}`), d: b.d, ...(b.ll ? { m: 1 as const } : {}),
     });
   }
+  // Everyday places: supermarkets, pharmacies, clinics, petrol and car hire. Supermarkets open "what's around", so they work as a starting point.
+  const EK: Record<string, string> = { market: "supermarket shop", pharmacy: "pharmacy chemist farmakeio", health: "clinic doctor hospital medical", fuel: "petrol station fuel gas", carhire: "car hire rental rent a car" };
+  for (const r of POIS) {
+    if (!EK[r.k]) continue;
+    const town = r.tw && r.tw !== "Not specified" ? r.tw : getDest(r.d)?.name ?? "";
+    const what = r.k === "fuel" ? `Petrol station${r.brand ? `, ${r.brand}` : ""}` : r.k === "carhire" ? "Car hire" : poiSub(r);
+    const st = (r.a ?? "").split(",")[0].trim();
+    out.push({
+      t: "e", n: r.k === "market" && r.ch && !norm(r.n).includes(norm(r.ch)) ? `${r.ch} ${r.n}` : r.n, s: [what, st && st !== town && !norm(r.n).includes(norm(st)) ? st : "", town].filter(Boolean).join(" · "),
+      h: r.k === "market" && r.ll && r.pr !== "approx" ? `${listingHref(r.i)}/around` : listingHref(r.i),
+      q: norm(`${r.n} ${r.ch ?? ""} ${r.brand ?? ""} ${what} ${st} ${town} ${EK[r.k]} ${(ALIAS[r.i] ?? []).join(" ")}`), d: r.d,
+    });
+  }
   // Restaurants, cafés, bars and clubs: every licensed venue, so anything on the site can be found by name.
   for (const b of BUSINESSES) {
     if (isStay(b) || b.vt === "cabaret") continue;

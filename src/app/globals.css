@@ -1317,6 +1317,22 @@ details.fold[open] summary{display:none}
 .nb-live{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);white-space:nowrap}
 .nb-live i{width:7px;height:7px;border-radius:50%;background:#2F9E5B;box-shadow:0 0 0 3px rgba(47,158,91,.18);animation:nbpulse 2s ease-in-out infinite}
 .nb-live.late{color:var(--k-health)}
+.nb-sched{font-size:11px;letter-spacing:.02em}
+.stop-dir{margin:0;font-size:14px;font-weight:600;color:var(--accent)}
+.stop-dir.big{font-size:17px;margin-top:4px}
+.stop-name a{color:inherit;text-decoration:none}
+.stop-name a:hover{text-decoration:underline}
+.bnm{display:grid;gap:12px;padding-block:0}
+.bnm-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.bnm-head .sheet-h{margin:0}
+.bnm-btns{display:flex;gap:8px;flex-wrap:wrap}
+.bnm-btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 14px var(--body);text-decoration:none;cursor:pointer;transition:background-color var(--duration-quick) var(--ease-smooth-out),color var(--duration-quick) var(--ease-smooth-out)}
+.bnm-btn.is-on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.bnm-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.bnm-msg{margin:0;padding:14px 16px;border-radius:var(--r-md);background:var(--surface);font-size:15px;line-height:1.45}
+.bnm-ghost{display:grid;gap:10px}
+.bnm-ghost span{height:var(--stop-h,290px);border-radius:var(--r-md);background:var(--surface)}
+@media (prefers-reduced-motion:reduce){.bnm-btn{transition:none}}
 @keyframes nbpulse{50%{box-shadow:0 0 0 5px rgba(47,158,91,0)}}
 @media (prefers-reduced-motion:reduce){.nb-live i{animation:none}}
 /* fuel prices */
@@ -1374,6 +1390,45 @@ details.fold[open] summary{display:none}
 .now-tiles span{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .home-below .quick-link{background:var(--surface);color:var(--fg);box-shadow:none;border:1px solid var(--line)}
 .home-note{margin:0;font-size:12px;color:var(--muted)}
+/* "Where am I?": one row that opens into a grouped card in place. Height is held while it works, so nothing below moves twice. */
+.here-ask,.here{border-radius:var(--r-lg);background:var(--card);border:1px solid var(--line);color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05)}
+.here-ask{display:flex;align-items:center;gap:14px;width:100%;min-height:72px;padding:14px 16px;text-align:left;font:inherit;cursor:pointer;transition:transform var(--duration-quick) var(--ease-smooth-out),box-shadow var(--duration-fast) var(--ease-smooth-out)}
+.here-ask:hover{box-shadow:0 1px 2px rgba(0,0,0,.05),0 12px 32px rgba(0,0,0,.08)}
+.here-ask:active{transform:scale(.985)}
+.here-ask:focus-visible,.here-row:focus-visible,.here-change:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.here-ask-t{display:grid;gap:2px;flex:1;min-width:0}
+.here-ask-t b{font-family:var(--display);font-size:17px;font-weight:650;letter-spacing:-.01em}
+.here-ask-t small,.here-row-t small{font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.here-ask .chev,.here-row .chev{font-size:22px;line-height:1;color:var(--muted);flex:none}
+.here-ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.here-ic.is-on{background:var(--accent);color:var(--accent-ink)}
+.here-ic.is-busy svg{animation:here-pulse 1.2s var(--ease-smooth-out) infinite}
+@keyframes here-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.86)}}
+.here{display:grid;padding-block:0;min-height:150px;align-content:start;animation:here-in var(--duration-medium) var(--ease-smooth-out) both}
+@keyframes here-in{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+.here-head{display:flex;align-items:flex-start;gap:14px;padding:16px}
+.here-head>div{flex:1;min-width:0;display:grid;gap:2px}
+.here-head small{font-size:11px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.here-town{margin:0;font-family:var(--display);font-size:28px;line-height:1.1;font-weight:650;letter-spacing:-.02em;overflow-wrap:anywhere}
+.here-near{margin:0;font-size:15px;line-height:1.35;color:var(--muted)}
+.here-msg{margin:4px 0 0;font-size:15px;line-height:1.45}
+.here-ghost{height:30px;width:55%;border-radius:8px;background:var(--surface);margin-top:4px}
+.here-ghost.short{height:16px;width:38%}
+.here-change{flex:none;height:32px;padding:0 12px;border-radius:16px;border:0;background:var(--surface);color:var(--accent);font:600 13px var(--body);cursor:pointer}
+.here-rows{list-style:none;margin:0 16px;padding:0;border-radius:var(--r-md);background:var(--surface);overflow:hidden}
+.here-rows li+li{border-top:1px solid var(--line)}
+.here-row{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 14px;color:var(--fg);text-decoration:none;transition:background-color var(--duration-quick) var(--ease-smooth-out)}
+.here-row:hover{background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.here-row-t{display:grid;gap:1px;flex:1;min-width:0}
+.here-row-t b{font-size:15px;font-weight:600;line-height:1.3}
+.here-row-t small.two{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35}
+.here-bus{min-width:44px;height:28px;font-size:13px;flex:none}
+.here-when{flex:none;font-weight:650;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums}
+.here-dot{flex:none;width:44px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.here-dot.is-green{background:color-mix(in srgb,#1E8E3E 14%,transparent);color:#1E8E3E}
+.here-note{margin:0;padding:12px 16px 14px;font-size:12px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.here,.here-ic.is-busy svg{animation:none}.here-ask,.here-row{transition:none}.here-ask:active{transform:none}}
+@media (min-width:900px){.home-below>.here-ask,.home-below>.here{grid-column:1/-1;width:100%;max-width:760px;justify-self:center}.here-town{font-size:34px}}
 @media (min-width:900px){
   .vhero-ask{justify-items:center;align-items:center}
   .vhero-ask::after{background:linear-gradient(180deg,rgba(8,12,18,.42) 0%,rgba(8,12,18,.30) 45%,rgba(8,12,18,.62) 100%)}
@@ -1398,7 +1453,7 @@ details.fold[open] summary{display:none}
 @media (min-width:900px){
   .app-title{font-size:52px}
   .app-sub{font-size:15px}
-  .stop-routes,.around-head,.btn.wide,.busroute,.bus-search,.bus-areas,.app-page .app-head .picker,.busfind,.bus-tip,.bus-card,.nb,.nb-sec>*,.wn-list,.know-list,.history,.ex-ev,.ex-wk,.mpick,.fp,.fp-more,
+  .stop-routes,.around-head,.btn.wide,.busroute,.bus-search,.bus-areas,.app-page .app-head .picker,.busfind,.bus-tip,.bnm,.bus-card,.nb,.nb-sec>*,.wn-list,.know-list,.history,.ex-ev,.ex-wk,.mpick,.fp,.fp-more,
   .near-group,.rows,.panel,.clim-tip,.sources,.ask-about,.faqs,.duty-list,.petrol-list,.bx-list,.bx-ask,
   main p.tag,main p.hint,main p.lead,main p.muted.small,main p.nb-note{max-width:760px}
 }
