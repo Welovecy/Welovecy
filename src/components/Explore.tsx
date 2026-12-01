@@ -123,7 +123,7 @@ export function EventCard({ e, compact }: { e: CyEvent; compact?: boolean }) {
 
 /* ---------- Events browser: when and where ---------- */
 type When = "all" | "today" | "weekend" | "month" | "dates";
-export function EventsBrowser({ events, today, wk, month, types, title }: { events: CyEvent[]; today: string; wk: [string, string]; month: string; types?: EventType[]; title: string }) {
+export function EventsBrowser({ events, today, wk, month, types, title, noun }: { events: CyEvent[]; today: string; wk: [string, string]; month: string; types?: EventType[]; title: string; /** count label as written, e.g. "Christmas markets and events" */ noun?: string }) {
   const [when, setWhen] = useState<When>("all");
   useEffect(() => {
     const w = new URLSearchParams(window.location.search).get("when");
@@ -161,7 +161,7 @@ export function EventsBrowser({ events, today, wk, month, types, title }: { even
           {Object.entries(DISTRICT_LABEL).map(([k, l]) => <option key={k} value={k}>{l}</option>)}
         </select>
       </label>
-      <h2 className="ex-count">{list.length ? `${list.length} ${title.toLowerCase()}` : `No ${title.toLowerCase()} listed for these dates yet`}</h2>
+      <h2 className="ex-count">{list.length ? `${list.length} ${noun ?? title.toLowerCase()}` : `No ${noun ?? title.toLowerCase()} listed for these dates yet`}</h2>
       <div className="ex-list">{list.map((e) => <EventCard key={e.id} e={e} />)}</div>
       <AddEvent />
     </div>

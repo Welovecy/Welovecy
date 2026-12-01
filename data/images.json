@@ -894,5 +894,12 @@
   "l": "CC BY 3.0",
   "p": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(34).jpg",
   "t": "Troodos Square"
+ },
+ "poi-troodos-snow": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg/1280px-Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg",
+  "a": "Dmitry Panov",
+  "l": "CC BY 3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Troodos_in_winter,_Cyprus_-_panoramio_(6).jpg",
+  "t": "Snow in the pine forest near Troodos Square"
  }
 }
