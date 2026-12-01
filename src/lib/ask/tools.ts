@@ -22,6 +22,8 @@ import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
 import { clockText, cyClock, nextDepartures, type StopTimes } from "../busTimes";
 import { directBuses, stopsNear } from "../direct";
 import { stopTimes, towards } from "../stopDir";
+import { liveUpdates } from "../updates";
+import { CATEGORY_LABEL, STATUS_LABEL, updateHref } from "../updatesMeta";
 import { KNOW_CHECKED, KNOW_HREF, KNOW_SECTIONS, searchFacts } from "../knowledge";
 import { ACTIVE as ACTIVE_PARTNERS, PARTNERS, PARTNER_LABEL, covers, offersFor, partnerFor, partnerForGuide, partnerHref, type PartnerService, type Stay } from "../partners";
 
@@ -103,6 +105,17 @@ export const TOOLS = [
     name: "fuel_prices",
     description: "This week's island-wide pump prices (average, cheapest, dearest) for unleaded 95, diesel and heating oil, from the government's fuel price observatory, plus how to check each station's price today. Use for petrol or diesel prices and where fuel is cheaper. For stations near a place use find_places with kind fuel.",
     input_schema: { type: "object", properties: {} },
+  },
+  {
+    name: "island_updates",
+    description: "Island Updates: our checked news that matters to visitors and residents (weather warnings, snow on Troodos, flights and airports, entry rules and Schengen, road closures, public services, big events, new places). Only items that are live now; each has a status: confirmed, announced (not decided), developing, warning (in force) or resolved, plus sources and times. Use for 'is there snow', 'any warnings', 'are flights affected', 'is Cyprus joining Schengen', 'anything I should know before I travel'.",
+    input_schema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Optional words to match, e.g. 'snow', 'Schengen', 'flights'." },
+        category: { type: "string", enum: ["travel", "rules", "weather", "tourism", "local", "events", "good"] },
+      },
+    },
   },
   {
     name: "events",
@@ -342,6 +355,24 @@ function buses(a: Args, ctx: Ctx) {
   };
 }
 
+function islandUpdates(a: Args) {
+  const words = norm(S(a.query)).split(" ").filter((w) => w.length > 2);
+  const now = Date.now();
+  const live = liveUpdates(now).filter((u) => !a.category || u.category === a.category);
+  const hits = words.length ? live.filter((u) => words.some((w) => norm(`${u.title} ${u.summary} ${u.html.replace(/<[^>]+>/g, " ")}`).includes(w))) : live;
+  const list = (hits.length ? hits : live).slice(0, 5);
+  return {
+    checked_at: new Date(now).toISOString(),
+    note: hits.length || !words.length ? "Only live items. Say the status plainly: 'announced' means not decided yet; never present it as confirmed. Give the date it was updated and link the update." : "Nothing matched those words; these are the other live updates. If none fits, say we have no update on it and suggest the official source.",
+    updates: list.map((u) => ({
+      title: u.title, status: STATUS_LABEL[u.status], category: CATEGORY_LABEL[u.category], summary: u.summary,
+      text: u.html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 1200),
+      published: u.published, updated: u.updated, ends: u.expires ?? null,
+      sources: u.sources.map((s) => `${s.t} ${s.u}`), link: url(updateHref(u.slug)),
+    })),
+  };
+}
+
 function know(a: Args) {
   const facts = searchFacts(S(a.query));
   if (!facts.length) return { facts: [], note: "No checked fact for this. Try guides or site_pages, or say you don't know.", page: url(KNOW_HREF) };
@@ -414,6 +445,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "guides": return guides(args, ctx);
     case "know": return know(args);
     case "site_pages": return sitePages(args);
+    case "island_updates": return islandUpdates(args);
     case "events": return events(args);
     case "fuel_prices": return fuelPrices();
     case "transfer_partner": return transferPartner(args, ctx);

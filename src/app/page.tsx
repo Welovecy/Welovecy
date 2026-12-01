@@ -16,6 +16,8 @@ import { HomeHero, NowTiles, QuickLinks } from "@/components/HomeHero";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
 import { HomeAsk } from "@/components/HomeAsk";
 import { HereCard } from "@/components/HereCard";
+import { UpdateTile } from "@/components/Updates";
+import { card, liveUpdates } from "@/lib/updates";
 import { euro, fuelWeek } from "@/lib/fuel";
 import { WinterStrip } from "@/components/WinterStrip";
 
@@ -101,6 +103,12 @@ export default function Home() {
         </HomeHero>
         <div className="home-below">
           <HereCard districts={Object.fromEntries(DISTRICTS.flatMap((d) => d.dests.map((a) => [a, d.id] as [string, string])).reverse())} />
+          {liveUpdates().length ? (
+            <section className="home-up" aria-labelledby="h-home-up">
+              <div className="sec-head"><h2 id="h-home-up">Island Updates</h2><Link href="/updates">See all</Link></div>
+              <div className="up-list is-rail">{liveUpdates().slice(0, 3).map((u) => <UpdateTile key={u.slug} u={card(u)} compact />)}</div>
+            </section>
+          ) : null}
           <NowTiles pharmacies={DISTRICTS.reduce((n, d) => n + (dutyOn(d.id, cyToday())?.length ?? 0), 0)} fuel={euro(fuelWeek().fuels.u95.avg, 3)} />
           <QuickLinks />
           <p className="home-note">Answers come from our guide and official sources, with links to the pages behind them.</p>

@@ -10,6 +10,8 @@ import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { DirectBuses } from "@/components/DirectBuses";
+import { UpdateTile } from "@/components/Updates";
+import { card, updatesFor } from "@/lib/updates";
 import { KindIcon } from "@/components/KindIcon";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -22,6 +24,9 @@ import { UnescoBadge, UNESCO_NAMES, localityOf } from "@/components/Guide";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return PLACES.map((p) => ({ slug: p.slug })); }
+
+/** Hourly, so Island Updates that have ended leave the page. */
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPlace((await params).slug);
@@ -66,6 +71,12 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
         {p.unesco ? <UnescoBadge id={p.unesco} /> : null}
         <p className="dlead">{p.intro}</p>
         {notice}
+        {updatesFor(p.slug).length ? (
+          <div className="up-onplace">
+            <p className="eyebrow">Island Updates</p>
+            <div className="up-list">{updatesFor(p.slug).map((x) => <UpdateTile key={x.slug} u={card(x)} compact />)}</div>
+          </div>
+        ) : null}
         <SeasonBanner k={`place-${p.slug}`} built={cyMonth()} />
         <ActionBar dir={p.ll ? directionsTo(p.ll) : undefined} around={p.ll ? `${href}/around` : undefined} save={{ key: href, n: p.name, href, sub: `${p.cat} · ${d.name}` }} ask={`Tell me about ${p.name}`} />
         {p.ll ? <FromYou ll={p.ll} /> : null}
