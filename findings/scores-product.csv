@@ -1,0 +1,445 @@
+page_type,criterion,score,example_urls,why,missing,what_would_raise_it
+home,Practical usefulness,7,/ ; / with base set,"Answer box, 4 chips, Where am I and Now tiles put real tools above the fold [OBSERVED]",Answer box is dead without the API; no 'today' plan for someone already here,Make the first screen change with context: base set = 'Your day from <hotel>'
+home,Visual quality and premium feel,8,/ ; / with base set,"Calm hero, Aphrodite face, good type; reads like an app [OBSERVED 390px]","Long scroll (6,135px) of stacked sections after the fold dilutes it","Cut 2-3 lower sections (quiz of the day, interests duplicate Explore)"
+home,Ease of navigation,7,/ ; / with base set,Tab bar + chips are clear,"13 sections; 'Where to?', 'Explore by interest', must-see and beaches rail overlap Explore","One clear path per intent: Ask, Here, Plan"
+home,Mobile experience,8,/ ; / with base set,"Thumb-friendly, no overflow, no layout shift seen",Warning bar + hero push Where am I below fold on 844px,Fold Where am I into the hero card
+home,Information accuracy and depth,7,/ ; / with base set,"Tiles are live and sourced (rota count, sunset, fuel average)",Fuel figure was 11 days old on 1 Dec (SEO log),Show the date on every live tile
+home,Discoverability,6,/ ; / with base set,Everything reachable from here,"Buses, petrol, guides, weather not obviously reachable on phone",Surface 'Getting around' as one tile
+home,Connection to other relevant features,8,/ ; / with base set,Links to almost every feature,"Base-aware block shows, but the generic Olympic Lagoon demo still appears under it [OBSERVED]","Hide the demo when a base exists; show base's next bus, nearest beach, tonight's pharmacy"
+home,Personalisation potential,5,/ ; / with base set,"Base, saved, location all exist on device",Homepage barely uses them,A 'For you today' card driven by base + time + weather
+home,Organic search potential,5,/ ; / with base set,Brand query collides with lovecyprus.com.cy (SEO log),Home is not a search landing,Low priority; let deep pages rank
+home,Shareability,5,/ ; / with base set,Good OG card,Nothing on home that people would share,"Shareable daily item (question of the day result, 'Cyprus today' card)"
+home,Reasons to return,6,/ ; / with base set,"Updates, Now tiles, events change daily",Not personal; no reason to come back if not in Cyprus,Morning 'Cyprus today' strip tied to base
+home,Overall visitor experience,7,/ ; / with base set,Strong first impression; clear it's a guide that answers,Locally the core promise (Ask) fails silently into Facebook,Fallback to search/answers when Ask is down; personalise the fold
+"explore (+events, festivals, christmas-markets)",Practical usefulness,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,"Dated, sourced events with filters and calendar export [OBSERVED ICS valid]","No distance from base, no 'free/kids/indoor' filter",Filter by family/indoor and sort by distance from base
+"explore (+events, festivals, christmas-markets)",Visual quality and premium feel,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Feature slides look editorial,"Event lists are long text stacks (16,632px on events)",Collapse into day groups with a map toggle
+"explore (+events, festivals, christmas-markets)",Ease of navigation,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Tabs Places/Events/Festivals/Updates clear,/updates h1 says 'Explore Cyprus' (tab shell) [OBSERVED],Give each tab its own h1
+"explore (+events, festivals, christmas-markets)",Mobile experience,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Works at 390px,Very long lists on phone,Day-group accordions
+"explore (+events, festivals, christmas-markets)",Information accuracy and depth,8,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Every event has an official source; dates_tbc handled,Two event stores (events.json vs winter.json) disagree (journeys log),One events store
+"explore (+events, festivals, christmas-markets)",Discoverability,6,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Tab bar 'Explore' reaches it,Events not in /search,Index events in search
+"explore (+events, festivals, christmas-markets)",Connection to other relevant features,6,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,"Add to calendar, directions, source link","No 'what else nearby', no bus to the event, no place page link",Event card: Direct buses + nearest food from the event pin
+"explore (+events, festivals, christmas-markets)",Personalisation potential,4,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Could filter by area/base,Doesn't read base,Default area = base district
+"explore (+events, festivals, christmas-markets)",Organic search potential,6,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Events are timely search demand,No Event JSON-LD (SEO log),Event schema + one page per event
+"explore (+events, festivals, christmas-markets)",Shareability,6,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Calendar and directions are shareable,No share per event,Share per event card with OG image
+"explore (+events, festivals, christmas-markets)",Reasons to return,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,Changes weekly; natural FB weekend post,No 'remind me'/follow,Weekly 'This weekend' post from the same data
+"explore (+events, festivals, christmas-markets)",Overall visitor experience,7,/explore ; /explore/events ; /explore/festivals ; /christmas-markets,"Good, trustworthy what's-on",Plans stop at the event itself,"Connect event to the surrounding evening (eat, bus back)"
+updates (list + item),Practical usefulness,8,/updates ; /updates/yellow-warning-thunderstorms-1-december,Status labels (confirmed/announced/warning) are rare and valuable [OBSERVED],"Only 4 items; thin coverage of strikes, closures, outages","Cover outages, closures, strikes from official feeds"
+updates (list + item),Visual quality and premium feel,7,/updates ; /updates/yellow-warning-thunderstorms-1-december,"Clean article, category tiles",List page is sparse,Lead image or map for warnings
+updates (list + item),Ease of navigation,7,/updates ; /updates/yellow-warning-thunderstorms-1-december,Clear from home strip and warning bar,List h1 'Explore Cyprus',Own h1
+updates (list + item),Mobile experience,8,/updates ; /updates/yellow-warning-thunderstorms-1-december,Good,-,-
+updates (list + item),Information accuracy and depth,8,/updates ; /updates/yellow-warning-thunderstorms-1-december,"Sourced with times, expiry handled",Only as fresh as the twice-daily job,Show 'checked at' time
+updates (list + item),Discoverability,6,/updates ; /updates/yellow-warning-thunderstorms-1-december,Warning bar on every page is excellent discovery,List not in main nav,Fine as is
+updates (list + item),Connection to other relevant features,6,/updates ; /updates/yellow-warning-thunderstorms-1-december,Updates appear on place pages (updatesFor),Warnings don't change beaches/events advice,"Let warnings flag affected beaches, trails, events"
+updates (list + item),Personalisation potential,4,/updates ; /updates/yellow-warning-thunderstorms-1-december,Could filter to base area,No area filter by base,Area default
+updates (list + item),Organic search potential,6,/updates ; /updates/yellow-warning-thunderstorms-1-december,NewsArticle + RSS,Short-lived URLs,"Evergreen hubs (Troodos snow, Schengen) that updates feed"
+updates (list + item),Shareability,8,/updates ; /updates/yellow-warning-thunderstorms-1-december,Share sheet with copy post for Facebook is purpose-built [OBSERVED],-,-
+updates (list + item),Reasons to return,7,/updates ; /updates/yellow-warning-thunderstorms-1-december,Real reason to check back,No notifications,Opt-in web push for warnings in your area (later)
+updates (list + item),Overall visitor experience,7,/updates ; /updates/yellow-warning-thunderstorms-1-december,Trustworthy and useful,Small volume,"More items, same discipline"
+"destinations (index, area, locality)",Practical usefulness,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,"Area hub pulls sights, beaches, eat, stay, airports, weather [OBSERVED 54 links]",No 'who this area suits' verdict at top; no compare,"Top line: suits / not for, from knowledge 'areas'"
+"destinations (index, area, locality)",Visual quality and premium feel,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Good on area pages,"Index is 124 words, no h2; 'Chapter in progress' on 4 of 8 areas [OBSERVED]",Remove 'Chapter in progress' labels or finish chapters
+"destinations (index, area, locality)",Ease of navigation,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Logical sections,Index is a flat card list,-
+"destinations (index, area, locality)",Mobile experience,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Fine at 390,"Long (9,997px)",Jump links
+"destinations (index, area, locality)",Information accuracy and depth,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Facts from registers,Editorial depth uneven between areas,"Finish Limassol, Nicosia, Troodos, Polis"
+"destinations (index, area, locality)",Discoverability,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Second most visited route (95 visitors),-,-
+"destinations (index, area, locality)",Connection to other relevant features,8,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Best-connected page type,No events or updates for the area on the page,Add 'This week in <area>'
+"destinations (index, area, locality)",Personalisation potential,4,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Area could be default for returning visitor,Not personalised,Remember last area
+"destinations (index, area, locality)",Organic search potential,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Strong intent (Ayia Napa guide),Competes with big publishers,Comparison pages (Protaras vs Ayia Napa) from same data
+"destinations (index, area, locality)",Shareability,5,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Low,Nothing compact to share,Area 'in one card' summary
+"destinations (index, area, locality)",Reasons to return,4,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Low once read,Static,Seasonal section
+"destinations (index, area, locality)",Overall visitor experience,7,/destinations ; /destinations/ayianapa ; /destinations/nicosia,Solid hub,"Uneven, unfinished labels visible","Finish chapters, add compare"
+"places (place page, around page)",Practical usefulness,8,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Why go + getting there + direct buses + walks + around: best page on the site [OBSERVED],"No 'last bus back', no best time of day, no sea/wind for beaches",Last bus back + 'best time today' line
+"places (place page, around page)",Visual quality and premium feel,8,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,"Editorial, calm, good hierarchy",Photos blank locally (expected),Own photography
+"places (place page, around page)",Ease of navigation,8,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,"Breadcrumb, Around, Ask chips",Around page duplicates much of the place page,Merge around into place tabs
+"places (place page, around page)",Mobile experience,8,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,"Good, no overflow",-,-
+"places (place page, around page)",Information accuracy and depth,7,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Sourced practical lines,"Some contradictions (guide vs place on Aphrodite's Rock buses, journeys log)",One source per fact
+"places (place page, around page)",Discoverability,6,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Reached via rails and must-see,Only 71 places,Grow places from attractions
+"places (place page, around page)",Connection to other relevant features,9,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,"Direct buses, base distance, Ask, around, related [OBSERVED]","Events nearby, updates not always",Nearby events strip
+"places (place page, around page)",Personalisation potential,7,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Base distance + taxi range already personal [OBSERVED],-,"Suits-you badges (kids, no car) from facilities"
+"places (place page, around page)",Organic search potential,7,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Good landing pages,Thin vs Tripadvisor on reviews,Unique angle: getting there without a car
+"places (place page, around page)",Shareability,6,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Share present,OG is a map/photo card only,Share 'how to get here from <hotel>' card
+"places (place page, around page)",Reasons to return,5,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,Low,-,Saved + day plan
+"places (place page, around page)",Overall visitor experience,8,/places/cape-greco ; /places/nissi ; /places/cape-greco/around,The model page type for the site,Missing last bus back,Add it
+must-see,Practical usefulness,7,/must-see,Unpaid area-by-area picks,"No time needed, no 'if you only have a day'",Add time needed and best season
+must-see,Visual quality and premium feel,7,/must-see,Good list design,147 links is a wall,Collapse per area
+must-see,Ease of navigation,7,/must-see,Area headings help,No jump nav,Area pills
+must-see,Mobile experience,7,/must-see,OK,Long,-
+must-see,Information accuracy and depth,7,/must-see,Picks are sensible,Little reasoning per pick,One line of why per pick
+must-see,Discoverability,7,/must-see,In menu and home,-,-
+must-see,Connection to other relevant features,7,/must-see,Links to places,No 'from your base' distance,Sort by base
+must-see,Personalisation potential,4,/must-see,Could sort by base,Doesn't,Sort by base
+must-see,Organic search potential,7,/must-see,'Must see Cyprus' is real demand,Generic competition,-
+must-see,Shareability,5,/must-see,A list people might send,No share,Share
+must-see,Reasons to return,3,/must-see,Read once,-,-
+must-see,Overall visitor experience,7,/must-see,Useful shortlist,Doesn't adapt,Base-aware
+beaches index,Practical usefulness,9,/beaches ; /beaches with base,"Filters people actually need (lifeguards, kids, sunbeds, wheelchair), sorted from your hotel, wind now [OBSERVED]",No 'calm water today' (wind vs which way a beach faces); no crowd/sunbed price info,Sheltered-today ranking from wind + coast orientation
+beaches index,Visual quality and premium feel,8,/beaches ; /beaches with base,Map + list feels like an app,-,-
+beaches index,Ease of navigation,8,/beaches ; /beaches with base,Area pills + Near me clear,-,-
+beaches index,Mobile experience,8,/beaches ; /beaches with base,Good,Map plus long list on phone,-
+beaches index,Information accuracy and depth,8,/beaches ; /beaches with base,EU water quality profiles and facilities,Facility data not always current,Show checked date per beach
+beaches index,Discoverability,7,/beaches ; /beaches with base,Menu + home,-,-
+beaches index,Connection to other relevant features,8,/beaches ; /beaches with base,"Hotels near, places, buses","Events/updates for beaches (jellyfish, red flags) absent",Hook warnings to beaches
+beaches index,Personalisation potential,8,/beaches ; /beaches with base,Base sort already live [OBSERVED],Filters not saved,Remember filters
+beaches index,Organic search potential,7,/beaches ; /beaches with base,'Beaches in Cyprus' high demand,Filter states have no URLs (growth log),Shareable filter URLs
+beaches index,Shareability,6,/beaches ; /beaches with base,Could share a filtered list,Can't,URL state
+beaches index,Reasons to return,6,/beaches ; /beaches with base,Daily wind makes it a daily tool,Wind isn't translated into advice,'Calm today' line
+beaches index,Overall visitor experience,8,/beaches ; /beaches with base,One of the strongest pages,Wind not used,Calm-water ranking
+beach listing (/listing/bea-*),Practical usefulness,7,/listing/bea-00966 ; /listing/bea-01015,"Facilities, Blue Flag, water profile, direct buses","No photo, no orientation/wind, no sunbed info",Calm/wind line + best time
+beach listing (/listing/bea-*),Visual quality and premium feel,6,/listing/bea-00966 ; /listing/bea-01015,Map hero when no photo,Plainer than /places beach pages,Reuse place layout
+beach listing (/listing/bea-*),Ease of navigation,7,/listing/bea-00966 ; /listing/bea-01015,Fine,-,-
+beach listing (/listing/bea-*),Mobile experience,8,/listing/bea-00966 ; /listing/bea-01015,Good,-,-
+beach listing (/listing/bea-*),Information accuracy and depth,8,/listing/bea-00966 ; /listing/bea-01015,"Official sources (beaches.about-cyprus, EU profile)",-,Show bathing water class badge (benchmarks)
+beach listing (/listing/bea-*),Discoverability,5,/listing/bea-00966 ; /listing/bea-01015,Via beaches list,Duplicate with /places/nissi style pages (two page kinds for beaches),Canonical one beach page
+beach listing (/listing/bea-*),Connection to other relevant features,8,/listing/bea-00966 ; /listing/bea-01015,"Buses, around, Ask",-,-
+beach listing (/listing/bea-*),Personalisation potential,6,/listing/bea-00966 ; /listing/bea-01015,Base distance,-,-
+beach listing (/listing/bea-*),Organic search potential,6,/listing/bea-00966 ; /listing/bea-01015,Name searches,Thin vs places,-
+beach listing (/listing/bea-*),Shareability,5,/listing/bea-00966 ; /listing/bea-01015,Low,-,-
+beach listing (/listing/bea-*),Reasons to return,4,/listing/bea-00966 ; /listing/bea-01015,Low,-,-
+beach listing (/listing/bea-*),Overall visitor experience,7,/listing/bea-00966 ; /listing/bea-01015,Useful reference,Two beach page kinds confuse,Unify
+hotel listing (/listing/cy-* hotels),Practical usefulness,7,/listing/cy-02787 ; /listing/cy-01276,Register facts + 'I'm staying here' unlock the whole site [OBSERVED],"No photo, no price, no booking, no reviews","Lead with 'what's around' answers: nearest beach, supermarket, bus"
+hotel listing (/listing/cy-* hotels),Visual quality and premium feel,6,/listing/cy-02787 ; /listing/cy-01276,Map hero with dot; clean buttons,Looks bare without photos,Hotel-provided photos (permission)
+hotel listing (/listing/cy-* hotels),Ease of navigation,8,/listing/cy-02787 ; /listing/cy-01276,Directions/Around/Call/Save/Share row clear,-,-
+hotel listing (/listing/cy-* hotels),Mobile experience,8,/listing/cy-02787 ; /listing/cy-01276,Good,-,-
+hotel listing (/listing/cy-* hotels),Information accuracy and depth,7,/listing/cy-02787 ; /listing/cy-01276,"Official register (stars, rooms)","1 business of 3,842 has hours (SEO log)",-
+hotel listing (/listing/cy-* hotels),Discoverability,6,/listing/cy-02787 ; /listing/cy-01276,"From stay, hotels-near, search",-,-
+hotel listing (/listing/cy-* hotels),Connection to other relevant features,8,/listing/cy-02787 ; /listing/cy-01276,In this hotel + around + base [OBSERVED],-,-
+hotel listing (/listing/cy-* hotels),Personalisation potential,8,/listing/cy-02787 ; /listing/cy-01276,Base is the site's core personalisation,"Only one base, no dates",Trip dates to tailor events/weather
+hotel listing (/listing/cy-* hotels),Organic search potential,6,/listing/cy-02787 ; /listing/cy-01276,Hotel name searches are real,Booking sites dominate,Angle: 'around <hotel>' answers
+hotel listing (/listing/cy-* hotels),Shareability,5,/listing/cy-02787 ; /listing/cy-01276,Low,-,Share 'my hotel's surroundings' card
+hotel listing (/listing/cy-* hotels),Reasons to return,6,/listing/cy-02787 ; /listing/cy-01276,Return after setting base,-,-
+hotel listing (/listing/cy-* hotels),Overall visitor experience,7,/listing/cy-02787 ; /listing/cy-01276,Quietly powerful,Feature unexplained,Explain base benefit in one line
+restaurant/bar listing,Practical usefulness,4,/listing/cy-00002 ; /listing/cy-02814,"Name, type, address, phone, around","No hours, menu, price level, photo, reviews: can't decide from it",Hours from OSM/owner; 'claim this listing'
+restaurant/bar listing,Visual quality and premium feel,5,/listing/cy-00002 ; /listing/cy-02814,Bare,No visuals,Venue photos via permission
+restaurant/bar listing,Ease of navigation,7,/listing/cy-00002 ; /listing/cy-02814,Fine,-,-
+restaurant/bar listing,Mobile experience,8,/listing/cy-00002 ; /listing/cy-02814,OK,-,-
+restaurant/bar listing,Information accuracy and depth,4,/listing/cy-00002 ; /listing/cy-02814,Licensed status is true but thin (196-208 words),No quality signal,Community votes from FB group
+restaurant/bar listing,Discoverability,4,/listing/cy-00002 ; /listing/cy-02814,517 restaurants unreachable by plain links (SEO log),-,-
+restaurant/bar listing,Connection to other relevant features,7,/listing/cy-00002 ; /listing/cy-02814,Around + Ask chips,-,-
+restaurant/bar listing,Personalisation potential,5,/listing/cy-00002 ; /listing/cy-02814,Base distance,-,-
+restaurant/bar listing,Organic search potential,5,/listing/cy-00002 ; /listing/cy-02814,"3,000 thin pages risk",-,Noindex thinnest (SEO)
+restaurant/bar listing,Shareability,3,/listing/cy-00002 ; /listing/cy-02814,Nothing to share,-,-
+restaurant/bar listing,Reasons to return,2,/listing/cy-00002 ; /listing/cy-02814,None,-,-
+restaurant/bar listing,Overall visitor experience,4,/listing/cy-00002 ; /listing/cy-02814,A directory entry,Can't help choose,Community signal + hours
+pharmacy/supermarket listing,Practical usefulness,5,/listing/pha-00008 ; /listing/sup-00845,Phone and directions work; links to duty rota,Pharmacy headline is pharmacist's Greek name [OBSERVED]; no hours,Title 'Pharmacy in Achna' with name below; regular hours
+pharmacy/supermarket listing,Visual quality and premium feel,4,/listing/pha-00008 ; /listing/sup-00845,Very bare (42-53 words),-,-
+pharmacy/supermarket listing,Ease of navigation,6,/listing/pha-00008 ; /listing/sup-00845,Only 2-3 links,Dead end,Link to around and nearest alternatives
+pharmacy/supermarket listing,Mobile experience,8,/listing/pha-00008 ; /listing/sup-00845,Fine,-,-
+pharmacy/supermarket listing,Information accuracy and depth,6,/listing/pha-00008 ; /listing/sup-00845,Official register,-,-
+pharmacy/supermarket listing,Discoverability,3,/listing/pha-00008 ; /listing/sup-00845,noindex by design,-,-
+pharmacy/supermarket listing,Connection to other relevant features,4,/listing/pha-00008 ; /listing/sup-00845,Weak,No 'other pharmacies nearby',Add nearest 3
+pharmacy/supermarket listing,Personalisation potential,4,/listing/pha-00008 ; /listing/sup-00845,Low,-,-
+pharmacy/supermarket listing,Organic search potential,2,/listing/pha-00008 ; /listing/sup-00845,noindex (right call),-,-
+pharmacy/supermarket listing,Shareability,2,/listing/pha-00008 ; /listing/sup-00845,-,-,-
+pharmacy/supermarket listing,Reasons to return,2,/listing/pha-00008 ; /listing/sup-00845,-,-,-
+pharmacy/supermarket listing,Overall visitor experience,4,/listing/pha-00008 ; /listing/sup-00845,"Functional, unfriendly to tourists",Greek names,English label first
+listing around page,Practical usefulness,8,/listing/cy-01276/around ; /places/cape-greco/around,"Tabs for every need, distance radar, buses from here [OBSERVED]","No hours, so 'open now' impossible",Open-now where hours exist
+listing around page,Visual quality and premium feel,7,/listing/cy-01276/around ; /places/cape-greco/around,Radar is distinctive,Many tabs,-
+listing around page,Ease of navigation,7,/listing/cy-01276/around ; /places/cape-greco/around,Tabs clear,Duplicates listing sections,-
+listing around page,Mobile experience,7,/listing/cy-01276/around ; /places/cape-greco/around,Tabs scroll fine,-,-
+listing around page,Information accuracy and depth,7,/listing/cy-01276/around ; /places/cape-greco/around,Walk/drive estimates labelled,Missing venues (MapNote admits it),-
+listing around page,Discoverability,5,/listing/cy-01276/around ; /places/cape-greco/around,Via Around button and tab,noindex,Fine
+listing around page,Connection to other relevant features,8,/listing/cy-01276/around ; /places/cape-greco/around,"Base, buses, everything",-,-
+listing around page,Personalisation potential,8,/listing/cy-01276/around ; /places/cape-greco/around,This is personalisation,-,-
+listing around page,Organic search potential,3,/listing/cy-01276/around ; /places/cape-greco/around,noindex by design,-,-
+listing around page,Shareability,5,/listing/cy-01276/around ; /places/cape-greco/around,Could share 'around my villa',-,Share card
+listing around page,Reasons to return,6,/listing/cy-01276/around ; /places/cape-greco/around,Used repeatedly during a stay,-,-
+listing around page,Overall visitor experience,7,/listing/cy-01276/around ; /places/cape-greco/around,Core in-trip utility,-,Open now
+"stay (index, area)",Practical usefulness,6,/stay ; /stay/ayianapa,"Every licensed property, by beach, closest to sea","No price, availability, booking, star filter visible","Filters: stars, apartments vs hotels, family"
+"stay (index, area)",Visual quality and premium feel,6,/stay ; /stay/ayianapa,Island map nice,"Area pages are long text lists (2,083 words)",Card thumbnails or map
+"stay (index, area)",Ease of navigation,6,/stay ; /stay/ayianapa,Choose by beach is clever,'Not mapped yet' section exposes gaps,-
+"stay (index, area)",Mobile experience,7,/stay ; /stay/ayianapa,OK,Long,-
+"stay (index, area)",Information accuracy and depth,7,/stay ; /stay/ayianapa,Official tourism register,-,-
+"stay (index, area)",Discoverability,6,/stay ; /stay/ayianapa,Menu,-,-
+"stay (index, area)",Connection to other relevant features,6,/stay ; /stay/ayianapa,"Links hotels, beaches",No 'where to stay' verdict (areas knowledge),Lead with which area suits which trip
+"stay (index, area)",Personalisation potential,5,/stay ; /stay/ayianapa,Could filter by trip type,-,Trip type picker
+"stay (index, area)",Organic search potential,7,/stay ; /stay/ayianapa,'Where to stay in X' demand,-,-
+"stay (index, area)",Shareability,3,/stay ; /stay/ayianapa,Low,-,-
+"stay (index, area)",Reasons to return,2,/stay ; /stay/ayianapa,Low,-,-
+"stay (index, area)",Overall visitor experience,6,/stay ; /stay/ayianapa,Complete but not decisive,-,Verdict first
+hotels-near (beach),Practical usefulness,6,/hotels-near/agia-thekla-beach,Answers 'hotels near X beach' directly,No prices or booking,Booking hand-off (affiliate) clearly labelled
+hotels-near (beach),Visual quality and premium feel,6,/hotels-near/agia-thekla-beach,Plain list,-,-
+hotels-near (beach),Ease of navigation,7,/hotels-near/agia-thekla-beach,Clear,-,-
+hotels-near (beach),Mobile experience,7,/hotels-near/agia-thekla-beach,OK,-,-
+hotels-near (beach),Information accuracy and depth,7,/hotels-near/agia-thekla-beach,Distances estimated and labelled,-,-
+hotels-near (beach),Discoverability,5,/hotels-near/agia-thekla-beach,Google-led,-,-
+hotels-near (beach),Connection to other relevant features,7,/hotels-near/agia-thekla-beach,"Airport line, nearby beaches",-,-
+hotels-near (beach),Personalisation potential,4,/hotels-near/agia-thekla-beach,-,-,-
+hotels-near (beach),Organic search potential,7,/hotels-near/agia-thekla-beach,Good long-tail intent,Thin vs OTAs,-
+hotels-near (beach),Shareability,3,/hotels-near/agia-thekla-beach,-,-,-
+hotels-near (beach),Reasons to return,2,/hotels-near/agia-thekla-beach,-,-,-
+hotels-near (beach),Overall visitor experience,6,/hotels-near/agia-thekla-beach,Useful niche page,-,-
+"eat-drink (area, area/cuisine)",Practical usefulness,5,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,"Lists by cuisine, sub-area, sorted from base [OBSERVED]",No way to tell good from bad; no hours; 'licensed' isn't a reason to go,Community picks (FB group votes) or editor's few per area
+"eat-drink (area, area/cuisine)",Visual quality and premium feel,6,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Clean chips,Long text lists,-
+"eat-drink (area, area/cuisine)",Ease of navigation,7,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Area/cuisine chips good,-,-
+"eat-drink (area, area/cuisine)",Mobile experience,7,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,OK,-,-
+"eat-drink (area, area/cuisine)",Information accuracy and depth,5,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Register is accurate on existence only,Cuisine tagging imperfect,-
+"eat-drink (area, area/cuisine)",Discoverability,6,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,121 views on area/cuisine pages: real interest,-,-
+"eat-drink (area, area/cuisine)",Connection to other relevant features,6,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,"Base sort, Where I am",-,-
+"eat-drink (area, area/cuisine)",Personalisation potential,7,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Sort from base live,-,-
+"eat-drink (area, area/cuisine)",Organic search potential,7,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,'<cuisine> in <area>' demand,Copy grammar issues (SEO log),-
+"eat-drink (area, area/cuisine)",Shareability,3,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Low,-,-
+"eat-drink (area, area/cuisine)",Reasons to return,3,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,Low,-,-
+"eat-drink (area, area/cuisine)",Overall visitor experience,5,/eat-drink/ayianapa ; /eat-drink/ayianapa/tavernas ; /eat-drink/paphos,A directory where people want a recommendation,-,Curated layer
+essentials,Practical usefulness,7,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,"Pharmacies, clinics, supermarkets, fuel, car hire by area",Area page h1 'Pharmacies in Ayia Napa' though it's the essentials hub; no open now,Kind tabs
+essentials,Visual quality and premium feel,5,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Plain,-,-
+essentials,Ease of navigation,6,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Only in phone menu,-,-
+essentials,Mobile experience,7,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,OK,-,-
+essentials,Information accuracy and depth,8,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Official registers + OSM,-,-
+essentials,Discoverability,4,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,48 kind pages missing from sitemap (SEO log),-,-
+essentials,Connection to other relevant features,6,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,PartnerSlot on car hire,-,-
+essentials,Personalisation potential,6,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Base distance,-,-
+essentials,Organic search potential,5,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Weak,-,-
+essentials,Shareability,2,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,-,-,-
+essentials,Reasons to return,4,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,In-trip need,-,-
+essentials,Overall visitor experience,6,/essentials ; /essentials/ayianapa ; /essentials/ayianapa/fuel,Useful utility,-,-
+"buses (index, stop page)",Practical usefulness,9,/buses ; /buses/stop/bus-6-3916,Near me with direction and next 3 times per stop is genuinely better than most [OBSERVED],"No last bus back; no fare/payment info on page (cash, Motion card)",Last bus back + 'how to pay' line
+"buses (index, stop page)",Visual quality and premium feel,7,/buses ; /buses/stop/bus-6-3916,Clear rows,Route lists are a wall,-
+"buses (index, stop page)",Ease of navigation,6,/buses ; /buses/stop/bus-6-3916,Near me first is right,/buses has 1 internal link; stops named 'Ag. Napa Church' are in Limassol (confusing) [OBSERVED],Show town on every stop name
+"buses (index, stop page)",Mobile experience,8,/buses ; /buses/stop/bus-6-3916,Good,-,-
+"buses (index, stop page)",Information accuracy and depth,8,/buses ; /buses/stop/bus-6-3916,Official GTFS + live,Pame app (Sept 2026) now offers real-time and journey planning (Cyprus Mail),"Differentiate: tourist-language directions, from your hotel"
+"buses (index, stop page)",Discoverability,4,/buses ; /buses/stop/bus-6-3916,"Only in phone menu, not top nav",-,Promote in tab or home
+"buses (index, stop page)",Connection to other relevant features,8,/buses ; /buses/stop/bus-6-3916,"Home Where am I, place Direct buses, Ask",-,-
+"buses (index, stop page)",Personalisation potential,8,/buses ; /buses/stop/bus-6-3916,Pick my hotel works,-,-
+"buses (index, stop page)",Organic search potential,4,/buses ; /buses/stop/bus-6-3916,Stop pages noindex; no route pages,Route pages (SEO),Route pages
+"buses (index, stop page)",Shareability,5,/buses ; /buses/stop/bus-6-3916,Low,-,-
+"buses (index, stop page)",Reasons to return,8,/buses ; /buses/stop/bus-6-3916,Used daily by bus users,-,-
+"buses (index, stop page)",Overall visitor experience,8,/buses ; /buses/stop/bus-6-3916,Strong,Hidden,Promote
+petrol,Practical usefulness,7,/petrol,Spread between cheapest and dearest on your litres is a clever framing [OBSERVED],"No station prices (CAPTCHA, by policy)",Link remains; nearest cheap brand pattern
+petrol,Visual quality and premium feel,8,/petrol,Well designed,-,-
+petrol,Ease of navigation,7,/petrol,Clear,-,-
+petrol,Mobile experience,8,/petrol,Good,-,-
+petrol,Information accuracy and depth,8,/petrol,Official observatory,Figure 11 days old on 1 Dec (SEO log),Freshness alarm
+petrol,Discoverability,5,/petrol,Home tile,-,-
+petrol,Connection to other relevant features,6,/petrol,Stations by drive time,-,-
+petrol,Personalisation potential,6,/petrol,Where I am,-,-
+petrol,Organic search potential,6,/petrol,'Petrol prices Cyprus' is resident demand,-,-
+petrol,Shareability,6,/petrol,Share exists,-,Weekly share card
+petrol,Reasons to return,5,/petrol,Weekly for residents,-,-
+petrol,Overall visitor experience,7,/petrol,Good resident tool,-,-
+pharmacies-on-duty,Practical usefulness,9,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,"Official rota, tonight, sort by distance, 112 advice [OBSERVED]",Not available offline unless visited,Precache visitor's district
+pharmacies-on-duty,Visual quality and premium feel,7,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Clean,-,-
+pharmacies-on-duty,Ease of navigation,8,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Clear,-,-
+pharmacies-on-duty,Mobile experience,8,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Good,-,-
+pharmacies-on-duty,Information accuracy and depth,8,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Official,Summer rota needed by April 2027 (CLAUDE.md),-
+pharmacies-on-duty,Discoverability,6,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Home chip and tile,-,-
+pharmacies-on-duty,Connection to other relevant features,7,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Where am I links here,-,-
+pharmacies-on-duty,Personalisation potential,7,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Sort by me works,-,-
+pharmacies-on-duty,Organic search potential,7,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,High-intent local search,Greek-language demand unserved (SEO),Greek titles
+pharmacies-on-duty,Shareability,6,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Residents share in FB,-,-
+pharmacies-on-duty,Reasons to return,7,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Residents need it monthly,-,-
+pharmacies-on-duty,Overall visitor experience,8,/pharmacies-on-duty ; /pharmacies-on-duty/famagusta,Excellent,Offline,-
+"weather (index, month)",Practical usefulness,6,/weather ; /weather/january,Month by area with sea temp answers 'can I swim',"No decision ('good beach day?', 'which side is calmer')",Turn it into decisions
+"weather (index, month)",Visual quality and premium feel,6,/weather ; /weather/january,OK,Mostly lists of numbers,Lead with one decision per month
+"weather (index, month)",Ease of navigation,7,/weather ; /weather/january,Month picker clear,Not in phone menu,-
+"weather (index, month)",Mobile experience,7,/weather ; /weather/january,OK,-,-
+"weather (index, month)",Information accuracy and depth,7,/weather ; /weather/january,Climate data with sources,-,-
+"weather (index, month)",Discoverability,5,/weather ; /weather/january,Low,-,-
+"weather (index, month)",Connection to other relevant features,5,/weather ; /weather/january,Weak link to beaches/indoor,-,Rain → indoor ideas; wind → calm beaches
+"weather (index, month)",Personalisation potential,4,/weather ; /weather/january,Not base-aware [OBSERVED],-,Default to base area
+"weather (index, month)",Organic search potential,7,/weather ; /weather/january,'Cyprus in January' demand,-,-
+"weather (index, month)",Shareability,3,/weather ; /weather/january,-,-,-
+"weather (index, month)",Reasons to return,4,/weather ; /weather/january,-,-,-
+"weather (index, month)",Overall visitor experience,6,/weather ; /weather/january,Informational,Not actionable,-
+know-before-you-go,Practical usefulness,8,/know-before-you-go,68 sourced facts answering real pre-trip worries,"No jellyfish, heat-safety specifics, car hire deposits, Sunday/holiday shop closures beyond basics",Fill the gaps in section 'Real visitor questions'
+know-before-you-go,Visual quality and premium feel,6,/know-before-you-go,"Long text (1,709 words)",-,Accordion
+know-before-you-go,Ease of navigation,6,/know-before-you-go,8 sections,Only 7 internal links,Link each fact to its tool page
+know-before-you-go,Mobile experience,7,/know-before-you-go,Long scroll,-,-
+know-before-you-go,Information accuracy and depth,8,/know-before-you-go,Strong sourcing,-,-
+know-before-you-go,Discoverability,5,/know-before-you-go,Not in nav,-,-
+know-before-you-go,Connection to other relevant features,4,/know-before-you-go,Weak,-,-
+know-before-you-go,Personalisation potential,3,/know-before-you-go,-,-,-
+know-before-you-go,Organic search potential,7,/know-before-you-go,Good FAQ intent,-,FAQ schema
+know-before-you-go,Shareability,5,/know-before-you-go,Shareable per fact,No deep links,Anchors
+know-before-you-go,Reasons to return,3,/know-before-you-go,-,-,-
+know-before-you-go,Overall visitor experience,7,/know-before-you-go,Valuable reference,-,-
+practical,Practical usefulness,7,/practical,Emergency numbers + taxi tariff,2 internal links,"Link to duty pharmacies, clinics, know"
+practical,Visual quality and premium feel,5,/practical,Plain tables,-,-
+practical,Ease of navigation,5,/practical,Dead end,-,-
+practical,Mobile experience,7,/practical,OK,-,-
+practical,Information accuracy and depth,8,/practical,Official,-,-
+practical,Discoverability,4,/practical,Phone menu only,-,-
+practical,Connection to other relevant features,3,/practical,Weak,-,-
+practical,Personalisation potential,2,/practical,-,-,-
+practical,Organic search potential,5,/practical,Some,-,-
+practical,Shareability,3,/practical,-,-,-
+practical,Reasons to return,2,/practical,-,-,-
+practical,Overall visitor experience,5,/practical,Basic,-,-
+living-in-cyprus,Practical usefulness,6,/living-in-cyprus,"Residence, GESY, licence, bills, schools","No step-by-step, no office finder, no waiting-time reality (expat.com threads)",Checklists with office locations
+living-in-cyprus,Visual quality and premium feel,5,/living-in-cyprus,Plain,-,-
+living-in-cyprus,Ease of navigation,6,/living-in-cyprus,3 links,-,-
+living-in-cyprus,Mobile experience,7,/living-in-cyprus,OK,-,-
+living-in-cyprus,Information accuracy and depth,7,/living-in-cyprus,Sourced,-,-
+living-in-cyprus,Discoverability,4,/living-in-cyprus,Low,-,-
+living-in-cyprus,Connection to other relevant features,3,/living-in-cyprus,Weak,-,-
+living-in-cyprus,Personalisation potential,3,/living-in-cyprus,-,-,-
+living-in-cyprus,Organic search potential,6,/living-in-cyprus,Expat demand is high,-,-
+living-in-cyprus,Shareability,4,/living-in-cyprus,-,-,-
+living-in-cyprus,Reasons to return,4,/living-in-cyprus,Residents would return if useful,-,-
+living-in-cyprus,Overall visitor experience,5,/living-in-cyprus,A start,-,-
+cyprus-history,Practical usefulness,5,/cyprus-history,Quick context,Periods don't link to sites to visit,Link each period to places
+cyprus-history,Visual quality and premium feel,6,/cyprus-history,OK,-,-
+cyprus-history,Ease of navigation,6,/cyprus-history,-,-,-
+cyprus-history,Mobile experience,7,/cyprus-history,-,-,-
+cyprus-history,Information accuracy and depth,7,/cyprus-history,Sourced,-,-
+cyprus-history,Discoverability,4,/cyprus-history,-,-,-
+cyprus-history,Connection to other relevant features,3,/cyprus-history,Weak,-,-
+cyprus-history,Personalisation potential,2,/cyprus-history,-,-,-
+cyprus-history,Organic search potential,6,/cyprus-history,-,-,-
+cyprus-history,Shareability,5,/cyprus-history,-,-,-
+cyprus-history,Reasons to return,2,/cyprus-history,-,-,-
+cyprus-history,Overall visitor experience,5,/cyprus-history,Pleasant,-,-
+"guides (index, guide)",Practical usefulness,8,/guides ; /guides/best-beaches-in-ayia-napa,"Practical, specific answers (airports, buses, winter) [OBSERVED]",Some contradict place pages (journeys log),Single fact source
+"guides (index, guide)",Visual quality and premium feel,7,/guides ; /guides/best-beaches-in-ayia-napa,Readable,-,-
+"guides (index, guide)",Ease of navigation,7,/guides ; /guides/best-beaches-in-ayia-napa,Read next,Guides not in main nav or /search,Index in search
+"guides (index, guide)",Mobile experience,8,/guides ; /guides/best-beaches-in-ayia-napa,Good,-,-
+"guides (index, guide)",Information accuracy and depth,8,/guides ; /guides/best-beaches-in-ayia-napa,Strong sourcing (content: 31/40 facts verified),-,-
+"guides (index, guide)",Discoverability,6,/guides ; /guides/best-beaches-in-ayia-napa,3rd most visited route,-,-
+"guides (index, guide)",Connection to other relevant features,6,/guides ; /guides/best-beaches-in-ayia-napa,PartnerSlot after advice,Few links into tools,"Embed live widgets (next bus, duty)"
+"guides (index, guide)",Personalisation potential,3,/guides ; /guides/best-beaches-in-ayia-napa,-,-,-
+"guides (index, guide)",Organic search potential,8,/guides ; /guides/best-beaches-in-ayia-napa,Best organic asset,-,-
+"guides (index, guide)",Shareability,7,/guides ; /guides/best-beaches-in-ayia-napa,Share present,-,-
+"guides (index, guide)",Reasons to return,4,/guides ; /guides/best-beaches-in-ayia-napa,-,-,-
+"guides (index, guide)",Overall visitor experience,7,/guides ; /guides/best-beaches-in-ayia-napa,Good,-,-
+"distances (index, route)",Practical usefulness,4,/distances ; /distances/larnaca-airport-to-ayia-napa,Route page is 94 words: km and minutes only,"No bus, taxi range, shuttle inline",Merge into airport transfer hubs (SEO)
+"distances (index, route)",Visual quality and premium feel,5,/distances ; /distances/larnaca-airport-to-ayia-napa,Bare,-,-
+"distances (index, route)",Ease of navigation,6,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Mobile experience,7,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Information accuracy and depth,6,/distances ; /distances/larnaca-airport-to-ayia-napa,OSM based,-,-
+"distances (index, route)",Discoverability,4,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Connection to other relevant features,4,/distances ; /distances/larnaca-airport-to-ayia-napa,Links to guide only,-,-
+"distances (index, route)",Personalisation potential,3,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Organic search potential,6,/distances ; /distances/larnaca-airport-to-ayia-napa,Demand exists but page is thin,-,-
+"distances (index, route)",Shareability,3,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Reasons to return,2,/distances ; /distances/larnaca-airport-to-ayia-napa,-,-,-
+"distances (index, route)",Overall visitor experience,4,/distances ; /distances/larnaca-airport-to-ayia-napa,Thin,-,Merge
+"things (index, category)",Practical usefulness,5,/things ; /things/family,Interest hubs,Index 78 words; family page 9 cards,"Add age, indoor, season tags"
+"things (index, category)",Visual quality and premium feel,6,/things ; /things/family,Cards fine,-,-
+"things (index, category)",Ease of navigation,6,/things ; /things/family,-,Duplicates Explore and home interests,Merge with Explore
+"things (index, category)",Mobile experience,7,/things ; /things/family,-,-,-
+"things (index, category)",Information accuracy and depth,6,/things ; /things/family,-,-,-
+"things (index, category)",Discoverability,5,/things ; /things/family,Home interests,-,-
+"things (index, category)",Connection to other relevant features,5,/things ; /things/family,-,-,-
+"things (index, category)",Personalisation potential,4,/things ; /things/family,-,-,-
+"things (index, category)",Organic search potential,5,/things ; /things/family,-,-,-
+"things (index, category)",Shareability,4,/things ; /things/family,-,-,-
+"things (index, category)",Reasons to return,3,/things ; /things/family,-,-,-
+"things (index, category)",Overall visitor experience,5,/things ; /things/family,Duplicative,-,-
+unesco,Practical usefulness,6,/unesco,Clear,-,-
+unesco,Visual quality and premium feel,6,/unesco,OK,-,-
+unesco,Ease of navigation,6,/unesco,-,-,-
+unesco,Mobile experience,7,/unesco,-,-,-
+unesco,Information accuracy and depth,8,/unesco,Sourced,-,-
+unesco,Discoverability,4,/unesco,Low,-,-
+unesco,Connection to other relevant features,5,/unesco,Links to places,-,-
+unesco,Personalisation potential,2,/unesco,-,-,-
+unesco,Organic search potential,6,/unesco,-,-,-
+unesco,Shareability,4,/unesco,-,-,-
+unesco,Reasons to return,2,/unesco,-,-,-
+unesco,Overall visitor experience,6,/unesco,Fine niche page,-,-
+wine,Practical usefulness,6,/wine,7 routes,No tasting booking/hours,-
+wine,Visual quality and premium feel,6,/wine,OK,-,-
+wine,Ease of navigation,6,/wine,-,-,-
+wine,Mobile experience,7,/wine,-,-,-
+wine,Information accuracy and depth,7,/wine,Official routes,-,-
+wine,Discoverability,4,/wine,Low,-,-
+wine,Connection to other relevant features,5,/wine,-,-,-
+wine,Personalisation potential,3,/wine,-,-,-
+wine,Organic search potential,6,/wine,-,-,-
+wine,Shareability,5,/wine,-,-,-
+wine,Reasons to return,3,/wine,-,-,-
+wine,Overall visitor experience,6,/wine,Fine,-,-
+winter,Practical usefulness,8,/winter,"Best seasonal hub: coming up, rain, snow, closures [OBSERVED]",Two event stores,One store
+winter,Visual quality and premium feel,7,/winter,Good,-,-
+winter,Ease of navigation,7,/winter,Clear,-,-
+winter,Mobile experience,7,/winter,OK,-,-
+winter,Information accuracy and depth,8,/winter,Sourced,-,-
+winter,Discoverability,6,/winter,Home strip,-,-
+winter,Connection to other relevant features,8,/winter,"72 links, Ask chips",-,-
+winter,Personalisation potential,5,/winter,Area chips,-,-
+winter,Organic search potential,7,/winter,Winter demand,-,-
+winter,Shareability,6,/winter,-,-,-
+winter,Reasons to return,7,/winter,Weekly,-,-
+winter,Overall visitor experience,8,/winter,Strong,-,-
+quiz,Practical usefulness,3,/quiz,"Fun, not useful",-,-
+quiz,Visual quality and premium feel,7,/quiz,Nice,-,-
+quiz,Ease of navigation,7,/quiz,-,-,-
+quiz,Mobile experience,8,/quiz,Good,-,-
+quiz,Information accuracy and depth,7,/quiz,Correct facts,-,-
+quiz,Discoverability,4,/quiz,Home,-,-
+quiz,Connection to other relevant features,3,/quiz,Answers don't link to the place,-,Link each answer to its page
+quiz,Personalisation potential,2,/quiz,-,-,-
+quiz,Organic search potential,4,/quiz,-,-,-
+quiz,Shareability,6,/quiz,No score share,-,Share result card
+quiz,Reasons to return,4,/quiz,Fresh set each play,-,-
+quiz,Overall visitor experience,6,/quiz,Pleasant,-,-
+search,Practical usefulness,5,/search,"Names work (nissi, meze)",'larnaca airport' gives car hire desks; 'bus' tops with a veg shop; 'kids rain' = Nothing found [OBSERVED],"Index guides, pages, events; intent fallback to Aphrodite"
+search,Visual quality and premium feel,7,/search,Clean,-,-
+search,Ease of navigation,6,/search,Tab,-,-
+search,Mobile experience,8,/search,Good,-,-
+search,Information accuracy and depth,5,/search,Ranking weak,-,-
+search,Discoverability,8,/search,Tab bar,-,-
+search,Connection to other relevant features,5,/search,No hand-off to Ask on no result,-,Hand-off
+search,Personalisation potential,5,/search,Recent searches,-,-
+search,Organic search potential,1,/search,n/a,-,-
+search,Shareability,2,/search,-,-,-
+search,Reasons to return,5,/search,Used 98 times/week,-,-
+search,Overall visitor experience,5,/search,Half-good,-,Fix ranking + scope
+saved,Practical usefulness,6,/saved,List + base + 'Plan a day' into Aphrodite [OBSERVED],"No share, no map, device-only (FB in-app browser strands lists: growth log)",Share list as link (URL-encoded ids)
+saved,Visual quality and premium feel,6,/saved,OK,-,-
+saved,Ease of navigation,7,/saved,Tab badge,-,-
+saved,Mobile experience,8,/saved,Good,-,-
+saved,Information accuracy and depth,7,/saved,-,-,-
+saved,Discoverability,6,/saved,Tab,-,-
+saved,Connection to other relevant features,6,/saved,Plan a day,-,-
+saved,Personalisation potential,7,/saved,Core,-,-
+saved,Organic search potential,1,/saved,noindex,-,-
+saved,Shareability,2,/saved,Can't share,-,Share link
+saved,Reasons to return,6,/saved,-,-,-
+saved,Overall visitor experience,6,/saved,Promising,-,-
+experiences,Practical usefulness,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Visual quality and premium feel,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Ease of navigation,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Mobile experience,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Information accuracy and depth,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Discoverability,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Connection to other relevant features,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Personalisation potential,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Organic search potential,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Shareability,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Reasons to return,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+experiences,Overall visitor experience,0,/experiences/* (none exist),Empty template,Nothing published,Decide: build or delete
+partners page,Practical usefulness,6,/partners/cy-cruises ; /partners/go-airport-transfers,Offer cards with what's included,0-1 internal links: dead end,Back to the guide/beach that sent them
+partners page,Visual quality and premium feel,6,/partners/cy-cruises ; /partners/go-airport-transfers,Template good,-,-
+partners page,Ease of navigation,4,/partners/cy-cruises ; /partners/go-airport-transfers,Dead end [OBSERVED],-,-
+partners page,Mobile experience,7,/partners/cy-cruises ; /partners/go-airport-transfers,OK,-,-
+partners page,Information accuracy and depth,7,/partners/cy-cruises ; /partners/go-airport-transfers,Public facts only,-,-
+partners page,Discoverability,2,/partners/cy-cruises ; /partners/go-airport-transfers,noindex/unlisted by design,-,-
+partners page,Connection to other relevant features,2,/partners/cy-cruises ; /partners/go-airport-transfers,No links,-,-
+partners page,Personalisation potential,3,/partners/cy-cruises ; /partners/go-airport-transfers,-,-,-
+partners page,Organic search potential,1,/partners/cy-cruises ; /partners/go-airport-transfers,noindex,-,-
+partners page,Shareability,3,/partners/cy-cruises ; /partners/go-airport-transfers,-,-,-
+partners page,Reasons to return,2,/partners/cy-cruises ; /partners/go-airport-transfers,-,-,-
+partners page,Overall visitor experience,5,/partners/cy-cruises ; /partners/go-airport-transfers,Acceptable,-,-
+about/list-your-business,Practical usefulness,4,/about ; /list-your-business,"97 words; doesn't show the 300k community, the registers or checking method",-,Trust page with numbers and method
+about/list-your-business,Visual quality and premium feel,5,/about ; /list-your-business,Plain,-,-
+about/list-your-business,Ease of navigation,5,/about ; /list-your-business,1 link,-,-
+about/list-your-business,Mobile experience,7,/about ; /list-your-business,-,-,-
+about/list-your-business,Information accuracy and depth,7,/about ; /list-your-business,-,-,-
+about/list-your-business,Discoverability,3,/about ; /list-your-business,Footer,-,-
+about/list-your-business,Connection to other relevant features,2,/about ; /list-your-business,-,-,-
+about/list-your-business,Personalisation potential,1,/about ; /list-your-business,-,-,-
+about/list-your-business,Organic search potential,3,/about ; /list-your-business,-,-,-
+about/list-your-business,Shareability,2,/about ; /list-your-business,-,-,-
+about/list-your-business,Reasons to return,1,/about ; /list-your-business,-,-,-
+about/list-your-business,Overall visitor experience,4,/about ; /list-your-business,Undersells the brand,-,-
+Aphrodite (sheet + answers),Practical usefulness,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"14 tools over real data; buses, duty, transfers [code read]","No sea/wind, hours, 'open now', last bus back",Add tools for these
+Aphrodite (sheet + answers),Visual quality and premium feel,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"Glass sheet, face, cards",-,-
+Aphrodite (sheet + answers),Ease of navigation,7,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"Orb on every page, home box",-,-
+Aphrodite (sheet + answers),Mobile experience,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),Good,-,-
+Aphrodite (sheet + answers),Information accuracy and depth,6,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"Aphrodite role scored 6/10 on accuracy (resolver, drive times)",-,Fix resolver and page context
+Aphrodite (sheet + answers),Discoverability,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),Everywhere,-,-
+Aphrodite (sheet + answers),Connection to other relevant features,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),Page context for some page types only (data log),-,Context for all pages
+Aphrodite (sheet + answers),Personalisation potential,8,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"Base, here, page",-,-
+Aphrodite (sheet + answers),Organic search potential,2,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),n/a,-,-
+Aphrodite (sheet + answers),Shareability,4,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),Answers not shareable,-,Share an answer as a page
+Aphrodite (sheet + answers),Reasons to return,6,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),Analytics mostly test traffic; real use ~10-15 people/week,-,Measure real use separately
+Aphrodite (sheet + answers),Overall visitor experience,7,sheet on / ; /places/cape-greco (answers untestable locally; see aphrodite role),"The differentiator, not yet proven with real users",-,-

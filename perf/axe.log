@@ -1,0 +1,76 @@
+light home color-contrast(serious,1) heading-order(moderate,1) label-content-name-mismatch(serious,1) target-size(serious,6) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":10,"lang":"en-GB"}
+light explore heading-order(moderate,1) label-content-name-mismatch(serious,3) target-size(serious,3) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":1,"smallTargets":9,"lang":"en-GB"}
+light explore events  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light christmas markets  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light updates list heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light update item color-contrast(serious,1) heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+light destinations index heading-order(moderate,1) {"h1":1,"skips":["h1->h3 \"Ayia Napa\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light destination area color-contrast(serious,1) heading-order(moderate,1) scrollable-region-focusable(serious,2) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":6,"header":2,"footer":1},"live":11,"smallTargets":8,"lang":"en-GB"}
+light locality color-contrast(serious,3) heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":5,"smallTargets":6,"lang":"en-GB"}
+light place aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":2,"smallTargets":7,"lang":"en-GB"}
+light place around color-contrast(serious,1) {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":3,"smallTargets":6,"lang":"en-GB"}
+light must-see color-contrast(serious,1) {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":12,"smallTargets":4,"lang":"en-GB"}
+light beaches index heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":23,"smallTargets":5,"lang":"en-GB"}
+light beach listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+light hotel listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light restaurant listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light bar listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light pharmacy listing heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light supermarket listing heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light attraction listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+light listing around color-contrast(serious,3) {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":5,"smallTargets":6,"lang":"en-GB"}
+light stay index heading-order(moderate,1) target-size(serious,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":2,"smallTargets":4,"lang":"en-GB"}
+light stay area  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":139,"smallTargets":6,"lang":"en-GB"}
+light hotels-near heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":6,"smallTargets":7,"lang":"en-GB"}
+light eat-drink area heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light eat-drink cuisine heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+light essentials heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light essentials area/kind heading-order(moderate,1) {"h1":1,"skips":["h1->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light around  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":2,"smallTargets":4,"lang":"en-GB"}
+light buses index heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light bus stop  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+light petrol heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+light pharmacies on duty heading-order(moderate,1) {"h1":1,"skips":["h1->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light pharmacies district heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+light weather index heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light weather month heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light know before you go heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light practical heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+light living in cyprus heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light cyprus history heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light guides index heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light guide heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+light distances index empty-table-header(minor,1) heading-order(moderate,1) scrollable-region-focusable(serious,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light distance route heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+light things index heading-order(moderate,1) {"h1":1,"skips":["h1->h3 \"Beaches\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light things category heading-order(moderate,1) {"h1":1,"skips":["h1->h3 \"Cape Greco\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":8,"smallTargets":6,"lang":"en-GB"}
+light unesco color-contrast(serious,1) heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":15,"smallTargets":9,"lang":"en-GB"}
+light wine heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":11,"smallTargets":14,"lang":"en-GB"}
+light winter aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,22) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light quiz heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light search  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":2,"smallTargets":4,"lang":"en-GB"}
+light saved  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light maker  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+light partner page heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":15,"lang":"en-GB"}
+light about heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light list your business heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light credits heading-order(moderate,1) {"h1":1,"skips":["h1->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light stories heading-order(moderate,1) {"h1":1,"skips":["h1->h3 \"Stories are on their way.\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+light offline heading-order(moderate,1) {"h1":1,"skips":["h1->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+light 404 heading-order(moderate,1) {"h1":1,"skips":["h1->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+dark home heading-order(moderate,1) label-content-name-mismatch(serious,1) target-size(serious,6) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":10,"lang":"en-GB"}
+dark explore heading-order(moderate,1) label-content-name-mismatch(serious,3) target-size(serious,3) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":5,"header":1,"footer":1},"live":1,"smallTargets":9,"lang":"en-GB"}
+dark updates list heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+dark place aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":2,"smallTargets":7,"lang":"en-GB"}
+dark beach listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+dark hotel listing aria-allowed-role(minor,1) heading-order(moderate,1) listitem(serious,5) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":2,"footer":1},"live":1,"smallTargets":6,"lang":"en-GB"}
+dark listing around color-contrast(serious,3) {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":5,"smallTargets":6,"lang":"en-GB"}
+dark eat-drink cuisine heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+dark buses index color-contrast(serious,12) heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":1,"smallTargets":4,"lang":"en-GB"}
+dark bus stop color-contrast(serious,1) {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":2,"smallTargets":6,"lang":"en-GB"}
+dark petrol heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+dark pharmacies district heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+dark weather index heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+dark guide heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":7,"lang":"en-GB"}
+dark quiz heading-order(moderate,1) {"h1":1,"skips":["h2->h4 \"Practical\""],"imgsNoAlt":0,"landmarks":{"main":1,"nav":4,"header":1,"footer":1},"live":1,"smallTargets":5,"lang":"en-GB"}
+dark search  {"h1":1,"skips":[],"imgsNoAlt":0,"landmarks":{"main":1,"nav":3,"header":1,"footer":1},"live":2,"smallTargets":4,"lang":"en-GB"}

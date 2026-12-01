@@ -4,6 +4,7 @@ nodes = {
  'EAT':'Restaurants, cafés, bars<br/>3,072 (45% cuisine)','ATT':'Attractions<br/>125 museums, walks, dive','PHARM':'Pharmacies 670<br/>+ duty rota to 30 Apr','ESS':'Supermarkets, clinics<br/>317','MOTOR':'Petrol + car hire 548<br/>+ weekly fuel price',
  'BUS':'Bus stops 4,821<br/>timetable + live delays','EVENT':'Events 48<br/>town + district only','WINTER':'Winter items 72','UPD':'Island Updates 4','GUIDE':'Guides 36','WX':'Weather<br/>live 8 areas + climate by month',
  'KNOW':'Know before you go<br/>68 facts','PART':'Partners 4 + offers','PHOTO':'Photos 153<br/>(0 hotels, 0 venues)','APH':'Aphrodite<br/>14 tools','BASE':'Your base / Where am I<br/>(on the phone only)','SAVED':'Saved list<br/>(name + link only)','SEARCH':'Site search index<br/>5,736 rows',
+ 'G_DESC':'MISSING: beach write-ups<br/>4 of 132 have one','G_HRS':'MISSING: venue opening hours<br/>1 of 3,842','G_FAM':'MISSING: verified family<br/>and age data','G_SEA':'MISSING: sea and wind<br/>per beach','G_EVLL':'MISSING: event pins<br/>0 of 48',
 }
 E = [
  ('DEST','PLACE','S','dest id'),('DEST','HOTEL','S','area code d'),('DEST','WX','S','area centre'),('DEST','BEACH','S','area code'),('DEST','EAT','S','area + cuisine pages'),
@@ -20,8 +21,9 @@ E = [
  ('SEARCH','GUIDE','D','not indexed'),('SEARCH','EVENT','D','not indexed'),('SEARCH','UPD','D','not indexed'),('BASE','EVENT','D','area to district'),('BASE','WX','D','area'),
  ('APH','GUIDE','D','page context missing on guides'),('SAVED','BASE','D','no pins saved'),('UPD','EVENT','D','no shared ids'),('PART','BEACH','D','boat partner near harbour (approval lane)'),
  # missing
- ('EVENT','BUS','R','no event pins'),('PHOTO','HOTEL','R','0 of 770'),('PHOTO','EAT','R','0 of 3,072'),('BEACH','DEST','R','no beach descriptions (0/132)'),
- ('EAT','APH','R','no opening hours (0%)'),('ATT','KNOW','R','no verified age or family data'),('WX','BEACH','R','no sea or wind state per beach'),
+ ('EVENT','G_EVLL','R','blocks events near you'),('PHOTO','HOTEL','R','0 of 770'),('PHOTO','EAT','R','0 of 3,072'),('BEACH','G_DESC','R','what makes it special'),
+ ('EAT','G_HRS','R','open now'),('ATT','G_FAM','R','suits my family'),('BEACH','G_FAM','R','suits my family'),('BEACH','G_SEA','R','calm today'),
+ ('ESS','HOTEL','S','around: nearest essentials'),
 ]
 cls = {'S':'solid','D':'dashed','R':'red'}
 out = ['%% We Love Cyprus: entity relationship map (data audit, 1 Dec 2026)',
@@ -37,7 +39,7 @@ out.append('  classDef core fill:#E8F1F6,stroke:#2E6E8E,color:#0f2a3a')
 out.append('  classDef gap fill:#FBEAEA,stroke:#B3261E,color:#4a0f0b')
 out.append('  classDef me fill:#FFF4DC,stroke:#A86B00,color:#3d2a00')
 out.append('  class DEST,PLACE,BEACH,HOTEL,EAT,ATT,PHARM,ESS,MOTOR,BUS,WX,KNOW,GUIDE,UPD,EVENT,WINTER,PART core')
-out.append('  class PHOTO gap')
+out.append('  class PHOTO,G_DESC,G_HRS,G_FAM,G_SEA,G_EVLL gap')
 out.append('  class APH,BASE,SAVED,SEARCH me')
 out.append(f'  linkStyle {",".join(idx["S"])} stroke:#2E6E8E,stroke-width:2px')
 out.append(f'  linkStyle {",".join(idx["D"])} stroke:#8a8a8a,stroke-width:1.5px,stroke-dasharray:6 4')

@@ -1,0 +1,60 @@
+home {"lcp":1044,"cls":0.014,"tbt":1297,"kb":1409.6,"js":183.5,"n":96,"html":18.6,"ov":0,"err":4}
+explore {"lcp":680,"cls":0.001,"tbt":1136,"kb":1849.3,"js":183.5,"n":81,"html":14.2,"ov":0,"err":5}
+explore events {"lcp":148,"cls":0.0007,"tbt":10,"kb":523.9,"js":183.5,"n":67,"html":20.7,"ov":0,"err":4}
+christmas markets {"lcp":148,"cls":0.0007,"tbt":106,"kb":468.1,"js":162.8,"n":64,"html":15.7,"ov":0,"err":4}
+updates list {"lcp":380,"cls":0.0002,"tbt":0,"kb":1750.6,"js":164.8,"n":68,"html":10.3,"ov":0,"err":4}
+update item {"lcp":512,"cls":0,"tbt":179,"kb":1725.4,"js":151.8,"n":66,"html":11.9,"ov":0,"err":4}
+destinations index {"lcp":360,"cls":0.0009,"tbt":175,"kb":590.8,"js":212,"n":71,"html":10.6,"ov":0,"err":4}
+destination area {"lcp":564,"cls":0.0006,"tbt":131,"kb":905.9,"js":212.4,"n":109,"html":23.7,"ov":0,"err":5}
+locality {"lcp":428,"cls":0.0007,"tbt":27,"kb":836.1,"js":158.8,"n":106,"html":17.9,"ov":0,"err":4}
+place {"lcp":176,"cls":0.0007,"tbt":499,"kb":646.5,"js":196.2,"n":81,"html":15.9,"ov":0,"err":4}
+place around {"lcp":228,"cls":0.0008,"tbt":156,"kb":989.7,"js":476.7,"n":89,"html":34,"ov":0,"err":4}
+must-see {"lcp":536,"cls":0.0005,"tbt":370,"kb":1157.4,"js":207.7,"n":130,"html":33.1,"ov":0,"err":4}
+beaches index {"lcp":428,"cls":0.0007,"tbt":11,"kb":627.5,"js":159.5,"n":83,"html":22.9,"ov":0,"err":5}
+beach listing {"lcp":364,"cls":0.0007,"tbt":39,"kb":632.6,"js":219.2,"n":74,"html":20.6,"ov":0,"err":4}
+hotel listing {"lcp":364,"cls":0.0007,"tbt":0,"kb":758.9,"js":194.4,"n":80,"html":20.7,"ov":0,"err":4}
+restaurant listing {"lcp":168,"cls":0.0009,"tbt":457,"kb":642.1,"js":225.9,"n":75,"html":19.7,"ov":0,"err":4}
+bar listing {"lcp":432,"cls":0.0009,"tbt":40,"kb":593.4,"js":175.7,"n":75,"html":19.6,"ov":0,"err":4}
+pharmacy listing {"lcp":380,"cls":0.0009,"tbt":0,"kb":503.5,"js":195.1,"n":64,"html":11.4,"ov":0,"err":4}
+supermarket listing {"lcp":372,"cls":0.0009,"tbt":0,"kb":508.8,"js":210.8,"n":62,"html":11,"ov":0,"err":4}
+attraction listing {"lcp":388,"cls":0.0009,"tbt":1,"kb":580.1,"js":160.3,"n":74,"html":19.8,"ov":0,"err":4}
+listing around {"lcp":476,"cls":0.0007,"tbt":8,"kb":827,"js":196.7,"n":91,"html":37.3,"ov":0,"err":4}
+stay index {"lcp":372,"cls":0.0009,"tbt":0,"kb":567.8,"js":183.5,"n":66,"html":14.3,"ov":0,"err":4}
+stay area {"lcp":392,"cls":0.0007,"tbt":1,"kb":2110.3,"js":189.6,"n":221,"html":26.3,"ov":0,"err":4}
+hotels-near {"lcp":356,"cls":0.0009,"tbt":0,"kb":628.5,"js":182.8,"n":79,"html":12.2,"ov":0,"err":4}
+eat-drink area {"lcp":240,"cls":0.0009,"tbt":0,"kb":636.5,"js":207.7,"n":80,"html":10.5,"ov":0,"err":4}
+eat-drink cuisine {"lcp":312,"cls":0.0007,"tbt":0,"kb":955.1,"js":152.1,"n":116,"html":17.2,"ov":0,"err":4}
+essentials {"lcp":120,"cls":0.0009,"tbt":0,"kb":851.8,"js":164.8,"n":106,"html":10.5,"ov":0,"err":4}
+essentials area/kind {"lcp":132,"cls":0.0009,"tbt":0,"kb":656.9,"js":183.5,"n":83,"html":11.4,"ov":0,"err":4}
+around {"lcp":360,"cls":0,"tbt":0,"kb":442.8,"js":192.3,"n":46,"html":12.4,"ov":0,"err":4}
+buses index {"lcp":340,"cls":0.0007,"tbt":0,"kb":488.1,"js":191,"n":57,"html":46.6,"ov":0,"err":4}
+bus stop {"lcp":340,"cls":0.0009,"tbt":0,"kb":628.2,"js":188.8,"n":80,"html":13.4,"ov":0,"err":4}
+petrol {"lcp":440,"cls":0.0007,"tbt":0,"kb":655.4,"js":205.6,"n":80,"html":21.1,"ov":0,"err":4}
+pharmacies on duty {"lcp":340,"cls":0.0009,"tbt":0,"kb":492.1,"js":164.8,"n":64,"html":9.9,"ov":0,"err":4}
+pharmacies district {"lcp":348,"cls":0.0009,"tbt":0,"kb":565.9,"js":210.1,"n":72,"html":11.7,"ov":0,"err":4}
+weather index {"lcp":340,"cls":0.0009,"tbt":0,"kb":537,"js":153.5,"n":76,"html":10.4,"ov":0,"err":5}
+weather month {"lcp":348,"cls":0.0009,"tbt":0,"kb":600.5,"js":207.7,"n":70,"html":11.4,"ov":0,"err":4}
+know before you go {"lcp":140,"cls":0.0007,"tbt":0,"kb":446.6,"js":149.4,"n":58,"html":22.4,"ov":0,"err":4}
+practical {"lcp":292,"cls":0.0009,"tbt":0,"kb":469,"js":183.5,"n":57,"html":10.4,"ov":0,"err":4}
+living in cyprus {"lcp":128,"cls":0.0007,"tbt":0,"kb":469.9,"js":183.5,"n":57,"html":13,"ov":0,"err":4}
+cyprus history {"lcp":424,"cls":0.0007,"tbt":0,"kb":457.7,"js":164.8,"n":59,"html":11.3,"ov":0,"err":4}
+guides index {"lcp":344,"cls":0.0007,"tbt":0,"kb":881.3,"js":192.3,"n":108,"html":19.8,"ov":0,"err":4}
+guide {"lcp":420,"cls":0.0007,"tbt":0,"kb":519.7,"js":193.5,"n":65,"html":15.5,"ov":0,"err":4}
+distances index {"lcp":144,"cls":0.0007,"tbt":26,"kb":657.2,"js":149.4,"n":96,"html":14.4,"ov":0,"err":4}
+distance route {"lcp":536,"cls":0.0007,"tbt":0,"kb":516.5,"js":208.8,"n":61,"html":9.8,"ov":0,"err":4}
+things index {"lcp":372,"cls":0,"tbt":7,"kb":497.1,"js":164.8,"n":64,"html":9.6,"ov":0,"err":4}
+things category {"lcp":392,"cls":0.0009,"tbt":0,"kb":504.6,"js":153,"n":70,"html":11.1,"ov":0,"err":4}
+unesco {"lcp":352,"cls":0.0008,"tbt":0,"kb":551.8,"js":152.4,"n":74,"html":14.6,"ov":0,"err":4}
+wine {"lcp":372,"cls":0.0001,"tbt":0,"kb":564.5,"js":182.8,"n":71,"html":14.3,"ov":0,"err":4}
+winter {"lcp":368,"cls":0.0006,"tbt":2,"kb":673.2,"js":170.1,"n":85,"html":21.6,"ov":0,"err":4}
+quiz {"lcp":428,"cls":0.0007,"tbt":0,"kb":434.3,"js":149.4,"n":57,"html":9,"ov":0,"err":4}
+search {"lcp":436,"cls":0,"tbt":0,"kb":1743.1,"js":188.1,"n":46,"html":9.4,"ov":0,"err":4}
+saved {"lcp":352,"cls":0,"tbt":0,"kb":324,"js":174.7,"n":37,"html":13.2,"ov":0,"err":4}
+maker {"lcp":248,"cls":0.0009,"tbt":0,"kb":499.7,"js":185.8,"n":65,"html":10.6,"ov":0,"err":4}
+partner page {"lcp":352,"cls":0.0007,"tbt":0,"kb":1158.5,"js":149.4,"n":68,"html":14.3,"ov":0,"err":4}
+about {"lcp":128,"cls":0,"tbt":8,"kb":453.5,"js":168.5,"n":57,"html":9.3,"ov":0,"err":4}
+list your business {"lcp":140,"cls":0.0009,"tbt":0,"kb":485.1,"js":199.9,"n":57,"html":9.5,"ov":0,"err":4}
+credits {"lcp":372,"cls":0.0007,"tbt":7,"kb":476.4,"js":184.3,"n":57,"html":25.4,"ov":0,"err":4}
+stories {"lcp":368,"cls":0,"tbt":0,"kb":472.2,"js":187.1,"n":58,"html":9.2,"ov":0,"err":4}
+offline {"lcp":492,"cls":0,"tbt":0,"kb":489.6,"js":199.9,"n":59,"html":8.6,"ov":0,"err":4}
+404 {"lcp":356,"cls":0,"tbt":0,"kb":494.1,"js":204.5,"n":63,"html":8.5,"ov":0,"err":5}

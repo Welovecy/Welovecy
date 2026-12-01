@@ -23,6 +23,11 @@ flowchart LR
   BASE["Your base / Where am I<br/>(on the phone only)"]
   SAVED["Saved list<br/>(name + link only)"]
   SEARCH["Site search index<br/>5,736 rows"]
+  G_DESC["MISSING: beach write-ups<br/>4 of 132 have one"]
+  G_HRS["MISSING: venue opening hours<br/>1 of 3,842"]
+  G_FAM["MISSING: verified family<br/>and age data"]
+  G_SEA["MISSING: sea and wind<br/>per beach"]
+  G_EVLL["MISSING: event pins<br/>0 of 48"]
   DEST -->|"dest id"| PLACE
   DEST -->|"area code d"| HOTEL
   DEST -->|"area centre"| WX
@@ -74,19 +79,21 @@ flowchart LR
   SAVED -.->|"no pins saved"| BASE
   UPD -.->|"no shared ids"| EVENT
   PART -.->|"boat partner near harbour (approval lane)"| BEACH
-  EVENT -->|"no event pins"| BUS
+  EVENT -->|"blocks events near you"| G_EVLL
   PHOTO -->|"0 of 770"| HOTEL
   PHOTO -->|"0 of 3,072"| EAT
-  BEACH -->|"no beach descriptions (0/132)"| DEST
-  EAT -->|"no opening hours (0%)"| APH
-  ATT -->|"no verified age or family data"| KNOW
-  WX -->|"no sea or wind state per beach"| BEACH
+  BEACH -->|"what makes it special"| G_DESC
+  EAT -->|"open now"| G_HRS
+  ATT -->|"suits my family"| G_FAM
+  BEACH -->|"suits my family"| G_FAM
+  BEACH -->|"calm today"| G_SEA
+  ESS -->|"around: nearest essentials"| HOTEL
   classDef core fill:#E8F1F6,stroke:#2E6E8E,color:#0f2a3a
   classDef gap fill:#FBEAEA,stroke:#B3261E,color:#4a0f0b
   classDef me fill:#FFF4DC,stroke:#A86B00,color:#3d2a00
   class DEST,PLACE,BEACH,HOTEL,EAT,ATT,PHARM,ESS,MOTOR,BUS,WX,KNOW,GUIDE,UPD,EVENT,WINTER,PART core
-  class PHOTO gap
+  class PHOTO,G_DESC,G_HRS,G_FAM,G_SEA,G_EVLL gap
   class APH,BASE,SAVED,SEARCH me
-  linkStyle 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30 stroke:#2E6E8E,stroke-width:2px
+  linkStyle 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,59 stroke:#2E6E8E,stroke-width:2px
   linkStyle 31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50 stroke:#8a8a8a,stroke-width:1.5px,stroke-dasharray:6 4
-  linkStyle 51,52,53,54,55,56,57 stroke:#B3261E,stroke-width:2.5px
+  linkStyle 51,52,53,54,55,56,57,58 stroke:#B3261E,stroke-width:2.5px

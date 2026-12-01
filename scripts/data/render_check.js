@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const BASE = 'http://localhost:3204';
-const pages = process.argv.slice(2).length ? process.argv.slice(2) : [
+const pages = process.env.P2 ? require('./pages2.js').map(([l,p])=>[l,p.replace('%T%','culture').replace('%E%','x')]) : [
  ['beach listing','/listing/bea-01007'],['beach listing (no photo)','/listing/bea-00966'],['beach place page','/places/nissi'],
  ['hotel listing','/listing/cy-02603'],['apartment no pin','/listing/cy-02186'],['restaurant listing','/listing/cy-02790'],
  ['pharmacy listing','/listing/pha-00018'],['supermarket listing','/listing/sup-00788'],['attraction listing','/listing/att-aphrodite-waterpark'],

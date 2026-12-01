@@ -1,0 +1,4664 @@
+{
+ "404": {
+  "path": "/this-does-not-exist",
+  "status": 404,
+  "loadMs": 1780,
+  "n": 57,
+  "kb": 409.2,
+  "jsKb": 157.9,
+  "cssKb": 27.4,
+  "htmlKb": 8.5,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 211.6,
+  "fcp": 588,
+  "lcp": 668,
+  "lcpEl": "P.muted A guide to the Republic of Cyprus, from ",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 5811,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5852,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5869,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5886,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5902,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5922,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 179,
+  "longTasks": 2,
+  "maxTask": 224,
+  "scriptMs": 494,
+  "taskMs": 2234,
+  "layoutMs": 78,
+  "heapMb": 4.2,
+  "domNodes": 218,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1645,
+  "ttfb": 158,
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "home": {
+  "path": "/",
+  "status": 200,
+  "loadMs": 5213,
+  "n": 85,
+  "kb": 1246.4,
+  "jsKb": 190.9,
+  "cssKb": 27.4,
+  "htmlKb": 18.6,
+  "imgKb": 629.1,
+  "fontKb": 0,
+  "otherKb": 380.4,
+  "fcp": 1220,
+  "lcp": 1220,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0,
+  "clsAfterLoad": 0,
+  "shifts": [
+   {
+    "t": 10635,
+    "v": 0,
+    "src": [
+     "SPAN.caret"
+    ]
+   },
+   {
+    "t": 11848,
+    "v": 0,
+    "src": [
+     "SPAN.caret"
+    ]
+   },
+   {
+    "t": 13023,
+    "v": 0,
+    "src": [
+     "SPAN.caret"
+    ]
+   }
+  ],
+  "tbt": 3816,
+  "longTasks": 38,
+  "maxTask": 782,
+  "scriptMs": 2607,
+  "taskMs": 16460,
+  "layoutMs": 717,
+  "heapMb": 5.6,
+  "domNodes": 589,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 6135,
+  "ttfb": 165,
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "explore": {
+  "path": "/explore",
+  "status": 200,
+  "loadMs": 9289,
+  "n": 81,
+  "kb": 1857.4,
+  "jsKb": 225.3,
+  "cssKb": 27.4,
+  "htmlKb": 14.2,
+  "imgKb": 1256.9,
+  "fontKb": 0,
+  "otherKb": 333.5,
+  "fcp": 1356,
+  "lcp": 9560,
+  "lcpEl": "IMG. ",
+  "cls": 0.0081,
+  "clsAfterLoad": 0,
+  "shifts": [
+   {
+    "t": 7565,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7608,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7623,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7638,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7656,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7671,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1410,
+  "longTasks": 15,
+  "maxTask": 425,
+  "scriptMs": 882,
+  "taskMs": 9078,
+  "layoutMs": 111,
+  "heapMb": 5.2,
+  "domNodes": 371,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2788,
+  "ttfb": 216,
+  "title": "Explore Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "explore events": {
+  "path": "/explore/events",
+  "status": 200,
+  "loadMs": 2005,
+  "n": 33,
+  "kb": 292.6,
+  "jsKb": 164.8,
+  "cssKb": 27.4,
+  "htmlKb": 20.7,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 75.8,
+  "fcp": 720,
+  "lcp": 720,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6311,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6362,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6380,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6406,
+    "v": 0.0021,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6427,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6442,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 2315,
+  "longTasks": 32,
+  "maxTask": 407,
+  "scriptMs": 1317,
+  "taskMs": 9924,
+  "layoutMs": 85,
+  "heapMb": 4.5,
+  "domNodes": 904,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 16632,
+  "ttfb": 154,
+  "title": "What's on in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "christmas markets": {
+  "path": "/christmas-markets",
+  "status": 200,
+  "loadMs": 2126,
+  "n": 60,
+  "kb": 443.8,
+  "jsKb": 176.7,
+  "cssKb": 27.4,
+  "htmlKb": 15.7,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 220.1,
+  "fcp": 1084,
+  "lcp": 1084,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.008,
+  "clsAfterLoad": 0.008,
+  "shifts": [
+   {
+    "t": 7632,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7669,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7681,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7738,
+    "v": 0.0028,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 7760,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 7776,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 3893,
+  "longTasks": 39,
+  "maxTask": 553,
+  "scriptMs": 2466,
+  "taskMs": 10834,
+  "layoutMs": 115,
+  "heapMb": 4.7,
+  "domNodes": 606,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 10085,
+  "ttfb": 154,
+  "title": "Christmas markets and villages in Cyprus 2026 · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "updates list": {
+  "path": "/updates",
+  "status": 200,
+  "loadMs": 8506,
+  "n": 68,
+  "kb": 1739.8,
+  "jsKb": 192.3,
+  "cssKb": 27.4,
+  "htmlKb": 10.3,
+  "imgKb": 1256.9,
+  "fontKb": 0,
+  "otherKb": 252.9,
+  "fcp": 812,
+  "lcp": 7736,
+  "lcpEl": "IMG. ",
+  "cls": 0.0119,
+  "clsAfterLoad": 0,
+  "shifts": [
+   {
+    "t": 2642,
+    "v": 0.0039,
+    "src": [
+     "A.up-card"
+    ]
+   },
+   {
+    "t": 6629,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6659,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6681,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6699,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6712,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 661,
+  "longTasks": 5,
+  "maxTask": 495,
+  "scriptMs": 905,
+  "taskMs": 3522,
+  "layoutMs": 52,
+  "heapMb": 4.7,
+  "domNodes": 287,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2541,
+  "ttfb": 168,
+  "title": "Island Updates: what's changing in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "update item": {
+  "path": "/updates/christmas-villages-and-markets-open",
+  "status": 200,
+  "loadMs": 4670,
+  "n": 65,
+  "kb": 1029,
+  "jsKb": 190.9,
+  "cssKb": 27.4,
+  "htmlKb": 11.9,
+  "imgKb": 559.8,
+  "fontKb": 0,
+  "otherKb": 239,
+  "fcp": 900,
+  "lcp": 4800,
+  "lcpEl": "IMG.up-hero ",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6177,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6211,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6230,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6242,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6256,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6272,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 443,
+  "longTasks": 7,
+  "maxTask": 151,
+  "scriptMs": 560,
+  "taskMs": 4067,
+  "layoutMs": 105,
+  "heapMb": 4.7,
+  "domNodes": 303,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3843,
+  "ttfb": 153,
+  "title": "Christmas villages and markets are open · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "destinations index": {
+  "path": "/destinations",
+  "status": 200,
+  "loadMs": 1611,
+  "n": 67,
+  "kb": 493.5,
+  "jsKb": 153,
+  "cssKb": 27.4,
+  "htmlKb": 10.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 298.6,
+  "fcp": 708,
+  "lcp": 708,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.008,
+  "clsAfterLoad": 0.008,
+  "shifts": [
+   {
+    "t": 6067,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6110,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6136,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6148,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6209,
+    "v": 0.0024,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6248,
+    "v": 0.0005,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 820,
+  "longTasks": 15,
+  "maxTask": 223,
+  "scriptMs": 937,
+  "taskMs": 5399,
+  "layoutMs": 432,
+  "heapMb": 4.7,
+  "domNodes": 283,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 5987,
+  "ttfb": 159,
+  "title": "Where to go in Cyprus: resorts, towns and the mountains · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "destination area": {
+  "path": "/destinations/ayianapa",
+  "status": 200,
+  "loadMs": 1783,
+  "n": 105,
+  "kb": 815.7,
+  "jsKb": 161.9,
+  "cssKb": 27.4,
+  "htmlKb": 23.7,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 598.8,
+  "fcp": 872,
+  "lcp": 872,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0088,
+  "clsAfterLoad": 0.0088,
+  "shifts": [
+   {
+    "t": 5943,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6117,
+    "v": 0.0056,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6170,
+    "v": 0.0013,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6193,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6269,
+    "v": 0.0001,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 609,
+  "longTasks": 16,
+  "maxTask": 292,
+  "scriptMs": 910,
+  "taskMs": 7087,
+  "layoutMs": 278,
+  "heapMb": 6,
+  "domNodes": 894,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 9997,
+  "ttfb": 171,
+  "title": "Ayia Napa, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "locality": {
+  "path": "/destinations/ayianapa/town-centre",
+  "status": 200,
+  "loadMs": 1915,
+  "n": 107,
+  "kb": 809,
+  "jsKb": 158.8,
+  "cssKb": 27.4,
+  "htmlKb": 17.9,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 601.1,
+  "fcp": 988,
+  "lcp": 988,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0086,
+  "clsAfterLoad": 0.0086,
+  "shifts": [
+   {
+    "t": 6218,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6426,
+    "v": 0.0071,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 987,
+  "longTasks": 17,
+  "maxTask": 220,
+  "scriptMs": 984,
+  "taskMs": 6019,
+  "layoutMs": 122,
+  "heapMb": 6.4,
+  "domNodes": 945,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 7201,
+  "ttfb": 264,
+  "title": "Town centre, Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "place": {
+  "path": "/places/cape-greco",
+  "status": 200,
+  "loadMs": 2202,
+  "n": 77,
+  "kb": 532.8,
+  "jsKb": 139.4,
+  "cssKb": 27.4,
+  "htmlKb": 15.9,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 346.2,
+  "fcp": 1196,
+  "lcp": 1196,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0072,
+  "clsAfterLoad": 0.0072,
+  "shifts": [
+   {
+    "t": 6532,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6574,
+    "v": 0.002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6594,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6607,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6622,
+    "v": 0.0005,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6642,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 2246,
+  "longTasks": 13,
+  "maxTask": 869,
+  "scriptMs": 2054,
+  "taskMs": 6211,
+  "layoutMs": 340,
+  "heapMb": 5.1,
+  "domNodes": 486,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 5114,
+  "ttfb": 153,
+  "title": "Cape Greco, Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "place around": {
+  "path": "/places/cape-greco/around",
+  "status": 200,
+  "loadMs": 2384,
+  "n": 88,
+  "kb": 627.4,
+  "jsKb": 152.6,
+  "cssKb": 37.8,
+  "htmlKb": 34,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 399.1,
+  "fcp": 1188,
+  "lcp": 1188,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6567,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6617,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6648,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6678,
+    "v": 0.0022,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6690,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6724,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 1070,
+  "longTasks": 13,
+  "maxTask": 352,
+  "scriptMs": 1010,
+  "taskMs": 6453,
+  "layoutMs": 306,
+  "heapMb": 8.6,
+  "domNodes": 637,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 5812,
+  "ttfb": 177,
+  "title": "What's around Cape Greco · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "must-see": {
+  "path": "/must-see",
+  "status": 200,
+  "loadMs": 3418,
+  "n": 113,
+  "kb": 897.1,
+  "jsKb": 159.8,
+  "cssKb": 27.4,
+  "htmlKb": 33.1,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 672.9,
+  "fcp": 784,
+  "lcp": 784,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0074,
+  "clsAfterLoad": 0.0074,
+  "shifts": [
+   {
+    "t": 8182,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 8234,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 8248,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 8260,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 8295,
+    "v": 0.0014,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 8320,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 2945,
+  "longTasks": 21,
+  "maxTask": 1418,
+  "scriptMs": 2346,
+  "taskMs": 9496,
+  "layoutMs": 138,
+  "heapMb": 5.8,
+  "domNodes": 1765,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 8427,
+  "ttfb": 156,
+  "title": "Must-see Cyprus: sights and days out, area by area · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "beaches index": {
+  "path": "/beaches",
+  "status": 200,
+  "loadMs": 2273,
+  "n": 82,
+  "kb": 601.1,
+  "jsKb": 159.5,
+  "cssKb": 27.4,
+  "htmlKb": 22.9,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 387.4,
+  "fcp": 844,
+  "lcp": 844,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.007,
+  "clsAfterLoad": 0.007,
+  "shifts": [
+   {
+    "t": 6780,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6820,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6843,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6863,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6873,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6889,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 2127,
+  "longTasks": 16,
+  "maxTask": 580,
+  "scriptMs": 1209,
+  "taskMs": 11862,
+  "layoutMs": 221,
+  "heapMb": 5.1,
+  "domNodes": 974,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 5162,
+  "ttfb": 159,
+  "title": "Beaches in Cyprus: every public beach, Blue Flag and sandy · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "beach listing": {
+  "path": "/listing/bea-00966",
+  "status": 200,
+  "loadMs": 2050,
+  "n": 74,
+  "kb": 537.2,
+  "jsKb": 160.3,
+  "cssKb": 27.4,
+  "htmlKb": 20.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 325,
+  "fcp": 1076,
+  "lcp": 1076,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0089,
+  "clsAfterLoad": 0.0089,
+  "shifts": [
+   {
+    "t": 6409,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6615,
+    "v": 0.0036,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6761,
+    "v": 0.0037,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 998,
+  "longTasks": 12,
+  "maxTask": 209,
+  "scriptMs": 599,
+  "taskMs": 4737,
+  "layoutMs": 263,
+  "heapMb": 5.1,
+  "domNodes": 485,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3904,
+  "ttfb": 173,
+  "title": "Ammos tou Kambouri Beach, Ayia Napa (Blue Flag) · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "hotel listing": {
+  "path": "/listing/cy-00011",
+  "status": 200,
+  "loadMs": 3871,
+  "n": 76,
+  "kb": 722.8,
+  "jsKb": 206.6,
+  "cssKb": 27.4,
+  "htmlKb": 20.7,
+  "imgKb": 137.2,
+  "fontKb": 0,
+  "otherKb": 330.9,
+  "fcp": 1236,
+  "lcp": 1236,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.009,
+  "clsAfterLoad": 0.009,
+  "shifts": [
+   {
+    "t": 6328,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6504,
+    "v": 0.0062,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6582,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6646,
+    "v": 0.0001,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1670,
+  "longTasks": 26,
+  "maxTask": 270,
+  "scriptMs": 1093,
+  "taskMs": 6614,
+  "layoutMs": 203,
+  "heapMb": 4.7,
+  "domNodes": 469,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4284,
+  "ttfb": 379,
+  "title": "Adams Beach, 5-star hotel in Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "restaurant listing": {
+  "path": "/listing/cy-00002",
+  "status": 200,
+  "loadMs": 2044,
+  "n": 72,
+  "kb": 528.1,
+  "jsKb": 160.3,
+  "cssKb": 27.4,
+  "htmlKb": 19.7,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 316.9,
+  "fcp": 904,
+  "lcp": 904,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6694,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6734,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6760,
+    "v": 0.0014,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6768,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6803,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6825,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 1717,
+  "longTasks": 19,
+  "maxTask": 344,
+  "scriptMs": 1333,
+  "taskMs": 5269,
+  "layoutMs": 390,
+  "heapMb": 5.1,
+  "domNodes": 442,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3388,
+  "ttfb": 170,
+  "title": "Zafiri Restaurant, Agia Thekla · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "bar listing": {
+  "path": "/listing/cy-00138",
+  "status": 200,
+  "loadMs": 2933,
+  "n": 70,
+  "kb": 529.7,
+  "jsKb": 160.3,
+  "cssKb": 27.4,
+  "htmlKb": 19.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 318.6,
+  "fcp": 1164,
+  "lcp": 1164,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 7774,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7839,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 7855,
+    "v": 0.0029,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7879,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7891,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7906,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1521,
+  "longTasks": 14,
+  "maxTask": 731,
+  "scriptMs": 1419,
+  "taskMs": 5659,
+  "layoutMs": 148,
+  "heapMb": 4.8,
+  "domNodes": 440,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3373,
+  "ttfb": 227,
+  "title": "4 Play Club, Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "pharmacy listing": {
+  "path": "/listing/pha-00008",
+  "status": 200,
+  "loadMs": 1991,
+  "n": 61,
+  "kb": 454.3,
+  "jsKb": 184.1,
+  "cssKb": 27.4,
+  "htmlKb": 11.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 227.5,
+  "fcp": 1000,
+  "lcp": 1000,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6219,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6263,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6285,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6295,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6311,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6329,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 634,
+  "longTasks": 8,
+  "maxTask": 366,
+  "scriptMs": 567,
+  "taskMs": 2813,
+  "layoutMs": 336,
+  "heapMb": 4.4,
+  "domNodes": 307,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2349,
+  "ttfb": 157,
+  "title": "Γιωργούλα Ιωάννου, pharmacy in Achna · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "supermarket listing": {
+  "path": "/listing/sup-00845",
+  "status": 200,
+  "loadMs": 1622,
+  "n": 61,
+  "kb": 420,
+  "jsKb": 160.3,
+  "cssKb": 27.4,
+  "htmlKb": 11,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 217.5,
+  "fcp": 612,
+  "lcp": 612,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0083,
+  "clsAfterLoad": 0.0083,
+  "shifts": [
+   {
+    "t": 5782,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5829,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5914,
+    "v": 0.0054,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5940,
+    "v": 0.0003,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 5949,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 5968,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 307,
+  "longTasks": 8,
+  "maxTask": 156,
+  "scriptMs": 409,
+  "taskMs": 2371,
+  "layoutMs": 55,
+  "heapMb": 4.3,
+  "domNodes": 294,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2221,
+  "ttfb": 153,
+  "title": "Alphamega Ayia Napa Marina, alphamega in Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "attraction listing": {
+  "path": "/listing/att-camel-park",
+  "status": 200,
+  "loadMs": 2141,
+  "n": 72,
+  "kb": 548.8,
+  "jsKb": 160.3,
+  "cssKb": 27.4,
+  "htmlKb": 19.8,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 337.4,
+  "fcp": 756,
+  "lcp": 756,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0071,
+  "clsAfterLoad": 0.0071,
+  "shifts": [
+   {
+    "t": 6417,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6451,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6463,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6480,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6500,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6518,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 676,
+  "longTasks": 6,
+  "maxTask": 490,
+  "scriptMs": 867,
+  "taskMs": 3440,
+  "layoutMs": 250,
+  "heapMb": 5.4,
+  "domNodes": 447,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3629,
+  "ttfb": 172,
+  "title": "Camel Park, Larnaca · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "listing around": {
+  "path": "/listing/cy-00011/around",
+  "status": 200,
+  "loadMs": 3764,
+  "n": 87,
+  "kb": 805,
+  "jsKb": 212.9,
+  "cssKb": 37.8,
+  "htmlKb": 37.3,
+  "imgKb": 137.2,
+  "fontKb": 0,
+  "otherKb": 379.8,
+  "fcp": 768,
+  "lcp": 3072,
+  "lcpEl": "IMG. ",
+  "cls": 0.0079,
+  "clsAfterLoad": 0.0079,
+  "shifts": [
+   {
+    "t": 6389,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6450,
+    "v": 0.0022,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6491,
+    "v": 0.0022,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6498,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6519,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6529,
+    "v": 0.0003,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 959,
+  "longTasks": 16,
+  "maxTask": 425,
+  "scriptMs": 934,
+  "taskMs": 6156,
+  "layoutMs": 198,
+  "heapMb": 7.9,
+  "domNodes": 958,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 6909,
+  "ttfb": 153,
+  "title": "What's around Adams Beach · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch"
+  ]
+ },
+ "stay index": {
+  "path": "/stay",
+  "status": 200,
+  "loadMs": 1902,
+  "n": 65,
+  "kb": 517.8,
+  "jsKb": 162.8,
+  "cssKb": 27.4,
+  "htmlKb": 14.3,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 309.4,
+  "fcp": 712,
+  "lcp": 712,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.009,
+  "clsAfterLoad": 0.009,
+  "shifts": [
+   {
+    "t": 6175,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6432,
+    "v": 0.0067,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6456,
+    "v": 0.0003,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6524,
+    "v": 0.0005,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 411,
+  "longTasks": 6,
+  "maxTask": 337,
+  "scriptMs": 630,
+  "taskMs": 2989,
+  "layoutMs": 70,
+  "heapMb": 4.9,
+  "domNodes": 322,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2435,
+  "ttfb": 152,
+  "title": "Where to stay in Cyprus: every licensed hotel and apartment · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "stay area": {
+  "path": "/stay/ayianapa",
+  "status": 200,
+  "loadMs": 1867,
+  "n": 152,
+  "kb": 1521,
+  "jsKb": 155.5,
+  "cssKb": 27.4,
+  "htmlKb": 26.3,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 1307.9,
+  "fcp": 1060,
+  "lcp": 1060,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.007,
+  "clsAfterLoad": 0.007,
+  "shifts": [
+   {
+    "t": 6421,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6522,
+    "v": 0.002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6544,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6570,
+    "v": 0.0014,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6589,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6604,
+    "v": 0.0003,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 904,
+  "longTasks": 19,
+  "maxTask": 361,
+  "scriptMs": 1436,
+  "taskMs": 10044,
+  "layoutMs": 247,
+  "heapMb": 8.8,
+  "domNodes": 3554,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 19241,
+  "ttfb": 174,
+  "title": "Where to stay in Ayia Napa, Cyprus: hotels and apartments · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "hotels-near": {
+  "path": "/hotels-near/agia-thekla-beach",
+  "status": 200,
+  "loadMs": 2340,
+  "n": 77,
+  "kb": 588.4,
+  "jsKb": 172,
+  "cssKb": 27.4,
+  "htmlKb": 12.2,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 372.9,
+  "fcp": 696,
+  "lcp": 696,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0083,
+  "clsAfterLoad": 0.0083,
+  "shifts": [
+   {
+    "t": 6728,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6844,
+    "v": 0.0036,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6893,
+    "v": 0.0024,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6912,
+    "v": 0.0003,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6925,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6945,
+    "v": 0.0001,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1254,
+  "longTasks": 9,
+  "maxTask": 753,
+  "scriptMs": 1138,
+  "taskMs": 4662,
+  "layoutMs": 129,
+  "heapMb": 5,
+  "domNodes": 400,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3635,
+  "ttfb": 153,
+  "title": "Hotels near Agia Thekla Beach · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "eat-drink area": {
+  "path": "/eat-drink/ayianapa",
+  "status": 200,
+  "loadMs": 2040,
+  "n": 79,
+  "kb": 543.2,
+  "jsKb": 152.6,
+  "cssKb": 27.4,
+  "htmlKb": 10.5,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 348.8,
+  "fcp": 720,
+  "lcp": 720,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6070,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6112,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6127,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6140,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6159,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6174,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 903,
+  "longTasks": 12,
+  "maxTask": 356,
+  "scriptMs": 847,
+  "taskMs": 4660,
+  "layoutMs": 126,
+  "heapMb": 5,
+  "domNodes": 294,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3839,
+  "ttfb": 153,
+  "title": "Where to eat and drink in Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch"
+  ]
+ },
+ "eat-drink cuisine": {
+  "path": "/eat-drink/ayianapa/restaurants",
+  "status": 200,
+  "loadMs": 2323,
+  "n": 68,
+  "kb": 615.5,
+  "jsKb": 152.1,
+  "cssKb": 27.4,
+  "htmlKb": 17.2,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 415,
+  "fcp": 768,
+  "lcp": 768,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0082,
+  "clsAfterLoad": 0.0082,
+  "shifts": [
+   {
+    "t": 6922,
+    "v": 0.0014,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 7089,
+    "v": 0.0064,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 7136,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1425,
+  "longTasks": 17,
+  "maxTask": 771,
+  "scriptMs": 1738,
+  "taskMs": 6040,
+  "layoutMs": 128,
+  "heapMb": 5.7,
+  "domNodes": 641,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 6718,
+  "ttfb": 156,
+  "title": "Restaurants in Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "essentials": {
+  "path": "/essentials",
+  "status": 200,
+  "loadMs": 2420,
+  "n": 103,
+  "kb": 798.1,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 10.5,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 606.8,
+  "fcp": 1444,
+  "lcp": 1444,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6596,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6645,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6662,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6679,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6699,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6713,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 299,
+  "longTasks": 4,
+  "maxTask": 196,
+  "scriptMs": 755,
+  "taskMs": 3945,
+  "layoutMs": 126,
+  "heapMb": 5.9,
+  "domNodes": 301,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4451,
+  "ttfb": 400,
+  "title": "Pharmacies, hospitals and supermarkets in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "essentials area/kind": {
+  "path": "/essentials/akamas/fuel",
+  "status": 200,
+  "loadMs": 1809,
+  "n": 78,
+  "kb": 587.5,
+  "jsKb": 152.4,
+  "cssKb": 27.4,
+  "htmlKb": 11.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 392.4,
+  "fcp": 736,
+  "lcp": 736,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6036,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6080,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6095,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6108,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6129,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6144,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 548,
+  "longTasks": 9,
+  "maxTask": 224,
+  "scriptMs": 568,
+  "taskMs": 3790,
+  "layoutMs": 89,
+  "heapMb": 5.3,
+  "domNodes": 355,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2946,
+  "ttfb": 153,
+  "title": "Petrol stations in Polis, Latchi & Akamas · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "around": {
+  "path": "/around",
+  "status": 200,
+  "loadMs": 2057,
+  "n": 38,
+  "kb": 354.8,
+  "jsKb": 157.5,
+  "cssKb": 27.4,
+  "htmlKb": 12.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 153.7,
+  "fcp": 756,
+  "lcp": 756,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6236,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6272,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6294,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6309,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6323,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6341,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 530,
+  "longTasks": 7,
+  "maxTask": 389,
+  "scriptMs": 865,
+  "taskMs": 3247,
+  "layoutMs": 91,
+  "heapMb": 4.7,
+  "domNodes": 244,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1436,
+  "ttfb": 168,
+  "title": "What's around your hotel in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "buses index": {
+  "path": "/buses",
+  "status": 200,
+  "loadMs": 1806,
+  "n": 54,
+  "kb": 415.8,
+  "jsKb": 156.9,
+  "cssKb": 27.4,
+  "htmlKb": 46.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 181.1,
+  "fcp": 700,
+  "lcp": 700,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0072,
+  "clsAfterLoad": 0.0072,
+  "shifts": [
+   {
+    "t": 6088,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6133,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6146,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6165,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6178,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6201,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 343,
+  "longTasks": 8,
+  "maxTask": 201,
+  "scriptMs": 737,
+  "taskMs": 3117,
+  "layoutMs": 63,
+  "heapMb": 5.9,
+  "domNodes": 3040,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3936,
+  "ttfb": 158,
+  "title": "Buses in Cyprus: routes, stops, airport buses and next bus times · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "bus stop": {
+  "path": "/buses/stop/bus-10-3781",
+  "status": 200,
+  "loadMs": 1992,
+  "n": 84,
+  "kb": 575.1,
+  "jsKb": 162.2,
+  "cssKb": 27.4,
+  "htmlKb": 13.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 368.2,
+  "fcp": 904,
+  "lcp": 904,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 6286,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6344,
+    "v": 0.0023,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6364,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6383,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6400,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6417,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1101,
+  "longTasks": 13,
+  "maxTask": 229,
+  "scriptMs": 771,
+  "taskMs": 4884,
+  "layoutMs": 68,
+  "heapMb": 5.3,
+  "domNodes": 421,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4567,
+  "ttfb": 161,
+  "title": "Dali Health Centre bus stop · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "petrol": {
+  "path": "/petrol",
+  "status": 200,
+  "loadMs": 1954,
+  "n": 74,
+  "kb": 594.7,
+  "jsKb": 183.1,
+  "cssKb": 27.4,
+  "htmlKb": 21.1,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 359.2,
+  "fcp": 660,
+  "lcp": 660,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0073,
+  "clsAfterLoad": 0.0073,
+  "shifts": [
+   {
+    "t": 6227,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6255,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6271,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6292,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6310,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6320,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 1015,
+  "longTasks": 12,
+  "maxTask": 346,
+  "scriptMs": 987,
+  "taskMs": 4649,
+  "layoutMs": 86,
+  "heapMb": 5.2,
+  "domNodes": 416,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4560,
+  "ttfb": 166,
+  "title": "Fuel prices and petrol near you · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "pharmacies on duty": {
+  "path": "/pharmacies-on-duty",
+  "status": 200,
+  "loadMs": 2067,
+  "n": 60,
+  "kb": 443.2,
+  "jsKb": 154.3,
+  "cssKb": 27.4,
+  "htmlKb": 9.9,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 247.8,
+  "fcp": 716,
+  "lcp": 716,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 6132,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6242,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6269,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6275,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6289,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6302,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 482,
+  "longTasks": 4,
+  "maxTask": 454,
+  "scriptMs": 575,
+  "taskMs": 2553,
+  "layoutMs": 85,
+  "heapMb": 4.6,
+  "domNodes": 263,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2408,
+  "ttfb": 154,
+  "title": "Pharmacies on duty tonight in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "pharmacies district": {
+  "path": "/pharmacies-on-duty/famagusta",
+  "status": 200,
+  "loadMs": 2102,
+  "n": 68,
+  "kb": 472.6,
+  "jsKb": 155,
+  "cssKb": 27.4,
+  "htmlKb": 11.7,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 274.6,
+  "fcp": 608,
+  "lcp": 744,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6249,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6294,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6315,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6330,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6354,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6378,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 830,
+  "longTasks": 8,
+  "maxTask": 565,
+  "scriptMs": 1018,
+  "taskMs": 4543,
+  "layoutMs": 80,
+  "heapMb": 5,
+  "domNodes": 310,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3877,
+  "ttfb": 160,
+  "title": "Pharmacies on duty tonight in Ayia Napa, Protaras and Paralimni · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "weather index": {
+  "path": "/weather",
+  "status": 200,
+  "loadMs": 1778,
+  "n": 71,
+  "kb": 498.8,
+  "jsKb": 153.5,
+  "cssKb": 27.4,
+  "htmlKb": 10.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 303.6,
+  "fcp": 1036,
+  "lcp": 2016,
+  "lcpEl": "STRONG. Protaras & Eastern Villages",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 5894,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5926,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5947,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5966,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5990,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6007,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 194,
+  "longTasks": 4,
+  "maxTask": 131,
+  "scriptMs": 519,
+  "taskMs": 2362,
+  "layoutMs": 93,
+  "heapMb": 5.2,
+  "domNodes": 378,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3522,
+  "ttfb": 162,
+  "title": "Weather in Cyprus, now and by month · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ]
+ },
+ "weather month": {
+  "path": "/weather/january",
+  "status": 200,
+  "loadMs": 1680,
+  "n": 68,
+  "kb": 525.1,
+  "jsKb": 170.5,
+  "cssKb": 27.4,
+  "htmlKb": 11.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 311.9,
+  "fcp": 720,
+  "lcp": 720,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 5775,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5811,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5830,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5839,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5856,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5873,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 221,
+  "longTasks": 5,
+  "maxTask": 148,
+  "scriptMs": 514,
+  "taskMs": 3093,
+  "layoutMs": 109,
+  "heapMb": 5.1,
+  "domNodes": 363,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4029,
+  "ttfb": 161,
+  "title": "Cyprus in January: weather, sea temperature and what to expect · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "know before you go": {
+  "path": "/know-before-you-go",
+  "status": 200,
+  "loadMs": 1568,
+  "n": 54,
+  "kb": 408.3,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 22.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 205.2,
+  "fcp": 696,
+  "lcp": 696,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 5696,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5725,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5739,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5782,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5807,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5819,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 425,
+  "longTasks": 10,
+  "maxTask": 151,
+  "scriptMs": 746,
+  "taskMs": 5404,
+  "layoutMs": 79,
+  "heapMb": 4.8,
+  "domNodes": 511,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 12402,
+  "ttfb": 161,
+  "title": "Know before you go · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "practical": {
+  "path": "/practical",
+  "status": 200,
+  "loadMs": 2023,
+  "n": 53,
+  "kb": 396.7,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 10.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 205.6,
+  "fcp": 1332,
+  "lcp": 1332,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 6149,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6183,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6199,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6215,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6225,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6245,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 245,
+  "longTasks": 3,
+  "maxTask": 165,
+  "scriptMs": 579,
+  "taskMs": 2691,
+  "layoutMs": 65,
+  "heapMb": 4.4,
+  "domNodes": 290,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3454,
+  "ttfb": 173,
+  "title": "Cyprus emergency numbers, helplines and taxi fares · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "living in cyprus": {
+  "path": "/living-in-cyprus",
+  "status": 200,
+  "loadMs": 1716,
+  "n": 53,
+  "kb": 397.6,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 13,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 203.9,
+  "fcp": 860,
+  "lcp": 860,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 5872,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5904,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5919,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5935,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5951,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5975,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 146,
+  "longTasks": 2,
+  "maxTask": 159,
+  "scriptMs": 552,
+  "taskMs": 2725,
+  "layoutMs": 65,
+  "heapMb": 4.4,
+  "domNodes": 327,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 5799,
+  "ttfb": 157,
+  "title": "Living in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "cyprus history": {
+  "path": "/cyprus-history",
+  "status": 200,
+  "loadMs": 1620,
+  "n": 57,
+  "kb": 421.5,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 11.3,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 229.4,
+  "fcp": 644,
+  "lcp": 644,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 5783,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5817,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5836,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5852,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5882,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5891,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 157,
+  "longTasks": 4,
+  "maxTask": 139,
+  "scriptMs": 583,
+  "taskMs": 3203,
+  "layoutMs": 90,
+  "heapMb": 4.5,
+  "domNodes": 322,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4254,
+  "ttfb": 155,
+  "title": "Cyprus history in 15 minutes · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "guides index": {
+  "path": "/guides",
+  "status": 200,
+  "loadMs": 1559,
+  "n": 58,
+  "kb": 462.5,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 19.8,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 262,
+  "fcp": 648,
+  "lcp": 748,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 5667,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5694,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5711,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5727,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5745,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5767,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 1360,
+  "longTasks": 23,
+  "maxTask": 381,
+  "scriptMs": 749,
+  "taskMs": 8715,
+  "layoutMs": 143,
+  "heapMb": 5,
+  "domNodes": 633,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 18116,
+  "ttfb": 157,
+  "title": "Cyprus travel guides · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "guide": {
+  "path": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+  "status": 200,
+  "loadMs": 1806,
+  "n": 60,
+  "kb": 437.9,
+  "jsKb": 149.8,
+  "cssKb": 27.4,
+  "htmlKb": 15.5,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 241.3,
+  "fcp": 692,
+  "lcp": 692,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 5893,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5933,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5942,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5954,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5978,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5990,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 372,
+  "longTasks": 4,
+  "maxTask": 237,
+  "scriptMs": 873,
+  "taskMs": 4330,
+  "layoutMs": 163,
+  "heapMb": 4.7,
+  "domNodes": 352,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 7713,
+  "ttfb": 156,
+  "title": "Christmas, New Year and Epiphany in Cyprus 2026 to 2027 · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "distances index": {
+  "path": "/distances",
+  "status": 200,
+  "loadMs": 1770,
+  "n": 92,
+  "kb": 618.9,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 14.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 423.8,
+  "fcp": 792,
+  "lcp": 792,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0078,
+  "clsAfterLoad": 0.0078,
+  "shifts": [
+   {
+    "t": 5999,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6035,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6056,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6090,
+    "v": 0.0021,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6116,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6131,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 256,
+  "longTasks": 8,
+  "maxTask": 199,
+  "scriptMs": 772,
+  "taskMs": 4420,
+  "layoutMs": 68,
+  "heapMb": 5.6,
+  "domNodes": 882,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4293,
+  "ttfb": 165,
+  "title": "Cyprus distances: airports, resorts and towns · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "distance route": {
+  "path": "/distances/larnaca-airport-to-ayia-napa",
+  "status": 200,
+  "loadMs": 1620,
+  "n": 59,
+  "kb": 438.6,
+  "jsKb": 169.1,
+  "cssKb": 27.4,
+  "htmlKb": 9.8,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 228.3,
+  "fcp": 788,
+  "lcp": 788,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 5726,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5754,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5779,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5792,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5811,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5825,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 420,
+  "longTasks": 4,
+  "maxTask": 240,
+  "scriptMs": 475,
+  "taskMs": 2697,
+  "layoutMs": 182,
+  "heapMb": 4.4,
+  "domNodes": 245,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2311,
+  "ttfb": 153,
+  "title": "Larnaca Airport to Ayia Napa: distance and drive time · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "things index": {
+  "path": "/things",
+  "status": 200,
+  "loadMs": 1688,
+  "n": 62,
+  "kb": 451,
+  "jsKb": 156.9,
+  "cssKb": 27.4,
+  "htmlKb": 9.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 253.2,
+  "fcp": 708,
+  "lcp": 708,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0076,
+  "clsAfterLoad": 0.0076,
+  "shifts": [
+   {
+    "t": 5851,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5903,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5922,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5934,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5944,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5966,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 316,
+  "longTasks": 6,
+  "maxTask": 182,
+  "scriptMs": 569,
+  "taskMs": 3205,
+  "layoutMs": 73,
+  "heapMb": 4.6,
+  "domNodes": 250,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2709,
+  "ttfb": 163,
+  "title": "Things to do in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "things category": {
+  "path": "/things/beaches",
+  "status": 200,
+  "loadMs": 1651,
+  "n": 67,
+  "kb": 466.4,
+  "jsKb": 153,
+  "cssKb": 27.4,
+  "htmlKb": 11.1,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 271,
+  "fcp": 884,
+  "lcp": 884,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0075,
+  "clsAfterLoad": 0.0075,
+  "shifts": [
+   {
+    "t": 5929,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 5995,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6010,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6049,
+    "v": 0.002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6061,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6076,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 157,
+  "longTasks": 3,
+  "maxTask": 164,
+  "scriptMs": 736,
+  "taskMs": 3399,
+  "layoutMs": 65,
+  "heapMb": 5,
+  "domNodes": 404,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4807,
+  "ttfb": 152,
+  "title": "Beaches in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "unesco": {
+  "path": "/unesco",
+  "status": 200,
+  "loadMs": 1755,
+  "n": 73,
+  "kb": 547.6,
+  "jsKb": 168.9,
+  "cssKb": 27.4,
+  "htmlKb": 14.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 332.7,
+  "fcp": 668,
+  "lcp": 668,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.008,
+  "clsAfterLoad": 0.008,
+  "shifts": [
+   {
+    "t": 5891,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5957,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5982,
+    "v": 0.0029,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6003,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6010,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6039,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 288,
+  "longTasks": 7,
+  "maxTask": 232,
+  "scriptMs": 664,
+  "taskMs": 3411,
+  "layoutMs": 106,
+  "heapMb": 5.1,
+  "domNodes": 600,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 4384,
+  "ttfb": 153,
+  "title": "UNESCO World Heritage sites in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "wine": {
+  "path": "/wine",
+  "status": 200,
+  "loadMs": 2067,
+  "n": 65,
+  "kb": 513.2,
+  "jsKb": 169.7,
+  "cssKb": 27.4,
+  "htmlKb": 14.3,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 297.8,
+  "fcp": 856,
+  "lcp": 856,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6196,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6230,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6246,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6262,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6283,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6304,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 334,
+  "longTasks": 5,
+  "maxTask": 225,
+  "scriptMs": 588,
+  "taskMs": 4484,
+  "layoutMs": 141,
+  "heapMb": 5.3,
+  "domNodes": 557,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 6458,
+  "ttfb": 167,
+  "title": "Cyprus wine routes and wineries · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "winter": {
+  "path": "/winter",
+  "status": 200,
+  "loadMs": 1753,
+  "n": 84,
+  "kb": 603.9,
+  "jsKb": 151.1,
+  "cssKb": 27.4,
+  "htmlKb": 21.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 399.9,
+  "fcp": 756,
+  "lcp": 756,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0014,
+  "clsAfterLoad": 0.0014,
+  "shifts": [
+   {
+    "t": 6363,
+    "v": 0.0014,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 449,
+  "longTasks": 11,
+  "maxTask": 243,
+  "scriptMs": 1137,
+  "taskMs": 5261,
+  "layoutMs": 58,
+  "heapMb": 5.7,
+  "domNodes": 993,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 7355,
+  "ttfb": 184,
+  "title": "This winter in Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "quiz": {
+  "path": "/quiz",
+  "status": 200,
+  "loadMs": 1672,
+  "n": 56,
+  "kb": 396.1,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 9,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 206.4,
+  "fcp": 704,
+  "lcp": 1832,
+  "lcpEl": "H2.quiz-q How many painted churches in the Troodos",
+  "cls": 0.011,
+  "clsAfterLoad": 0.011,
+  "shifts": [
+   {
+    "t": 1812,
+    "v": 0.0033,
+    "src": [
+     "FOOTER."
+    ]
+   },
+   {
+    "t": 5766,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5797,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5812,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5830,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5846,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 73,
+  "longTasks": 1,
+  "maxTask": 123,
+  "scriptMs": 358,
+  "taskMs": 1461,
+  "layoutMs": 86,
+  "heapMb": 4.3,
+  "domNodes": 244,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2142,
+  "ttfb": 171,
+  "title": "How well do you know Cyprus? Take the quiz · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "search": {
+  "path": "/search?q=nissi",
+  "status": 200,
+  "loadMs": 1654,
+  "n": 44,
+  "kb": 1209.3,
+  "jsKb": 172.4,
+  "cssKb": 27.4,
+  "htmlKb": 9.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 996.2,
+  "fcp": 676,
+  "lcp": 676,
+  "lcpEl": "SPAN.muted In an emergency call 112 or 199, free fr",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 5697,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5784,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5792,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5811,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5828,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5841,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 608,
+  "longTasks": 3,
+  "maxTask": 593,
+  "scriptMs": 178,
+  "taskMs": 2188,
+  "layoutMs": 48,
+  "heapMb": 6.9,
+  "domNodes": 241,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1237,
+  "ttfb": 153,
+  "title": "Search · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "saved": {
+  "path": "/saved",
+  "status": 200,
+  "loadMs": 1981,
+  "n": 32,
+  "kb": 284.1,
+  "jsKb": 160.9,
+  "cssKb": 27.4,
+  "htmlKb": 13.2,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 78.7,
+  "fcp": 740,
+  "lcp": 2668,
+  "lcpEl": "P.muted Tap the heart on any beach, sight or hot",
+  "cls": 0.007,
+  "clsAfterLoad": 0.007,
+  "shifts": [
+   {
+    "t": 6593,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6623,
+    "v": 0.0005,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6639,
+    "v": 0.0015,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6657,
+    "v": 0.0011,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6678,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6698,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 577,
+  "longTasks": 5,
+  "maxTask": 377,
+  "scriptMs": 944,
+  "taskMs": 2453,
+  "layoutMs": 88,
+  "heapMb": 4.2,
+  "domNodes": 198,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1137,
+  "ttfb": 179,
+  "title": "Saved · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "maker": {
+  "path": "/makers/silver-sample",
+  "status": 200,
+  "loadMs": 1844,
+  "n": 62,
+  "kb": 459.8,
+  "jsKb": 184.1,
+  "cssKb": 27.4,
+  "htmlKb": 10.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 233.9,
+  "fcp": 748,
+  "lcp": 748,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0079,
+  "clsAfterLoad": 0.0079,
+  "shifts": [
+   {
+    "t": 5941,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5983,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6001,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6016,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6042,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6057,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 282,
+  "longTasks": 6,
+  "maxTask": 167,
+  "scriptMs": 601,
+  "taskMs": 3055,
+  "layoutMs": 99,
+  "heapMb": 4.5,
+  "domNodes": 289,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 3439,
+  "ttfb": 172,
+  "title": "Lefkara silver workshop · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "partner page": {
+  "path": "/partners/cy-cruises",
+  "status": 200,
+  "loadMs": 3619,
+  "n": 65,
+  "kb": 792.8,
+  "jsKb": 189,
+  "cssKb": 27.4,
+  "htmlKb": 14.3,
+  "imgKb": 350.6,
+  "fontKb": 0,
+  "otherKb": 211.6,
+  "fcp": 916,
+  "lcp": 3536,
+  "lcpEl": "IMG. ",
+  "cls": 0.0079,
+  "clsAfterLoad": 0.0079,
+  "shifts": [
+   {
+    "t": 6318,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6365,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6406,
+    "v": 0.0029,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6415,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6423,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6447,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 247,
+  "longTasks": 8,
+  "maxTask": 157,
+  "scriptMs": 682,
+  "taskMs": 5067,
+  "layoutMs": 146,
+  "heapMb": 4.8,
+  "domNodes": 409,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 9979,
+  "ttfb": 160,
+  "title": "CY Cruises: Boat trips from Ayia Napa · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "about": {
+  "path": "/about",
+  "status": 200,
+  "loadMs": 1735,
+  "n": 56,
+  "kb": 430.4,
+  "jsKb": 183.6,
+  "cssKb": 27.4,
+  "htmlKb": 9.3,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 206.3,
+  "fcp": 712,
+  "lcp": 712,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0079,
+  "clsAfterLoad": 0.0079,
+  "shifts": [
+   {
+    "t": 5946,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5979,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6015,
+    "v": 0.0029,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6026,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6045,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6070,
+    "v": 0.0004,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 164,
+  "longTasks": 3,
+  "maxTask": 189,
+  "scriptMs": 474,
+  "taskMs": 2241,
+  "layoutMs": 78,
+  "heapMb": 4.1,
+  "domNodes": 233,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2142,
+  "ttfb": 153,
+  "title": "About We Love Cyprus · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "list your business": {
+  "path": "/list-your-business",
+  "status": 200,
+  "loadMs": 1664,
+  "n": 54,
+  "kb": 396.3,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 9.5,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 206.1,
+  "fcp": 812,
+  "lcp": 812,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0089,
+  "clsAfterLoad": 0.0089,
+  "shifts": [
+   {
+    "t": 5809,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5905,
+    "v": 0.0022,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6099,
+    "v": 0.0052,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 320,
+  "longTasks": 3,
+  "maxTask": 217,
+  "scriptMs": 265,
+  "taskMs": 2254,
+  "layoutMs": 253,
+  "heapMb": 4.2,
+  "domNodes": 235,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 2427,
+  "ttfb": 166,
+  "title": "List your business · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "credits": {
+  "path": "/credits",
+  "status": 200,
+  "loadMs": 2005,
+  "n": 57,
+  "kb": 403.3,
+  "jsKb": 149.4,
+  "cssKb": 27.4,
+  "htmlKb": 25.4,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 197.2,
+  "fcp": 592,
+  "lcp": 836,
+  "lcpEl": "A. Warning Yellow warning for thunderstorms",
+  "cls": 0.0086,
+  "clsAfterLoad": 0.0086,
+  "shifts": [
+   {
+    "t": 6434,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6635,
+    "v": 0.0047,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6884,
+    "v": 0.0023,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 2035,
+  "longTasks": 25,
+  "maxTask": 439,
+  "scriptMs": 1716,
+  "taskMs": 9846,
+  "layoutMs": 191,
+  "heapMb": 5.2,
+  "domNodes": 1188,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 13218,
+  "ttfb": 168,
+  "title": "Photo credits · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "stories": {
+  "path": "/stories",
+  "status": 200,
+  "loadMs": 1677,
+  "n": 54,
+  "kb": 399.9,
+  "jsKb": 153,
+  "cssKb": 27.4,
+  "htmlKb": 9.2,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 206.4,
+  "fcp": 628,
+  "lcp": 628,
+  "lcpEl": "P.muted A guide to the Republic of Cyprus, from ",
+  "cls": 0.0083,
+  "clsAfterLoad": 0.0083,
+  "shifts": [
+   {
+    "t": 5911,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 5980,
+    "v": 0.0023,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6049,
+    "v": 0.0034,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6091,
+    "v": 0.0008,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6113,
+    "v": 0.0002,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   },
+   {
+    "t": 6145,
+    "v": 0.0001,
+    "src": [
+     "BUTTON.aph-fab is-calm is-mini"
+    ]
+   }
+  ],
+  "tbt": 134,
+  "longTasks": 5,
+  "maxTask": 154,
+  "scriptMs": 430,
+  "taskMs": 1736,
+  "layoutMs": 41,
+  "heapMb": 4.2,
+  "domNodes": 230,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1980,
+  "ttfb": 159,
+  "title": "Cyprus stories: people, traditions and small businesses · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ },
+ "offline": {
+  "path": "/offline",
+  "status": 200,
+  "loadMs": 1982,
+  "n": 54,
+  "kb": 412.4,
+  "jsKb": 161,
+  "cssKb": 27.4,
+  "htmlKb": 8.6,
+  "imgKb": 3.9,
+  "fontKb": 0,
+  "otherKb": 211.6,
+  "fcp": 632,
+  "lcp": 632,
+  "lcpEl": "P.muted A guide to the Republic of Cyprus, from ",
+  "cls": 0.0077,
+  "clsAfterLoad": 0.0077,
+  "shifts": [
+   {
+    "t": 6042,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6072,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6087,
+    "v": 0.0016,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6106,
+    "v": 0.0012,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6121,
+    "v": 0.0009,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   },
+   {
+    "t": 6138,
+    "v": 0.0006,
+    "src": [
+     "BUTTON.aph-fab is-mini"
+    ]
+   }
+  ],
+  "tbt": 413,
+  "longTasks": 3,
+  "maxTask": 444,
+  "scriptMs": 684,
+  "taskMs": 1877,
+  "layoutMs": 41,
+  "heapMb": 5.2,
+  "domNodes": 223,
+  "overflow": 0,
+  "overflowEls": [],
+  "docH": 1679,
+  "ttfb": 159,
+  "title": "Offline · We Love Cyprus",
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME type ch",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3203/_vercel/speed-insights/script.js' because its MIME type ('text/html') is not executable, and strict MIME t"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+flowchart TD
+  classDef pain fill:#fde2e1,stroke:#c0392b,color:#222
+  classDef ok fill:#e3f4e8,stroke:#2e7d4f,color:#222
+  classDef best fill:#e1ecfb,stroke:#1f5fae,color:#222
+  A["23:00 Larnaca arrivals, 2 tired kids, no car<br/>'How do we get to Protaras tonight?'"] --> B["Home: types into Ask Cyprus anything"]
+  B --> C["Sheet opens; 'Use where I am' offered (good)"]:::ok
+  C --> D["Aphrodite calls guides (Larnaca airport to Protaras),<br/>transfer_partner, distance"]:::ok
+  D --> E["Answer: shuttle, taxi range, partner line<br/>no shuttle departure times tonight (external timetable)"]:::pain
+  E --> F["She can't hand off: no 'set Protaras hotel as base',<br/>no next-morning card, no save of the answer"]:::pain
+  F --> G["Visitor closes sheet; next morning starts again from zero"]:::pain
+  D -. "best journey" .-> X["Answer ends with actions: 'Set your hotel' chip (base),<br/>Call taxi rank / partner, Save this plan"]:::best
+  X -.-> Y["Next morning home opens on the base:<br/>beach, breakfast spot, bus, weather"]:::best

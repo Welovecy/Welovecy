@@ -1,0 +1,13 @@
+flowchart TD
+  classDef pain fill:#fde2e1,stroke:#c0392b,color:#222
+  classDef ok fill:#e3f4e8,stroke:#2e7d4f,color:#222
+  classDef danger fill:#f8c9c4,stroke:#8e1b10,color:#222,stroke-width:3px
+  classDef best fill:#e1ecfb,stroke:#1f5fae,color:#222
+  A["Couple at Paphos harbour, no hire car<br/>'Can we see Aphrodite's Rock today?'"] --> B["Google lands on /places/aphrodite-rock"]
+  B --> C["'Getting there' talks about parking only"]:::pain
+  C --> D["Scrolls to 'Direct buses', taps 'From where I am'"]
+  D --> E["631 from Paphos Harbour Station, 350 m walk,<br/>58 min ride (excellent)"]:::ok
+  E --> F["At 21:55 it offers 'Leaves 22:35'<br/>last 631 back left the Rock at 19:30"]:::danger
+  F --> G["No return or last-bus-back line anywhere<br/>guide page says transport 'not confirmed'"]:::pain
+  D -. "best journey" .-> X["Each option shows: leave, arrive, time there,<br/>last bus back (from the same timetable file)"]:::best
+  X -.-> Y["Hide trips with no way back today; say<br/>'Too late today. First bus 07:26 tomorrow' + taxi range"]:::best

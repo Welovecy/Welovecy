@@ -1,0 +1,2547 @@
+{
+ "light|home": {
+  "path": "/",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".eyebrow ::   Element has insufficient color contrast of 2.69 (foreground color: #e8850c, background color: #ffffff, font size: 9.8pt (13px), font weigh"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 1,
+    "ex": [
+     ".demo-card ::   Text inside the element is not included in the accessible name"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "n": 6,
+    "ex": [
+     "button[aria-label=\"Olympic Lagoon, Ayia Napa\"] ::   Target has insufficient size (22px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Cap St Georges, Agios Georgios\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Sunrise Pearl, Protaras\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 10,
+   "lang": "en-GB"
+  }
+ },
+ "light|explore": {
+  "path": "/explore",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 3,
+    "ex": [
+     "a[data-i=\"0\"] ::   Text inside the element is not included in the accessible name",
+     "a[data-i=\"1\"] ::   Text inside the element is not included in the accessible name",
+     "a[data-i=\"2\"] ::   Text inside the element is not included in the accessible name"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "n": 3,
+    "ex": [
+     "button[aria-label=\"Snow on Troodos\"] ::   Target has insufficient size (22px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Christmas markets and villages\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Three beach days in Protaras\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 9,
+   "lang": "en-GB"
+  }
+ },
+ "light|explore events": {
+  "path": "/explore/events",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|christmas markets": {
+  "path": "/christmas-markets",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|updates list": {
+  "path": "/updates",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|update item": {
+  "path": "/updates/christmas-villages-and-markets-open",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".is-confirmed ::   Element has insufficient color contrast of 4.35 (foreground color: #1e7a37, background color: #dcebdd, font size: 8.3pt (11px), font weigh"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|destinations index": {
+  "path": "/destinations",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     ".feature > div:nth-child(2) > h3 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h3 \"Ayia Napa\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|destination area": {
+  "path": "/destinations/ayianapa",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".season-tag ::   Element has insufficient color contrast of 4.23 (foreground color: #b26a00, background color: #ffffff, font size: 9.0pt (12px), font weigh"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "help": "Scrollable region must have keyboard access",
+    "n": 2,
+    "ex": [
+     ".clim-scroll ::   Element should have focusable content",
+     ".clim-rows ::   Element should have focusable content"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 6,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 11,
+   "smallTargets": 8,
+   "lang": "en-GB"
+  }
+ },
+ "light|locality": {
+  "path": "/destinations/ayianapa/town-centre",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 3,
+    "ex": [
+     ".stop:nth-child(1) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight",
+     ".stop:nth-child(2) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight",
+     ".stop:nth-child(3) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 5,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|place": {
+  "path": "/places/cape-greco",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     "ul[role=\"tabpanel\"] ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     "ul[role=\"tabpanel\"] > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[role=\"tabpanel\"] > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[role=\"tabpanel\"] > li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|place around": {
+  "path": "/places/cape-greco/around",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".k-bus ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 3,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|must-see": {
+  "path": "/must-see",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     "a[href$=\"waterworld\"] > .rowtxt > .season-tag ::   Element has insufficient color contrast of 4.23 (foreground color: #b26a00, background color: #ffffff, font size: 9.0pt (12px), font weigh"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 12,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|beaches index": {
+  "path": "/beaches",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 23,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|beach listing": {
+  "path": "/listing/bea-00966",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|hotel listing": {
+  "path": "/listing/cy-00011",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|restaurant listing": {
+  "path": "/listing/cy-00002",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|bar listing": {
+  "path": "/listing/cy-00138",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|pharmacy listing": {
+  "path": "/listing/pha-00008",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|supermarket listing": {
+  "path": "/listing/sup-00845",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|attraction listing": {
+  "path": "/listing/att-camel-park",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|listing around": {
+  "path": "/listing/cy-00011/around",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 3,
+    "ex": [
+     ".stop:nth-child(1) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight",
+     ".stop:nth-child(2) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight",
+     ".stop:nth-child(3) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.6 (foreground color: #1d1d1f, background color: #2457c5, font size: 8.3pt (11px), font weight"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 5,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|stay index": {
+  "path": "/stay",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "n": 1,
+    "ex": [
+     ".on ::   Target has insufficient size because it is partially obscured (smallest space is 37.9px by 20.1px, should be at least 24px by 24px)"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|stay area": {
+  "path": "/stay/ayianapa",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 139,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|hotels-near": {
+  "path": "/hotels-near/agia-thekla-beach",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 6,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|eat-drink area": {
+  "path": "/eat-drink/ayianapa",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|eat-drink cuisine": {
+  "path": "/eat-drink/ayianapa/restaurants",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|essentials": {
+  "path": "/essentials",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|essentials area/kind": {
+  "path": "/essentials/akamas/fuel",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|around": {
+  "path": "/around",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|buses index": {
+  "path": "/buses",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|bus stop": {
+  "path": "/buses/stop/bus-10-3781",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|petrol": {
+  "path": "/petrol",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|pharmacies on duty": {
+  "path": "/pharmacies-on-duty",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|pharmacies district": {
+  "path": "/pharmacies-on-duty/famagusta",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|weather index": {
+  "path": "/weather",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|weather month": {
+  "path": "/weather/january",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|know before you go": {
+  "path": "/know-before-you-go",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|practical": {
+  "path": "/practical",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|living in cyprus": {
+  "path": "/living-in-cyprus",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|cyprus history": {
+  "path": "/cyprus-history",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|guides index": {
+  "path": "/guides",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|guide": {
+  "path": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "light|distances index": {
+  "path": "/distances",
+  "violations": [
+   {
+    "id": "empty-table-header",
+    "impact": "minor",
+    "help": "Table header text should not be empty",
+    "n": 1,
+    "ex": [
+     ".dist-matrix > table > thead > tr > th:nth-child(1) ::   Element does not have text that is visible to screen readers"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "help": "Scrollable region must have keyboard access",
+    "n": 1,
+    "ex": [
+     ".dist-matrix ::   Element should have focusable content"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|distance route": {
+  "path": "/distances/larnaca-airport-to-ayia-napa",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|things index": {
+  "path": "/things",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     ".card.panel[href$=\"beaches\"] > h3 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h3 \"Beaches\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|things category": {
+  "path": "/things/beaches",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "a[href$=\"cape-greco\"] > div:nth-child(2) > h3 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h3 \"Cape Greco\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 8,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|unesco": {
+  "path": "/unesco",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".flag ::   Element has insufficient color contrast of 3.16 (foreground color: #b56b11, background color: #f0dfc7, font size: 9.0pt (12px), font weigh"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 15,
+   "smallTargets": 9,
+   "lang": "en-GB"
+  }
+ },
+ "light|wine": {
+  "path": "/wine",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 11,
+   "smallTargets": 14,
+   "lang": "en-GB"
+  }
+ },
+ "light|winter": {
+  "path": "/winter",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     "ul[aria-label=\"Nicosia\"] ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 22,
+    "ex": [
+     "ul[aria-label=\"Nicosia\"] > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[aria-label=\"Nicosia\"] > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[aria-label=\"Nicosia\"] > li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|quiz": {
+  "path": "/quiz",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|search": {
+  "path": "/search?q=nissi",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|saved": {
+  "path": "/saved",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|maker": {
+  "path": "/makers/silver-sample",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "light|partner page": {
+  "path": "/partners/cy-cruises",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 15,
+   "lang": "en-GB"
+  }
+ },
+ "light|about": {
+  "path": "/about",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|list your business": {
+  "path": "/list-your-business",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|credits": {
+  "path": "/credits",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|stories": {
+  "path": "/stories",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "h3 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h3 \"Stories are on their way.\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "light|offline": {
+  "path": "/offline",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "light|404": {
+  "path": "/this-does-not-exist",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h1->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "dark|home": {
+  "path": "/",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 1,
+    "ex": [
+     ".demo-card ::   Text inside the element is not included in the accessible name"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "n": 6,
+    "ex": [
+     "button[aria-label=\"Olympic Lagoon, Ayia Napa\"] ::   Target has insufficient size (22px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Cap St Georges, Agios Georgios\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Sunrise Pearl, Protaras\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 10,
+   "lang": "en-GB"
+  }
+ },
+ "dark|explore": {
+  "path": "/explore",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 3,
+    "ex": [
+     "a[data-i=\"0\"] ::   Text inside the element is not included in the accessible name",
+     "a[data-i=\"1\"] ::   Text inside the element is not included in the accessible name",
+     "a[data-i=\"2\"] ::   Text inside the element is not included in the accessible name"
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "n": 3,
+    "ex": [
+     "button[aria-label=\"Snow on Troodos\"] ::   Target has insufficient size (22px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Christmas markets and villages\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)",
+     "button[aria-label=\"Three beach days in Protaras\"] ::   Target has insufficient size (8px by 8px, should be at least 24px by 24px)"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 9,
+   "lang": "en-GB"
+  }
+ },
+ "dark|updates list": {
+  "path": "/updates",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "dark|place": {
+  "path": "/places/cape-greco",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     "ul[role=\"tabpanel\"] ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     "ul[role=\"tabpanel\"] > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[role=\"tabpanel\"] > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "ul[role=\"tabpanel\"] > li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "dark|beach listing": {
+  "path": "/listing/bea-00966",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "dark|hotel listing": {
+  "path": "/listing/cy-00011",
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "n": 1,
+    "ex": [
+     ".nlist ::   ARIA role tabpanel is not allowed for given element"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   },
+   {
+    "id": "listitem",
+    "impact": "serious",
+    "help": "<li> elements must be contained in a <ul> or <ol>",
+    "n": 5,
+    "ex": [
+     ".nlist > li:nth-child(1) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     ".nlist > li:nth-child(2) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or ",
+     "li:nth-child(3) ::   List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or "
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 2,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "dark|listing around": {
+  "path": "/listing/cy-00011/around",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 3,
+    "ex": [
+     ".stop:nth-child(1) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.14 (foreground color: #f2f1ee, background color: #7fa6f5, font size: 8.3pt (11px), font weigh",
+     ".stop:nth-child(2) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.14 (foreground color: #f2f1ee, background color: #7fa6f5, font size: 8.3pt (11px), font weigh",
+     ".stop:nth-child(3) > .stop-head > .k-bus.mono.k ::   Element has insufficient color contrast of 2.14 (foreground color: #f2f1ee, background color: #7fa6f5, font size: 8.3pt (11px), font weigh"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 5,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "dark|eat-drink cuisine": {
+  "path": "/eat-drink/ayianapa/restaurants",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "dark|buses index": {
+  "path": "/buses",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 12,
+    "ex": [
+     "section[role=\"tabpanel\"]:nth-child(2) > div:nth-child(2) > .busroute > .busnum ::   Element has insufficient color contrast of 2.42 (foreground color: #ffffff, background color: #7fa6f5, font size: 12.8pt (17px), font weig",
+     "section[role=\"tabpanel\"]:nth-child(2) > div:nth-child(3) > .busroute > .busnum ::   Element has insufficient color contrast of 2.42 (foreground color: #ffffff, background color: #7fa6f5, font size: 12.8pt (17px), font weig",
+     "section[role=\"tabpanel\"]:nth-child(2) > div:nth-child(4) > .busroute > .busnum ::   Element has insufficient color contrast of 2.42 (foreground color: #ffffff, background color: #7fa6f5, font size: 12.8pt (17px), font weig"
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ },
+ "dark|bus stop": {
+  "path": "/buses/stop/bus-10-3781",
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 1,
+    "ex": [
+     ".busroute > .busnum ::   Element has insufficient color contrast of 2.42 (foreground color: #ffffff, background color: #7fa6f5, font size: 12.8pt (17px), font weig"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 6,
+   "lang": "en-GB"
+  }
+ },
+ "dark|petrol": {
+  "path": "/petrol",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "dark|pharmacies district": {
+  "path": "/pharmacies-on-duty/famagusta",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "dark|weather index": {
+  "path": "/weather",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "dark|guide": {
+  "path": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 7,
+   "lang": "en-GB"
+  }
+ },
+ "dark|quiz": {
+  "path": "/quiz",
+  "violations": [
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "n": 1,
+    "ex": [
+     "div:nth-child(2) > h4 ::   Heading order invalid"
+    ]
+   }
+  ],
+  "struct": {
+   "h1": 1,
+   "skips": [
+    "h2->h4 \"Practical\""
+   ],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 1,
+   "smallTargets": 5,
+   "lang": "en-GB"
+  }
+ },
+ "dark|search": {
+  "path": "/search?q=nissi",
+  "violations": [],
+  "struct": {
+   "h1": 1,
+   "skips": [],
+   "imgsNoAlt": 0,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 1,
+    "footer": 1
+   },
+   "live": 2,
+   "smallTargets": 4,
+   "lang": "en-GB"
+  }
+ }
+}

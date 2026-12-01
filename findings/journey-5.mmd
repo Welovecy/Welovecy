@@ -1,0 +1,16 @@
+flowchart TD
+  classDef pain fill:#fde2e1,stroke:#c0392b,color:#222
+  classDef ok fill:#e3f4e8,stroke:#2e7d4f,color:#222
+  classDef best fill:#e1ecfb,stroke:#1f5fae,color:#222
+  A["21:50 · Family of 4 just checked in to Capo Bay, Protaras<br/>tired, kids hungry, no car"] --> B["Opens welovecy.com (home)"]
+  B --> C["Home leads with Aphrodite box, island-wide tiles<br/>18 pharmacies · Sunset Ayia Napa · Unleaded €1.617"]:::pain
+  C --> D["Taps 'Where am I?'<br/>Protaras, near Fig Tree Bay, bus 102 in 1 min"]:::ok
+  D --> E["Taps 'What's around here'<br/>lands on Fig Tree Bay BEACH page, not around-me"]:::pain
+  E --> F["Scrolls 3 screens to 'Around here'<br/>Tony's Supermarket 5 min walk: open now? unknown"]:::pain
+  F --> G["Back to Around you tab, types hotel name<br/>no 'use my location' on that tab"]:::pain
+  G --> H["Capo Bay around page: nearest beach, food, shop,<br/>pharmacy, next buses (good)"]:::ok
+  H --> I["Taps 'I'm staying here'"]
+  I --> J["Back on home: base strip is 3 screens down,<br/>then a demo shows a different hotel (Cap St Georges, Paphos)"]:::pain
+  J --> K["Pharmacies on duty: closes 22:00 (in 8 min)<br/>district not pre-opened from base"]:::pain
+  B -. "best journey: 2 taps" .-> X["Home detects location near a licensed hotel:<br/>'Staying at Capo Bay? Yes'"]:::best
+  X -.-> Y["Tonight card from base: closest food and shop,<br/>duty pharmacy with time left, next bus, tomorrow weather"]:::best

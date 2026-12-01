@@ -1,0 +1,13 @@
+flowchart TD
+  classDef pain fill:#fde2e1,stroke:#c0392b,color:#222
+  classDef ok fill:#e3f4e8,stroke:#2e7d4f,color:#222
+  classDef best fill:#e1ecfb,stroke:#1f5fae,color:#222
+  A["Group member scrolling Facebook in Limassol<br/>sees 'First snow on Troodos' post"] --> B["Lands on Island Update (in-app browser)"]
+  B --> C["Share buttons sit above the story,<br/>status badge and sources are clear"]:::ok
+  C --> D["'What it means for you' is genuinely useful"]:::ok
+  D --> E["'Buses run only a few times a day, check first'<br/>but the times are not shown"]:::pain
+  E --> F["3 links: snow guide, Troodos Square, weather"]:::ok
+  F --> G["No 'from where you are' drive time, no road controls,<br/>no Troodos forecast, no 'tell me when it snows again'"]:::pain
+  G --> H["Analytics: Facebook visitors view ~1.1 pages, then leave"]:::pain
+  B -. "best journey" .-> X["Plan-a-snow-day block in the update: drive time from base or here,<br/>next 2 buses to Troodos Square, forecast, road status, nearby village lunch"]:::best
+  X -.-> Y["'Add to Home Screen for snow and warning updates'<br/>(existing install prompt, contextual)"]:::best

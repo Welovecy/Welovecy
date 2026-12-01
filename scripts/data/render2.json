@@ -1,0 +1,1142 @@
+[
+ {
+  "label": "destinations index",
+  "path": "/destinations",
+  "status": 200,
+  "headings": [
+   "H1:Destinations",
+   "H3:Ayia Napa",
+   "H3:Protaras & Eastern Villages",
+   "H3:Paphos",
+   "H3:Polis, Latchi & Akamas",
+   "H3:Limassol & Wine Villages",
+   "H3:Larnaca & Villages",
+   "H3:Nicosia",
+   "H3:Troodos & Mountain Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 8
+  },
+  "extHosts": [],
+  "textLen": 807,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "unesco",
+  "path": "/unesco",
+  "status": 200,
+  "headings": [
+   "H1:UNESCO World Heritage",
+   "H2:Paphos",
+   "H2:Choirokoitia",
+   "H2:Painted Churches in the Troodos Region"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "must-see": 1,
+   "place": 14,
+   "around": 1
+  },
+  "extHosts": [
+   "whc.unesco.org",
+   "www.google.com"
+  ],
+  "textLen": 1695,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "wine",
+  "path": "/wine",
+  "status": 200,
+  "headings": [
+   "H1:Wine routes",
+   "H2:Laona-Akamas",
+   "H2:Vouni Panagias-Ambelitis",
+   "H2:Diarizos Valley",
+   "H2:Krasochoria of Limassol",
+   "H2:Commandaria",
+   "H2:Pitsilia",
+   "H2:Mountainous Larnaca-Nicosia"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "things": 1,
+   "place": 10
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 2780,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "quiz",
+  "path": "/quiz",
+  "status": 200,
+  "headings": [
+   "H1:How well do you know Cyprus?",
+   "H2:Can you go skiing in Cyprus?"
+  ],
+  "linkTypes": {
+   "other:": 1
+  },
+  "extHosts": [],
+  "textLen": 248,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "saved",
+  "path": "/saved",
+  "status": 200,
+  "headings": [
+   "H1:Your Cyprus",
+   "H2:Start your list."
+  ],
+  "linkTypes": {
+   "must-see": 1
+  },
+  "extHosts": [],
+  "textLen": 134,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "about",
+  "path": "/about",
+  "status": 200,
+  "headings": [
+   "H1:About",
+   "H2:Get in touch"
+  ],
+  "linkTypes": {
+   "other:": 1
+  },
+  "extHosts": [],
+  "textLen": 618,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "practical",
+  "path": "/practical",
+  "status": 200,
+  "headings": [
+   "H1:Practical info",
+   "H2:Emergency and helplines",
+   "H2:Urban taxi fares"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "know": 1
+  },
+  "extHosts": [
+   "www.visitcyprus.com",
+   "www.smartraveller.gov.au",
+   "e-justice.europa.eu"
+  ],
+  "textLen": 973,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "living",
+  "path": "/living-in-cyprus",
+  "status": 200,
+  "headings": [
+   "H1:Living in Cyprus",
+   "H2:Residence",
+   "H2:Healthcare (GESY)",
+   "H2:Driving licence",
+   "H2:Bills",
+   "H2:Schools"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:practical": 1,
+   "know": 1
+  },
+  "extHosts": [
+   "moi.gov.cy",
+   "www.gov.uk",
+   "cyprus-mail.com",
+   "en.politis.com.cy",
+   "pilot.eac.com.cy",
+   "help.unhcr.org",
+   "moec.gov.cy"
+  ],
+  "textLen": 3830,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "history",
+  "path": "/cyprus-history",
+  "status": 200,
+  "headings": [
+   "H1:Cyprus history in 15 minutes",
+   "H2:Neolithic",
+   "H2:Chalcolithic",
+   "H2:Bronze Age",
+   "H2:Mycenaean Greeks and city kingdoms",
+   "H2:Archaic and Classical",
+   "H2:Hellenistic",
+   "H2:Roman",
+   "H2:Byzantine",
+   "H2:Richard the Lionheart",
+   "H2:Lusignan",
+   "H2:Venetian",
+   "H2:Ottoman",
+   "H2:British",
+   "H2:Independence",
+   "H2:1974",
+   "H2:European Union"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:practical": 1,
+   "unesco": 1,
+   "guide": 1,
+   "must-see": 1
+  },
+  "extHosts": [
+   "www.visitcyprus.com"
+  ],
+  "textLen": 2228,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "guides index",
+  "path": "/guides",
+  "status": 200,
+  "headings": [
+   "H1:Guides",
+   "H2:Getting around",
+   "H3:Cyprus buses for visitors",
+   "H3:Driving and hiring a car in Cyprus",
+   "H3:Larnaca Airport to Ayia Napa and Protaras",
+   "H3:Larnaca or Paphos Airport to Limassol",
+   "H3:Paphos Airport to Paphos and Coral Bay",
+   "H3:Where to stay in Cyprus without a car",
+   "H2:Beaches",
+   "H3:Best beaches in Ayia Napa",
+   "H3:Best beaches in Paphos and Coral Bay",
+   "H3:Best beaches in Protaras, Pernera and Kapparis",
+   "H3:Nissi Beach guide",
+   "H2:Things to do",
+   "H3:Aphrodite's Rock",
+   "H3:Ayia Napa nightlife",
+   "H3:Blue Lagoon boat trips from Latchi",
+   "H3:Cape Greco sea caves and walks",
+   "H3:Cyprus with kids: days out by resort",
+   "H3:One day in Nicosia, including museums",
+   "H3:Polis and Latchi in one day, with their beaches",
+   "H3:Skiing on Mount Olympus",
+   "H3:Things to do in Ayia Napa beyond the beach",
+   "H3:Things to do in Larnaca in one day",
+   "H3:Things to do in Limassol in one or two days",
+   "H3:Things to do in Paphos in one or two days",
+   "H3:Things to do in Protaras",
+   "H3:Traditional Cypriot food, and how to order meze",
+   "H3:Troodos painted churches route",
+   "H3:Troodos villages day trip",
+   "H2:Living in Cyprus",
+   "H3:Cyprus in winter",
+   "H3:Cyprus public holidays 2027",
+   "H3:Cyprus travel essentials: plugs, money, tipping and emergenc",
+   "H3:Easter in Cyprus 2027",
+   "H3:Green Monday and Kataklysmos 2027",
+   "H3:Pharmacies on duty in Cyprus",
+   "H2:Winter",
+   "H3:Christmas, New Year and Epiphany in Cyprus 2026 to 2027",
+   "H3:Snow on Troodos: how to get there and what to bring",
+   "H2:Before you go",
+   "H3:Entering Cyprus: passports, visas, Schengen and ETIAS",
+   "H2:Getting here",
+   "H3:New flights to Cyprus: routes announced for this winter and ",
+   "H2:How far is it?",
+   "H2:Cyprus month by month"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "guide": 36,
+   "distances": 1,
+   "weather": 13
+  },
+  "extHosts": [],
+  "textLen": 8226,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "distances index",
+  "path": "/distances",
+  "status": 200,
+  "headings": [
+   "H1:How far is it?",
+   "H2:From the airports",
+   "H2:Between towns and resorts"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "guide": 1,
+   "distances": 38
+  },
+  "extHosts": [
+   "www.openstreetmap.org"
+  ],
+  "textLen": 2887,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "things cat",
+  "path": "/things/culture",
+  "status": 200,
+  "headings": [
+   "H1:Culture",
+   "H3:Makronissos Beach",
+   "H3:Ayia Napa Monastery",
+   "H3:Profitis Ilias Chapel",
+   "H3:Aphrodite's Rock",
+   "H3:Kato Paphos Archaeological Park",
+   "H3:Tombs of the Kings",
+   "H3:Paphos Harbour and Castle",
+   "H3:Lefkara",
+   "H3:Choirokoitia",
+   "H3:Hala Sultan Tekke",
+   "H3:Church of Saint Lazarus",
+   "H3:Palaipafos and the Sanctuary of Aphrodite",
+   "H3:Agios Nikolaos tis Stegis",
+   "H3:Agios Ioannis Lampadistis Monastery",
+   "H3:Panagia Phorviotissa (Asinou)",
+   "H3:Panagia tou Araka",
+   "H3:Panagia tou Moutoulla",
+   "H3:Archangelos Michael Church, Pedoulas",
+   "H3:Timios Stavros Church, Pelendri",
+   "H3:Panagia Podithou",
+   "H3:Stavros tou Agiasmati",
+   "H3:Metamorfosis tou Sotiros (Ayia Sotira), Palaichori",
+   "H3:Maa-Palaiokastro",
+   "H3:Agios Georgios Archaeological Site",
+   "H3:Kourion Archaeological Site",
+   "H3:Sanctuary of Apollo Hylates",
+   "H3:Kolossi Castle",
+   "H3:Amathous Archaeological Site",
+   "H3:Ancient Kition",
+   "H3:Kalavasos-Tenta",
+   "H3:Idalion Archaeological Site",
+   "H3:Tamassos Archaeological Site",
+   "H3:Makronissos Tombs",
+   "H3:Kykkos Monastery",
+   "H3:Machairas Monastery",
+   "H3:Stavrovouni Monastery",
+   "H3:Trooditissa Monastery",
+   "H3:Timios Stavros Monastery, Omodos",
+   "H3:Agios Neophytos Monastery",
+   "H3:Chrysorrogiatissa Monastery",
+   "H3:Agia Moni Monastery",
+   "H3:Cyprus Museum",
+   "H3:Famagusta Gate",
+   "H3:Laiki Geitonia",
+   "H3:Kakopetria Old Village"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "things": 1,
+   "place": 47
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 5496,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "essentials",
+  "path": "/essentials",
+  "status": 200,
+  "headings": [
+   "H1:Essentials",
+   "H2:Ayia Napa",
+   "H2:Protaras & Eastern Villages",
+   "H2:Paphos",
+   "H2:Polis, Latchi & Akamas",
+   "H2:Limassol & Wine Villages",
+   "H2:Larnaca & Villages",
+   "H2:Nicosia",
+   "H2:Troodos & Mountain Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "duty": 1,
+   "essentials": 48
+  },
+  "extHosts": [],
+  "textLen": 1320,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "essentials area",
+  "path": "/essentials/protaras",
+  "status": 200,
+  "headings": [
+   "H1:Pharmacies in Protaras & Eastern Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 15,
+   "duty": 1,
+   "pharmacy": 37
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 2760,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "buses index",
+  "path": "/buses",
+  "status": 200,
+  "headings": [
+   "H1:Buses",
+   "H2:Buses near you",
+   "H2:To and from the airports",
+   "H2:Every route"
+  ],
+  "linkTypes": {
+   "around": 1
+  },
+  "extHosts": [
+   "www.publictransport.com.cy",
+   "www.pafosbuses.com",
+   "booking.kapnosairportshuttle.com",
+   "limassolairportexpress.eu",
+   "osea.com.cy",
+   "limassolbuses.com",
+   "intercity-buses.com",
+   "www.motionbuscard.org.cy"
+  ],
+  "textLen": 2037,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "eat cuisine",
+  "path": "/eat-drink/paphos/fish-seafood",
+  "status": 200,
+  "headings": [
+   "H1:Fish and seafood restaurants in Paphos",
+   "H2:More in Paphos"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "eat-drink": 19,
+   "listing(biz/poi)": 16
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 2135,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "explore",
+  "path": "/explore",
+  "status": 200,
+  "headings": [
+   "H1:Explore Cyprus",
+   "H2:This weekend",
+   "H3:Agros Christmas Village",
+   "H3:Christmas Strawberry Land, Deryneia",
+   "H2:Pick an area"
+  ],
+  "linkTypes": {
+   "explore": 1,
+   "events": 3,
+   "festivals": 1,
+   "update": 1,
+   "place": 1,
+   "guide": 1,
+   "beaches": 1,
+   "things": 2,
+   "must-see": 1,
+   "destination": 9
+  },
+  "extHosts": [
+   "en.politis.com.cy"
+  ],
+  "textLen": 1399,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "stay index",
+  "path": "/stay",
+  "status": 200,
+  "headings": [
+   "H1:Where to stay",
+   "H2:By area"
+  ],
+  "linkTypes": {
+   "stay": 16
+  },
+  "extHosts": [],
+  "textLen": 823,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "hotels-near index",
+  "path": "/hotels-near",
+  "status": 200,
+  "headings": [
+   "H1:Hotels near the beach",
+   "H2:Ayia Napa",
+   "H2:Protaras & Eastern Villages",
+   "H2:Paphos",
+   "H2:Polis, Latchi & Akamas",
+   "H2:Limassol & Wine Villages",
+   "H2:Larnaca & Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 7,
+   "hotels-near": 69
+  },
+  "extHosts": [],
+  "textLen": 5870,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "duty index",
+  "path": "/pharmacies-on-duty",
+  "status": 200,
+  "headings": [
+   "H1:Pharmacies on duty tonight"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 1,
+   "duty": 5
+  },
+  "extHosts": [],
+  "textLen": 721,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "list-your-business",
+  "path": "/list-your-business",
+  "status": 200,
+  "headings": [
+   "H1:List your business",
+   "H2:Already licensed? You're probably here.",
+   "H2:Something out of date?"
+  ],
+  "linkTypes": {
+   "other:": 1
+  },
+  "extHosts": [],
+  "textLen": 765,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "search",
+  "path": "/search",
+  "status": 200,
+  "headings": [
+   "H1:Search",
+   "H2:Find nearby"
+  ],
+  "linkTypes": {
+   "beaches": 1,
+   "eat-drink": 1,
+   "must-see": 1,
+   "duty": 1,
+   "essentials": 1,
+   "buses": 1,
+   "petrol": 1,
+   "stay": 1
+  },
+  "extHosts": [],
+  "textLen": 226,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "experience",
+  "path": "/experiences/x",
+  "status": 404,
+  "headings": [
+   "H1:Page not found"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:search": 1
+  },
+  "extHosts": [],
+  "textLen": 68,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "destination 2",
+  "path": "/destinations/troodos",
+  "status": 200,
+  "headings": [
+   "H1:Troodos & Mountain Villages",
+   "H2:Must-see",
+   "H3:More to see",
+   "H2:Stay",
+   "H3:Closest to the sea",
+   "H3:Staying here, or thinking about it?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 1,
+   "place": 19,
+   "attraction": 6,
+   "stay": 1,
+   "listing(biz/poi)": 6
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 2786,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "locality 2",
+  "path": "/destinations/paphos/coral-bay",
+  "status": 200,
+  "headings": [
+   "H1:Coral Bay (Pegeia)",
+   "H2:Must-see",
+   "H2:Beaches",
+   "H2:Bars nearby",
+   "H2:Places to eat",
+   "H2:Places to stay",
+   "H3:Staying here, or thinking about it?",
+   "H2:Getting around"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 6,
+   "place": 1,
+   "beaches": 1,
+   "beach-listing": 2,
+   "listing(biz/poi)": 18,
+   "stay": 1,
+   "buses": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.pafosbuses.com"
+  ],
+  "textLen": 2332,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "hotel 2",
+  "path": "/listing/cy-00151",
+  "status": 200,
+  "headings": [
+   "H1:Castle Club",
+   "H2:Details",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 1,
+   "listing(biz/poi)": 6,
+   "beach-listing": 6,
+   "other:list-your-business#update": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "www.openstreetmap.org"
+  ],
+  "textLen": 1058,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "beach 3",
+  "path": "/listing/bea-01027",
+  "status": 404,
+  "headings": [
+   "H1:Page not found"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:search": 1
+  },
+  "extHosts": [],
+  "textLen": 68,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "restaurant 2",
+  "path": "/listing/cy-02101",
+  "status": 200,
+  "headings": [
+   "H1:La Patisserie Panayiotis Ice Cream Boutique",
+   "H2:Details",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 1,
+   "listing(biz/poi)": 4,
+   "supermarket": 1,
+   "pharmacy": 1,
+   "place": 1,
+   "attraction": 4,
+   "other:list-your-business#update": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "overturemaps.org"
+  ],
+  "textLen": 1217,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "eat area 2",
+  "path": "/eat-drink/ayianapa",
+  "status": 200,
+  "headings": [
+   "H1:Eat and drink in Ayia Napa",
+   "H2:By cuisine",
+   "H2:Restaurants and cafés",
+   "H2:Going out"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "eat-drink": 23
+  },
+  "extHosts": [],
+  "textLen": 727,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "weather month 2",
+  "path": "/weather/july",
+  "status": 200,
+  "headings": [
+   "H1:Cyprus in July",
+   "H2:Area by area",
+   "H2:Can you swim in Cyprus in July?",
+   "H2:How warm is Cyprus in July?",
+   "H2:Does it rain in Cyprus in July?",
+   "H2:What should I pack for Cyprus in July?",
+   "H2:What is Troodos like in July?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "weather": 4,
+   "destination": 8,
+   "guide": 1
+  },
+  "extHosts": [
+   "en.wikipedia.org"
+  ],
+  "textLen": 1651,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "update 2",
+  "path": "/updates/christmas-villages-and-markets-open",
+  "status": 200,
+  "headings": [
+   "H1:Christmas villages and markets are open",
+   "H2:What it means for you",
+   "H2:More Island Updates"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "update": 5,
+   "events": 1
+  },
+  "extHosts": [
+   "cyprus-mail.com",
+   "www.en.politis.com.cy"
+  ],
+  "textLen": 1983,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "guide 3",
+  "path": "/guides/larnaca-airport-to-ayia-napa-and-protaras",
+  "status": 200,
+  "headings": [
+   "H1:Larnaca Airport to Ayia Napa and Protaras",
+   "H2:The three ways to do it",
+   "H2:By shuttle: the easy option",
+   "H2:By bus: the budget option",
+   "H2:By taxi: the late-flight option",
+   "H2:Which one should you choose?",
+   "H2:Before you go",
+   "H2:Rather be met at arrivals?",
+   "H2:Read next"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "guide": 3,
+   "stay": 2,
+   "partner": 1
+  },
+  "extHosts": [
+   "goairporttransfers.com",
+   "www.facebook.com",
+   "kapnosairportshuttle.com",
+   "intercity-buses.com",
+   "www.publictransport.com.cy",
+   "cyprus-mail.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 5413,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "route 2",
+  "path": "/distances/larnaca-airport-to-ayia-napa",
+  "status": 200,
+  "headings": [
+   "H1:Larnaca Airport to Ayia Napa",
+   "H2:Getting there",
+   "H2:Compare"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "distances": 2,
+   "guide": 1
+  },
+  "extHosts": [],
+  "textLen": 520,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "hotels-near 2",
+  "path": "/hotels-near/coral-bay-beach",
+  "status": 200,
+  "headings": [
+   "H1:Hotels near Coral Bay Beach",
+   "H2:A short walk to the beach",
+   "H2:A little further",
+   "H2:Hotels near other beaches close by",
+   "H2:Getting to Paphos"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 2,
+   "hotels-near": 6,
+   "beach-listing": 1,
+   "listing(biz/poi)": 8,
+   "distances": 3
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 1384,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "stay area 2",
+  "path": "/stay/paphos",
+  "status": 200,
+  "headings": [
+   "H1:Where to stay in Paphos",
+   "H2:Choose by beach",
+   "H2:Closest to the sea",
+   "H2:Not mapped yet",
+   "H3:Staying here, or thinking about it?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 9,
+   "hotels-near": 17,
+   "listing(biz/poi)": 134
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 9477,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "bus stop 2",
+  "path": "/buses/stop/bus-10-3781",
+  "status": 200,
+  "headings": [
+   "H1:Dali Health Centre",
+   "H2:Next buses",
+   "H2:Routes from this stop",
+   "H2:Near this stop",
+   "H3:Beaches nearby",
+   "H3:Sights nearby",
+   "H3:Eat & drink nearby"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "buses": 3,
+   "beaches": 1,
+   "listing(biz/poi)": 5,
+   "supermarket": 1,
+   "pharmacy": 1,
+   "beach-listing": 4,
+   "place": 2,
+   "attraction": 2
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.publictransport.com.cy"
+  ],
+  "textLen": 1959,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ }
+]

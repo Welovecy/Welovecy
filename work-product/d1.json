@@ -1,0 +1,208 @@
+[
+ {
+  "u": "/",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "h1": [
+   "Ask Cyprus anything."
+  ],
+  "h2": [
+   "Island Updates",
+   "Staying somewhere? See what's around you.",
+   "Staying at Olympic Lagoon Olympic Lagoon ?",
+   "Where to?",
+   "Beaches to start with",
+   "Must-see",
+   "Explore by interest",
+   "How well do you know Cyprus?",
+   "Ask the people who live here."
+  ],
+  "words": 558,
+  "intLinks": 39,
+  "uniqLinks": 36,
+  "linkPrefixes": [
+   "/updates",
+   "/pharmacies-on-duty",
+   "/weather",
+   "/petrol",
+   "/beaches",
+   "/eat-drink",
+   "/buses",
+   "/winter",
+   "/listing",
+   "/destinations",
+   "/places",
+   "/must-see",
+   "/things",
+   "/quiz"
+  ],
+  "overflow": false,
+  "docH": 5181,
+  "buttons": [
+   "Pharmacies open tonight",
+   "Fuel this week",
+   "What's on this weekend",
+   "Rainy day ideas",
+   "Where am I? Your town and the next bus ›",
+   "Wealthy officials and aristocrats, not kings",
+   "Crusader knights",
+   "Roman emperors",
+   "Every king of Cyprus"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 21
+ },
+ {
+  "u": "/places/cape-greco",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "title": "Cape Greco, Ayia Napa · We Love Cyprus",
+  "h1": [
+   "Cape Greco"
+  ],
+  "h2": [
+   "Why go",
+   "What you'll find",
+   "Getting there",
+   "Direct buses to Cape Greco",
+   "Practical",
+   "Walks from here",
+   "Around here",
+   "You might also like"
+  ],
+  "words": 377,
+  "intLinks": 20,
+  "uniqLinks": 16,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/places",
+   "/listing"
+  ],
+  "overflow": false,
+  "docH": 4319,
+  "buttons": [
+   "Save",
+   "Share",
+   "Ask",
+   "From where I am",
+   "How long do I need at Cape Greco? ›",
+   "How do I get to Cape Greco? ›",
+   "What else is near Cape Greco? ›",
+   "Beaches",
+   "Sights",
+   "Eat & drink"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 5
+ },
+ {
+  "u": "/listing/cy-02787",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/speed-insights/script.js' because its MIME type ('text/htm"
+  ],
+  "title": "Cap St. Georges, 5-star hotel in Agios Georgios · We Love Cyprus",
+  "h1": [
+   "Cap St. Georges"
+  ],
+  "h2": [
+   "Details",
+   "Around this hotel"
+  ],
+  "words": 242,
+  "intLinks": 16,
+  "uniqLinks": 14,
+  "linkPrefixes": [
+   "/",
+   "/stay",
+   "/listing",
+   "/pharmacies-on-duty",
+   "/list-your-business#update"
+  ],
+  "overflow": false,
+  "docH": 3155,
+  "buttons": [
+   "Save",
+   "Share",
+   "I'm staying here",
+   "What's walkable from Cap St. Georges? ›",
+   "How do I get from the airport to Cap St. Georges? ›",
+   "Best beach near Cap St. Georges? ›",
+   "Beaches",
+   "Sights",
+   "Eat & drink"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 1
+ },
+ {
+  "u": "/destinations/ayianapa",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Ayia Napa, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "h1": [
+   "Ayia Napa"
+  ],
+  "h2": [
+   "Start here",
+   "Sights",
+   "Beaches",
+   "Eat & drink",
+   "Stay",
+   "Getting to Ayia Napa",
+   "Weather",
+   "Plan your visit",
+   "Continue exploring"
+  ],
+  "words": 887,
+  "intLinks": 54,
+  "uniqLinks": 54,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/places",
+   "/listing",
+   "/must-see#ms-ayianapa",
+   "/beaches",
+   "/stay",
+   "/distances",
+   "/weather",
+   "/buses",
+   "/eat-drink",
+   "/essentials",
+   "/pharmacies-on-duty",
+   "/practical#emergency"
+  ],
+  "overflow": false,
+  "docH": 7904,
+  "buttons": [
+   "Save"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 19
+ }
+]

@@ -22,3 +22,39 @@ listing around {"lcp":3072,"cls":0.0079,"tbt":959,"kb":805,"js":212.9,"n":87,"ht
 stay index {"lcp":712,"cls":0.009,"tbt":411,"kb":517.8,"js":162.8,"n":65,"html":14.3,"ov":0,"err":4}
 stay area {"lcp":1060,"cls":0.007,"tbt":904,"kb":1521,"js":155.5,"n":152,"html":26.3,"ov":0,"err":4}
 hotels-near {"lcp":696,"cls":0.0083,"tbt":1254,"kb":588.4,"js":172,"n":77,"html":12.2,"ov":0,"err":4}
+eat-drink area {"lcp":720,"cls":0.0077,"tbt":903,"kb":543.2,"js":152.6,"n":79,"html":10.5,"ov":0,"err":4}
+eat-drink cuisine {"lcp":768,"cls":0.0082,"tbt":1425,"kb":615.5,"js":152.1,"n":68,"html":17.2,"ov":0,"err":4}
+essentials {"lcp":1444,"cls":0.0076,"tbt":299,"kb":798.1,"js":149.4,"n":103,"html":10.5,"ov":0,"err":4}
+essentials area/kind {"lcp":736,"cls":0.0076,"tbt":548,"kb":587.5,"js":152.4,"n":78,"html":11.4,"ov":0,"err":4}
+around {"lcp":756,"cls":0.0076,"tbt":530,"kb":354.8,"js":157.5,"n":38,"html":12.4,"ov":0,"err":4}
+buses index {"lcp":700,"cls":0.0072,"tbt":343,"kb":415.8,"js":156.9,"n":54,"html":46.6,"ov":0,"err":4}
+bus stop {"lcp":904,"cls":0.0078,"tbt":1101,"kb":575.1,"js":162.2,"n":84,"html":13.4,"ov":0,"err":4}
+petrol {"lcp":660,"cls":0.0073,"tbt":1015,"kb":594.7,"js":183.1,"n":74,"html":21.1,"ov":0,"err":4}
+pharmacies on duty {"lcp":716,"cls":0.0078,"tbt":482,"kb":443.2,"js":154.3,"n":60,"html":9.9,"ov":0,"err":4}
+pharmacies district {"lcp":744,"cls":0.0076,"tbt":830,"kb":472.6,"js":155,"n":68,"html":11.7,"ov":0,"err":4}
+weather index {"lcp":2016,"cls":0.0076,"tbt":194,"kb":498.8,"js":153.5,"n":71,"html":10.4,"ov":0,"err":5}
+weather month {"lcp":720,"cls":0.0078,"tbt":221,"kb":525.1,"js":170.5,"n":68,"html":11.4,"ov":0,"err":4}
+know before you go {"lcp":696,"cls":0.0078,"tbt":425,"kb":408.3,"js":149.4,"n":54,"html":22.4,"ov":0,"err":4}
+practical {"lcp":1332,"cls":0.0076,"tbt":245,"kb":396.7,"js":149.4,"n":53,"html":10.4,"ov":0,"err":4}
+living in cyprus {"lcp":860,"cls":0.0077,"tbt":146,"kb":397.6,"js":149.4,"n":53,"html":13,"ov":0,"err":4}
+cyprus history {"lcp":644,"cls":0.0076,"tbt":157,"kb":421.5,"js":149.4,"n":57,"html":11.3,"ov":0,"err":4}
+guides index {"lcp":748,"cls":0.0078,"tbt":1360,"kb":462.5,"js":149.4,"n":58,"html":19.8,"ov":0,"err":4}
+guide {"lcp":692,"cls":0.0077,"tbt":372,"kb":437.9,"js":149.8,"n":60,"html":15.5,"ov":0,"err":4}
+distances index {"lcp":792,"cls":0.0078,"tbt":256,"kb":618.9,"js":149.4,"n":92,"html":14.4,"ov":0,"err":4}
+distance route {"lcp":788,"cls":0.0077,"tbt":420,"kb":438.6,"js":169.1,"n":59,"html":9.8,"ov":0,"err":4}
+things index {"lcp":708,"cls":0.0076,"tbt":316,"kb":451,"js":156.9,"n":62,"html":9.6,"ov":0,"err":4}
+things category {"lcp":884,"cls":0.0075,"tbt":157,"kb":466.4,"js":153,"n":67,"html":11.1,"ov":0,"err":4}
+unesco {"lcp":668,"cls":0.008,"tbt":288,"kb":547.6,"js":168.9,"n":73,"html":14.6,"ov":0,"err":4}
+wine {"lcp":856,"cls":0.0077,"tbt":334,"kb":513.2,"js":169.7,"n":65,"html":14.3,"ov":0,"err":4}
+winter {"lcp":756,"cls":0.0014,"tbt":449,"kb":603.9,"js":151.1,"n":84,"html":21.6,"ov":0,"err":4}
+quiz {"lcp":1832,"cls":0.011,"tbt":73,"kb":396.1,"js":149.4,"n":56,"html":9,"ov":0,"err":4}
+search {"lcp":676,"cls":0.0077,"tbt":608,"kb":1209.3,"js":172.4,"n":44,"html":9.4,"ov":0,"err":4}
+saved {"lcp":2668,"cls":0.007,"tbt":577,"kb":284.1,"js":160.9,"n":32,"html":13.2,"ov":0,"err":4}
+maker {"lcp":748,"cls":0.0079,"tbt":282,"kb":459.8,"js":184.1,"n":62,"html":10.6,"ov":0,"err":4}
+partner page {"lcp":3536,"cls":0.0079,"tbt":247,"kb":792.8,"js":189,"n":65,"html":14.3,"ov":0,"err":4}
+about {"lcp":712,"cls":0.0079,"tbt":164,"kb":430.4,"js":183.6,"n":56,"html":9.3,"ov":0,"err":4}
+list your business {"lcp":812,"cls":0.0089,"tbt":320,"kb":396.3,"js":149.4,"n":54,"html":9.5,"ov":0,"err":4}
+credits {"lcp":836,"cls":0.0086,"tbt":2035,"kb":403.3,"js":149.4,"n":57,"html":25.4,"ov":0,"err":4}
+stories {"lcp":628,"cls":0.0083,"tbt":134,"kb":399.9,"js":153,"n":54,"html":9.2,"ov":0,"err":4}
+offline {"lcp":632,"cls":0.0077,"tbt":413,"kb":412.4,"js":161,"n":54,"html":8.6,"ov":0,"err":4}
+404 {"lcp":668,"cls":0.0078,"tbt":179,"kb":409.2,"js":157.9,"n":57,"html":8.5,"ov":0,"err":5}

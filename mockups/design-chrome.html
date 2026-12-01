@@ -1,0 +1,42 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calmer phone chrome</title><style>/* Low-fidelity mockup base: grey boxes, real copy, no decoration. Copied inline into each mockup. */
+:root{--bg:#FBFAF7;--fg:#1D1D1F;--muted:#5D5D62;--line:#E3E0D8;--box:#D9D6CF;--box2:#ECEAE4;--accent:#0A64A6;--warn:#7A2E12}
+*{box-sizing:border-box}body{margin:0;background:#e9e7e2;font:16px/1.45 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--fg)}
+.phone{width:390px;margin:0 auto;background:var(--bg);min-height:844px;position:relative;padding-bottom:84px}
+.note{font:12px/1.4 monospace;background:#FFF6D6;color:#5a4500;padding:8px 12px;border-bottom:1px solid #e6d9a6}
+.hdr{height:52px;display:flex;align-items:center;gap:10px;padding:0 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.hdr b{font-size:17px}.hdr .sp{flex:1}.ic{width:36px;height:36px;border-radius:50%;background:var(--box2);display:grid;place-items:center;font-size:12px;color:var(--muted)}
+.dot{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:15px;background:#FBE3D6;color:var(--warn);font-size:12px;font-weight:600}
+.box{background:var(--box);border-radius:16px;display:grid;place-items:center;color:#77736b;font:12px monospace}
+.pad{padding:0 16px}.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt24{margin-top:24px}
+h1{font-size:30px;line-height:1.08;letter-spacing:-.02em;margin:0}h2{font-size:21px;margin:0;letter-spacing:-.01em}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.glance{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.glance div{padding:10px;border-right:1px solid var(--line);font-size:13px}.glance div:last-child{border-right:0}.glance b{display:block;font-size:17px}
+.acts{display:flex;gap:8px}.acts span{flex:1;height:48px;border-radius:12px;background:var(--box2);display:grid;place-items:center;font-size:13px;font-weight:600}
+.acts span.p{background:var(--accent);color:#fff}
+.seg{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:0 16px;scrollbar-width:none}
+.seg span{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);display:inline-flex;align-items:center;font-size:14px;background:#fff}
+.seg span.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row .t{flex:1;min-width:0}.row .t b{display:block;font-size:16px}.row .t small{color:var(--muted);font-size:13px}
+.thumb{width:56px;height:56px;border-radius:10px;background:var(--box);flex:none}
+.lead{font-weight:600;font-size:13px;color:var(--accent)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:72px;border-top:1px solid var(--line);background:var(--bg);display:flex;justify-content:space-around;align-items:center;font-size:11px;color:var(--muted)}
+.tabbar div{display:grid;justify-items:center;gap:4px}.tabbar i{width:24px;height:24px;border-radius:7px;background:var(--box2);display:block}
+.tabbar .ask i{width:44px;height:44px;border-radius:50%;background:var(--accent)}.tabbar .on{color:var(--accent);font-weight:600}
+.card{border:1px solid var(--line);border-radius:16px;background:#fff;padding:14px}
+.anno{font:12px/1.4 monospace;color:#8a5a00;margin:6px 0 0}
+</style></head><body><div class="phone"><div class="note">MOCKUP 1: calmer phone chrome. Before: header 64 + warning bar 38 + tab bar 72 + floating "Ask Aphrodite" pill over content (about 200px of 844 always taken, pill covers buttons). After: warning as a header chip that opens the update, Ask as the centre tab (merges Search), no floating pill.</div>
+<div class="hdr"><b>We Love Cyprus</b><span class="sp"></span><span class="dot">● Storm warning</span><span class="ic">☰</span></div>
+<p class="anno pad">The chip shows only while a warning is in force and on pages for the affected areas; tap opens the Island Update.</p>
+<div class="pad mt16"><div class="eyebrow">Beach · Ayia Napa</div><h1 class="mt8">Nissi Bay</h1></div>
+<div class="box mt16" style="height:420px;margin:16px">page content keeps 640px of the screen instead of about 560px</div>
+<div style="position:absolute;left:16px;right:16px;bottom:84px" class="card">
+  <b>Ask or search</b>
+  <div class="mt8" style="height:44px;border-radius:22px;background:var(--box2);display:flex;align-items:center;padding:0 14px" class="muted small">Is Nissi Bay good for kids?</div>
+  <div class="row"><div class="t"><b>Nissi Bay</b><small>Beach · this page</small></div></div>
+  <div class="row" style="border:0"><div class="t"><b>Ask Aphrodite</b><small>"Is Nissi Bay good for kids?" with this page as context</small></div></div>
+</div>
+<div class="tabbar"><div><i></i>Home</div><div class="on"><i></i>Explore</div><div class="ask"><i></i>Ask</div><div><i></i>Saved</div><div><i></i>Around</div></div>
+</div></body></html>

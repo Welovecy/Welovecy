@@ -1,0 +1,14 @@
+flowchart TD
+  classDef pain fill:#fde2e1,stroke:#c0392b,color:#222
+  classDef ok fill:#e3f4e8,stroke:#2e7d4f,color:#222
+  classDef best fill:#e1ecfb,stroke:#1f5fae,color:#222
+  A["Evening, sofa, UK · couple, 1 child (6)<br/>'Paphos or Protaras for May half-term?'"] --> B["Taps WLC Facebook post:<br/>/destinations/paphos"]
+  B --> C["First screen = full-bleed photo + name only<br/>who Paphos suits is never said"]:::pain
+  C --> D["11.5 screens: sights, beaches A to Z<br/>(Alykes first, not the best), 6 hotel rows"]:::pain
+  D --> E["Wants to compare: menu has no Destinations,<br/>search for 'paphos or protaras' finds nothing"]:::pain
+  E --> F["Back, Explore tab, Pick an area, Protaras<br/>another 10-screen page, different order"]:::pain
+  F --> G["The answer exists: 'Which area suits your trip'<br/>in Know before you go, 7 screens down a 15-screen page"]:::pain
+  G --> H["Leaves to Google / TripAdvisor"]:::pain
+  B -. "best journey" .-> X["Top of every destination: 'Best for' line from knowledge.json areas<br/>+ 'Compare with Protaras / Ayia Napa' chips"]:::best
+  X -.-> Y["/compare: month weather, sea, beaches with lifeguards and playgrounds,<br/>no-car score, airport time, hotels near the best beach"]:::best
+  Y -.-> Z["Save both, share with partner (Saved + share link)"]:::best
