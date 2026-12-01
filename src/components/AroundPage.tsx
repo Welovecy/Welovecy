@@ -9,15 +9,15 @@ import { EssentialsGrid } from "./Essentials";
 import { AroundExplorer } from "./AroundExplorer";
 import { FeaturedBlock } from "./Cards";
 import { FromBase } from "./FromBase";
-import { StayHere } from "./StayHere";
+import { StartHere, StayHere } from "./StayHere";
 import { BusesNear } from "./Buses";
 import { InHotel } from "./InHotel";
 
 const TOWN: Record<string, string> = { ayianapa: "Ayia Napa", protaras: "Protaras", paphos: "Paphos", limassol: "Limassol", larnaca: "Larnaca", nicosia: "Nicosia" };
 
-interface Props { ll: LL; name: string; sub: string; back: string; skip: string; stay?: Base }
+interface Props { ll: LL; name: string; sub: string; back: string; skip: string; stay?: Base; start?: Base }
 
-export function AroundPage({ ll, name, sub, back, skip, stay }: Props) {
+export function AroundPage({ ll, name, sub, back, skip, stay, start }: Props) {
   const a = aroundData(ll, skip);
   const dest = getDest(a.dest);
   return (
@@ -27,10 +27,10 @@ export function AroundPage({ ll, name, sub, back, skip, stay }: Props) {
         <div className="around-head">
           <p className="eyebrow">{stay ? sub : `Exploring around · ${sub}`}</p>
           <h1>{name}</h1>
-          <FromBase ll={ll} skip={stay?.id} />
+          <FromBase ll={ll} skip={(stay ?? start)?.id} />
           <div className="actions">
-            {stay ? <StayHere base={stay} /> : null}
-            <a className={`btn ${stay ? "btn-ghost" : "btn-primary"}`} href={directionsTo(ll)} target="_blank" rel="noopener noreferrer">Get directions</a>
+            {stay ? <StayHere base={stay} /> : start ? <StartHere base={start} /> : null}
+            <a className={`btn ${stay || start ? "btn-ghost" : "btn-primary"}`} href={directionsTo(ll)} target="_blank" rel="noopener noreferrer">Get directions</a>
             <Link className="btn btn-ghost" href={back}>{stay ? "Hotel details" : "About this place"}</Link>
           </div>
         </div>

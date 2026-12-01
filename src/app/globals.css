@@ -1322,6 +1322,15 @@ details.fold[open] summary{display:none}
 .stop-dir.big{font-size:17px;margin-top:4px}
 .stop-name a{color:inherit;text-decoration:none}
 .stop-name a:hover{text-decoration:underline}
+.dbus{display:grid;gap:12px}
+.dbus .dsec-h{margin:0}
+.dbus-out{min-height:84px}
+.here-row-t small.dbus-l{white-space:normal;line-height:1.35}
+.dbus-list{list-style:none;margin:0;padding:0;border-radius:var(--r-md);background:var(--surface);overflow:hidden}
+.dbus-list li+li{border-top:1px solid var(--line)}
+.dbus-row{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 14px;color:var(--fg);text-decoration:none;transition:background-color var(--duration-quick) var(--ease-smooth-out)}
+.dbus-row:hover{background:color-mix(in srgb,var(--fg) 4%,transparent)}
+@media (prefers-reduced-motion:reduce){.dbus-row{transition:none}}
 .bnm{display:grid;gap:12px;padding-block:0}
 .bnm-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .bnm-head .sheet-h{margin:0}
@@ -1453,7 +1462,7 @@ details.fold[open] summary{display:none}
 @media (min-width:900px){
   .app-title{font-size:52px}
   .app-sub{font-size:15px}
-  .stop-routes,.around-head,.btn.wide,.busroute,.bus-search,.bus-areas,.app-page .app-head .picker,.busfind,.bus-tip,.bnm,.bus-card,.nb,.nb-sec>*,.wn-list,.know-list,.history,.ex-ev,.ex-wk,.mpick,.fp,.fp-more,
+  .stop-routes,.around-head,.btn.wide,.busroute,.bus-search,.bus-areas,.app-page .app-head .picker,.busfind,.bus-tip,.bnm,.dbus,.bus-card,.nb,.nb-sec>*,.wn-list,.know-list,.history,.ex-ev,.ex-wk,.mpick,.fp,.fp-more,
   .near-group,.rows,.panel,.clim-tip,.sources,.ask-about,.faqs,.duty-list,.petrol-list,.bx-list,.bx-ask,
   main p.tag,main p.hint,main p.lead,main p.muted.small,main p.nb-note{max-width:760px}
 }

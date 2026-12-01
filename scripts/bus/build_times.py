@@ -9,7 +9,7 @@ Stops where a trip only ends (drop off only) are left out. Stops north of the li
 data/bus.json and are skipped.
 """
 import csv, gzip, io, json, math, sys, zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 
 FEEDS = [2, 4, 5, 6, 9, 10, 11]
@@ -61,6 +61,8 @@ def main(folder):
 
     route_names = {}
     out = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # stop -> (route,to,op,col) -> svc -> [mins]
+    pos = defaultdict(lambda: defaultdict(Counter))
+    ends = defaultdict(set)  # stop -> "route|to" of trips that finish here  # stop -> (route,to,op,col) -> position along the trip -> trips
     for n in FEEDS:
         z = zipfile.ZipFile(f"{folder}/gtfs_{n}.zip")
         stops = {r["stop_id"]: r for r in read(z, "stops.txt")}
@@ -82,22 +84,25 @@ def main(folder):
             key = (rt["route_short_name"], to, OP[str(n)], rt.get("route_color") or "")
             sk = f"{n}:{t['service_id']}"
             if sk not in mask: continue
-            for r in rows[:-1]:
+            if lid: ends[lid].add(f"{rt['route_short_name']}|{to}")
+            for i, r in enumerate(rows[:-1]):
                 if r.get("pickup_type") == "1": continue
                 s = sid.get(r["stop_id"])
                 if not s: continue
                 hh, mm, _ = r["departure_time"].split(":")
                 if s == lid: continue  # loops back to the same stop
                 out[s][key][sk].append(int(hh) * 60 + int(mm))
+                pos[s][key][i] += 1
         z.close()
 
     stops_out = {}
     for s, groups in out.items():
         rows = []
         for (r, to, op, col), svcs in sorted(groups.items()):
-            rows.append([r, to, op, col, {k: " ".join(str(m) for m in sorted(set(v))) for k, v in svcs.items()}])
+            # 6th field: the stop's usual position along the trip, so two stops on one route can be put in order
+            rows.append([r, to, op, col, {k: " ".join(str(m) for m in sorted(set(v))) for k, v in svcs.items()}, pos[s][(r, to, op, col)].most_common(1)[0][0]])
         stops_out[s] = rows
-    doc = {"v": sorted(feeds), "d0": start.isoformat(), "days": days, "svc": mask, "stops": stops_out,
+    doc = {"v": sorted(feeds), "d0": start.isoformat(), "days": days, "svc": mask, "stops": stops_out, "ends": {k: sorted(v) for k, v in sorted(ends.items())},
            "src": {"t": "Ministry of Transport, Communications and Works, via Motion Bus Card open data (CC BY 4.0)",
                    "u": "https://www.motionbuscard.org.cy/opendata"}}
     raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode()

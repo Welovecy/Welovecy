@@ -48,7 +48,7 @@ export function BusesNearMe() {
           </button>
           {base ? (
             <button type="button" className={`bnm-btn${(st.s === "ok" || st.s === "none") && st.from.how === "base" ? " is-on" : ""}`} onClick={() => show({ how: "base", ll: base.ll, label: base.n })}>
-              Near my hotel
+              Near {base.kind === "start" ? (base.n.length > 22 ? "my start" : base.n) : "my hotel"}
             </button>
           ) : <Link className="bnm-btn" href="/around">Pick my hotel</Link>}
         </div>

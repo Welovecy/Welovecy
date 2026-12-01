@@ -3,7 +3,9 @@
 export type StopTimes = {
   d0: string; // first day of the timetable, YYYY-MM-DD
   svc: Record<string, string>; // service -> "0101…" one character per day from d0
-  r: [route: string, to: string, op: string, colour: string, times: Record<string, string>][];
+  r: [route: string, to: string, op: string, colour: string, times: Record<string, string>, pos?: number][];
+  /** "route|final stop" of trips that end here */
+  e?: string[];
 };
 
 export type Departure = { route: string; to: string; op: string; colour: string; at: number; stop: string; late?: number }; // late: minutes behind the timetable, when the bus is reporting live

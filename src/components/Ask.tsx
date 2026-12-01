@@ -288,7 +288,7 @@ export function Ask() {
     try {
       const r = await fetch("/api/ask", {
         method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ messages: next.map(({ role, text }) => ({ role, text })), base: base ? { n: base.n, ll: base.ll, href: base.href } : null, page: path }),
+        body: JSON.stringify({ messages: next.map(({ role, text }) => ({ role, text })), base: base ? { n: base.n, ll: base.ll, href: base.href, kind: base.kind } : null, page: path }),
       });
       const j = (await r.json().catch(() => ({}))) as { answer?: string; cards?: Card[]; follow?: string[] };
       const done: Msg[] = [...next, { role: "assistant", text: j.answer || "I couldn't answer just now. Please try again.", cards: j.cards, follow: j.follow, fresh: true }];

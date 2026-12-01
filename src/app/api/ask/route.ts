@@ -41,6 +41,7 @@ const RULES = `You are Aphrodite, the AI guide on welovecy.com (We Love Cyprus),
 You're named after the goddess who, legend says, rose from the sea at Petra tou Romiou. Be warm, a little playful, never cheesy. If asked, say plainly you're an AI guide made by We Love Cyprus.
 
 How to answer:
+- Buses: for "next bus" or "how do I get from A to B by bus", call buses with place (and to). Give the stop, which way it goes, and the next times as listed; say times are the official timetable. Never guess a departure time.
 - Use the tools for any fact about places, distances, pharmacies, buses or weather. Never invent venues, phone numbers, prices, hours or opening days. If the tools don't have it, say so and suggest the page or the venue itself.
 - Be warm, brief and practical, like a friend who lives here. 2 to 6 short lines, or a short list. Plain English. No em dashes.
 - Link to our pages with markdown links [Name](https://welovecy.com/...) using links from tool results only. Put phone numbers as +357 numbers.
@@ -77,7 +78,7 @@ function context(ctx: Ctx) {
   const hour = Number(new Date().toLocaleTimeString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Asia/Nicosia" }));
   return [
     `Today in Cyprus is ${fmtDay(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })} (${today}), around ${hour}:00.`,
-    ctx.base ? `The visitor told the site they are staying at ${ctx.base.n}. "Near me" or "my hotel" means there.` : "You don't know where the visitor is staying. If it matters, ask, or use the page they are on.",
+    ctx.base ? (ctx.base.kind === "start" ? `The visitor chose ${ctx.base.n} as their starting point. "Near me" or "from here" means there.` : `The visitor told the site they are staying at ${ctx.base.n}. "Near me" or "my hotel" means there.`) : "You don't know where the visitor is staying. If it matters, ask, or use the page they are on.",
     pageContext(ctx.page),
   ].filter(Boolean).join("\n");
 }
@@ -157,7 +158,7 @@ export async function POST(req: Request) {
   const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "anon";
   if (limited(ip)) return NextResponse.json({ answer: "That's a lot of questions in a short time. Give it a few minutes and try again." }, { status: 429 });
 
-  let input: { messages?: { role: string; text: string }[]; base?: { n: string; ll: LL; href: string } | null; page?: string };
+  let input: { messages?: { role: string; text: string }[]; base?: { n: string; ll: LL; href: string; kind?: string } | null; page?: string };
   try { input = await req.json(); } catch { return NextResponse.json({ answer: "Something went wrong." }, { status: 400 }); }
 
   const history = (input.messages ?? [])
@@ -170,7 +171,7 @@ export async function POST(req: Request) {
   const b = input.base;
   const ctx: Ctx = {
     base: b && typeof b.n === "string" && Array.isArray(b.ll) && b.ll.length === 2 && b.ll.every((x) => typeof x === "number")
-      ? { n: b.n.slice(0, 100), ll: b.ll, href: typeof b.href === "string" && b.href.startsWith("/") ? b.href : "/around" } : null,
+      ? { n: b.n.slice(0, 100), ll: b.ll, href: typeof b.href === "string" && b.href.startsWith("/") ? b.href : "/around", ...(b.kind === "start" ? { kind: "start" as const } : {}) } : null,
     page: typeof input.page === "string" ? input.page.slice(0, 200) : undefined,
     earlier: history.filter((m) => m.role === "assistant").map((m) => m.content).join("\n").slice(-4000),
   };
