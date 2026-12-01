@@ -40,14 +40,14 @@ Christmas in Cyprus runs long. The lights go up in November, the villages in the
 
 ## The days that matter
 
-| Date | Day | What it means |
-|---|---|---|
-| 24 December | Thursday | Christmas Eve. Shops close by 18:00. Banks stay open. |
-| 25 December | Friday | Christmas Day. Public holiday. |
-| 26 December | Saturday | Boxing Day. Public holiday. |
-| 31 December | Thursday | New Year's Eve. Shops close by 18:00, then the towns count down. |
-| 1 January | Friday | New Year's Day. Public holiday. |
-| 6 January | Wednesday | Epiphany (Fota, or Theophany). Public holiday, and the last day of the Christmas villages. |
+| Day | What it means |
+|---|---|
+| Thu 24 Dec | Christmas Eve. Shops close by 18:00. Banks stay open. |
+| Fri 25 Dec | Christmas Day. Public holiday. |
+| Sat 26 Dec | Boxing Day. Public holiday. |
+| Thu 31 Dec | New Year's Eve. Shops close by 18:00, then the towns count down. |
+| Fri 1 Jan | New Year's Day. Public holiday. |
+| Wed 6 Jan | Epiphany (Fota, or Theophany). Public holiday, and the last day of the Christmas villages. |
 
 On public holidays, offices, banks and most shops close. In the resorts and along the coast, many shops, supermarkets and restaurants stay open, so it's worth checking the place you have in mind. Major archaeological sites close on Christmas Day and New Year's Day.
 
