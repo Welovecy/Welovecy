@@ -16,6 +16,8 @@ sources:
     u: "https://greekcitytimes.com/2026/11/19/cyprus-schengen-membership-july-2027-mitsotakis/"
     date: "2026-11-19"
 related:
+  - t: "Entering Cyprus: passports, visas, Schengen and ETIAS"
+    h: /guides/entering-cyprus-passports-visas-schengen-etias
   - t: "Know before you go: entry rules and practical facts"
     h: /know-before-you-go
 caption: "Is Cyprus joining Schengen? The target is now 1 July 2027, but it isn't decided yet and nothing changes for your trip today. Here's where it stands."
