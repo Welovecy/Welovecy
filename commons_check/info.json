@@ -1,31 +1,1766 @@
 {
- "File:Troodos in winter, Cyprus - panoramio (6).jpg": {
-  "title": "File:Troodos in winter, Cyprus - panoramio (6).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Troodos_in_winter,_Cyprus_-_panoramio_(6).jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg/960px-Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1920,
-  "h": 1280,
-  "artist": "Dmitry Panov",
-  "credit": "https://web.archive.org/web/20161015095221/http://www.panoramio.com/photo/35794217",
+ "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio.jpg": {
+  "title": "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161025173350/http://www.panoramio.com/photo/74071065",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Bay of Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037754",
+   "34.037692"
+  ],
+  "coords": [
+   [
+    35.037754,
+    34.037692
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "A_Golden_Coast_Hotel_öble_-_Bay_of_Golden_Coast_Hotel_-_panoramio.jpg.jpg"
+ },
+ "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (1).jpg": {
+  "title": "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_(1).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161024173121/http://www.panoramio.com/photo/74071079",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Bay of Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037690",
+   "34.038140"
+  ],
+  "coords": [
+   [
+    35.03769,
+    34.03814
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "A_Golden_Coast_Hotel_öble_-_Bay_of_Golden_Coast_Hotel_-_panoramio__1_.jpg.jpg"
+ },
+ "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (2).jpg": {
+  "title": "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_(2).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161024172859/http://www.panoramio.com/photo/74071070",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Bay of Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037756",
+   "34.037869"
+  ],
+  "coords": [
+   [
+    35.037756,
+    34.037869
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "A_Golden_Coast_Hotel_öble_-_Bay_of_Golden_Coast_Hotel_-_panoramio__2_.jpg.jpg"
+ },
+ "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (3).jpg": {
+  "title": "File:A Golden Coast Hotel öble - Bay of Golden Coast Hotel - panoramio (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_(3).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/A_Golden_Coast_Hotel_%C3%B6ble_-_Bay_of_Golden_Coast_Hotel_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161024173013/http://www.panoramio.com/photo/74071073",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Bay of Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037732",
+   "34.038019"
+  ],
+  "coords": [
+   [
+    35.037732,
+    34.038019
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "A_Golden_Coast_Hotel_öble_-_Bay_of_Golden_Coast_Hotel_-_panoramio__3_.jpg.jpg"
+ },
+ "File:Agios Nicolaos Chappel - panoramio.jpg": {
+  "title": "File:Agios Nicolaos Chappel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Agios_Nicolaos_Chappel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Agios_Nicolaos_Chappel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Agios_Nicolaos_Chappel_-_panoramio.jpg/960px-Agios_Nicolaos_Chappel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3253,
+  "h": 2616,
+  "artist": "Pedro Krtička",
+  "credit": "https://web.archive.org/web/20161101070812/http://www.panoramio.com/photo/111271891",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "usage": "Creative Commons Attribution 3.0",
   "attribution_required": "true",
   "restrictions": "",
-  "desc": "Troodos in winter, Cyprus",
-  "date": "21 May 2010 (original upload date)",
+  "desc": "Agios Nicolaos Chappel",
+  "date": "Taken on 16 September 2013",
   "gps": [
-   "34.923335",
-   "32.879966"
+   "35.037604",
+   "34.038112"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2013-09-16|St. Nicholas church (Paralimni)",
+  "prev": "Agios_Nicolaos_Chappel_-_panoramio.jpg.jpg"
+ },
+ "File:Busfahrplan Nicosia - Ayia Napa - Paralimni Sommer 2025.jpg": {
+  "title": "File:Busfahrplan Nicosia - Ayia Napa - Paralimni Sommer 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Busfahrplan_Nicosia_-_Ayia_Napa_-_Paralimni_Sommer_2025.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Busfahrplan_Nicosia_-_Ayia_Napa_-_Paralimni_Sommer_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Busfahrplan_Nicosia_-_Ayia_Napa_-_Paralimni_Sommer_2025.jpg/960px-Busfahrplan_Nicosia_-_Ayia_Napa_-_Paralimni_Sommer_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2084,
+  "h": 3432,
+  "artist": "Betriebsdirektionen in Zypern",
+  "credit": "Belege über Rechnungen, Fahrscheine und Fahrpläne in Zypern 2025-09",
+  "license": "Public domain",
+  "license_url": "",
+  "usage": "Public domain",
+  "attribution_required": "false",
+  "restrictions": "",
+  "desc": "Busfahrplan Nicosia - Ayia Napa - Paralimni Sommer 2025",
+  "date": "2025-08",
+  "gps": [
+   "34.985302",
+   "34.008114"
+  ],
+  "coords": [],
+  "categories": "Text logos|Agia Napa|PD textlogo|Bus transport in Cyprus|Files with coordinates missing SDC location of creation",
+  "prev": "Busfahrplan_Nicosia_-_Ayia_Napa_-_Paralimni_Sommer_2025.jpg.jpg"
+ },
+ "File:Chypre Agia Trias Trinity Beach 13062014 - panoramio.jpg": {
+  "title": "File:Chypre Agia Trias Trinity Beach 13062014 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg/960px-Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "rene boulay",
+  "credit": "https://web.archive.org/web/20161102163453/http://www.panoramio.com/photo/111113468",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Chypre Agia Trias Trinity Beach 13062014",
+  "date": "Taken on 13 June 2014",
+  "gps": [
+   "35.051768",
+   "34.022330"
+  ],
+  "coords": [],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-06-13|Media needing category review as of 14 April 2017|Photos from Panoramio ID 708117",
+  "prev": "Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg.jpg"
+ },
+ "File:Chypre Agia Trias Trinity Beach Le Port13062014 - panoramio.jpg": {
+  "title": "File:Chypre Agia Trias Trinity Beach Le Port13062014 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chypre_Agia_Trias_Trinity_Beach_Le_Port13062014_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Chypre_Agia_Trias_Trinity_Beach_Le_Port13062014_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Chypre_Agia_Trias_Trinity_Beach_Le_Port13062014_-_panoramio.jpg/960px-Chypre_Agia_Trias_Trinity_Beach_Le_Port13062014_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "rene boulay",
+  "credit": "https://web.archive.org/web/20161030162714/http://www.panoramio.com/photo/111113197",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Chypre Agia Trias Trinity Beach Le Port13062014",
+  "date": "Taken on 13 June 2014",
+  "gps": [
+   "35.051017",
+   "34.021810"
+  ],
+  "coords": [],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-06-13|Media needing category review as of 14 April 2017|Photos from Panoramio ID 708117",
+  "prev": "Chypre_Agia_Trias_Trinity_Beach_Le_Port13062014_-_panoramio.jpg.jpg"
+ },
+ "File:Cyprus seascape sunrise.png": {
+  "title": "File:Cyprus seascape sunrise.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_seascape_sunrise.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cyprus_seascape_sunrise.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cyprus_seascape_sunrise.png/960px-Cyprus_seascape_sunrise.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3841,
+  "h": 2161,
+  "artist": "PilotsEYE",
+  "credit": "https://www.flickr.com/photos/pilotseye/55110494607/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus seascape sunrise",
+  "date": "Unknown",
+  "gps": [
+   "34.981276",
+   "33.954448"
+  ],
+  "coords": [],
+  "categories": "Files with coordinates missing SDC location of creation|Sunrises at beaches of Cyprus|Flickr images reviewed by FlickreviewR 2|Orange sunrises of Cyprus|Seascapes at sunrise in Cyprus|Water reflections of sunrises in Cyprus",
+  "prev": "Cyprus_seascape_sunrise.png.jpg"
+ },
+ "File:Cyprus seascape sunrise1.png": {
+  "title": "File:Cyprus seascape sunrise1.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_seascape_sunrise1.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cyprus_seascape_sunrise1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cyprus_seascape_sunrise1.png/960px-Cyprus_seascape_sunrise1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3243,
+  "h": 1824,
+  "artist": "PilotsEYE",
+  "credit": "https://www.flickr.com/photos/pilotseye/55111377151/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus seascape sunrise",
+  "date": "Unknown",
+  "gps": [
+   "34.981276",
+   "33.954448"
+  ],
+  "coords": [],
+  "categories": "Files with coordinates missing SDC location of creation|Sunrises at beaches of Cyprus|Flickr images reviewed by FlickreviewR 2|Clouds at sunrise in Cyprus|Pink sunrises of Cyprus|Seascapes at sunrise in Cyprus",
+  "prev": "Cyprus_seascape_sunrise1.png.jpg"
+ },
+ "File:Cyprus seascape sunrise2.png": {
+  "title": "File:Cyprus seascape sunrise2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_seascape_sunrise2.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cyprus_seascape_sunrise2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cyprus_seascape_sunrise2.png/960px-Cyprus_seascape_sunrise2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3829,
+  "h": 2154,
+  "artist": "PilotsEYE",
+  "credit": "https://www.flickr.com/photos/pilotseye/55111565343/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus seascape sunrise",
+  "date": "Unknown",
+  "gps": [
+   "34.981276",
+   "33.954448"
+  ],
+  "coords": [],
+  "categories": "Crepuscular rays in Cyprus|Files with coordinates missing SDC location of creation|Sunrises at beaches of Cyprus|Flickr images reviewed by FlickreviewR 2|Clouds at sunrise in Cyprus|Red sunrises of Cyprus|Yellow sunrises of Cyprus|Crepuscular rays at sunrise|Seascapes at sunrise in Cyprus|Water refl",
+  "prev": "Cyprus_seascape_sunrise2.png.jpg"
+ },
+ "File:Cyprus seascape sunrise3.png": {
+  "title": "File:Cyprus seascape sunrise3.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_seascape_sunrise3.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cyprus_seascape_sunrise3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cyprus_seascape_sunrise3.png/960px-Cyprus_seascape_sunrise3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3859,
+  "h": 2756,
+  "artist": "PilotsEYE",
+  "credit": "https://www.flickr.com/photos/pilotseye/55111743015/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus seascape sunrise",
+  "date": "Unknown",
+  "gps": [
+   "34.981276",
+   "33.954448"
+  ],
+  "coords": [],
+  "categories": "Files with coordinates missing SDC location of creation|Sunrises at beaches of Cyprus|Flickr images reviewed by FlickreviewR 2|Clouds at sunrise in Cyprus|White sunrises of Cyprus|Gray sunrises of Cyprus|Seascapes at sunrise in Cyprus|Water reflections of sunrises in Cyprus",
+  "prev": "Cyprus_seascape_sunrise3.png.jpg"
+ },
+ "File:Kalamies beach... - panoramio.jpg": {
+  "title": "File:Kalamies beach... - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalamies_beach..._-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kalamies_beach..._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kalamies_beach..._-_panoramio.jpg/960px-Kalamies_beach..._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3662,
+  "h": 1815,
+  "artist": "Pedro Krtička",
+  "credit": "https://web.archive.org/web/20161030230602/http://www.panoramio.com/photo/111272258",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Kalamies beach...",
+  "date": "Taken on 16 September 2013",
+  "gps": [
+   "35.036831",
+   "34.037726"
+  ],
+  "coords": [],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2013-09-16",
+  "prev": "Kalamies_beach..._-_panoramio.jpg.jpg"
+ },
+ "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio.jpg": {
+  "title": "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kryou_Nerou,_Ayia_Napa,_Cyprus_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio.jpg/960px-Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Максим Улитин",
+  "credit": "https://web.archive.org/web/20161025182904/http://www.panoramio.com/photo/80853394",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Kryou Nerou, Ayia Napa, Cyprus",
+  "date": "Taken on 16 September 2012",
+  "gps": [
+   "34.982658",
+   "34.013033"
   ],
   "coords": [
    [
-    34.923335,
-    32.879966
+    34.982658,
+    34.013033
    ]
   ],
-  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 11 December 2016|Files with coordinates missing SDC location of creation",
-  "prev": "Troodos_in_winter__Cyprus_-_panoramio__6_.jpg.jpg"
+  "categories": "Agia Napa|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2012-09-16|Media needing category review as of 20 January 2017|Photos from Panoramio ID 7121",
+  "prev": "Kryou_Nerou__Ayia_Napa__Cyprus_-_panoramio.jpg.jpg"
+ },
+ "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio (1).jpg": {
+  "title": "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kryou_Nerou,_Ayia_Napa,_Cyprus_-_panoramio_(1).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%281%29.jpg/960px-Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Максим Улитин",
+  "credit": "https://web.archive.org/web/20161025182914/http://www.panoramio.com/photo/80853397",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Kryou Nerou, Ayia Napa, Cyprus",
+  "date": "Taken on 16 September 2012",
+  "gps": [
+   "34.982487",
+   "34.012372"
+  ],
+  "coords": [
+   [
+    34.982487,
+    34.012372
+   ]
+  ],
+  "categories": "Agia Napa|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2012-09-16|Media needing category review as of 20 January 2017|Photos from Panoramio ID 7121",
+  "prev": "Kryou_Nerou__Ayia_Napa__Cyprus_-_panoramio__1_.jpg.jpg"
+ },
+ "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio (2).jpg": {
+  "title": "File:Kryou Nerou, Ayia Napa, Cyprus - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kryou_Nerou,_Ayia_Napa,_Cyprus_-_panoramio_(2).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%282%29.jpg/960px-Kryou_Nerou%2C_Ayia_Napa%2C_Cyprus_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Максим Улитин",
+  "credit": "https://web.archive.org/web/20161025182917/http://www.panoramio.com/photo/80853398",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Kryou Nerou, Ayia Napa, Cyprus",
+  "date": "Taken on 16 September 2012",
+  "gps": [
+   "34.982182",
+   "34.010747"
+  ],
+  "coords": [
+   [
+    34.982182,
+    34.010747
+   ]
+  ],
+  "categories": "Agia Napa|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2012-09-16|Media needing category review as of 20 January 2017|Photos from Panoramio ID 7121",
+  "prev": "Kryou_Nerou__Ayia_Napa__Cyprus_-_panoramio__2_.jpg.jpg"
+ },
+ "File:Kápolna a Golden Coast Hotelnél - Chapel at Golden Coast Hotel - panoramio.jpg": {
+  "title": "File:Kápolna a Golden Coast Hotelnél - Chapel at Golden Coast Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:K%C3%A1polna_a_Golden_Coast_Hoteln%C3%A9l_-_Chapel_at_Golden_Coast_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/K%C3%A1polna_a_Golden_Coast_Hoteln%C3%A9l_-_Chapel_at_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/K%C3%A1polna_a_Golden_Coast_Hoteln%C3%A9l_-_Chapel_at_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161025025502/http://www.panoramio.com/photo/74071080",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Chapel at Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037778",
+   "34.038081"
+  ],
+  "coords": [
+   [
+    35.037778,
+    34.038081
+   ]
+  ],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2012-06-16|St. Nicholas church (Paralimni)|Photos from Panoramio ID 3348219",
+  "prev": "Kápolna_a_Golden_Coast_Hotelnél_-_Chapel_at_Golden_Coast_Hotel_-_panoramio.jpg.jpg"
+ },
+ "File:Mini tengeri barlangok a Golden Coast Hotel öblében - Mini sea caves in the bay of Golden Coast Hotel - panoramio.jpg": {
+  "title": "File:Mini tengeri barlangok a Golden Coast Hotel öblében - Mini sea caves in the bay of Golden Coast Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mini_tengeri_barlangok_a_Golden_Coast_Hotel_%C3%B6bl%C3%A9ben_-_Mini_sea_caves_in_the_bay_of_Golden_Coast_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mini_tengeri_barlangok_a_Golden_Coast_Hotel_%C3%B6bl%C3%A9ben_-_Mini_sea_caves_in_the_bay_of_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mini_tengeri_barlangok_a_Golden_Coast_Hotel_%C3%B6bl%C3%A9ben_-_Mini_sea_caves_in_the_bay_of_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161024173108/http://www.panoramio.com/photo/74071077",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Mini tengeri barlangok a Golden Coast Hotel öblében / Mini sea caves in the bay of Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037690",
+   "34.038271"
+  ],
+  "coords": [
+   [
+    35.03769,
+    34.038271
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16",
+  "prev": "Mini_tengeri_barlangok_a_Golden_Coast_Hotel_öblében_-_Mini_sea_caves_in_the_bay_.jpg"
+ },
+ "File:Пляж в Протарасе - panoramio.jpg": {
+  "title": "File:Пляж в Протарасе - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D1%8F%D0%B6_%D0%B2_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B5_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%D0%9F%D0%BB%D1%8F%D0%B6_%D0%B2_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%D0%9F%D0%BB%D1%8F%D0%B6_%D0%B2_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B5_-_panoramio.jpg/960px-%D0%9F%D0%BB%D1%8F%D0%B6_%D0%B2_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1080,
+  "artist": "karel291",
+  "credit": "https://web.archive.org/web/20161024143522/http://www.panoramio.com/photo/79359381",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "пляж в Протарасе",
+  "date": "Taken on 17 January 2009",
+  "gps": [
+   "35.037846",
+   "34.038058"
+  ],
+  "coords": [],
+  "categories": "Famagusta District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2009-01-17|Photos from Panoramio ID 1275365",
+  "prev": "Пляж_в_Протарасе_-_panoramio.jpg.jpg"
+ },
+ "File:Церковь у берега - panoramio.jpg": {
+  "title": "File:Церковь у берега - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D1%83_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D1%83_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D1%83_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0_-_panoramio.jpg/960px-%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D1%83_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "karel291",
+  "credit": "https://web.archive.org/web/20161027022457/http://www.panoramio.com/photo/79359363",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "церковь у берега",
+  "date": "Taken on 17 January 2009",
+  "gps": [
+   "35.037798",
+   "34.037796"
+  ],
+  "coords": [
+   [
+    35.037798,
+    34.037796
+   ]
+  ],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2009-01-17|St. Nicholas church (Paralimni)|Photos from Panoramio ID 1275365",
+  "prev": "Церковь_у_берега_-_panoramio.jpg.jpg"
+ },
+ "File:Aerial of Sunrise beach Protaras Cyprus (43722312721).jpg": {
+  "title": "File:Aerial of Sunrise beach Protaras Cyprus (43722312721).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_of_Sunrise_beach_Protaras_Cyprus_(43722312721).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_of_Sunrise_beach_Protaras_Cyprus_%2843722312721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Aerial_of_Sunrise_beach_Protaras_Cyprus_%2843722312721%29.jpg/960px-Aerial_of_Sunrise_beach_Protaras_Cyprus_%2843722312721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5179,
+  "h": 2910,
+  "artist": "dronepicr",
+  "credit": "Aerial of Sunrise beach Protaras Cyprus",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "usage": "Creative Commons Attribution 2.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Aerial of Sunrise beach Protaras Cyprus",
+  "date": "2018-05-26 18:16",
+  "gps": [
+   "35.015161",
+   "34.057019"
+  ],
+  "coords": [],
+  "categories": "Aerial photographs of Cyprus|Cyprus photographs taken on 2018-05-26|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Files from dronepicr Flickr stream|Flickr images missing SDC published in",
+  "prev": "Aerial_of_Sunrise_beach_Protaras_Cyprus__43722312721_.jpg.jpg"
+ },
+ "File:Afroditis street, Cyprus.jpg": {
+  "title": "File:Afroditis street, Cyprus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Afroditis_street,_Cyprus.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Afroditis_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Afroditis_street%2C_Cyprus.jpg/960px-Afroditis_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Ssu",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Afroditis street, Cyprus",
+  "date": "2019-07-25 14:19:56",
+  "gps": [
+   "35.028431",
+   "34.044433"
+  ],
+  "coords": [],
+  "categories": "Self-published work|Automobiles in Cyprus|Files with coordinates missing SDC location of creation",
+  "prev": "Afroditis_street__Cyprus.jpg.jpg"
+ },
+ "File:Beach in Protaras near hotel Anastasia 1.jpg": {
+  "title": "File:Beach in Protaras near hotel Anastasia 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Protaras_near_hotel_Anastasia_1.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Beach_in_Protaras_near_hotel_Anastasia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Beach_in_Protaras_near_hotel_Anastasia_1.jpg/960px-Beach_in_Protaras_near_hotel_Anastasia_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Visem",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Пляж у Протарасі поблизу готелю Анастасія",
+  "date": "2016-04-16 16:45:42",
+  "gps": [
+   "35.028714",
+   "34.044825"
+  ],
+  "coords": [
+   [
+    35.02871389,
+    34.044825
+   ]
+  ],
+  "categories": "Taken with Asus Memo Pad FHD 10|Self-published work|Files with coordinates missing SDC location of creation|Protaras Beach",
+  "prev": "Beach_in_Protaras_near_hotel_Anastasia_1.jpg.jpg"
+ },
+ "File:Beach in Protaras near hotel Anastasia 2.jpg": {
+  "title": "File:Beach in Protaras near hotel Anastasia 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Protaras_near_hotel_Anastasia_2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Beach_in_Protaras_near_hotel_Anastasia_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Beach_in_Protaras_near_hotel_Anastasia_2.jpg/960px-Beach_in_Protaras_near_hotel_Anastasia_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Visem",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Пляж у Протарасі поблизу готелю Анастасія",
+  "date": "2016-04-16 16:54:10",
+  "gps": [
+   "35.029600",
+   "34.044458"
+  ],
+  "coords": [
+   [
+    35.0296,
+    34.04445833
+   ]
+  ],
+  "categories": "Taken with Asus Memo Pad FHD 10|Self-published work|Files with coordinates missing SDC location of creation|Protaras Beach",
+  "prev": "Beach_in_Protaras_near_hotel_Anastasia_2.jpg.jpg"
+ },
+ "File:Beach in Protaras near hotel Anastasia 3.jpg": {
+  "title": "File:Beach in Protaras near hotel Anastasia 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Protaras_near_hotel_Anastasia_3.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Beach_in_Protaras_near_hotel_Anastasia_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Beach_in_Protaras_near_hotel_Anastasia_3.jpg/960px-Beach_in_Protaras_near_hotel_Anastasia_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Visem",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Пляж у Протарасі поблизу готелю Анастасія",
+  "date": "2016-04-16 18:21:40",
+  "gps": [
+   "35.028772",
+   "34.045189"
+  ],
+  "coords": [
+   [
+    35.02877222,
+    34.04518889
+   ]
+  ],
+  "categories": "Taken with Asus Memo Pad FHD 10|Self-published work|Files with coordinates missing SDC location of creation|Protaras Beach",
+  "prev": "Beach_in_Protaras_near_hotel_Anastasia_3.jpg.jpg"
+ },
+ "File:Beach in Protaras near hotel Anastasia 4.jpg": {
+  "title": "File:Beach in Protaras near hotel Anastasia 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Protaras_near_hotel_Anastasia_4.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Beach_in_Protaras_near_hotel_Anastasia_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Beach_in_Protaras_near_hotel_Anastasia_4.jpg/960px-Beach_in_Protaras_near_hotel_Anastasia_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Visem",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Пляж у Протарасі поблизу готелю Анастасія",
+  "date": "2016-04-16 18:23:50",
+  "gps": [
+   "35.028883",
+   "34.045000"
+  ],
+  "coords": [
+   [
+    35.02888333,
+    34.045
+   ]
+  ],
+  "categories": "Taken with Asus Memo Pad FHD 10|Self-published work|Files with coordinates missing SDC location of creation|Protaras Beach",
+  "prev": "Beach_in_Protaras_near_hotel_Anastasia_4.jpg.jpg"
+ },
+ "File:Beach in Protaras near hotel Anastasia 5.jpg": {
+  "title": "File:Beach in Protaras near hotel Anastasia 5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Protaras_near_hotel_Anastasia_5.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Beach_in_Protaras_near_hotel_Anastasia_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Beach_in_Protaras_near_hotel_Anastasia_5.jpg/960px-Beach_in_Protaras_near_hotel_Anastasia_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2592,
+  "h": 1944,
+  "artist": "Visem",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Пляж у Протарасі поблизу готелю Анастасія",
+  "date": "2016-04-16 18:24:12",
+  "gps": [
+   "35.028883",
+   "34.045000"
+  ],
+  "coords": [
+   [
+    35.02888333,
+    34.045
+   ]
+  ],
+  "categories": "Taken with Asus Memo Pad FHD 10|Self-published work|Files with coordinates missing SDC location of creation|Protaras Beach",
+  "prev": "Beach_in_Protaras_near_hotel_Anastasia_5.jpg.jpg"
+ },
+ "File:Dios street, Cyprus.jpg": {
+  "title": "File:Dios street, Cyprus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dios_street,_Cyprus.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dios_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dios_street%2C_Cyprus.jpg/960px-Dios_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Ssu",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Dios street, Cyprus",
+  "date": "2019-07-25 14:12:56",
+  "gps": [
+   "35.028000",
+   "34.046781"
+  ],
+  "coords": [],
+  "categories": "Protaras|Self-published work|Files with coordinates missing SDC location of creation",
+  "prev": "Dios_street__Cyprus.jpg.jpg"
+ },
+ "File:Kikötő a Golden Coast Hotelnél - Harbour at the Golden Coast Hotel - panoramio.jpg": {
+  "title": "File:Kikötő a Golden Coast Hotelnél - Harbour at the Golden Coast Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kik%C3%B6t%C5%91_a_Golden_Coast_Hoteln%C3%A9l_-_Harbour_at_the_Golden_Coast_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kik%C3%B6t%C5%91_a_Golden_Coast_Hoteln%C3%A9l_-_Harbour_at_the_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kik%C3%B6t%C5%91_a_Golden_Coast_Hoteln%C3%A9l_-_Harbour_at_the_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 800,
+  "h": 600,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161025025755/http://www.panoramio.com/photo/74071084",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Harbour at the Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037888",
+   "34.037386"
+  ],
+  "coords": [
+   [
+    35.037888,
+    34.037386
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "Kikötő_a_Golden_Coast_Hotelnél_-_Harbour_at_the_Golden_Coast_Hotel_-_panoramio.j.jpg"
+ },
+ "File:Kypros Fig Tree Bay, Ellinon, Paralimni, Cyprus - panoramio.jpg": {
+  "title": "File:Kypros Fig Tree Bay, Ellinon, Paralimni, Cyprus - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kypros_Fig_Tree_Bay,_Ellinon,_Paralimni,_Cyprus_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kypros_Fig_Tree_Bay%2C_Ellinon%2C_Paralimni%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kypros_Fig_Tree_Bay%2C_Ellinon%2C_Paralimni%2C_Cyprus_-_panoramio.jpg/960px-Kypros_Fig_Tree_Bay%2C_Ellinon%2C_Paralimni%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5184,
+  "h": 3456,
+  "artist": "Максим Улитин",
+  "credit": "https://web.archive.org/web/20161024230617/http://www.panoramio.com/photo/80772576",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Kypros Fig Tree Bay, Ellinon, Paralimni, Cyprus",
+  "date": "Taken on 18 September 2012",
+  "gps": [
+   "35.038092",
+   "34.037358"
+  ],
+  "coords": [
+   [
+    35.038092,
+    34.037358
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 18 January 2017|Cyprus photographs taken on 2012-09-18|Photos from Panoramio ID 7121",
+  "prev": "Kypros_Fig_Tree_Bay__Ellinon__Paralimni__Cyprus_-_panoramio.jpg.jpg"
+ },
+ "File:Marlita beach, Cyprus.jpg": {
+  "title": "File:Marlita beach, Cyprus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marlita_beach,_Cyprus.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Marlita_beach%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Marlita_beach%2C_Cyprus.jpg/960px-Marlita_beach%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Ssu",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Marlita beach, Cyprus",
+  "date": "2019-07-23 15:41:08",
+  "gps": [
+   "35.028636",
+   "34.045639"
+  ],
+  "coords": [],
+  "categories": "Agia Napa|Beaches of Cyprus|Self-published work|Files with coordinates missing SDC location of creation",
+  "prev": "Marlita_beach__Cyprus.jpg.jpg"
+ },
+ "File:Panorámakép a Golden Coast Hotelnél - Panorama at Golden Coast Hotel - panoramio.jpg": {
+  "title": "File:Panorámakép a Golden Coast Hotelnél - Panorama at Golden Coast Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mak%C3%A9p_a_Golden_Coast_Hoteln%C3%A9l_-_Panorama_at_Golden_Coast_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Panor%C3%A1mak%C3%A9p_a_Golden_Coast_Hoteln%C3%A9l_-_Panorama_at_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Panor%C3%A1mak%C3%A9p_a_Golden_Coast_Hoteln%C3%A9l_-_Panorama_at_Golden_Coast_Hotel_-_panoramio.jpg/960px-Panor%C3%A1mak%C3%A9p_a_Golden_Coast_Hoteln%C3%A9l_-_Panorama_at_Golden_Coast_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4992,
+  "h": 1200,
+  "artist": "El Nino",
+  "credit": "https://web.archive.org/web/20161025173311/http://www.panoramio.com/photo/74071064",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Panorama at Golden Coast Hotel",
+  "date": "Taken on 16 June 2012",
+  "gps": [
+   "35.037873",
+   "34.037252"
+  ],
+  "coords": [
+   [
+    35.037873,
+    34.037252
+   ]
+  ],
+  "categories": "Paralimni|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Media needing category review as of 4 January 2017|Cyprus photographs taken on 2012-06-16|Photos from Panoramio ID 33482",
+  "prev": "Panorámakép_a_Golden_Coast_Hotelnél_-_Panorama_at_Golden_Coast_Hotel_-_panoramio.jpg"
+ },
+ "File:Pernera Strand Zypern (41914162510).jpg": {
+  "title": "File:Pernera Strand Zypern (41914162510).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pernera_Strand_Zypern_(41914162510).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Pernera_Strand_Zypern_%2841914162510%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pernera_Strand_Zypern_%2841914162510%29.jpg/960px-Pernera_Strand_Zypern_%2841914162510%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6240,
+  "h": 4160,
+  "artist": "dronepicr",
+  "credit": "Pernera Strand Zypern",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "usage": "Creative Commons Attribution 2.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Pernera Strand Zypern",
+  "date": "2018-05-21 10:54",
+  "gps": [
+   "35.028497",
+   "34.045711"
+  ],
+  "coords": [],
+  "categories": "Famagusta District|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Cyprus photographs taken on 2018-05-21|Files from dronepicr Flickr stream",
+  "prev": "Pernera_Strand_Zypern__41914162510_.jpg.jpg"
+ },
+ "File:Pernera beach Cyprus (43675191702).jpg": {
+  "title": "File:Pernera beach Cyprus (43675191702).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pernera_beach_Cyprus_(43675191702).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Pernera_beach_Cyprus_%2843675191702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Pernera_beach_Cyprus_%2843675191702%29.jpg/960px-Pernera_beach_Cyprus_%2843675191702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5893,
+  "h": 3929,
+  "artist": "dronepicr",
+  "credit": "Pernera beach Cyprus",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "usage": "Creative Commons Attribution 2.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Pernera beach Cyprus",
+  "date": "2018-05-21 11:01",
+  "gps": [
+   "35.028461",
+   "34.044944"
+  ],
+  "coords": [],
+  "categories": "Beaches of Cyprus|Famagusta District|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Cyprus photographs taken on 2018-05-21|Files from dronepicr Flickr stream",
+  "prev": "Pernera_beach_Cyprus__43675191702_.jpg.jpg"
+ },
+ "File:Pernera street, Cyprus.jpg": {
+  "title": "File:Pernera street, Cyprus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pernera_street,_Cyprus.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pernera_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pernera_street%2C_Cyprus.jpg/960px-Pernera_street%2C_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Ssu",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Pernera street, Cyprus",
+  "date": "2019-07-25 14:18:50",
+  "gps": [
+   "35.028653",
+   "34.044514"
+  ],
+  "coords": [],
+  "categories": "Protaras|Self-published work|Files with coordinates missing SDC location of creation",
+  "prev": "Pernera_street__Cyprus.jpg.jpg"
+ },
+ "File:Protaras path to fig tree - panoramio.jpg": {
+  "title": "File:Protaras path to fig tree - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Protaras_path_to_fig_tree_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Protaras_path_to_fig_tree_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Protaras_path_to_fig_tree_-_panoramio.jpg/960px-Protaras_path_to_fig_tree_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3920,
+  "h": 2940,
+  "artist": "Georgy Papantoniou",
+  "credit": "https://web.archive.org/web/20161103054817/http://www.panoramio.com/photo/133742421",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Protaras path to fig tree",
+  "date": "Taken on 20 June 2015",
+  "gps": [
+   "35.014955",
+   "34.055901"
+  ],
+  "coords": [
+   [
+    35.014955,
+    34.055901
+   ]
+  ],
+  "categories": "Protaras|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2015-06-20",
+  "prev": "Protaras_path_to_fig_tree_-_panoramio.jpg.jpg"
+ },
+ "File:Πολλαπλά Πρόσωπα - 2016 - Πρωταράς, Κύπρος.jpg": {
+  "title": "File:Πολλαπλά Πρόσωπα - 2016 - Πρωταράς, Κύπρος.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%AC_%CE%A0%CF%81%CF%8C%CF%83%CF%89%CF%80%CE%B1_-_2016_-_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82,_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%AC_%CE%A0%CF%81%CF%8C%CF%83%CF%89%CF%80%CE%B1_-_2016_-_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82%2C_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%AC_%CE%A0%CF%81%CF%8C%CF%83%CF%89%CF%80%CE%B1_-_2016_-_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82%2C_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 960,
+  "h": 720,
+  "artist": "Lefteris1990",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Πολλαπλά Πρόσωπα - 2016 - Πρωταράς, Κύπρος",
+  "date": "2018-08-17",
+  "gps": [
+   "35.014663",
+   "34.056366"
+  ],
+  "coords": [],
+  "categories": "Protaras|Self-published work|Files with coordinates missing SDC location of creation|Triantafyllos Vaitsis",
+  "prev": "Πολλαπλά_Πρόσωπα_-_2016_-_Πρωταράς__Κύπρος.jpg.jpg"
+ },
+ "File:Φαντασίωση - 2016 Πρωταράς, Κύπρος.jpg": {
+  "title": "File:Φαντασίωση - 2016 Πρωταράς, Κύπρος.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%A6%CE%B1%CE%BD%CF%84%CE%B1%CF%83%CE%AF%CF%89%CF%83%CE%B7_-_2016_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82,_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%CE%A6%CE%B1%CE%BD%CF%84%CE%B1%CF%83%CE%AF%CF%89%CF%83%CE%B7_-_2016_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82%2C_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%CE%A6%CE%B1%CE%BD%CF%84%CE%B1%CF%83%CE%AF%CF%89%CF%83%CE%B7_-_2016_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82%2C_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg/960px-%CE%A6%CE%B1%CE%BD%CF%84%CE%B1%CF%83%CE%AF%CF%89%CF%83%CE%B7_-_2016_%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC%CF%82%2C_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1536,
+  "h": 2048,
+  "artist": "Lefteris1990",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Φαντασίωση - 2016 Πρωταράς, Κύπρος",
+  "date": "2018-08-17",
+  "gps": [
+   "35.014663",
+   "34.056366"
+  ],
+  "coords": [],
+  "categories": "Protaras|Self-published work|Files with coordinates missing SDC location of creation",
+  "prev": "Φαντασίωση_-_2016_Πρωταράς__Κύπρος.jpg.jpg"
+ },
+ "File:Отели Протараса - panoramio.jpg": {
+  "title": "File:Отели Протараса - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%B5%D0%BB%D0%B8_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B0_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%9E%D1%82%D0%B5%D0%BB%D0%B8_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%D0%9E%D1%82%D0%B5%D0%BB%D0%B8_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B0_-_panoramio.jpg/960px-%D0%9E%D1%82%D0%B5%D0%BB%D0%B8_%D0%9F%D1%80%D0%BE%D1%82%D0%B0%D1%80%D0%B0%D1%81%D0%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "karel291",
+  "credit": "https://web.archive.org/web/20161027011954/http://www.panoramio.com/photo/79346610",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "отели Протараса",
+  "date": "Taken on 17 January 2009",
+  "gps": [
+   "35.002199",
+   "34.066549"
+  ],
+  "coords": [
+   [
+    35.002199,
+    34.066549
+   ]
+  ],
+  "categories": "Protaras|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2009-01-17|Photos from Panoramio ID 1275365",
+  "prev": "Отели_Протараса_-_panoramio.jpg.jpg"
+ },
+ "File:Пристань - panoramio (6).jpg": {
+  "title": "File:Пристань - panoramio (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%8C_-_panoramio_(6).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%D0%9F%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%8C_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%D0%9F%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%8C_-_panoramio_%286%29.jpg/960px-%D0%9F%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%8C_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1536,
+  "artist": "karel291",
+  "credit": "https://web.archive.org/web/20161027022334/http://www.panoramio.com/photo/79359360",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "пристань",
+  "date": "Taken on 17 January 2009",
+  "gps": [
+   "35.037983",
+   "34.037629"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Boats in Cyprus|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2009-01-17|Photos from Panoramio ID 1275365",
+  "prev": "Пристань_-_panoramio__6_.jpg.jpg"
+ },
+ "File:-Spielhölle - panoramio.jpg": {
+  "title": "File:-Spielhölle - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:-Spielh%C3%B6lle_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/-Spielh%C3%B6lle_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/-Spielh%C3%B6lle_-_panoramio.jpg/960px--Spielh%C3%B6lle_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224426/http://www.panoramio.com/photo/8138372",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "-Spielhölle-",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.737813",
+   "32.442348"
+  ],
+  "coords": [
+   [
+    34.737813,
+    32.442348
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "-Spielhölle_-_panoramio.jpg.jpg"
+ },
+ "File:-Spielhölle - panoramio - Arnold Schott.jpg": {
+  "title": "File:-Spielhölle - panoramio - Arnold Schott.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:-Spielh%C3%B6lle_-_panoramio_-_Arnold_Schott.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/-Spielh%C3%B6lle_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/-Spielh%C3%B6lle_-_panoramio_-_Arnold_Schott.jpg/960px--Spielh%C3%B6lle_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224432/http://www.panoramio.com/photo/8138403",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "-Spielhölle-",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.737821",
+   "32.442369"
+  ],
+  "coords": [
+   [
+    34.737821,
+    32.442369
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "-Spielhölle_-_panoramio_-_Arnold_Schott.jpg.jpg"
+ },
+ "File:A@a agios raphael triathlon 3 limassol cy - panoramio.jpg": {
+  "title": "File:A@a agios raphael triathlon 3 limassol cy - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_agios_raphael_triathlon_3_limassol_cy_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/A%40a_agios_raphael_triathlon_3_limassol_cy_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/A%40a_agios_raphael_triathlon_3_limassol_cy_-_panoramio.jpg/960px-A%40a_agios_raphael_triathlon_3_limassol_cy_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 685,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161016195239/http://www.panoramio.com/photo/49835786",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a agios raphael triathlon 3 limassol cy",
+  "date": "Taken on 24 May 2009",
+  "gps": [
+   "34.711914",
+   "33.166394"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Cycling in Cyprus|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2009-05-24|Photos from Panoramio ID 3201330",
+  "prev": "A_a_agios_raphael_triathlon_3_limassol_cy_-_panoramio.jpg.jpg"
+ },
+ "File:Akamas Peninsula, Cyprus - panoramio (20).jpg": {
+  "title": "File:Akamas Peninsula, Cyprus - panoramio (20).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(20).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2820%29.jpg/960px-Akamas_Peninsula%2C_Cyprus_-_panoramio_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161031124807/http://www.panoramio.com/photo/120194843",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Akamas Peninsula, Cyprus",
+  "date": "Taken on 1 April 2015",
+  "gps": [
+   "34.895077",
+   "32.322158"
+  ],
+  "coords": [],
+  "categories": "Akamas Peninsula|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-01|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4508107",
+  "prev": "Akamas_Peninsula__Cyprus_-_panoramio__20_.jpg.jpg"
+ },
+ "File:Akamas Peninsula, Cyprus - panoramio (22).jpg": {
+  "title": "File:Akamas Peninsula, Cyprus - panoramio (22).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(22).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2822%29.jpg/960px-Akamas_Peninsula%2C_Cyprus_-_panoramio_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 5472,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161031124712/http://www.panoramio.com/photo/120194841",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Akamas Peninsula, Cyprus",
+  "date": "Taken on 1 April 2015",
+  "gps": [
+   "34.895077",
+   "32.322158"
+  ],
+  "coords": [],
+  "categories": "Akamas Peninsula|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-01|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4508107",
+  "prev": "Akamas_Peninsula__Cyprus_-_panoramio__22_.jpg.jpg"
+ },
+ "File:Akamas Peninsula, Cyprus - panoramio (24).jpg": {
+  "title": "File:Akamas Peninsula, Cyprus - panoramio (24).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(24).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2824%29.jpg/960px-Akamas_Peninsula%2C_Cyprus_-_panoramio_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5637,
+  "h": 3758,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161031124808/http://www.panoramio.com/photo/120194844",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Akamas Peninsula, Cyprus",
+  "date": "Taken on 1 April 2015",
+  "gps": [
+   "34.895027",
+   "32.322065"
+  ],
+  "coords": [],
+  "categories": "Akamas Peninsula|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-01|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4508107",
+  "prev": "Akamas_Peninsula__Cyprus_-_panoramio__24_.jpg.jpg"
+ },
+ "File:Akamas Peninsula, Cyprus - panoramio (25).jpg": {
+  "title": "File:Akamas Peninsula, Cyprus - panoramio (25).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(25).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2825%29.jpg/960px-Akamas_Peninsula%2C_Cyprus_-_panoramio_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5377,
+  "h": 3585,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161031124809/http://www.panoramio.com/photo/120194846",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Akamas Peninsula, Cyprus",
+  "date": "Taken on 1 April 2015",
+  "gps": [
+   "34.895195",
+   "32.322327"
+  ],
+  "coords": [],
+  "categories": "Akamas Peninsula|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-01|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4508107",
+  "prev": "Akamas_Peninsula__Cyprus_-_panoramio__25_.jpg.jpg"
+ },
+ "File:Akamas Peninsula, Cyprus - panoramio (27).jpg": {
+  "title": "File:Akamas Peninsula, Cyprus - panoramio (27).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(27).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2827%29.jpg/960px-Akamas_Peninsula%2C_Cyprus_-_panoramio_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161031124809/http://www.panoramio.com/photo/120194847",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Akamas Peninsula, Cyprus",
+  "date": "Taken on 1 April 2015",
+  "gps": [
+   "34.895187",
+   "32.322508"
+  ],
+  "coords": [],
+  "categories": "Akamas Peninsula|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-01|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4508107",
+  "prev": "Akamas_Peninsula__Cyprus_-_panoramio__27_.jpg.jpg"
+ },
+ "File:Backofen - panoramio - Arnold Schott.jpg": {
+  "title": "File:Backofen - panoramio - Arnold Schott.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Backofen_-_panoramio_-_Arnold_Schott.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Backofen_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Backofen_-_panoramio_-_Arnold_Schott.jpg/960px-Backofen_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224455/http://www.panoramio.com/photo/8138488",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Backofen",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736287",
+   "32.444504"
+  ],
+  "coords": [
+   [
+    34.736287,
+    32.444504
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Backofen_-_panoramio_-_Arnold_Schott.jpg.jpg"
+ },
+ "File:Luna Park - panoramio - Arnold Schott.jpg": {
+  "title": "File:Luna Park - panoramio - Arnold Schott.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luna_Park_-_panoramio_-_Arnold_Schott.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Luna_Park_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Luna_Park_-_panoramio_-_Arnold_Schott.jpg/960px-Luna_Park_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161126022848/http://www.panoramio.com/photo/8138570",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Luna Park",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.737275",
+   "32.441661"
+  ],
+  "coords": [],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Luna_Park_-_panoramio_-_Arnold_Schott.jpg.jpg"
+ },
+ "File:Paphos, Cyprus - panoramio (106).jpg": {
+  "title": "File:Paphos, Cyprus - panoramio (106).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paphos,_Cyprus_-_panoramio_(106).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paphos%2C_Cyprus_-_panoramio_%28106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paphos%2C_Cyprus_-_panoramio_%28106%29.jpg/960px-Paphos%2C_Cyprus_-_panoramio_%28106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5324,
+  "h": 3549,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161028142908/http://www.panoramio.com/photo/105349025",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Paphos, Cyprus",
+  "date": "Taken on 6 April 2014",
+  "gps": [
+   "34.764365",
+   "32.406068"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-04-06|Media needing category review as of 30 March 2017|Sunsets of Paphos",
+  "prev": "Paphos__Cyprus_-_panoramio__106_.jpg.jpg"
+ },
+ "File:Paphos, Cyprus - panoramio (107).jpg": {
+  "title": "File:Paphos, Cyprus - panoramio (107).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paphos,_Cyprus_-_panoramio_(107).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Paphos%2C_Cyprus_-_panoramio_%28107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Paphos%2C_Cyprus_-_panoramio_%28107%29.jpg/960px-Paphos%2C_Cyprus_-_panoramio_%28107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5637,
+  "h": 3758,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161029072507/http://www.panoramio.com/photo/105349040",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Paphos, Cyprus",
+  "date": "Taken on 6 April 2014",
+  "gps": [
+   "34.764365",
+   "32.406068"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-04-06|Media needing category review as of 30 March 2017|Sunsets of Paphos",
+  "prev": "Paphos__Cyprus_-_panoramio__107_.jpg.jpg"
+ },
+ "File:Paphos, Cyprus - panoramio (108).jpg": {
+  "title": "File:Paphos, Cyprus - panoramio (108).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paphos,_Cyprus_-_panoramio_(108).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paphos%2C_Cyprus_-_panoramio_%28108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Paphos%2C_Cyprus_-_panoramio_%28108%29.jpg/960px-Paphos%2C_Cyprus_-_panoramio_%28108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Dm Bsg",
+  "credit": "https://web.archive.org/web/20161030043437/http://www.panoramio.com/photo/105349063",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Paphos, Cyprus",
+  "date": "Taken on 6 April 2014",
+  "gps": [
+   "34.764355",
+   "32.406095"
+  ],
+  "coords": [],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Lighthouse Beach in Paphos|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-04-06|Sunsets of Paphos",
+  "prev": "Paphos__Cyprus_-_panoramio__108_.jpg.jpg"
+ },
+ "File:Restaurant Atlantida - panoramio.jpg": {
+  "title": "File:Restaurant Atlantida - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Atlantida_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Restaurant_Atlantida_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Restaurant_Atlantida_-_panoramio.jpg/960px-Restaurant_Atlantida_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161011152236/http://www.panoramio.com/photo/8138503",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Restaurant Atlantida",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736913",
+   "32.442724"
+  ],
+  "coords": [
+   [
+    34.736913,
+    32.442724
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Restaurant_Atlantida_-_panoramio.jpg.jpg"
+ },
+ "File:Restaurant Atlantida - panoramio - Arnold Schott.jpg": {
+  "title": "File:Restaurant Atlantida - panoramio - Arnold Schott.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Atlantida_-_panoramio_-_Arnold_Schott.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott.jpg/960px-Restaurant_Atlantida_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224512/http://www.panoramio.com/photo/8138514",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Restaurant Atlantida",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736913",
+   "32.442724"
+  ],
+  "coords": [
+   [
+    34.736913,
+    32.442724
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Restaurant_Atlantida_-_panoramio_-_Arnold_Schott.jpg.jpg"
+ },
+ "File:Restaurant Atlantida - panoramio - Arnold Schott (1).jpg": {
+  "title": "File:Restaurant Atlantida - panoramio - Arnold Schott (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_(1).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%281%29.jpg/960px-Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224520/http://www.panoramio.com/photo/8138542",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Restaurant Atlantida",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736913",
+   "32.442724"
+  ],
+  "coords": [
+   [
+    34.736913,
+    32.442724
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Restaurant_Atlantida_-_panoramio_-_Arnold_Schott__1_.jpg.jpg"
+ },
+ "File:Restaurant Atlantida - panoramio - Arnold Schott (2).jpg": {
+  "title": "File:Restaurant Atlantida - panoramio - Arnold Schott (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_(2).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%282%29.jpg/960px-Restaurant_Atlantida_-_panoramio_-_Arnold_Schott_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161121053904/http://www.panoramio.com/photo/8138558",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Restaurant Atlantida",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736913",
+   "32.442724"
+  ],
+  "coords": [
+   [
+    34.736913,
+    32.442724
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Restaurant_Atlantida_-_panoramio_-_Arnold_Schott__2_.jpg.jpg"
+ },
+ "File:Riccos Beach 1975 - panoramio.jpg": {
+  "title": "File:Riccos Beach 1975 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riccos_Beach_1975_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Riccos_Beach_1975_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Riccos_Beach_1975_-_panoramio.jpg/960px-Riccos_Beach_1975_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224447/http://www.panoramio.com/photo/8138428",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Riccos Beach 1975",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736287",
+   "32.444504"
+  ],
+  "coords": [
+   [
+    34.736287,
+    32.444504
+   ]
+  ],
+  "categories": "Cannons in Cyprus|Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Riccos_Beach_1975_-_panoramio.jpg.jpg"
+ },
+ "File:Riccos Beach 1975 - panoramio - Arnold Schott.jpg": {
+  "title": "File:Riccos Beach 1975 - panoramio - Arnold Schott.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riccos_Beach_1975_-_panoramio_-_Arnold_Schott.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Riccos_Beach_1975_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Riccos_Beach_1975_-_panoramio_-_Arnold_Schott.jpg/960px-Riccos_Beach_1975_-_panoramio_-_Arnold_Schott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161126022831/http://www.panoramio.com/photo/8138475",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Riccos Beach 1975",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.736287",
+   "32.444504"
+  ],
+  "coords": [
+   [
+    34.736287,
+    32.444504
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Riccos_Beach_1975_-_panoramio_-_Arnold_Schott.jpg.jpg"
+ },
+ "File:Snackbar - panoramio.jpg": {
+  "title": "File:Snackbar - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Snackbar_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Snackbar_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Snackbar_-_panoramio.jpg/960px-Snackbar_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2272,
+  "h": 1704,
+  "artist": "Arnold Schott",
+  "credit": "https://web.archive.org/web/20161021224440/http://www.panoramio.com/photo/8138407",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Snackbar",
+  "date": "Taken on 21 February 2008",
+  "gps": [
+   "34.737698",
+   "32.442230"
+  ],
+  "coords": [
+   [
+    34.737698,
+    32.44223
+   ]
+  ],
+  "categories": "Taken with Kyocera Finecam SL400R|Yeroskipou|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2008-02-21",
+  "prev": "Snackbar_-_panoramio.jpg.jpg"
+ },
+ "File:Coastline - panoramio.jpg": {
+  "title": "File:Coastline - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coastline_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Coastline_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Coastline_-_panoramio.jpg/960px-Coastline_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "artist": "Mutzy",
+  "credit": "https://web.archive.org/web/20161012132746/http://www.panoramio.com/photo/12466753",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Coastline",
+  "date": "Taken on 1 October 2002",
+  "gps": [
+   "34.778804",
+   "32.403719"
+  ],
+  "coords": [
+   [
+    34.778804,
+    32.403719
+   ]
+  ],
+  "categories": "Paphos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2002-10-01|Photos from Panoramio ID 1871254",
+  "prev": "Coastline_-_panoramio.jpg.jpg"
+ },
+ "File:Fistularia commersonii 445782243.jpg": {
+  "title": "File:Fistularia commersonii 445782243.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fistularia_commersonii_445782243.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Fistularia_commersonii_445782243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Fistularia_commersonii_445782243.jpg/960px-Fistularia_commersonii_445782243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 837,
+  "artist": "Jacek Pietruszewski",
+  "credit": "https://www.inaturalist.org/photos/445782243",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Blue-spotted Cornetfish (Fistularia commersonii) in Cyprus",
+  "date": "2024-10-27",
+  "gps": [
+   "34.765105",
+   "32.404930"
+  ],
+  "coords": [
+   [
+    34.76510463,
+    32.40492951
+   ]
+  ],
+  "categories": "Fistularia commersonii|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Media from GBIF",
+  "prev": "Fistularia_commersonii_445782243.jpg.jpg"
+ },
+ "File:Fistularia commersonii 445782279.jpg": {
+  "title": "File:Fistularia commersonii 445782279.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fistularia_commersonii_445782279.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Fistularia_commersonii_445782279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fistularia_commersonii_445782279.jpg/960px-Fistularia_commersonii_445782279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1073,
+  "h": 566,
+  "artist": "Jacek Pietruszewski",
+  "credit": "https://www.inaturalist.org/photos/445782279",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Blue-spotted Cornetfish (Fistularia commersonii) in Cyprus",
+  "date": "2024-10-27",
+  "gps": [
+   "34.765105",
+   "32.404930"
+  ],
+  "coords": [
+   [
+    34.76510463,
+    32.40492951
+   ]
+  ],
+  "categories": "Fistularia commersonii|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Media from GBIF",
+  "prev": "Fistularia_commersonii_445782279.jpg.jpg"
+ },
+ "File:Fistularia commersonii 445782303.jpg": {
+  "title": "File:Fistularia commersonii 445782303.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fistularia_commersonii_445782303.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fistularia_commersonii_445782303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Fistularia_commersonii_445782303.jpg/960px-Fistularia_commersonii_445782303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1431,
+  "h": 459,
+  "artist": "Jacek Pietruszewski",
+  "credit": "https://www.inaturalist.org/photos/445782303",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Blue-spotted Cornetfish (Fistularia commersonii) in Cyprus",
+  "date": "2024-10-27",
+  "gps": [
+   "34.765105",
+   "32.404930"
+  ],
+  "coords": [
+   [
+    34.76510463,
+    32.40492951
+   ]
+  ],
+  "categories": "Fistularia commersonii|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Media from GBIF",
+  "prev": "Fistularia_commersonii_445782303.jpg.jpg"
+ },
+ "File:Fistularia commersonii 445782337.jpg": {
+  "title": "File:Fistularia commersonii 445782337.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fistularia_commersonii_445782337.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fistularia_commersonii_445782337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Fistularia_commersonii_445782337.jpg/960px-Fistularia_commersonii_445782337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1645,
+  "h": 895,
+  "artist": "Jacek Pietruszewski",
+  "credit": "https://www.inaturalist.org/photos/445782337",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "usage": "Creative Commons Attribution 4.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Blue-spotted Cornetfish (Fistularia commersonii) in Cyprus",
+  "date": "2024-10-27",
+  "gps": [
+   "34.765105",
+   "32.404930"
+  ],
+  "coords": [
+   [
+    34.76510463,
+    32.40492951
+   ]
+  ],
+  "categories": "Fistularia commersonii|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Media from GBIF",
+  "prev": "Fistularia_commersonii_445782337.jpg.jpg"
+ },
+ "File:Paphos, Cyprus - panoramio (119).jpg": {
+  "title": "File:Paphos, Cyprus - panoramio (119).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paphos,_Cyprus_-_panoramio_(119).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Paphos%2C_Cyprus_-_panoramio_%28119%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Paphos%2C_Cyprus_-_panoramio_%28119%29.jpg/960px-Paphos%2C_Cyprus_-_panoramio_%28119%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "artist": "greglaskiewicz",
+  "credit": "https://web.archive.org/web/20161102183650/http://www.panoramio.com/photo/105126208",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Paphos, Cyprus",
+  "date": "Taken on 2 January 2014",
+  "gps": [
+   "34.764118",
+   "32.406948"
+  ],
+  "coords": [
+   [
+    34.76411819,
+    32.40694809
+   ]
+  ],
+  "categories": "Panoramio files uploaded by Panoramio upload bot|Lighthouse Beach in Paphos|Lighthouse coastal broadwalk|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-01-02",
+  "prev": "Paphos__Cyprus_-_panoramio__119_.jpg.jpg"
  }
 }
