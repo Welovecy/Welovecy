@@ -170,7 +170,7 @@ export const TOOLS = [
   },
 ] as const;
 
-export interface Ctx { base?: { n: string; ll: LL; href: string; kind?: "start" } | null; page?: string; /** earlier answers in this conversation, so a partner is recommended once */ earlier?: string }
+export interface Ctx { base?: { n: string; ll: LL; href: string; kind?: "start" } | null; /** where the visitor is now, only when they tapped to share it */ here?: { n: string; ll: LL; href: string } | null; page?: string; /** earlier answers in this conversation, so a partner is recommended once */ earlier?: string }
 type Args = Record<string, unknown>;
 const S = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 const url = (href: string) => `https://welovecy.com${href}`;
@@ -197,6 +197,7 @@ function score(name: string, q: string): number {
 function resolve(name: string, ctx: Ctx): { n: string; ll: LL; href: string; key?: string } | null {
   const q = norm(name);
   if (!q) return null;
+  if (ctx.here && /\b(here|where i am|where im|near me|my location|current location)\b/.test(q)) return { ...ctx.here };
   if (ctx.base && (/\b(my )?(base|hotel|here|where i am|where im staying)\b/.test(q) || score(ctx.base.n, q) >= 60)) return { ...ctx.base };
   const pool = spots();
   let best: Spot | null = null, bs = 0;
