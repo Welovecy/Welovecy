@@ -1,4 +1,5 @@
 import { areaShort } from "@/lib/seo";
+import { fit } from "@/lib/fit";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -27,7 +28,7 @@ export function generateStaticParams() { return DESTINATIONS.map((d) => ({ slug:
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const d = getDest((await params).slug);
-  return d ? { title: `${areaShort(d.id)}, Cyprus: beaches, sights, food and where to stay`, description: d.line, alternates: { canonical: `/destinations/${d.id}` }, openGraph: ogMeta(`/destinations/${d.id}`) } : {};
+  return d ? { title: fit(`${areaShort(d.id)}, Cyprus: beaches, sights and where to stay`), description: d.line, alternates: { canonical: `/destinations/${d.id}` }, openGraph: ogMeta(`/destinations/${d.id}`) } : {};
 }
 
 const TAXI_ROW: Fact = ["Taxis", "Urban taxis use the meter. Day tariff from €3.80 plus €0.95 per km.", false];

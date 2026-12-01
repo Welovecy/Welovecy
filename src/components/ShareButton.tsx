@@ -1,10 +1,12 @@
 "use client";
+import { track } from "@vercel/analytics";
 import { useState } from "react";
 
 export function ShareButton({ title }: { title: string }) {
   const [msg, setMsg] = useState("");
   const share = async () => {
     const url = window.location.href;
+    try { track("Share", { page: location.pathname, how: "share" in navigator ? "share" : "copy" }); } catch {}
     try {
       if (navigator.share) { await navigator.share({ title, url }); return; }
       await navigator.clipboard.writeText(url);

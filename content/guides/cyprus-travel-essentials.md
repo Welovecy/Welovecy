@@ -1,5 +1,6 @@
 ---
 title: "Cyprus travel essentials: plugs, money, tipping and emergency numbers"
+seo_title: "Cyprus travel essentials: plugs, money, tipping, 112"
 description: The practical answers before you fly. Which plug you need, how to pay, what to tip and who to call.
 date: 2026-11-23
 updated: 2026-11-23

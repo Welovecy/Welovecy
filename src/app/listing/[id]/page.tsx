@@ -1,4 +1,5 @@
 import { AskAbout } from "@/components/AskAbout";
+import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
@@ -39,8 +40,8 @@ function find(id: string) {
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { b, r } = find((await params).id);
-  if (b) return { title: bizTitle(b), description: bizSummary(b), alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)), ...(quietBiz(b) ? { robots: QUIET } : {}) };
-  if (r) return { title: poiTitle(r), description: poiSummary(r), alternates: { canonical: listingHref(r.i) }, openGraph: ogMeta(listingHref(r.i)), ...(quietPoi(r) ? { robots: QUIET } : {}) };
+  if (b) return { title: fit(bizTitle(b)), description: bizSummary(b), alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)), ...(quietBiz(b) ? { robots: QUIET } : {}) };
+  if (r) return { title: fit(poiTitle(r)), description: poiSummary(r), alternates: { canonical: listingHref(r.i) }, openGraph: ogMeta(listingHref(r.i)), ...(quietPoi(r) ? { robots: QUIET } : {}) };
   return {};
 }
 

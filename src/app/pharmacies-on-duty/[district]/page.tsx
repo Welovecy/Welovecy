@@ -15,7 +15,7 @@ export function generateStaticParams() { return DISTRICTS.map((d) => ({ district
 
 /** Keeps the title under about 65 characters: the brand goes on only when it fits. */
 function dutyTitle(name: string, date: string) {
-  const t = `Duty pharmacies in ${name} tonight, ${date}`;
+  const t = `Duty pharmacies tonight, ${date}: ${name.replace(/ and /g, ", ")}`;
   return t.length + 17 <= 65 ? `${t} · We Love Cyprus` : t;
 }
 

@@ -58,7 +58,7 @@ export function poiTitle(r: Poi): string {
   const w = where(r.tw, r.d);
   if (r.k === "beach") return `${r.n}, ${w}${r.bf ? " (Blue Flag)" : ""}`;
   if (r.k === "pharmacy") return `${r.n}, pharmacy in ${w}`;
-  if (r.k === "market") return `${r.n}, ${lower(r.ch || "supermarket")} in ${w}`;
+  if (r.k === "market") return r.n.toLowerCase().includes(w.toLowerCase()) ? `${r.n}, supermarket` : `${r.n}, supermarket in ${w}`;
   if (r.k === "health") return `${r.n}, ${w}`;
   return `${r.n}, ${w}`;
 }

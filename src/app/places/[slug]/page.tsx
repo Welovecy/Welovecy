@@ -1,4 +1,5 @@
 import { placeTitle } from "@/lib/seo";
+import { fit } from "@/lib/fit";
 import { AskAbout } from "@/components/AskAbout";
 import { ogMeta } from "@/lib/og";
 import { JsonLd } from "@/components/JsonLd";
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getPlace((await params).slug);
   if (!p) return {};
   const img = photoFor(`place-${p.slug}`);
-  return { title: placeTitle(p), description: p.intro, alternates: { canonical: placeHref(p.slug) }, openGraph: ogMeta(placeHref(p.slug)) };
+  return { title: fit(placeTitle(p)), description: p.intro, alternates: { canonical: placeHref(p.slug) }, openGraph: ogMeta(placeHref(p.slug)) };
 }
 
 export default async function PlacePage({ params }: { params: Promise<{ slug: string }> }) {

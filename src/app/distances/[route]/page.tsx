@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fit } from "@/lib/fit";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Crumbs } from "@/components/Bits";
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ route: st
   const r = parse((await params).route);
   if (!r) return {};
   return {
-    title: `${r.a.name} to ${r.name}: distance and drive time`,
+    title: fit(`${r.a.name} to ${r.name}: distance and drive time`),
     description: `${r.a.name} to ${r.name} is ${r.here.km} km by road, about ${fmtMin(r.here.min)} by car or taxi. Compare with ${r.other.name} and see how to get there.`,
     alternates: { canonical: `/distances/${(await params).route}` },
   };

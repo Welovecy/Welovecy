@@ -1,4 +1,5 @@
 import { ogMeta } from "@/lib/og";
+import { fit } from "@/lib/fit";
 import { Community } from "@/components/Community";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!g) return {};
   const img = g.image ? photoFor(g.image) : undefined;
   return {
-    title: g.title, description: g.description, alternates: { canonical: guideHref(g.slug) },
+    title: fit(g.seo ?? g.title), description: g.description, alternates: { canonical: guideHref(g.slug) },
     openGraph: { type: "article", title: g.title, description: g.description, publishedTime: g.date, modifiedTime: g.updated, images: ogMeta(guideHref(g.slug)).images },
   };
 }

@@ -12,6 +12,8 @@ import { marked } from "marked";
 export interface Guide {
   slug: string;
   title: string;
+  /** shorter title for search results, when the title is long */
+  seo?: string;
   description: string;
   date: string;
   updated: string;
@@ -53,6 +55,7 @@ function load(): Guide[] {
     return {
       slug: f.replace(/\.md$/, ""),
       title: data.title,
+      seo: data.seo_title,
       description: data.description,
       date: String(data.date instanceof Date ? data.date.toISOString().slice(0, 10) : data.date),
       updated: String(data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated ?? data.date),

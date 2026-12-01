@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fit } from "@/lib/fit";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DESTINATIONS, POIS, getDest } from "@/lib/data";
@@ -17,7 +18,7 @@ export function generateStaticParams() { return DESTINATIONS.flatMap((d) => ESS_
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { area, kind } = await params;
   const d = getDest(area), k = ESS_KINDS.find(([x]) => x === kind);
-  return d && k ? { title: `${k[1]} in ${d.name}`, description: `${k[1]} in ${d.name}, with addresses, phone numbers and directions.` } : {};
+  return d && k ? { title: fit(`${k[1]} in ${d.name}`), description: `${k[1]} in ${d.name}, with addresses, phone numbers and directions.` } : {};
 }
 
 export default async function EssentialsList({ params }: P) {

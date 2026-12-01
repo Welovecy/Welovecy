@@ -45,8 +45,8 @@ export function ActionBar({ dir, around, tel, web, save, ask }: { dir?: string; 
   const share = async () => {
     const url = window.location.href;
     try {
-      if (navigator.share) { await navigator.share({ title: save.n, url }); try { track("Share", { page: save.href }); } catch {} return; }
-      await navigator.clipboard.writeText(url); setShared("Copied");
+      if (navigator.share) { await navigator.share({ title: save.n, url }); try { track("Share", { page: save.href, how: "share" }); } catch {} return; }
+      await navigator.clipboard.writeText(url); setShared("Copied"); try { track("Share", { page: save.href, how: "copy" }); } catch {}
     } catch { setShared(""); }
     setTimeout(() => setShared(""), 1600);
   };

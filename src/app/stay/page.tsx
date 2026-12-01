@@ -7,7 +7,7 @@ import { WhereSearch } from "@/components/WhereSearch";
 import { IslandMap } from "@/components/IslandMap";
 import { staysIn } from "@/lib/views";
 
-export const metadata: Metadata = { title: "Where to stay in Cyprus: every licensed hotel and apartment", description: "Every licensed hotel and apartment in the Republic of Cyprus, with what's around each one." };
+export const metadata: Metadata = { title: "Where to stay in Cyprus: hotels and apartments", description: "Every licensed hotel and apartment in the Republic of Cyprus, with what's around each one." };
 
 const thumb = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/330px-") : u);
 
