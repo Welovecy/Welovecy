@@ -19,6 +19,8 @@ sources:
     u: "https://en.politis.com.cy/news/environment/1077331/cold-snap-to-follow-storm-argos-as-snow-possible-on-troodos-peaks"
     date: "2026-12-01"
 related:
+  - t: "Snow on Troodos: how to get there and what to bring"
+    h: /guides/snow-on-troodos
   - t: "Troodos Square: trails, buses and how to get there"
     h: /places/troodos-square
   - t: "Weather across Cyprus"

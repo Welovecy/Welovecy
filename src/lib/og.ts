@@ -4,6 +4,7 @@ import { getGuide } from "./guides";
 import { getUpdate } from "./updates";
 import { CATEGORY_LABEL, STATUS_LABEL } from "./updatesMeta";
 import type { LL } from "./types";
+import { fuelWeek, saving } from "./fuel";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
@@ -15,7 +16,6 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/beaches": { title: "Find your beach.", eyebrow: "132 beaches across Cyprus", img: photoFor("place-nissi")?.u, chips: ["Blue Flag", "Sandy", "Near me"] },
   "/must-see": { title: "Must-see Cyprus", eyebrow: "Sights worth the trip", img: photoFor("place-kourion")?.u, chips: [] },
   "/around": { title: "What's around your hotel", eyebrow: "Beaches, food, pharmacies and buses, by walk or drive", chips: [] },
-  "/petrol": { title: "Petrol near you", eyebrow: "The nearest stations by drive time", chips: [] },
   "/updates": { title: "Island Updates", eyebrow: "What's changing in Cyprus, checked and sourced", tint: "#3A4656", chips: [] },
   "/christmas-markets": { title: "Christmas markets in Cyprus", eyebrow: "Villages, squares and fairs, with dates", tint: "#2F4A3A", chips: ["Christmas 2026"] },
   "/pharmacies-on-duty": { title: "Pharmacies on duty tonight", eyebrow: "From the official rota", chips: [] },
@@ -31,6 +31,18 @@ export function ogFor(path: string): OgCard {
   const p = path.split(/[?#]/)[0].replace(/\/$/, "") || "/";
   const seg = p.split("/").filter(Boolean);
   if (p === "/") return BRAND;
+  if (p === "/petrol") {
+    // fuel prices: the week's figures from data/fuel.json
+    const w = fuelWeek();
+    const day = new Date(w.date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+    const e = (n: number) => `€${n.toFixed(3)}`;
+    return {
+      title: "Same litre, different price.",
+      eyebrow: `Fuel in Cyprus, ${day} · up to €${saving(w.fuels.u95, 50).toFixed(2)} on a tank`,
+      tint: "#9A5B13",
+      chips: [`Unleaded ${e(w.fuels.u95.avg)}`, `Diesel ${e(w.fuels.diesel.avg)}`, `Heating oil ${e(w.fuels.heating.avg)}`],
+    };
+  }
   if (SECTIONS[p]) return { tint: "#2E6E8E", ...SECTIONS[p], img: big(SECTIONS[p].img) };
   const [a, b] = seg;
   if (a === "places" && b) {
@@ -70,5 +82,5 @@ export function ogFor(path: string): OgCard {
 }
 
 /** The share image address for a page. `v` changes when the card design changes, so platforms fetch it again. */
-export const ogImage = (path: string) => `/api/og?p=${encodeURIComponent(path)}&v=2`;
+export const ogImage = (path: string) => `/api/og?p=${encodeURIComponent(path)}&v=2${path === "/petrol" ? `&w=${fuelWeek().date}` : ""}`;
 export const ogMeta = (path: string, alt?: string) => ({ type: "website" as const, siteName: "We Love Cyprus", locale: "en_GB", images: [{ url: ogImage(path), width: 1200, height: 630, alt: alt ?? ogFor(path).title }] });
