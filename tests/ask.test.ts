@@ -128,3 +128,16 @@ describe("shared location", () => {
     expect(n.from).not.toBe("where you are");
   });
 });
+
+import { pageContext } from "@/lib/ask/tools";
+describe("page context", () => {
+  it("knows the main page types", () => {
+    expect(pageContext("/places/nissi")).toContain("Nissi");
+    expect(pageContext("/weather/march")).toContain("March");
+    expect(pageContext("/pharmacies-on-duty/paphos")).toContain("Paphos");
+    expect(pageContext("/petrol")).toContain("fuel_prices");
+    expect(pageContext("/guides/cyprus-travel-essentials")).toContain("travel essentials");
+    expect(pageContext("/eat-drink/ayianapa/tavernas")).toContain("Ayia Napa");
+    expect(pageContext("/nothing-here")).toBe("");
+  });
+});

@@ -12,7 +12,9 @@ import { BUS, BUSINESSES, POIS, getBusiness, getDest, isStay, listingHref, spots
 import { essentials } from "@/lib/around";
 import { WALK_MAX_KM, driveMinutes, walkMinutes } from "@/lib/geo";
 import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
-import { HomeHero, NowTiles, QuickLinks } from "@/components/HomeHero";
+import { HomeHero, QuickLinks } from "@/components/HomeHero";
+import { TodayCard } from "@/components/TodayCard";
+import { thisWeekend } from "@/lib/weekend";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
 import { HomeAsk } from "@/components/HomeAsk";
 import { HereCard } from "@/components/HereCard";
@@ -109,7 +111,13 @@ export default function Home() {
               <div className="up-list is-rail">{liveUpdates().slice(0, 3).map((u) => <UpdateTile key={u.slug} u={card(u)} compact />)}</div>
             </section>
           ) : null}
-          <NowTiles pharmacies={DISTRICTS.reduce((n, d) => n + (dutyOn(d.id, cyToday())?.length ?? 0), 0)} fuel={euro(fuelWeek().fuels.u95.avg, 3)} />
+          <TodayCard
+            date={cyToday()}
+            pharmacies={Object.fromEntries(DISTRICTS.map((d) => [d.id, dutyOn(d.id, cyToday())?.length ?? 0]))}
+            districtOf={Object.fromEntries(DISTRICTS.flatMap((d) => d.dests.map((a) => [a, d.id] as [string, string])).reverse())}
+            weekend={thisWeekend().items.length + thisWeekend().runs.length}
+            fuel={euro(fuelWeek().fuels.u95.avg, 3)}
+          />
           <QuickLinks />
           <p className="home-note">Answers come from our guide and official sources, with links to the pages behind them.</p>
         </div>

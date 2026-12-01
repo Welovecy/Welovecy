@@ -1706,3 +1706,19 @@ details.fold[open] summary{display:none}
 .cc-by img{width:28px;height:28px;border-radius:50%;object-fit:cover}
 @media (min-width:600px){.cp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:900px){.cf,.cf-why,.cp{max-width:760px}.cf-why{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* This weekend */
+.wk{display:grid;gap:22px}
+.wk-areas{margin:0}
+.wk-h{font-size:20px;margin:0 0 10px}
+.wk-tag{flex:none;align-self:center;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+.wk .rowtxt strong{white-space:normal;overflow:visible;text-overflow:clip}
+.wk-acts{display:flex;gap:10px;flex-wrap:wrap}
+@media (min-width:900px){.wk{max-width:760px}}
+/* Today card on the homepage */
+.today{display:grid;gap:10px}
+.today-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;min-width:0}
+.today-head h2{margin:0;font-size:22px}
+.today-head span{color:var(--muted);font-size:14px;min-width:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.today-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:600px){.today-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}

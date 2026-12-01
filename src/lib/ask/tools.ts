@@ -23,6 +23,9 @@ import { clockText, cyClock, nextDepartures, type StopTimes } from "../busTimes"
 import { directBuses, lastBack, stopsNear } from "../direct";
 import { stopTimes, towards } from "../stopDir";
 import { liveUpdates } from "../updates";
+import { getBeachHotels } from "../hotelsNear";
+import { getGoing } from "../going";
+import { getContributor } from "../contributors";
 import { CATEGORY_LABEL, STATUS_LABEL, updateHref } from "../updatesMeta";
 import { KNOW_CHECKED, KNOW_HREF, KNOW_SECTIONS, searchFacts } from "../knowledge";
 import { ACTIVE as ACTIVE_PARTNERS, PARTNERS, PARTNER_LABEL, covers, offersFor, partnerFor, partnerForGuide, partnerHref, type PartnerService, type Stay } from "../partners";
@@ -684,16 +687,46 @@ export function cardsFrom(name: string, out: unknown): Card[] {
 /** A line for the prompt about the page the visitor is looking at, so "here" and "this beach" work. */
 export function pageContext(path?: string): string {
   if (!path) return "";
-  const lm = /^\/listing\/([^/]+)/.exec(path);
+  const p = path.split(/[?#]/)[0];
+  const said = (what: string, facts: (string | false | undefined | null)[] = [], hint = "") => {
+    const f = facts.filter(Boolean).join("; ");
+    return `The visitor is looking at ${what}${f ? ` (${f})` : ""}. "Here" or "this" means that, unless they say otherwise.${hint ? ` ${hint}` : ""}`;
+  };
+  const lm = /^\/listing\/([^/]+)(\/around)?/.exec(p);
   if (lm) {
     const id = decodeURIComponent(lm[1]);
-    const n = getBusiness(id)?.n ?? getPoi(id)?.n;
-    if (n) return `The visitor is looking at the page for ${n}. "Here" or "this place" means ${n}.`;
+    const b = getBusiness(id);
+    if (b) return said(`the page for ${b.n}`, [b.l, b.tw && b.tw !== "Not specified" ? b.tw : getDest(b.d)?.name, isStay(b) ? "a place to stay: use it as the starting point for distances and buses" : "", lm[2] ? "showing what's around it" : ""]);
+    const r = getPoi(id);
+    if (r) return said(`the page for ${r.n}`, [r.k === "beach" ? "a public beach" : r.k, r.tw, r.bf ? "Blue Flag 2026" : "", r.sf, r.fac?.includes("Lifeguards") ? "lifeguards in season" : "", lm[2] ? "showing what's around it" : ""]);
   }
-  const pm = /^\/places\/([^/]+)/.exec(path);
-  if (pm) { const pl = getPlace(pm[1]); if (pl) return `The visitor is looking at the page for ${pl.name}. "Here" means ${pl.name}.`; }
-  const dm = /^\/(?:destinations|stay|eat-drink)\/([a-z]+)/.exec(path);
-  if (dm && getDest(dm[1])) return `The visitor is browsing ${getDest(dm[1])!.name}.`;
-  if (path.startsWith("/pharmacies-on-duty")) return "The visitor is on the pharmacies on duty page.";
+  const pm = /^\/places\/([^/]+)(\/around)?/.exec(p);
+  if (pm) { const pl = getPlace(pm[1]); if (pl) return said(`the page for ${pl.name}`, [pl.cat, getDest(pl.dest)?.name, pm[2] ? "showing what's around it" : ""]); }
+  const gm = /^\/guides\/([^/]+)/.exec(p);
+  if (gm) { const g = GUIDES.find((x) => x.slug === gm[1]); if (g) return said(`our guide "${g.title}"`, [g.description], `Answer from this guide's topic first and link it (${guideHref(g.slug)}).`); }
+  const um = /^\/updates\/([^/]+)/.exec(p);
+  if (um) { const u = liveUpdates().find((x) => x.slug === um[1]); if (u) return said(`the Island Update "${u.title}"`, [STATUS_LABEL[u.status as keyof typeof STATUS_LABEL] ?? u.status, u.summary], "Call island_updates for the latest before answering about it."); }
+  const wm = /^\/weather\/([a-z]+)/.exec(p);
+  if (wm) { const m = MONTHS.findIndex((x) => x.toLowerCase() === wm[1]); if (m >= 0) return said(`the weather page for ${MONTHS[m]} in Cyprus`, [], "Questions about weather or the sea are about that month unless they say today."); }
+  if (p === "/weather") return said("the weather page", [], "For today or the next days, use the forecast.");
+  const hm = /^\/hotels-near\/([^/]+)/.exec(p);
+  if (hm) { const h = getBeachHotels(hm[1]); if (h) return said(`hotels near ${h.name}`, [h.town], `"The beach" means ${h.name}.`); }
+  const sm = /^\/buses\/stop\/([^/]+)/.exec(p);
+  if (sm) { const st = BUS.stops.find((x) => x.i === decodeURIComponent(sm[1])); if (st) return said(`the bus stop ${st.n}`, [st.rk.length ? `routes ${st.rk.slice(0, 8).join(", ")}` : ""], "\"This stop\" means it; call buses with this stop's name for times."); }
+  if (p.startsWith("/buses")) return said("the buses page", [], "For times, call buses.");
+  const em = /^\/eat-drink\/([a-z]+)\/([^/]+)/.exec(p);
+  if (em) { const g = getGoing(em[1], em[2]); if (g) return said(`${g.title}`, [`${g.list.length} licensed places`], "Suggest from this list first."); }
+  const dm = /^\/(?:destinations|stay|eat-drink)\/([a-z]+)/.exec(p);
+  if (dm && getDest(dm[1])) return said(`${getDest(dm[1])!.name}`, [p.startsWith("/stay") ? "places to stay" : p.startsWith("/eat-drink") ? "eating and drinking" : "the area guide"]);
+  const dd = /^\/pharmacies-on-duty\/([a-z]+)/.exec(p);
+  if (dd) { const d = DISTRICTS.find((x) => x.id === dd[1]); if (d) return said(`tonight's duty pharmacies in ${d.name}`, [], "Call pharmacies_on_duty for this district."); }
+  if (p.startsWith("/pharmacies-on-duty")) return said("the pharmacies on duty page", [], "Call pharmacies_on_duty.");
+  if (p.startsWith("/petrol")) return said("the fuel prices and petrol stations page", [], "Call fuel_prices for prices.");
+  if (/^\/(explore\/events|explore\/festivals|events|christmas-markets|winter|this-weekend)/.test(p)) return said("what's on", [], "Call events for dates; say when a date isn't confirmed.");
+  if (p.startsWith("/know-before-you-go") || p.startsWith("/living-in-cyprus")) return said("our checked facts for visitors and residents", [], "Call know first.");
+  const cm = /^\/contributors\/([^/]+)/.exec(p);
+  if (cm) { const c = getContributor(cm[1]); if (c) return said(`the profile of ${c.name}, a Founding Contributor`, [c.area], "If they ask about places in it, use our pages for those places."); }
+  if (p === "/beaches") return said("the list of beaches");
+  if (p.startsWith("/must-see")) return said("the must-see sights");
   return "";
 }
