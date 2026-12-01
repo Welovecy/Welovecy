@@ -38,11 +38,6 @@
      false
     ],
     [
-     "Buses",
-     "Routes and fares to be added.",
-     true
-    ],
-    [
      "Seasons",
      "Summer is peak season. Spring and autumn are warm and quieter.",
      false
@@ -92,11 +87,6 @@
      false
     ],
     [
-     "Buses",
-     "Routes and fares to be added.",
-     true
-    ],
-    [
      "Seasons",
      "Summer is peak season. Deryneia's strawberry season is in spring.",
      false
@@ -144,11 +134,6 @@
      "Taxis",
      "Urban taxis use the meter. Day tariff from €3.80 plus €0.95 per km.",
      false
-    ],
-    [
-     "Buses",
-     "Routes and fares to be added.",
-     true
     ],
     [
      "Seasons",
@@ -212,11 +197,6 @@
      "Taxis",
      "Urban taxis use the meter. Day tariff from €3.80 plus €0.95 per km.",
      false
-    ],
-    [
-     "Buses",
-     "Routes and fares to be added.",
-     true
     ],
     [
      "Seasons",
@@ -325,11 +305,6 @@
      "Safety",
      "Cliff edges are unfenced. Jumping from the rocks is dangerous.",
      false
-    ],
-    [
-     "Boat trips",
-     "Operators to be added once verified.",
-     true
     ]
    ],
    "sources": [

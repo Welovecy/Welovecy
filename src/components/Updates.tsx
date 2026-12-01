@@ -97,9 +97,14 @@ export function WarningBar({ items }: { items: UpdateCard[] }) {
   useEffect(() => { setLive(items.filter((u) => u.warning && !isExpired(u))); }, [items]);
   if (!live.length) return null;
   const u = live[0];
+  const until = u.expires ? Date.parse(u.expires) : 0;
   return (
-    <div className="up-warnbar" role="status">
-      <Link href={updateHref(u.slug)}><b>Warning</b> {u.title}<span aria-hidden="true"> ›</span></Link>
-    </div>
+    <>
+      <div className="up-warnbar" role="status" data-until={until || undefined}>
+        <Link href={updateHref(u.slug)}><b>Warning</b> {u.title}<span aria-hidden="true"> ›</span></Link>
+      </div>
+      {/* hides a warning that has ended since the page was built, before the first paint, so nothing jumps */}
+      {until ? <script dangerouslySetInnerHTML={{ __html: "(function(e){if(e&&Date.now()>Number(e.dataset.until))e.style.display='none'})(document.currentScript&&document.currentScript.previousElementSibling)" }} /> : null}
+    </>
   );
 }

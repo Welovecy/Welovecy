@@ -61,3 +61,37 @@ export function directBuses(from: StopNear[], to: StopNear[], data: Record<strin
   }
   return [...best.values()].sort((x, y) => x.total - y.total).slice(0, limit);
 }
+
+export interface Back { route: string; to: string; from: StopNear; off: StopNear; at: number }
+
+/**
+ * The last direct bus of the service day from stops near a place back to stops near where you came from,
+ * and the first one the next morning. Used so we never send someone out on a trip with no way back.
+ * `at` is minutes from today's midnight (a bus just after midnight counts as today's, up to 03:00).
+ */
+export function lastBack(place: StopNear[], home: StopNear[], data: Record<string, StopTimes>, date: string): { last: Back | null; first: Back | null } {
+  let last: Back | null = null, first: Back | null = null;
+  for (const a of place) {
+    const A = data[a.id];
+    if (!A?.r?.length) continue;
+    for (const row of A.r) {
+      const [route, head, , , , pa] = row;
+      for (const b of home) {
+        if (b.id === a.id || km(a.ll, b.ll) < 0.4) continue;
+        const B = data[b.id];
+        if (!B) continue;
+        const later = pa !== undefined && B.r.some((r) => r[0] === route && r[1] === head && r[5] !== undefined && r[5] > pa);
+        const ends = B.e?.includes(`${route}|${head}`);
+        if (!later && !ends) continue;
+        const one = { [a.id]: { ...A, r: [row] } };
+        const today = nextDepartures(one, date, 4 * 60, 400, 23 * 60).filter((d) => d.at <= 27 * 60);
+        const t = today.at(-1);
+        if (t && (!last || t.at > last.at)) last = { route, to: head, from: a, off: b, at: t.at };
+        const morning = nextDepartures(one, date, 1440 + 4 * 60, 1, 12 * 60)[0];
+        if (morning && (!first || morning.at < first.at)) first = { route, to: head, from: a, off: b, at: morning.at };
+      }
+    }
+  }
+  return { last, first };
+}
+

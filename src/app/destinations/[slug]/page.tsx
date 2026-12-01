@@ -76,13 +76,6 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <ListingSection dest={d.id} kind="sight" title="Must-see" id="s-must" />
         <ListingSection dest={d.id} kind="beach" title="Beaches" id="s-beach" />
         {stay}
-        {PLACES_BY_DEST(d.id).length >= 5 ? null : <section className="wrap">
-          <div className="empty">
-            <h2 style={{ fontSize: 24 }}>Sights and stories for this area are being written.</h2>
-            <p className="muted">Ayia Napa, Protaras, Paphos and Larnaca are ready to explore in full.</p>
-            <Link className="btn btn-primary" href="/destinations/ayianapa">Explore Ayia Napa</Link>
-          </div>
-        </section>}
       </>
     );
   }

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { track } from "@vercel/analytics/server";
-import { TOOLS, runTool, AREA_LINES, cardsFrom, fixLinks, pageContext, type Card, type Ctx } from "@/lib/ask/tools";
+import { TOOLS, runTool, AREA_LINES, cardsFrom, fixLinks, nearOurData, pageContext, type Card, type Ctx } from "@/lib/ask/tools";
 import { cyToday, fmtDay } from "@/lib/duty";
 import type { LL } from "@/lib/types";
 
@@ -41,7 +41,7 @@ const RULES = `You are Aphrodite, the AI guide on welovecy.com (We Love Cyprus),
 You're named after the goddess who, legend says, rose from the sea at Petra tou Romiou. Be warm, a little playful, never cheesy. If asked, say plainly you're an AI guide made by We Love Cyprus.
 
 How to answer:
-- Buses: for "next bus" or "how do I get from A to B by bus", call buses with place (and to). Give the stop, which way it goes, and the next times as listed; say times are the official timetable. Never guess a departure time.
+- Buses: for "next bus" or "how do I get from A to B by bus", call buses with place (and to). Give the stop, which way it goes, and the next times as listed; say times are the official timetable. Never guess a departure time. For a trip out (with to), always give the last bus back from the result; if it says too_late, say plainly that it's too late to go there and back by bus today and give the taxi range instead.
 - News and changes (snow, warnings, flights, strikes, Schengen, entry rules, closures, "anything I should know"): call island_updates first. Say whether each item is confirmed or only announced, give when it was updated and link it. Never present an ended item or a plan as current fact.
 - Use the tools for any fact about places, distances, pharmacies, buses or weather. Never invent venues, phone numbers, prices, hours or opening days. If the tools don't have it, say so and suggest the page or the venue itself.
 - Be warm, brief and practical, like a friend who lives here. 2 to 6 short lines, or a short list. Plain English. No em dashes.
@@ -153,6 +153,25 @@ function pickCards(all: Card[], answer: string): Card[] {
   return out.slice(0, 6);
 }
 
+/**
+ * Tool output as JSON, kept under about 8,000 characters by dropping items from the end of the longest list
+ * rather than cutting the text mid-way (a cut used to lose the last bus services and the partner's own words).
+ */
+function fit(out: unknown, max = 8000): string {
+  let str = JSON.stringify(out);
+  if (str.length <= max || !out || typeof out !== "object") return str.length <= max ? str : str.slice(0, max);
+  const o = JSON.parse(str) as Record<string, unknown>;
+  for (let guard = 0; guard < 200 && str.length > max; guard++) {
+    const lists = Object.entries(o).filter(([, v]) => Array.isArray(v) && (v as unknown[]).length > 1) as [string, unknown[]][];
+    if (!lists.length) break;
+    const [k, v] = lists.sort((a, b) => JSON.stringify(b[1]).length - JSON.stringify(a[1]).length)[0];
+    o[k] = v.slice(0, -1);
+    o.trimmed = "Some items were left out to keep this short; the link has the full list.";
+    str = JSON.stringify(o);
+  }
+  return str.length <= max ? str : str.slice(0, max);
+}
+
 export async function POST(req: Request) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) return NextResponse.json({ answer: "The assistant isn't switched on yet. Try the search, or ask in our Facebook group.", off: true }, { status: 503 });
@@ -180,10 +199,13 @@ export async function POST(req: Request) {
     page: typeof input.page === "string" ? input.page.slice(0, 200) : undefined,
     earlier: history.filter((m) => m.role === "assistant").map((m) => m.content).join("\n").slice(-4000),
   };
+  // a shared spot far from anything we cover (in the north, or out at sea) isn't used as "here"
+  const outside = !!ctx.here && !nearOurData(ctx.here.ll);
+  if (outside) ctx.here = null;
 
   // Worked out once per question: if the hour ticked over between tool calls, the system text would change
   // and Claude refuses its own earlier thinking as "bound to a different conversation".
-  const system = [{ type: "text", text: RULES, cache_control: { type: "ephemeral" } }, { type: "text", text: context(ctx) }];
+  const system = [{ type: "text", text: RULES, cache_control: { type: "ephemeral" } }, { type: "text", text: context(ctx) + (outside ? "\nThe visitor shared a location, but it is outside the areas we cover (it may be north of the line, where we have no data). Say kindly that we only cover the Republic of Cyprus, and ask which town or hotel they mean." : "") }];
   const tools = TOOLS.map((t, i) => (i === TOOLS.length - 1 ? { ...t, cache_control: { type: "ephemeral" } } : t));
   const msgs: Msg[] = [...history];
   const question = history[history.length - 1].content;
@@ -219,7 +241,7 @@ export async function POST(req: Request) {
         used.push(c.name as string);
         let out: unknown;
         try { out = await runTool(c.name as string, (c.input ?? {}) as Record<string, unknown>, ctx); found.push(...cardsFrom(c.name as string, out)); } catch { out = { error: "tool failed" }; }
-        results.push({ type: "tool_result", tool_use_id: c.id, content: JSON.stringify(out).slice(0, 6000) });
+        results.push({ type: "tool_result", tool_use_id: c.id, content: fit(out) });
       }
       msgs.push({ role: "user", content: results });
     }

@@ -38,8 +38,9 @@ export const WALK_MAX_KM = 1.2;
 /** Rough door-to-door drive: road distance at town speeds for short hops, faster on longer runs. */
 export function driveMinutes(d: number): number {
   const road = d * ROAD_FACTOR;
-  // first 3 km at 30 km/h in town, the next 7 at 45, the rest at 60, so further is never quicker
-  const hours = Math.min(road, 3) / 30 + Math.min(Math.max(road - 3, 0), 7) / 45 + Math.max(road - 10, 0) / 60;
+  // first 3 km at 30 km/h in town, the next 7 at 45, then 15 km of main road at 65 and the rest on the
+  // motorway at 95, so further is never quicker (Paphos to Ayia Napa comes out about 2 h 10, Larnaca Airport to Protaras about 50 min)
+  const hours = Math.min(road, 3) / 30 + Math.min(Math.max(road - 3, 0), 7) / 45 + Math.min(Math.max(road - 10, 0), 15) / 65 + Math.max(road - 25, 0) / 95;
   return Math.max(3, Math.round(hours * 60) + 1);
 }
 

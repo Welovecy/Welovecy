@@ -2,19 +2,17 @@
 title: Blue Lagoon boat trips from Latchi
 description: The Akamas coast from the water, with a swim in the Blue Lagoon. Where the boats leave, what you'll see and what it costs.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-01
 topic: Things to do
 image: place-akamas-blue-lagoon
 quick:
   - "Boats to the Blue Lagoon leave from Latchi Harbour and follow the Akamas coastline."
   - "The trip passes the Baths of Aphrodite and Agios Georgios island, then stops for a swim in the lagoon."
-  - "One operator, Crystal Sea, lists €30 for adults and €15 for children under 12, with three sailings a day."
+  - "Several boats run from Latchi in season. Times, prices and what's included vary by boat."
 cta:
   text: See what's around Latchi
   href: /destinations/akamas
 sources:
-  - t: "Crystal Sea Latchi"
-    u: https://www.crystalsealatchi.com/
   - t: "Visit Cyprus: A New Guide to Cyprus (2026)"
     u: https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf
 related:
@@ -32,13 +30,7 @@ The Akamas peninsula has no proper roads along its coast, so the best way to see
 
 ## Times and prices
 
-Several boats run from Latchi. As one example, **Crystal Sea** publishes three sailings a day:
-
-- **10:30 to 13:15**
-- **14:00 to 17:00**
-- **17:00 to 20:00**
-
-It lists **€30 for adults** and **€15 for children under 12**, with seasonal fruit on board. **Private trips** are available on request, priced individually.
+Several boats run from Latchi in season. Times, prices and what's included vary by boat, so compare at the harbour before you book.
 
 All sailings depend on the **weather and the sea**. Check on the day.
 

@@ -8,7 +8,7 @@ image: dest-troodos
 quick:
   - "Winter runs from December to February. It's mild, with some rainy days. January is usually the coolest month."
   - "There's still around six hours of sunshine a day in December and January."
-  - "The sea is about 16 or 17°C from January to March. Snow falls on Troodos."
+  - "The sea is about 17 or 18°C from January to March. Snow falls on Troodos."
 cta:
   text: See the weather now
   href: /weather
@@ -39,7 +39,7 @@ See [Cyprus in January](/weather/january), [February](/weather/february) and [De
 
 ## Can you swim?
 
-The open sea averages about **16 or 17°C** from January to March. Bracing for most, but plenty of locals swim all year.
+The open sea averages about **17 or 18°C** from January to March. Bracing for most, but plenty of locals swim all year.
 
 ## Snow in the mountains
 

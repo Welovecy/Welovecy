@@ -1352,6 +1352,9 @@ details.fold[open] summary{display:none}
 .here-row-t small.dbus-l{white-space:normal;line-height:1.35}
 .dbus-list{list-style:none;margin:0;padding:0;border-radius:var(--r-md);background:var(--surface);overflow:hidden}
 .dbus-list li+li{border-top:1px solid var(--line)}
+.dbus-back{margin:10px 0 0;padding:10px 12px;border-radius:var(--r-md);background:var(--surface);font-size:14px;line-height:1.45}
+.dbus-back p{margin:0}.dbus-back p+p{margin-top:4px}
+.dbus-back.is-warn{background:color-mix(in srgb,var(--danger) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--danger) 35%,transparent)}
 .dbus-row{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 14px;color:var(--fg);text-decoration:none;transition:background-color var(--duration-quick) var(--ease-smooth-out)}
 .dbus-row:hover{background:color-mix(in srgb,var(--fg) 4%,transparent)}
 @media (prefers-reduced-motion:reduce){.dbus-row{transition:none}}
@@ -1626,3 +1629,12 @@ details.fold[open] summary{display:none}
 .t-subtle{display:inline-block;animation:t-subtle 455ms var(--ease-smooth-out) both}
 @keyframes t-subtle{from{opacity:0;transform:translateY(.14em);filter:blur(.042em)}}
 @media (prefers-reduced-motion:reduce){.t-reveal,.t-subtle{animation:none}}
+/* ambient loops pause while scrolled away or the tab is hidden (PauseOffscreen) */
+[data-off],[data-off] *,[data-off] *::before,[data-off]::before,html[data-hidden] .stage *{animation-play-state:paused!important}
+.aph:focus{outline:none}
+/* bus number badges: in dark mode the lighter blue needs dark text to stay readable */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .busnum{color:#0A1A33}}
+:root[data-theme="dark"] .busnum{color:#0A1A33}
+/* slide dots: a bigger tap area without changing how they look */
+.fs-dots button{position:relative}
+.fs-dots button::after{content:"";position:absolute;inset:-14px -6px}

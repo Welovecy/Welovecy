@@ -46,7 +46,8 @@ export const PROFILES = (profilesJson as unknown as { profiles: Record<string, P
 export const getProfile = (dest: string) => PROFILES[dest];
 export const getLocality = (dest: string, slug: string) => PROFILES[dest]?.localities.find((l) => l.slug === slug);
 export const EXPERIENCES: Experience[] = Object.entries(raw.EXPERIENCES).map(([slug, e]) => ({ ...e, slug }));
-export const MAKERS: Maker[] = Object.entries(raw.BUSINESSES).map(([slug, b]) => ({ ...b, slug }));
+// sample entries are placeholders for layout work: never shown to visitors
+export const MAKERS: Maker[] = Object.entries(raw.BUSINESSES).filter(([, b]) => !(b as { sample?: boolean }).sample).map(([slug, b]) => ({ ...b, slug }));
 export const BUSINESSES = businessesJson as unknown as Business[];
 /** Attractions: museums, family days out, venues. Each is pinned to its visitor entrance where mapped. */
 const ATTRACTIONS = (attractionsJson as unknown as { checked: string; items: (Poi & { inside: string[] })[] }).items;

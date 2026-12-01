@@ -11,7 +11,7 @@ export function NearRow({ n, noDistance, num }: { n: Near; noDistance?: boolean;
   const meta = [n.s.sub, noDistance ? "" : (n.s.approx ? "about " : "") + howFar(n.d)].filter(Boolean).join(" · ");
   return (
     <li>
-      <Link className="row" href={n.s.href}>
+      <Link prefetch={false} className="row" href={n.s.href}>
         <span className={`mono k${n.s.k === "bus" ? " k-bus" : ""}`} aria-hidden="true" style={{ ["--kc" as string]: K.c }}>{num ?? K.l}</span>
         <span className="rowtxt"><strong>{n.s.n}</strong><span>{meta}</span>{seasonFor(n.s.key) ? <SeasonTag k={n.s.key} built={cyMonth()} /> : null}</span>
       </Link>

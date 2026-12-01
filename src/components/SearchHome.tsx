@@ -14,7 +14,10 @@ const ASK = ["Quiet beach near Protaras", "Pharmacy open tonight", "Plan a rainy
 
 export function SearchHome() {
   const [recent, setRecent] = useState<Recent[]>([]);
+  const [initial, setInitial] = useState<string | undefined>();
   useEffect(() => { try { setRecent(JSON.parse(localStorage.getItem(RECENT) || "[]")); } catch {} }, []);
+  // a search in the link (/search?q=…) opens with it typed in
+  useEffect(() => { try { const v = new URLSearchParams(location.search).get("q"); if (v) setInitial(v.slice(0, 80)); } catch {} }, []);
   const clear = () => { try { localStorage.removeItem(RECENT); } catch {} setRecent([]); };
   const idle = (
     <div className="shome">
@@ -48,5 +51,5 @@ export function SearchHome() {
       ) : null}
     </div>
   );
-  return <WhereSearch autoFocus placeholder="Beaches, places, hotels" label="Search places, beaches, hotels, restaurants and bars" hint="Understands local spellings: Larnaka, Lefkosia, Lemesos, Pafos, Agia Napa." idle={idle} />;
+  return <WhereSearch autoFocus placeholder="Beaches, places, hotels" label="Search places, beaches, hotels, restaurants and bars" hint="Understands local spellings: Larnaka, Lefkosia, Lemesos, Pafos, Agia Napa." idle={idle} initial={initial} onAsk={(v) => openAphrodite(v)} />;
 }

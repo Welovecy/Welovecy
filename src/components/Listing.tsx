@@ -21,7 +21,7 @@ export function ListingSection({ dest, kind, title, id, moreTitle, limit, viewAl
     <section className="wrap" id={id} aria-labelledby={`h-${id}`}>
       <div className="dsec-row" style={{ marginBottom: 12 }}>
         <h2 id={`h-${id}`} className="dsec-h">{title}</h2>
-        {viewAll ? <Link href={viewAll} className="dlink">See all <span aria-hidden="true">›</span></Link> : kind === "beach" ? <Link href="/beaches" className="dlink">Every beach <span aria-hidden="true">›</span></Link> : null}
+        {viewAll ? <Link prefetch={false} href={viewAll} className="dlink">See all <span aria-hidden="true">›</span></Link> : kind === "beach" ? <Link prefetch={false} href="/beaches" className="dlink">Every beach <span aria-hidden="true">›</span></Link> : null}
       </div>
       {places.length ? (
         <div className="bx-rail">

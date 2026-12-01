@@ -22,8 +22,11 @@ describe("geo", () => {
     expect(howFar(1)).toBe("1.0 km · 15 min walk");
     expect(taxiEstimate(10)).toBe(16);
     expect(driveMinutes(1.5)).toBe(5);
-    expect(driveMinutes(14.3)).toBe(25);
-    for (let d = 1.3; d < 15; d += 0.1) expect(driveMinutes(d + 0.1)).toBeGreaterThanOrEqual(driveMinutes(d));
+    expect(driveMinutes(14.3)).toBe(24);
+    // long runs use the motorway: Paphos to Ayia Napa is about 140 km in a straight line and a bit over 2 hours by car
+    expect(driveMinutes(140)).toBeGreaterThan(115);
+    expect(driveMinutes(140)).toBeLessThan(140);
+    for (let d = 1.3; d < 160; d += 0.1) expect(driveMinutes(d + 0.1)).toBeGreaterThanOrEqual(driveMinutes(d));
     expect(howFar(10)).toBe(`10 km · ${driveMinutes(10)} min drive · €16–20 by taxi (estimate)`);
   });
 });

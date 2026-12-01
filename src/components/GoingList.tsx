@@ -51,7 +51,7 @@ export function GoingList({ rows, origins, mono, color }: { rows: GoingRow[]; or
       <ul className="rows" style={{ maxWidth: 760 }}>
         {mapped.slice(0, shown).map(({ r, d }) => (
           <li key={r.i}>
-            <Link className="row" href={r.href}>
+            <Link prefetch={false} className="row" href={r.href}>
               <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>
               <span className="rowtxt"><strong>{r.n}</strong><span>{[far(d!, r.approx), r.sub].filter(Boolean).join(" · ")}</span></span>
             </Link>
@@ -70,7 +70,7 @@ export function GoingList({ rows, origins, mono, color }: { rows: GoingRow[]; or
           <ul className="rows" style={{ maxWidth: 760 }}>
             {unmapped.map(({ r }) => (
               <li key={r.i}>
-                <Link className="row" href={r.href}>
+                <Link prefetch={false} className="row" href={r.href}>
                   <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>
                   <span className="rowtxt"><strong>{r.n}</strong><span>{r.sub}</span></span>
                 </Link>

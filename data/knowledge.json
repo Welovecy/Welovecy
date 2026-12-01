@@ -172,11 +172,15 @@
    "id": "lifeguards",
    "sec": "beach",
    "q": "lifeguard lifeguards hours safe swim season tower",
-   "t": "Lifeguards are mainly on duty from June to September and hours vary by beach. Around Ayia Napa and Protaras most towers run from about 9:30 to 17:00, and four beaches are covered from 7:00 to 18:30 in summer. No lifeguard on duty means you swim at your own risk.",
+   "t": "Lifeguard seasons vary by beach: at the big organised beaches, such as Nissi and Konnos, towers are usually staffed from April to October, and at many others mainly from June to September. Hours vary by beach. Around Ayia Napa and Protaras most towers run from about 9:30 to 17:00, and four beaches are covered from 7:00 to 18:30 in summer. No lifeguard on duty means you swim at your own risk.",
    "src": [
     {
      "t": "Cyprus Mail, 17 Aug 2026: lifeguard hours",
      "u": "https://cyprus-mail.com/2026/08/17/criminal-to-close-lifeguard-towers-at-6pm-federation-chief-says"
+    },
+    {
+     "t": "Visit Cyprus: Nissi beach (lifeguards April to October)",
+     "u": "https://www.visitcyprus.com/?p=470512"
     }
    ]
   },
@@ -568,15 +572,19 @@
    "id": "hist-neolithic",
    "sec": "history",
    "q": "history historical neolithic stone age first settlers choirokoitia prehistoric",
-   "t": "Neolithic (from 11,500 BC): The first permanent settlements on the island. See it at Choirokoitia, UNESCO listed.",
+   "t": "Neolithic (from about 8800 BC): The first permanent farming villages on the island. See it at Choirokoitia, UNESCO listed.",
    "period": "Neolithic",
-   "dates": "from 11,500 BC",
+   "dates": "from about 8800 BC",
    "what": "The first permanent settlements on the island.",
    "see": "Choirokoitia, UNESCO listed",
    "src": [
     {
      "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
      "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+    },
+    {
+     "t": "Prehistoric Cyprus (summary of the archaeology)",
+     "u": "https://en.wikipedia.org/wiki/Prehistoric_Cyprus"
     }
    ]
   },

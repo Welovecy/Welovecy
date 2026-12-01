@@ -40,4 +40,10 @@ export const getUpdate = (slug: string) => UPDATES.find((u) => u.slug === slug);
 /** Live now (not ended), newest change first. */
 export const liveUpdates = (now = Date.now()) => UPDATES.filter((u) => !isExpired(u, now));
 export const updatesFor = (place: string, now = Date.now()) => liveUpdates(now).filter((u) => u.places.includes(place));
-export const card = (u: Update): UpdateCard => ({ slug: u.slug, title: u.title, summary: u.summary, status: u.status, category: u.category, regions: u.regions, published: u.published, updated: u.updated, expires: u.expires, image: u.image, alt: u.alt, warning: u.warning });
+/** Cards use the 900 px copy of a photo when there is one (a full-size photo in a small tile wastes phone data). */
+const small = (img?: string) => {
+  if (!img || !img.startsWith("/") || !/\.jpe?g$/i.test(img)) return img;
+  const s = img.replace(/(\.jpe?g)$/i, "-900$1");
+  return fs.existsSync(path.join(process.cwd(), "public", s)) ? s : img;
+};
+export const card = (u: Update): UpdateCard => ({ slug: u.slug, title: u.title, summary: u.summary, status: u.status, category: u.category, regions: u.regions, published: u.published, updated: u.updated, expires: u.expires, image: small(u.image), alt: u.alt, warning: u.warning });

@@ -19,7 +19,7 @@ interface Props {
 export function ListRow({ href, n, sub, mono, color, dir, save, sk, k, img }: Props) {
   return (
     <li>
-      <Link className="row" href={href}>
+      <Link prefetch={false} className="row" href={href}>
         {img ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img className="row-img" src={img} alt="" loading="lazy" decoding="async" width={52} height={52} />

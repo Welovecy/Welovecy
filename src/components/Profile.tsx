@@ -21,12 +21,12 @@ export function LocalityChooser({ d, profile, current }: { d: Destination; profi
   return (
     <nav className="chooser" aria-label={`Areas of ${d.name}`}>
       <div className="chips">
-        {main.map((l) => <Link key={l.slug} className="chip stay-chip" href={`/destinations/${d.id}/${l.slug}`} aria-current={current === l.slug ? "page" : undefined}>{l.title}</Link>)}
+        {main.map((l) => <Link prefetch={false} key={l.slug} className="chip stay-chip" href={`/destinations/${d.id}/${l.slug}`} aria-current={current === l.slug ? "page" : undefined}>{l.title}</Link>)}
       </div>
       {near.length ? (
         <div className="chips" style={{ marginTop: 8 }}>
           <span className="muted small" style={{ alignSelf: "center", marginRight: 4 }}>Nearby</span>
-          {near.map((l) => <Link key={l.slug} className="chip stay-chip" href={`/destinations/${d.id}/${l.slug}`} aria-current={current === l.slug ? "page" : undefined}>{l.title}</Link>)}
+          {near.map((l) => <Link prefetch={false} key={l.slug} className="chip stay-chip" href={`/destinations/${d.id}/${l.slug}`} aria-current={current === l.slug ? "page" : undefined}>{l.title}</Link>)}
         </div>
       ) : null}
     </nav>
@@ -42,7 +42,7 @@ export function StartHere({ items }: { items: [string, string][] }) {
       {cards.length ? (
         <div className="bx-rail rail-tall">
           {cards.map(({ x, why }) => { if (x!.kind !== "place") return null; const ph = photoFor(`place-${x!.p.slug}`)!; return (
-            <Link key={x!.href} href={x!.href} className="bx-pic">
+            <Link prefetch={false} key={x!.href} href={x!.href} className="bx-pic">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={cardImg(ph.u)} alt={ph.t} loading="lazy" decoding="async" />
               <span className="bx-pic-txt"><b>{x!.p.name}</b><small>{why}</small></span>
@@ -69,7 +69,7 @@ export function PlanVisit({ d, profile, operator }: { d: Destination; profile: P
         <div className="panel">
           <h3 style={{ fontSize: 20 }}>Getting around</h3>
           <p style={{ margin: 0 }}>{profile.travel}</p>
-          <p className="small" style={{ margin: 0 }}><Link href="/buses">Bus routes and stops</Link> · <a href={operator.u} target="_blank" rel="noopener noreferrer">{operator.t} timetables</a></p>
+          <p className="small" style={{ margin: 0 }}><Link prefetch={false} href="/buses">Bus routes and stops</Link> · <a href={operator.u} target="_blank" rel="noopener noreferrer">{operator.t} timetables</a></p>
         </div>
         <div className="panel">
           <h3 style={{ fontSize: 20 }}>A day that fits</h3>
@@ -78,7 +78,7 @@ export function PlanVisit({ d, profile, operator }: { d: Destination; profile: P
         <div className="panel">
           <h3 style={{ fontSize: 20 }}>Essentials</h3>
           <p style={{ margin: 0 }}>Pharmacies, clinics and supermarkets, plus emergency numbers.</p>
-          <p className="small" style={{ margin: 0 }}><Link href={`/eat-drink/${d.id}`}>Eat and drink in {d.name}</Link> · <Link href={`/essentials/${d.id}/pharmacy`}>Essentials in {d.name}</Link> · <Link href="/pharmacies-on-duty">Pharmacies on duty tonight</Link> · <Link href="/practical#emergency">Help numbers</Link></p>
+          <p className="small" style={{ margin: 0 }}><Link prefetch={false} href={`/eat-drink/${d.id}`}>Eat and drink in {d.name}</Link> · <Link prefetch={false} href={`/essentials/${d.id}/pharmacy`}>Essentials in {d.name}</Link> · <Link prefetch={false} href="/pharmacies-on-duty">Pharmacies on duty tonight</Link> · <Link prefetch={false} href="/practical#emergency">Help numbers</Link></p>
         </div>
       </div>
       <h3 style={{ fontSize: 22, margin: "32px 0 8px" }}>Questions people ask</h3>

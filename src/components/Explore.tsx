@@ -15,7 +15,7 @@ export function ExploreTabs({ on }: { on: "places" | "events" | "festivals" | "u
   return (
     <nav className="ex-tabs" aria-label="Explore">
       {tabs.map(([k, label, href]) => (
-        <Link key={k} href={href} className="ex-tab" aria-current={on === k ? "page" : undefined} scroll={false}>{label}</Link>
+        <Link prefetch={false} key={k} href={href} className="ex-tab" aria-current={on === k ? "page" : undefined} scroll={false}>{label}</Link>
       ))}
     </nav>
   );
@@ -36,7 +36,7 @@ export function Tiles() {
   return (
     <nav className="ex-tiles" aria-label="Quick picks">
       {t.map(([k, label, href, c]) => (
-        <Link key={k} href={href} className="ex-tile">
+        <Link prefetch={false} key={k} href={href} className="ex-tile">
           <span className="ex-tile-ic" style={{ color: c }}>
             <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{TILE[k]}</svg>
           </span>
@@ -69,7 +69,7 @@ export function ThisWeekend({ events, days }: { events: CyEvent[]; days: string[
   const d = ((base?.area as DestId) || "ayianapa");
   return (
     <section className="ex-sec" aria-labelledby="h-wk">
-      <div className="ex-sec-head"><h2 id="h-wk">This weekend</h2><Link href="/explore/events?when=weekend">View events <Arrow /></Link></div>
+      <div className="ex-sec-head"><h2 id="h-wk">This weekend</h2><Link prefetch={false} href="/explore/events?when=weekend">View events <Arrow /></Link></div>
       <div className="ex-wk">
         <WeekendWeather d={d} days={days} />
         {events.length ? (
@@ -110,7 +110,7 @@ export function EventCard({ e, compact }: { e: CyEvent; compact?: boolean }) {
           <div className="ex-ev-acts">
             {e.start && <a href={`/api/ics/${e.id}`} data-ev="Add to calendar" data-ev-target={e.id}>Add to calendar</a>}
             {map && <a href={map} target="_blank" rel="noopener">Directions</a>}
-            {e.guide && <Link href={e.guide}>Our guide</Link>}
+            {e.guide && <Link prefetch={false} href={e.guide}>Our guide</Link>}
             {e.organiserUrl && <a href={e.organiserUrl} target="_blank" rel="noopener">{e.organiser || "Organiser"}</a>}
             {e.ticketUrl && <a href={e.ticketUrl} target="_blank" rel="noopener">Tickets</a>}
           </div>

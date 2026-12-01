@@ -15,6 +15,8 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Track } from "@/components/Track";
 import { Consent } from "@/components/Consent";
 import { InstallPrompt } from "@/components/InstallPrompt";
+import { Arrive } from "@/components/Arrive";
+import { PauseOffscreen } from "@/components/PauseOffscreen";
 import { Ask } from "@/components/Ask";
 
 export const metadata: Metadata = {
@@ -77,6 +79,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Track />
         <Consent />
         <InstallPrompt />
+        <Arrive />
+        <PauseOffscreen />
         <Ask />
       </body>
     </html>

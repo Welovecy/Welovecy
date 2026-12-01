@@ -3,14 +3,15 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { clockText, cyClock, type StopTimes } from "@/lib/busTimes";
-import { directBuses, stopsNear, type Direct } from "@/lib/direct";
-import { fmtD, km, walkMinutes } from "@/lib/geo";
+import { directBuses, lastBack, stopsNear, type Back, type Direct } from "@/lib/direct";
+import { fmtD, km, taxiRange, walkMinutes } from "@/lib/geo";
 import { loadStops, locate, saveHere } from "@/lib/here";
 import { useBase } from "@/lib/store";
 import type { LL } from "@/lib/types";
 
 type From = { how: "me" | "base"; ll: LL; label: string };
-type State = { s: "idle" } | { s: "busy"; from?: From } | { s: "off" } | { s: "done"; from: From; list: Direct[]; walk: boolean };
+type Ret = { last: Back | null; first: Back | null };
+type State = { s: "idle" } | { s: "busy"; from?: From } | { s: "off" } | { s: "done"; from: From; list: Direct[]; walk: boolean; back?: Ret; late?: boolean };
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const files = new Map<string, Promise<StopTimes | null>>();
@@ -34,12 +35,21 @@ export function DirectBuses({ ll, name }: { ll: LL; name: string }) {
       const stops = await loadStops();
       const a = stopsNear(from.ll, stops, 1.0, 5, true);
       const b = stopsNear(ll, stops, 0.8, 6, false);
+      // the way back: buses leaving stops near the place, getting off near where they started
+      const bOut = stopsNear(ll, stops, 0.8, 6, true);
+      const aIn = stopsNear(from.ll, stops, 1.0, 6, false);
       const data: Record<string, StopTimes> = {};
-      await Promise.all([...a, ...b].map(async (s) => { const f = await stopFile(s.id); if (f) data[s.id] = f; }));
+      await Promise.all([...a, ...b, ...bOut, ...aIn].map(async (s) => { if (data[s.id]) return; const f = await stopFile(s.id); if (f) data[s.id] = f; }));
       const c = cyClock();
-      const list = directBuses(a, b, data, c.date, c.mins, 3);
-      setSt({ s: "done", from, list, walk: false });
-      t("Direct buses", { from: from.how, found: String(list.length) });
+      const all = directBuses(a, b, data, c.date, c.mins, 6);
+      const back = lastBack(bOut, aIn, data, c.date);
+      // never offer a trip out with no bus back: you need the last bus back to leave at least 15 minutes after you arrive
+      const arrive = (d: Direct) => (d.at + (d.ride ?? Math.round(km(d.from.ll, d.off.ll) * 2.5))) % 1440;
+      const keep = back.last ? all.filter((d) => back.last!.at >= arrive(d) + 15) : all;
+      const list = keep.slice(0, 3);
+      const late = all.length > 0 && keep.length === 0;
+      setSt({ s: "done", from, list, walk: false, back, late });
+      t("Direct buses", { from: from.how, found: late ? "too late" : String(list.length) });
     } catch { setSt({ s: "done", from, list: [], walk: false }); }
   };
   const me = async () => {
@@ -74,6 +84,7 @@ export function DirectBuses({ ll, name }: { ll: LL; name: string }) {
           : st.s === "busy" ? <div className="bnm-ghost" aria-busy="true"><span style={{ height: 76 }} /><span style={{ height: 76 }} /></div>
           : st.s === "off" ? <p className="bnm-msg">Location is off for this site. Turn it on in your browser settings{base ? <>, or use {base.n}</> : null}.</p>
           : st.walk ? <p className="bnm-msg">You&apos;re about {fmtD(km(st.from.ll, ll))} away, roughly {walkMinutes(km(st.from.ll, ll))} min on foot (estimate). Quicker to walk.</p>
+          : st.late ? <TooLate back={st.back!} dist={km(st.from.ll, ll)} nowMins={nowMins} />
           : !st.list.length ? <p className="bnm-msg">No direct bus from {st.from.how === "me" ? "where you are" : st.from.label} in the next few hours. You may need to change buses: <Link href="/buses">see all routes</Link>, or ask Aphrodite.</p>
           : (
             <ul className="dbus-list">
@@ -82,7 +93,7 @@ export function DirectBuses({ ll, name }: { ll: LL; name: string }) {
                   <Link href={`/buses/stop/${d.from.id}`} className="dbus-row">
                     <span className="busnum here-bus">{d.route}</span>
                     <span className="here-row-t">
-                      <b>{d.at - nowMins <= 0 ? "Leaving now" : `Leaves ${clockText(d.at)}`}{d.ride ? ` · ${d.ride} min ride` : ""}</b>
+                      <b>{d.at - nowMins <= 0 ? "Leaving now" : `Leaves ${d.at >= 1440 ? "tomorrow " : ""}${clockText(d.at)}`}{d.ride ? ` · ${d.ride} min ride` : ""}</b>
                       <small className="dbus-l">From {d.from.n}, {fmtD(d.from.d)} walk</small>
                       <small className="dbus-l">Get off at {d.off.n}{d.ride ? "" : " (end of the line)"}, then {fmtD(d.off.d)} on foot</small>
                     </span>
@@ -93,7 +104,33 @@ export function DirectBuses({ ll, name }: { ll: LL; name: string }) {
             </ul>
           )}
       </div>
+      {st.s === "done" && st.list.length ? <BackLine back={st.back} dist={km(st.from.ll, ll)} label={st.from.how === "me" ? "where you are" : st.from.label} /> : null}
       {st.s === "done" && st.list.length ? <p className="nb-note">Departure and ride times are from the official timetable, so allow for traffic. From {st.from.how === "me" ? "where you are" : st.from.label}.</p> : null}
     </section>
   );
 }
+
+function taxi(d: number) {
+  const [lo, hi] = taxiRange(d);
+  return `€${lo}–${hi} by taxi (estimate)`;
+}
+
+/** Shown under the list: when the last direct bus back leaves, so nobody goes out without a way home. */
+function BackLine({ back, dist, label }: { back?: Ret; dist: number; label: string }) {
+  if (!back) return null;
+  if (!back.last) return <p className="dbus-back is-warn"><b>No direct bus back to {label} today.</b> Plan to change buses or take a taxi back, about {taxi(dist)}.</p>;
+  return <p className="dbus-back"><b>Last direct bus back: {clockText(back.last.at)}</b> ({back.last.route}) from {back.last.from.n}. After that, about {taxi(dist)}.</p>;
+}
+
+/** Every bus out would arrive after the last bus back has gone. */
+function TooLate({ back, dist, nowMins }: { back: Ret; dist: number; nowMins: number }) {
+  const gone = back.last && back.last.at <= nowMins;
+  return (
+    <div className="dbus-back is-warn" role="status">
+      <p><b>Too late for a bus there and back today.</b></p>
+      {back.last ? <p>The last direct bus back {gone ? "left" : "leaves"} at {clockText(back.last.at)}{gone ? "" : ", before a bus out would get you there"}.</p> : null}
+      <p>A taxi is about {taxi(dist)} each way.</p>
+    </div>
+  );
+}
+

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "fs";
 import zlib from "zlib";
-import { directBuses, stopsNear } from "@/lib/direct";
+import { directBuses, lastBack, stopsNear } from "@/lib/direct";
 import type { StopTimes } from "@/lib/busTimes";
 import type { StopEntry } from "@/lib/here";
 import bus from "@data/bus.json";
@@ -29,3 +29,26 @@ describe("direct buses", () => {
     for (const k of back) expect(there).not.toContain(k);
   });
 });
+
+describe("the way back", () => {
+  // Paphos harbour to Petra tou Romiou (Aphrodite's Rock): the journeys audit found a 22:35 bus out offered at 21:55
+  // when the last bus back had already gone at 19:30
+  const harbour: [number, number] = [34.7539, 32.4061], rock: [number, number] = [34.6641, 32.6271];
+  const day = new Date(Date.parse(d.d0) + 2 * 864e5).toISOString().slice(0, 10);
+  const back = () => {
+    const out = stopsNear(rock, stops, 0.8, 6, true), home = stopsNear(harbour, stops, 1, 6, false);
+    return lastBack(out, home, Object.fromEntries([...out, ...home].map((s) => [s.id, file(s.id)])), day);
+  };
+  it("finds the last direct bus back from the Rock to Paphos", () => {
+    const b = back();
+    expect(b.last).not.toBeNull();
+    expect(b.last!.at).toBeLessThan(24 * 60);
+    console.log(`last back ${Math.floor(b.last!.at / 60)}:${String(b.last!.at % 60).padStart(2, "0")} ${b.last!.route}; first tomorrow ${b.first?.at}`);
+  });
+  it("a trip out late in the evening arrives after the last bus back", () => {
+    const b = back();
+    const late = plan(harbour, rock, 21 * 60 + 55).filter((x) => x.at < 1440);
+    for (const x of late) expect(x.at + (x.ride ?? 0)).toBeGreaterThan(b.last!.at - 15);
+  });
+});
+

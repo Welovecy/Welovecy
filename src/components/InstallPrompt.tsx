@@ -23,6 +23,8 @@ export function InstallPrompt() {
     if (!get(SEEN, sessionStorage)) { set(VISITS, String(Number(get(VISITS) || 0) + 1)); set(SEEN, "1", sessionStorage); }
     const second = Number(get(VISITS) || 0) >= 2;
     const ua = navigator.userAgent;
+    // inside the Facebook or Instagram app's browser, adding to the home screen isn't possible: say nothing
+    if (/FBAN|FBAV|FB_IAB|Instagram/i.test(ua)) return;
     const iosSafari = /iphone|ipad|ipod/i.test(ua) && /safari/i.test(ua) && !/crios|fxios|edgios|opios/i.test(ua);
     let timer: ReturnType<typeof setTimeout> | undefined;
     const ready = (m: "android" | "ios") => {

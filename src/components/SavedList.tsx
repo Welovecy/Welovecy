@@ -81,7 +81,7 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
 
   const baseImg = base ? meta[base.href]?.[0] : undefined;
   const baseCard = base ? (
-    <Link href={base.around} className="base-card">
+    <Link prefetch={false} href={base.around} className="base-card">
       <span className="base-pic">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {baseImg ? <img src={baseImg} alt="" /> : <KindIcon k="stay" size={48} />}
@@ -108,7 +108,7 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
             </div>
             <h2>Start your list.</h2>
             <p className="muted">Tap the heart on any beach, sight or hotel and it lands here. No account needed.</p>
-            <Link className="btn btn-primary" href="/must-see">Find something to love</Link>
+            <Link prefetch={false} className="btn btn-primary" href="/must-see">Find something to love</Link>
           </div>
         </div>
       </div>
@@ -128,7 +128,7 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
         <ul className="rows rows-flat">
           {shown.map(({ x, k, img }) => (
             <li key={x.key}>
-              <Link className="row" href={x.href}>
+              <Link prefetch={false} className="row" href={x.href}>
                 {img ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img className="row-img" src={img} alt="" loading="lazy" decoding="async" width={52} height={52} />

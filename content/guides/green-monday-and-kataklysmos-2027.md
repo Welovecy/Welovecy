@@ -6,7 +6,7 @@ updated: 2026-11-23
 topic: Living in Cyprus
 image: place-finikoudes
 quick:
-  - "Green Monday (Clean Monday) 2027 is Monday 15 March, 50 days before Orthodox Easter."
+  - "Green Monday (Clean Monday) 2027 is Monday 15 March, 48 days before Orthodox Easter."
   - "Kataklysmos, the Festival of the Flood, is Pentecost Monday: Monday 21 June 2027."
   - "Both are public and bank holidays. Shop hours vary by type and location."
 cta:
@@ -30,7 +30,7 @@ Two holidays you won't find in many other countries' calendars, and both are a l
 
 ## Green Monday: 15 March 2027
 
-**Green Monday**, also called **Clean Monday**, falls **50 days before Orthodox Easter**. In 2027 that's **Monday 15 March**. It marks the start of Lent, and it's a **public holiday** and a **bank holiday**.
+**Green Monday**, also called **Clean Monday**, falls **48 days before Orthodox Easter**. In 2027 that's **Monday 15 March**. It marks the start of Lent, and it's a **public holiday** and a **bank holiday**.
 
 Traditionally, families head out to the countryside for picnics, and flying kites is part of the day.
 

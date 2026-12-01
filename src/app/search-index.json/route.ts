@@ -1,5 +1,9 @@
 import { BUSINESSES, DESTINATIONS, PLACES, POIS, PROFILES, bizSub, getDest, isStay, listingHref, placeForPoi, placeHref, poiSub } from "@/lib/data";
 import { norm } from "@/lib/text";
+import { GUIDES, guideHref } from "@/lib/guides";
+import { datesTbc, upcoming } from "@/lib/events";
+import { liveUpdates } from "@/lib/updates";
+import { updateHref } from "@/lib/updatesMeta";
 import aliasJson from "@data/aliases.json";
 
 const ALIAS = (aliasJson as { aliases: Record<string, string[]> }).aliases;
@@ -51,6 +55,34 @@ export function GET() {
       q: norm(`${b.n} ${[b.vt ? VT[b.vt] : b.l, town].filter(Boolean).join(" · ")}${ALIAS[b.i] ? " " + ALIAS[b.i].join(" ") : ""}`), d: b.d,
     });
   }
+  // Guides, what's on, Island Updates and the topic pages, so "christmas market", "snow" or "bus" find an answer
+  const TOPICS: [string, string, string, string][] = [
+    ["Buses", "Timetables, stops near you, airport buses", "/buses", "bus buses timetable timetables route routes intercity airport bus coach"],
+    ["Pharmacies on duty", "Open tonight, by district", "/pharmacies-on-duty", "pharmacy pharmacies chemist duty tonight open late night farmakeio"],
+    ["Petrol and fuel prices", "This week's prices, stations near you", "/petrol", "petrol fuel diesel unleaded gas station prices"],
+    ["Weather", "Today, the week and month by month", "/weather", "weather forecast rain wind sunny temperature sea temperature"],
+    ["What's on", "Events across Cyprus", "/explore/events", "events whats on what's on this weekend tonight concerts festivals"],
+    ["Christmas markets and villages", "Every date to 6 January", "/christmas-markets", "christmas market markets villages xmas festive santa"],
+    ["Island Updates", "News that changes your trip", "/updates", "news updates warning warnings strike closures roads"],
+    ["Know before you go", "Rules, money, phones, safety", "/know-before-you-go", "rules tips money tipping phone roaming driving water safety entry visa"],
+    ["Cyprus in winter", "What's open, snow, rainy days", "/winter", "winter snow rain rainy day cold december january february"],
+    ["Beaches", "Every official beach, with filters", "/beaches", "beach beaches blue flag sandy swim swimming"],
+    ["Eat and drink", "Licensed restaurants and bars by area", "/eat-drink", "eat food restaurants dinner lunch bars nightlife"],
+    ["Where to stay", "Licensed hotels and apartments by area", "/stay", "stay hotels hotel apartments accommodation"],
+    ["Must-see places", "The places worth the trip", "/must-see", "must see sights sightseeing things to do attractions"],
+    ["Distances and transfers", "Airport to resort, town to town", "/distances", "airport transfer taxi distance how far drive"],
+    ["Living in Cyprus", "Residence, health, driving, bills", "/living-in-cyprus", "living expat residence yellow slip gesy driving licence"],
+    ["Cyprus history", "From the first villages to today", "/cyprus-history", "history ancient medieval venetian ottoman british independence"],
+    ["Wine", "Wine routes and villages", "/wine", "wine wineries vineyards commandaria"],
+    ["UNESCO sites", "World Heritage in Cyprus", "/unesco", "unesco world heritage painted churches mosaics"],
+  ];
+  for (const [n, sub, h, words] of TOPICS) out.push({ t: "g", n, s: sub, h, q: norm(`${n} ${words}`) });
+  for (const g of GUIDES) out.push({ t: "g", n: g.title, s: "Guide", h: guideHref(g.slug), q: norm(`${g.title} ${g.description} ${g.topic ?? ""}`) });
+  for (const e of [...upcoming(), ...datesTbc()]) {
+    const h = e.type === "christmas" || e.type === "market" ? "/christmas-markets" : e.type === "festival" ? "/explore/festivals" : "/explore/events";
+    out.push({ t: "g", n: e.name, s: `Event · ${e.town}`, h: `${h}#${e.id}`, q: norm(`${e.name} ${e.town} ${e.type} event ${e.venue ?? ""}`) });
+  }
+  for (const u of liveUpdates()) out.push({ t: "g", n: u.title, s: "Island Update", h: updateHref(u.slug), q: norm(`${u.title} news update`) });
   // Drop q when the browser can rebuild it from the name and subtitle: keeps the file small on phones.
   for (const e of out) if (e.q === norm(`${e.n} ${e.s}`)) delete (e as Partial<IndexEntry>).q;
   return Response.json(out, { headers: { "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400" } });

@@ -63,7 +63,7 @@ export default async function GoingArea({ params }: P) {
       ) : null}
       <section className="wrap">
         <p className="tag" style={{ maxWidth: 760 }}>
-          From the Deputy Ministry of Tourism&apos;s register of licensed restaurants and bars. Our own picks of the best beach clubs, rooftops and tavernas are coming soon.
+          From the Deputy Ministry of Tourism&apos;s register of licensed restaurants and bars.
         </p>
       </section>
     </>

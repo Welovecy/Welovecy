@@ -9,12 +9,11 @@ import { DistanceTag } from "./FromBase";
 
 export function DestCard({ d, feature }: { d: Destination; feature?: boolean }) {
   return (
-    <Link className={`card${feature ? " feature" : ""}`} href={`/destinations/${d.id}`}>
+    <Link prefetch={false} className={`card${feature ? " feature" : ""}`} href={`/destinations/${d.id}`}>
       <Photo photo={photoFor(`dest-${d.id}`)} label={d.name} tint={d.tint} ratio="4/5" />
       <div>
         <h3>{d.name}</h3>
         <p className="mt6">{d.line}</p>
-        {d.live ? null : <p className="muted mt6 small">Chapter in progress</p>}
       </div>
     </Link>
   );
@@ -24,7 +23,7 @@ export function PlaceCard({ p, why }: { p: Place; why?: string }) {
   const d = getDest(p.dest);
   return (
     <div className="card">
-      <Link href={placeHref(p.slug)} className="card-link">
+      <Link prefetch={false} href={placeHref(p.slug)} className="card-link">
         <Photo photo={photoFor(`place-${p.slug}`)} label={p.name} tint={p.tint} ratio="4/3" />
         <div>
           <p className="eyebrow">{d?.name}</p>
@@ -43,7 +42,7 @@ export function ExperienceCard({ e }: { e: Experience }) {
   const href = `/experiences/${e.slug}`;
   return (
     <div className="card">
-      <Link href={href} className="card-link">
+      <Link prefetch={false} href={href} className="card-link">
         <Photo photo={photoFor(`exp-${e.slug}`)} label="A maker at work" tint={e.tint} ratio="4/3" />
         <div>
           <p className="eyebrow">Craft experience</p>
@@ -61,7 +60,7 @@ export function MakerCard({ m }: { m: Maker }) {
   const href = `/makers/${m.slug}`;
   return (
     <div className="card">
-      <Link href={href} className="card-link">
+      <Link prefetch={false} href={href} className="card-link">
         <Photo photo={photoFor(`biz-${m.slug}`)} label="Workshop" tint={m.tint} ratio="3/2" />
         <div>
           <h3>{m.name}</h3>
@@ -90,7 +89,9 @@ function NearbyCard({ k }: { k: string }) {
   return null;
 }
 
+/** Partner slots. Hidden until a real partner fills one: empty "featured" boxes read as unfinished. */
 export function FeaturedBlock({ destName }: { destName: string }) {
+  if (destName) return null;
   return (
     <section className="wrap" id="featured" aria-labelledby="h-featured">
       <div className="sec-head"><h2 id="h-featured">Featured in {destName}</h2></div>
@@ -100,7 +101,7 @@ export function FeaturedBlock({ destName }: { destName: string }) {
             <span className="flag" style={{ justifySelf: "start" }}>Featured spot</span>
             <h3 style={{ fontSize: 20 }}>{t}</h3>
             <p className="muted small">Local partners appear here, always marked as featured. Our must-see picks are never paid for.</p>
-            <Link href="/list-your-business">Feature your business</Link>
+            <Link prefetch={false} href="/list-your-business">Feature your business</Link>
           </div>
         ))}
       </div>

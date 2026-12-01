@@ -9,7 +9,7 @@ import { CLIMATE, MONTHS, cyTime, sunTimes } from "../weather";
 import { parseForecast, type Step } from "../forecast";
 import { DISTRICTS, cyToday, dirFor, districtsFor, dutyHours, dutyHref, dutyOn, fmtDay, DUTY_TO } from "../duty";
 import { GUIDES, guideHref } from "../guides";
-import { fmtD, howFar, km, walkMinutes, WALK_MAX_KM } from "../geo";
+import { fmtD, howFar, km, taxiRange, walkMinutes, WALK_MAX_KM } from "../geo";
 import { norm } from "../text";
 import { cuisineLabel } from "../going";
 import sitemap from "../../app/sitemap";
@@ -20,7 +20,7 @@ import { addDays as addD } from "../duty";
 import { isIndoor } from "../indoor";
 import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
 import { clockText, cyClock, nextDepartures, type StopTimes } from "../busTimes";
-import { directBuses, stopsNear } from "../direct";
+import { directBuses, lastBack, stopsNear } from "../direct";
 import { stopTimes, towards } from "../stopDir";
 import { liveUpdates } from "../updates";
 import { CATEGORY_LABEL, STATUS_LABEL, updateHref } from "../updatesMeta";
@@ -182,23 +182,64 @@ const asArea = (v: unknown): DestId | undefined => {
 };
 
 /** Everything a visitor might name, with a score for a query. Names first, then words anywhere. */
+/** Words that say what kind of place it is, not which one: ignored when matching names. */
+const GENERIC = new Set(["hotel", "hotels", "resort", "apartments", "apartment", "apts", "suites", "villas", "the", "tou", "tis", "ton", "and", "of", "in", "at", "near", "cyprus", "spa"]);
+const reEsc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * How well a record name matches a query: whole name 100, starts with it 80, contains it at a word start 60,
+ * every meaningful word present (at word starts) 40. A partial word ("ski" in Geroskipou) or only some of the
+ * words ("sports bar" against any bar) never counts: that's how made-up matches crept into answers.
+ */
 function score(name: string, q: string): number {
   const n = norm(name);
   if (!q) return 1;
   if (n === q) return 100;
-  if (n.startsWith(q)) return 80;
-  if (n.includes(q)) return 60;
-  const words = q.split(" ").filter((w) => w.length > 2);
+  if (n.startsWith(q + " ") || (n.startsWith(q) && q.length >= 4)) return 80;
+  if (new RegExp(`(^| )${reEsc(q)}( |$)`).test(n)) return 60;
+  const words = q.split(" ").filter((w) => w.length > 2 && !GENERIC.has(w));
   if (!words.length) return 0;
-  const hit = words.filter((w) => n.includes(w)).length;
-  return hit === words.length ? 40 : hit ? 10 * hit : 0;
+  return words.every((w) => new RegExp(`(^| )${reEsc(w)}`).test(n)) ? 40 : 0;
 }
+
+/** Places across the line: we cover the Republic of Cyprus only. */
+const NORTH = /\b(kyrenia|girne|keryneia|famagusta town|gazimagusa|magusa|varosha|varosia|maras|bellapais|bellabayis|karpas|karpaz|kantara|morphou|guzelyurt|lapithos|lapta|ercan|tymbou|bogaz|iskele|trikomo|st hilarion|saint hilarion|north cyprus|northern cyprus|trnc)\b/;
+
+/** True when a shared point is near the places we cover (the Republic of Cyprus); a point in the north is not. */
+export function nearOurData(ll: LL, within = 6): boolean {
+  for (const x of spots()) if (km(ll, x.ll) <= within) return true;
+  return false;
+}
+
+const northNote = (name: string) => (NORTH.test(norm(name)) ? `${name} is north of the line. We only cover the Republic of Cyprus, so we have no places, buses or distances there.` : null);
+
+/** Town centres: the middle of the records that give that town, so "Paralimni" means the town, not the first shop called Paralimni. */
+const TOWN_CENTRE = (() => {
+  const acc = new Map<string, { lat: number[]; lng: number[]; name: string }>();
+  for (const r of [...BUSINESSES, ...POIS] as { tw?: string; ll?: LL }[]) {
+    if (!r.tw || !r.ll || r.tw === "Not specified") continue;
+    const k = norm(r.tw);
+    const e = acc.get(k) ?? { lat: [], lng: [], name: r.tw };
+    e.lat.push(r.ll[0]); e.lng.push(r.ll[1]); acc.set(k, e);
+  }
+  const mid = (xs: number[]) => xs.slice().sort((a, b) => a - b)[Math.floor(xs.length / 2)];
+  const out = new Map<string, { n: string; ll: LL }>();
+  for (const [k, e] of acc) if (e.lat.length >= 5) out.set(k, { n: e.name, ll: [mid(e.lat), mid(e.lng)] });
+  return out;
+})();
 
 function resolve(name: string, ctx: Ctx): { n: string; ll: LL; href: string; key?: string } | null {
   const q = norm(name);
   if (!q) return null;
   if (ctx.here && /\b(here|where i am|where im|near me|my location|current location)\b/.test(q)) return { ...ctx.here };
   if (ctx.base && (/\b(my )?(base|hotel|here|where i am|where im staying)\b/.test(q) || score(ctx.base.n, q) >= 60)) return { ...ctx.base };
+  if (NORTH.test(q)) return null;
+  // a town or an area by name means its centre, never a record that happens to start with that name
+  const bare = q.replace(/\b(town|centre|center|city|village|area|old town|resort)\b/g, " ").replace(/\s+/g, " ").trim();
+  const dest = DESTINATIONS.find((d) => norm(d.name) === bare || d.id === bare.replace(/ /g, ""));
+  if (dest) return { n: dest.name, ll: DEST_CENTRE[dest.id], href: `/destinations/${dest.id}` };
+  const town = TOWN_CENTRE.get(bare);
+  if (town) return { n: town.n, ll: town.ll, href: `/search?q=${encodeURIComponent(town.n)}` };
   const pool = spots();
   let best: Spot | null = null, bs = 0;
   for (const s of pool) {
@@ -206,8 +247,8 @@ function resolve(name: string, ctx: Ctx): { n: string; ll: LL; href: string; key
     if (sc > bs) { bs = sc; best = s; }
   }
   if (best && bs >= 40) return { n: best.n, ll: best.ll, href: best.href, key: best.key };
-  const dest = DESTINATIONS.find((d) => score(d.name, q) >= 60);
-  if (dest) return { n: dest.name, ll: DEST_CENTRE[dest.id], href: `/destinations/${dest.id}` };
+  const near = DESTINATIONS.find((d) => score(d.name, q) >= 60);
+  if (near) return { n: near.name, ll: DEST_CENTRE[near.id], href: `/destinations/${near.id}` };
   return null;
 }
 
@@ -260,7 +301,7 @@ function aboutBiz(id: string): string | undefined {
 
 function whatsNear(a: Args, ctx: Ctx) {
   const at = resolve(S(a.place), ctx);
-  if (!at) return { error: `Couldn't find "${S(a.place)}". Ask which hotel, beach or town they mean.` };
+  if (!at) return { error: northNote(S(a.place)) ?? `Couldn't find "${S(a.place)}". Ask which hotel, beach or town they mean.` };
   const n = Math.min(8, Math.max(1, Number(a.limit) || 5));
   const kind = S(a.kind) as Spot["k"];
   const list = nearestOf(at.ll, spots(), kind, n, at.key);
@@ -273,7 +314,7 @@ function whatsNear(a: Args, ctx: Ctx) {
 
 function distance(a: Args, ctx: Ctx) {
   const f = resolve(S(a.from), ctx), t = resolve(S(a.to), ctx);
-  if (!f || !t) return { error: `Couldn't find ${!f ? S(a.from) : S(a.to)}.` };
+  if (!f || !t) return { error: northNote(!f ? S(a.from) : S(a.to)) ?? `Couldn't find ${!f ? S(a.from) : S(a.to)}.` };
   const d = km(f.ll, t.ll);
   return { from: f.n, to: t.n, ...near(t.ll, d), note: "Straight-line distance; roads add a bit. Times and fares are estimates." };
 }
@@ -320,15 +361,22 @@ function buses(a: Args, ctx: Ctx) {
     return { services: BUS.airport.map((s) => ({ airport: s.air, operator: s.op, route: s.route, number: s.num, change: s.change, board: s.board, timetable: s.web, book: s.book, phone: s.ph })), link: url("/buses"), source: BUS.source.t };
   }
   const at = resolve(S(a.place), ctx);
-  if (!at) return { error: "Which hotel, beach or town?", link: url("/buses") };
+  if (!at) return { error: northNote(S(a.place)) ?? "Which hotel, beach or town?", link: url("/buses") };
   const c = cyClock();
   if (a.to) {
     const dest = resolve(S(a.to), { ...ctx, base: null });
-    if (!dest) return { error: "Where do they want to go?", link: url("/buses") };
+    if (!dest) return { error: northNote(S(a.to)) ?? "Where do they want to go?", link: url("/buses") };
     const entries = BUS.stops.map((s) => [s.i, s.ll[0], s.ll[1], s.n, towards(s.i)] as [string, number, number, string, string]);
     const from = stopsNear(at.ll, entries, 1.0, 5, true), to = stopsNear(dest.ll, entries, 0.8, 6, false);
-    const data = Object.fromEntries([...from, ...to].map((s) => [s.id, stopTimes(s.id)]).filter((e) => e[1])) as Record<string, StopTimes>;
-    const list = km(at.ll, dest.ll) <= 0.8 ? [] : directBuses(from, to, data, c.date, c.mins, 3);
+    const backFrom = stopsNear(dest.ll, entries, 0.8, 6, true), backTo = stopsNear(at.ll, entries, 1.0, 6, false);
+    const data = Object.fromEntries([...from, ...to, ...backFrom, ...backTo].map((s) => [s.id, stopTimes(s.id)]).filter((e) => e[1])) as Record<string, StopTimes>;
+    const all = km(at.ll, dest.ll) <= 0.8 ? [] : directBuses(from, to, data, c.date, c.mins, 6);
+    const back = lastBack(backFrom, backTo, data, c.date);
+    // never suggest a trip out that arrives after the last bus back has gone
+    const arrive = (x: (typeof all)[number]) => (x.at + (x.ride ?? Math.round(km(x.from.ll, x.off.ll) * 2.5))) % 1440;
+    const list = (back.last ? all.filter((x) => back.last!.at >= arrive(x) + 15) : all).slice(0, 3);
+    const tooLate = all.length > 0 && list.length === 0;
+    const [tlo, thi] = taxiRange(km(at.ll, dest.ll));
     return {
       from: at.n, to: dest.n, now: clockText(c.mins),
       ...(km(at.ll, dest.ll) <= 0.8 ? { note: `It's about ${fmtD(km(at.ll, dest.ll))}, a short walk.` } : {}),
@@ -337,7 +385,10 @@ function buses(a: Args, ctx: Ctx) {
         leaves: clockText(x.at) + (x.at >= 1440 ? " tomorrow" : ""), ride: x.ride ? `about ${x.ride} min (timetable)` : "to the end of the line",
         get_off: x.off.n, then_walk: fmtD(x.off.d), stop_link: url(`/buses/stop/${x.from.id}`),
       })),
-      ...(list.length ? {} : { none: "No direct bus in the next few hours. They may need to change buses: suggest the route pages, a taxi range, or ask what time they want to travel." }),
+      last_bus_back: back.last ? `${clockText(back.last.at)} (${back.last.route}) from ${back.last.from.n}` : "none today: no direct bus back, so they would need to change buses or take a taxi",
+      taxi_each_way: `€${tlo}–${thi} (estimate)`,
+      ...(tooLate ? { too_late: "Every bus out today would arrive after the last bus back has gone. Say so plainly, give the last bus back and the taxi range, and do not suggest going there by bus tonight." } : {}),
+      ...(list.length || tooLate ? {} : { none: "No direct bus in the next few hours. They may need to change buses: suggest the route pages, a taxi range, or ask what time they want to travel." }),
       dest_link: url(dest.href), source: BUS.source.t,
     };
   }

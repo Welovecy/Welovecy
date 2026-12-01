@@ -273,10 +273,30 @@ export function Ask() {
     };
     fit();
     vv?.addEventListener("resize", fit); vv?.addEventListener("scroll", fit);
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && close();
-    document.addEventListener("keydown", esc);
+    // keyboard users: focus moves into the sheet, Tab stays inside it, and focus goes back where it was on close
+    const before = document.activeElement as HTMLElement | null;
+    requestAnimationFrame(() => {
+      if (sheet.current?.contains(document.activeElement)) return;
+      // on a phone, focus the sheet rather than the box, so the keyboard doesn't jump up uninvited
+      const fine = window.matchMedia("(pointer: fine)").matches;
+      ((fine ? field.current : null) ?? sheet.current)?.focus({ preventScroll: true });
+    });
+    const keys = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { close(); return; }
+      if (e.key !== "Tab" || !sheet.current) return;
+      const f = [...sheet.current.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),textarea,input,select,[tabindex]:not([tabindex="-1"])')].filter((x) => x.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      else if (!sheet.current.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown", keys);
     document.documentElement.classList.add("aph-open");
-    return () => { vv?.removeEventListener("resize", fit); vv?.removeEventListener("scroll", fit); document.removeEventListener("keydown", esc); document.documentElement.classList.remove("aph-open"); };
+    return () => {
+      vv?.removeEventListener("resize", fit); vv?.removeEventListener("scroll", fit); document.removeEventListener("keydown", keys); document.documentElement.classList.remove("aph-open");
+      if (before && document.contains(before)) before.focus({ preventScroll: true });
+    };
   }, [open]);
 
   useEffect(() => {
@@ -361,7 +381,7 @@ export function Ask() {
       )}
       {open && (
         <div className={`aph-wrap${closing ? " is-closing" : ""}`} onClick={(e) => e.target === e.currentTarget && close()}>
-          <section ref={sheet} className="aph" role="dialog" aria-modal="true" aria-label="Aphrodite, your Cyprus guide">
+          <section ref={sheet} tabIndex={-1} className="aph" role="dialog" aria-modal="true" aria-label="Aphrodite, your Cyprus guide">
             <header className="aph-head" onPointerDown={onStart} onPointerMove={onMove} onPointerUp={onEnd} onPointerCancel={onEnd}>
               <span className="aph-grab" aria-hidden="true" />
               <Orb size={38} />

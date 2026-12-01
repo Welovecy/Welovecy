@@ -36,11 +36,11 @@ The season usually starts at the **beginning of January** and ends at the **end 
 
 ## The slopes
 
-The **Cyprus Ski Club** lists **four lifts**, including:
+The **Cyprus Ski Club** lists **four lifts**:
 
-- a **chairlift** on **Zeus**
-- a **T-bar** on **Aphrodite**
-- a **T-bar** on **Hermes**
+- the **Zeus** chairlift
+- the **Hera** T-bar
+- two **Sun Valley** T-bars, serving the **Aphrodite** and **Hermes** slopes
 
 When they're running, the lifts start at **09:00**.
 

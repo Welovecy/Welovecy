@@ -4,6 +4,28 @@ import { runTool } from "@/lib/ask/tools";
 
 const ctx = { base: null };
 describe("ask tools", () => {
+  it("reads a town name as the town, not the first record that starts with it", async () => {
+    const r = (await runTool("distance", { from: "Nicosia", to: "Paphos" }, ctx)) as { from: string };
+    expect(r.from.toLowerCase()).not.toContain("hospital");
+  });
+  it("gives sensible drive times on long runs", async () => {
+    const r = (await runTool("distance", { from: "Paphos", to: "Ayia Napa" }, ctx)) as { getting_there: string };
+    const mins = Number(r.getting_there.match(/(\d+) min drive/)?.[1]);
+    expect(mins).toBeGreaterThan(110);
+    expect(mins).toBeLessThan(150);
+  });
+  it("never counts half a match", async () => {
+    const r = (await runTool("find_places", { query: "sports bar" }, ctx)) as { results: { n: string }[] };
+    for (const x of r.results) expect(x.n.toLowerCase()).toMatch(/sports/);
+  });
+  it("says plainly that places across the line are not covered", async () => {
+    const r = (await runTool("distance", { from: "Paralimni", to: "Kyrenia" }, ctx)) as { error: string };
+    expect(r.error).toContain("Republic of Cyprus");
+  });
+  it("finds a hotel when people add the word hotel", async () => {
+    const r = (await runTool("buses", { place: "Adams Beach hotel" }, ctx)) as { from: string };
+    expect(r.from).toContain("Adams Beach");
+  });
   it("finds places by name", async () => {
     const r = (await runTool("find_places", { query: "Nissi" }, ctx)) as { results: { n: string; link: string }[] };
     expect(r.results.length).toBeGreaterThan(0);

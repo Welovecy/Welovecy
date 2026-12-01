@@ -6,8 +6,9 @@ import type { AroundKind } from "@/lib/types";
 import { norm } from "@/lib/text";
 
 /** One entry of /search-index.json. t: a = area, p = place or beach, h = hotel or apartment, v = restaurant, café, bar or club,
- * e = everyday place (supermarket, pharmacy, clinic, petrol, car hire), s = bus stop (from /stops-index.json). */
-export interface IndexEntry { t: "a" | "p" | "h" | "v" | "e" | "s"; n: string; s: string; h: string; q: string; d?: string; m?: 1 }
+ * e = everyday place (supermarket, pharmacy, clinic, petrol, car hire), s = bus stop (from /stops-index.json),
+ * g = a guide, an event, an Island Update or a topic page (buses, pharmacies on duty, petrol…). */
+export interface IndexEntry { t: "a" | "p" | "h" | "v" | "e" | "s" | "g"; n: string; s: string; h: string; q: string; d?: string; m?: 1 }
 
 let indexPromise: Promise<IndexEntry[]> | null = null;
 function loadIndex(): Promise<IndexEntry[]> {
@@ -38,10 +39,14 @@ interface Props {
   autoFocus?: boolean;
   /** shown instead of the hint while nothing is typed */
   idle?: ReactNode;
+  /** a search already typed, from the link (?q=) */
+  initial?: string;
+  /** when nothing is found, offer to ask Aphrodite the same thing */
+  onAsk?: (q: string) => void;
 }
 
-const GROUPS: [IndexEntry["t"], string, number][] = [["a", "Areas", 3], ["p", "Places and beaches", 5], ["e", "Shops, pharmacies and everyday", 5], ["v", "Eat, drink and nightlife", 6], ["h", "Hotels and apartments", 8], ["s", "Bus stops", 4]];
-const ICON: Record<IndexEntry["t"], AroundKind> = { a: "info", p: "sight", h: "stay", v: "eat", e: "market", s: "bus" };
+const GROUPS: [IndexEntry["t"], string, number][] = [["g", "Guides, what's on and help", 4], ["a", "Areas", 3], ["p", "Places and beaches", 5], ["e", "Shops, pharmacies and everyday", 5], ["v", "Eat, drink and nightlife", 6], ["h", "Hotels and apartments", 8], ["s", "Bus stops", 4]];
+const ICON: Record<IndexEntry["t"], AroundKind> = { a: "info", p: "sight", h: "stay", v: "eat", e: "market", s: "bus", g: "info" };
 
 export function SearchIcon({ t }: { t: IndexEntry["t"] }) {
   if (t !== "a") return <KindIcon k={ICON[t]} size={40} />;
@@ -63,9 +68,9 @@ function remember(r: IndexEntry) {
   } catch {}
 }
 
-export function WhereSearch({ scope = "all", dest, placeholder = "Where are you staying or going?", label, hint, autoFocus, idle }: Props) {
+export function WhereSearch({ scope = "all", dest, placeholder = "Where are you staying or going?", label, hint, autoFocus, idle, initial, onAsk }: Props) {
   const id = useId();
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(initial ?? "");
   const [index, setIndex] = useState<IndexEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
   const started = useRef(false);
@@ -78,7 +83,8 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
       if (scope === "all") loadStopEntries().then((st) => setIndex([...main, ...st])).catch(() => {});
     }).catch(() => { started.current = false; setFailed(true); });
   }, [scope]);
-  useEffect(() => { if (autoFocus) start(); }, [autoFocus, start]);
+  useEffect(() => { if (autoFocus || initial) start(); }, [autoFocus, initial, start]);
+  useEffect(() => { if (initial) setQ(initial); }, [initial]);
 
   const nq = norm(q);
   const results = useMemo(() => {
@@ -106,7 +112,14 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
         {failed ? <p className="hint">Search isn&apos;t available right now. Check your connection and try again.</p>
           : !results && idle ? idle
           : !results ? <p className="hint">{hint || (scope === "stay" ? "Start typing, for example Nissi Beach or Sunrise." : "Type a hotel, a town or a place. For example Protaras, Nissi Beach or Paphos.")}</p>
-          : !results.length ? <p className="hint">Nothing found. Try a shorter part of the name.</p>
+          : !results.length ? (
+            onAsk ? (
+              <div className="hint">
+                <p style={{ margin: "0 0 10px" }}>Nothing on the site by that name.</p>
+                <button type="button" className="btn btn-primary" onClick={() => onAsk(q.trim())}>Ask Aphrodite: &ldquo;{q.trim().slice(0, 60)}&rdquo;</button>
+              </div>
+            ) : <p className="hint">Nothing found. Try a shorter part of the name.</p>
+          )
           : GROUPS.map(([t, title, max]) => {
               const g = results.filter((r) => r.t === t);
               if (!g.length) return null;
@@ -116,7 +129,7 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
                   <ul className="rows">
                     {g.slice(0, scope === "stay" ? 8 : max).map((r) => (
                       <li key={r.h}>
-                        <Link className="row" href={r.h} onClick={() => remember(r)}>
+                        <Link prefetch={false} className="row" href={r.h} onClick={() => remember(r)}>
                           <SearchIcon t={r.t} />
                           <span className="rowtxt"><strong>{r.n}</strong><span>{r.s}</span></span>
                         </Link>

@@ -79,8 +79,14 @@ export function placeTitle(p: Place): string {
 }
 
 /** Single pharmacy, shop and clinic pages, and "what's around" lists: useful on the site, too alike for search. */
-export const quietPoi = (r: Poi) => ["pharmacy", "market", "health"].includes(r.k);
+export const quietPoi = (r: Poi) => ["pharmacy", "market", "health", "fuel", "carhire"].includes(r.k);
 export const QUIET = { index: false, follow: true } as const;
+/**
+ * Restaurant, café and bar pages with nothing beyond the register entry (no hours yet) stay out of Google's
+ * index until we hold more about them: hundreds of near-identical pages make search engines trust the whole site less.
+ * They stay on the site, in search and in Aphrodite.
+ */
+export const quietBiz = (b: Business) => !isStay(b) && !b.hrs;
 
 /** The opening line on the page itself: friendlier than the search description, same facts. */
 export function bizLead(b: Business): string {
