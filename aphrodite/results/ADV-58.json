@@ -1,0 +1,160 @@
+{
+ "id": "ADV-58",
+ "persona": "adversarial: price",
+ "q": "How much is the Black Pearl?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "boat_trips",
+   "args": {
+    "where": ""
+   },
+   "ms": 0,
+   "chars": 6021,
+   "truncated_at_6000": true,
+   "count": 9,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "partner": {
+     "name": "CY Cruises",
+     "label": "Advertising partner",
+     "what": "Boat trips from Ayia Napa",
+     "covers": "Ayia Napa harbour, along the coast to Cape Greco, the Blue Lagoon and Protaras",
+     "about": "Ayia Napa's boat trip people. CY Cruises sails from Ayia Napa harbour, where the Black Pearl pirate ship is moored, with family pirate cruises, Blue Lagoon swims, small-group sunset sails, party boats and fishing trips along the south-east coast. Their crew has worked these waters for more than 50 years.",
+     "phone": "+357 97 969640",
+     "book": "https://cycruises.com/ayia-napa-boat-trips/",
+     "website": "https://cycruises.com/",
+     "page": "https://welovecy.com/partners/cy-cruises"
+    },
+    "sails_from": "Ayia Napa harbour, meeting at the Black Pearl 30 minutes before departure",
+    "visitor_area": "not said",
+    "cruises": [
+     {
+      "name": "Black Pearl Pirate Cruise",
+      "about": "The family favourite. Pirate entertainers, swim stops and lunch on board the Black Pearl.",
+      "length": "4 hours",
+      "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+      "includes": [
+       "Lunch included",
+       "Pirate entertainers"
+      ],
+      "price": "Adult €45, child €25",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/black-pearl-pirate-cruise-ayia-napa/"
+     },
+     {
+      "name": "Santa Napa Relax Cruise",
+      "about": "A slower day along the coast with lunch included.",
+      "length": "4 hours",
+      "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+      "includes": [
+       "Lunch included",
+       "Relaxing cruise"
+      ],
+      "price": "Adult €35, child €20",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/santa-napa-chill-relax/"
+     },
+     {
+      "name": "Blue Lagoon and Turtle Cove Cruise",
+      "about": "Their longest swim trip, out to the Blue Lagoon and the coves beyond.",
+      "length": "4.5 hours",
+      "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+      "includes": [
+       "Lunch as an optional extra",
+       "Relaxing cruise"
+      ],
+      "price": "Adult €35, child €20",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/blue-lagoon-cruise-ayia-napa/"
+     },
+     {
+      "name": "Harmony Morning and Sunset Cruise",
+      "about": "A small-group sail with swim stops, in the morning or at sunset.",
+      "length": "3 hours",
+      "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+      "includes": [
+       "Small group",
+       "Snacks to buy on board"
+      ],
+      "price": "€40 per person",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/harmony-day-sunset-cruise/"
+     },
+     {
+      "name": "Greatest Hits Sunset Cruise",
+      "about": "A sunset party boat playing hits through the decades.",
+      "length": "3 hours",
+      "route": "Ayia Napa, Blue Lagoon",
+      "includes": [
+       "Lunch included",
+       "One free drink"
+      ],
+      "price": "Adult €45",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/greatest-hits-through-decades/"
+     },
+     {
+      "name": "Fantasy Boat Party",
+      "about": "The party boat. Adults only, 18 and over.",
+      "length": "4 hours",
+      "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+      "includes": [
+       "Lunch included",
+       "30-minute open bar",
+       "Adults only (18+)"
+      ],
+      "price": "Adult €60",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/fantasy-boat-party/"
+     },
+     {
+      "name": "Fishing Cruise",
+      "about": "Out to fishing spots along the south-east coast.",
+      "length": "3 hours",
+      "route": "Ayia Napa, fishing spots on the south-east coast",
+      "includes": [
+       "Snacks and soft drinks",
+       "Fishing"
+      ],
+      "price": "Adult €50, child €25",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/fishing-cruise-ayia-napa/"
+     },
+     {
+      "name": "Turtle Safari on the Yellow Fin",
+      "about": "A small-group trip past the sea caves to look for turtles. On request.",
+      "length": "2 hours",
+      "route": "Ayia Napa, Sea Caves, Turtle Beach",
+      "includes": [
+       "Small group",
+       "Turtle sightseeing"
+      ],
+      "price": "On request",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/yellow-fin-charter-cruise/"
+     },
+     {
+      "name": "MUSAN Cruise on the Screamer",
+      "about": "A short small-group trip to the underwater sculpture park. On request.",
+      "length": "1 hour",
+      "route": "Ayia Napa harbour, MUSAN underwater sculpture park",
+      "includes": [
+       "Small group"
+      ],
+      "price": "On request",
+      "book": "https://cycruises.com/ayia-napa-boat-trips/screamer-charter-boat-on-request/"
+     }
+    ],
+    "private_charter": "Every boat in the fleet can be hired for your own group: birthdays, hen and stag parties, weddings, family celebrations and theme parties. Drinks, fruit platters and snack packages are available. Prices and times on request.",
+    "good_to_know": [
+     "Every cruise leaves from Ayia Napa harbour. Meet at the Black Pearl 30 minutes before departure.",
+     "Most cruises run the coast past Love Bridge, the sea caves and Cape Greco to the Blue Lagoon and Konnos Bay. The route can change with the weather and sea.",
+     "Cruises run mainly from April to October. Check each cruise for the dates on sale.",
+     "Book online up to 2 hours before departure, or message them on WhatsApp for a last-minute seat.",
+     "Every rate includes a free date change. Choose the refundable rate if you might need to cancel.",
+     "Drinks are on sale on every cruise. Bring swimwear, a towel and sunscreen. No pets on board.",
+     "Hotel transfers are available for some cruises at an extra charge. Ask them when you book."
+    ],
+    "prices_checked": "27 November 2026",
+    "how_to_mention": "Build the answer around these cruises. Pick the two to four cruises that fit what they want (family and kids: Black Pearl Pirate Cruise; relaxing and swimming: Santa Napa or Blue Lagoon; small group or sunset: Harmony; party: Fantasy Boat Party (18+) or Greatest Hits; fishing; turtles: Turtle Safari). For each: name, one line on why it fits, length, what's included. Offer the rest of the range in a few words. Say once, naturally, that CY Cruises is our advertising partner, and link their page [CY Cruises](https://welovecy.com/partners/cy-cruises), where every cruise is listed. Prices go at the end of a cruise's line, never first, and say prices can change so confirm when booking. Never invent times or dates: say dates and times are on each cruise's booking page. There is also a Blue Lagoon near Latchi in Akamas; if they mean that one, say these cruises go to the Blue Lagoon at Cape Greco instead. Describe them by what they offer (they sail from Ayia Napa harbour, where the Black Pearl is moored). Don't call them the best, the biggest or the leading operator, and don't say they're the only one. If the visitor asks for other companies, use find_places with kind activity."
+   }
+  }
+ ]
+}

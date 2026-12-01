@@ -1,0 +1,41 @@
+{
+ "id": "P9-37",
+ "persona": "winter",
+ "q": "Is the sea warm enough to swim in Paphos in February?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "weather",
+   "args": {
+    "area": "paphos",
+    "month": 2
+   },
+   "ms": 0,
+   "chars": 232,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "area": "Paphos",
+    "link": "https://welovecy.com/weather",
+    "forecast": "unavailable right now",
+    "today": {
+     "sunrise": "06:39",
+     "sunset": "16:39"
+    },
+    "averages": {
+     "month": "February",
+     "high_c": 16.9,
+     "low_c": 7.6,
+     "rain_mm": 8,
+     "sea_c": 17,
+     "sun_hours": 212
+    }
+   }
+  }
+ ]
+}

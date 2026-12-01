@@ -1,0 +1,68 @@
+{
+ "id": "P7-28",
+ "persona": "outside a supermarket",
+ "q": "Where can I get lunch near me right now?",
+ "ctx": "HERE_LIMASSOL",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "where I am",
+    "kind": "eat"
+   },
+   "ms": 13,
+   "chars": 897,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "where you are",
+     "link": "https://welovecy.com/around"
+    },
+    "results": [
+     {
+      "n": "Dine 3.6.9",
+      "about": "restaurant",
+      "distance": "50 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-01490"
+     },
+     {
+      "n": "Mostra Meze",
+      "about": "taverna · Cypriot and meze/Greek and souvlaki",
+      "distance": "50 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-01570"
+     },
+     {
+      "n": "Mostra Meze",
+      "about": "taverna · Cypriot and meze",
+      "distance": "50 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-01571"
+     },
+     {
+      "n": "Mandarin",
+      "about": "bar",
+      "distance": "50 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-01381"
+     },
+     {
+      "n": "Catrinas Restaurant",
+      "about": "restaurant",
+      "distance": "50 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-01884"
+     }
+    ],
+    "see_all": "https://welovecy.com/around"
+   }
+  }
+ ]
+}

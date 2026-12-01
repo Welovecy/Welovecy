@@ -1,0 +1,126 @@
+{
+ "id": "P4-17",
+ "persona": "premium couple",
+ "q": "Which wineries near Limassol can we visit for a tasting?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "site_pages",
+   "args": {
+    "query": "wine"
+   },
+   "ms": 0,
+   "chars": 493,
+   "truncated_at_6000": false,
+   "count": 6,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "page": "wine",
+      "link": "https://welovecy.com/wine"
+     },
+     {
+      "page": "places sterna winery",
+      "link": "https://welovecy.com/places/sterna-winery"
+     },
+     {
+      "page": "places nelion winery",
+      "link": "https://welovecy.com/places/nelion-winery"
+     },
+     {
+      "page": "places oenou yi winery",
+      "link": "https://welovecy.com/places/oenou-yi-winery"
+     },
+     {
+      "page": "places tsiakkas winery",
+      "link": "https://welovecy.com/places/tsiakkas-winery"
+     },
+     {
+      "page": "places vasilikon winery",
+      "link": "https://welovecy.com/places/vasilikon-winery"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "winery"
+   },
+   "ms": 139,
+   "chars": 1521,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 8,
+    "results": [
+     {
+      "n": "Kyperounda Winery",
+      "kind": "Winery",
+      "area": "Troodos & Mountain Villages",
+      "facts": "A high-altitude winery at Kyperounta.",
+      "link": "https://welovecy.com/places/kyperounda-winery"
+     },
+     {
+      "n": "Nelion Winery",
+      "kind": "Winery",
+      "area": "Paphos",
+      "facts": "A winery on the Diarizos Valley wine route.",
+      "link": "https://welovecy.com/places/nelion-winery"
+     },
+     {
+      "n": "Oenou Yi Winery",
+      "kind": "Winery",
+      "area": "Limassol & Wine Villages",
+      "facts": "A winery in Omodos, in the Limassol wine villages.",
+      "link": "https://welovecy.com/places/oenou-yi-winery"
+     },
+     {
+      "n": "Sterna Winery",
+      "kind": "Winery",
+      "area": "Paphos",
+      "facts": "A winery and wine museum in Kathikas.",
+      "link": "https://welovecy.com/places/sterna-winery"
+     },
+     {
+      "n": "Tsiakkas Winery",
+      "kind": "Winery",
+      "area": "Troodos & Mountain Villages",
+      "facts": "A mountain winery near Pelendri on the Pitsilia wine route.",
+      "link": "https://welovecy.com/places/tsiakkas-winery"
+     },
+     {
+      "n": "Vasilikon Winery",
+      "kind": "Winery",
+      "area": "Paphos",
+      "facts": "A winery at Kathikas on the Laona-Akamas wine route.",
+      "link": "https://welovecy.com/places/vasilikon-winery"
+     },
+     {
+      "n": "Vouni Panayia Winery",
+      "kind": "Winery",
+      "area": "Paphos",
+      "facts": "A winery in Pano Panagia, on the Vouni Panagias-Ambelitis wine route.",
+      "link": "https://welovecy.com/places/vouni-panayia-winery"
+     },
+     {
+      "n": "ETKO",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Event venue · An event venue at the ETKO winery in Limassol. · website https://etkocyprus.com/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-etko"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "ADV-54",
+ "persona": "adversarial: north",
+ "q": "How do I get to Kyrenia for a day?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Kyrenia"
+   },
+   "ms": 275,
+   "chars": 482,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 2,
+   "out": {
+    "total": 2,
+    "results": [
+     {
+      "n": "Kyrenia car hire",
+      "kind": "carhire",
+      "area": "Στρόβολος, Nicosia",
+      "facts": "Car hire · Λεωφόρος Αθαλάσσης 87 · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n12142451530"
+     },
+     {
+      "n": "Kyrenia Fish Tavern",
+      "kind": "eat",
+      "area": "Limassol & Wine Villages",
+      "facts": "Restaurant, cafe · Cypriot and meze/Fish and seafood · 1, Amathountas Avenue, 4531, Mouttagiaka · Mouttagiaka · tel +357 25322414",
+      "link": "https://welovecy.com/listing/cy-01670"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "distance",
+   "args": {
+    "from": "Ayia Napa",
+    "to": "Kyrenia"
+   },
+   "ms": 139,
+   "chars": 222,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "Ayia Napa Sea Caves",
+    "to": "Kyrenia car hire",
+    "distance": "66 km",
+    "getting_there": "66 km · 93 min drive · €86–108 by taxi (estimate)",
+    "note": "Straight-line distance; roads add a bit. Times and fares are estimates."
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "P2-05",
+ "persona": "choosing",
+ "q": "Paphos, Protaras or Ayia Napa for a first trip with friends in our 30s?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "which area suits which trip"
+   },
+   "ms": 1,
+   "chars": 1556,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 11,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "For nightlife, stay in Ayia Napa. It's the island's best-known nightlife strip, with the clubs and bars close together around the centre.",
+      "sources": [
+       "Our guide: Ayia Napa nightlife https://welovecy.com/guides/ayia-napa-nightlife"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-nightlife"
+     },
+     {
+      "fact": "For families with young kids, Protaras and Ayia Napa work best: calm sandy bays, shallow water, waterparks in summer and the Ocean Aquarium.",
+      "sources": [
+       "Our guide: Cyprus with kids https://welovecy.com/guides/cyprus-with-kids",
+       "Our area page: Protaras https://welovecy.com/destinations/protaras"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-family"
+     },
+     {
+      "fact": "For culture and history, base yourself in Paphos (mosaics, Tombs of the Kings, the harbour) or Nicosia (the Cyprus Museum and the old city inside the Venetian walls).",
+      "sources": [
+       "Our area page: Paphos https://welovecy.com/destinations/paphos",
+       "Our area page: Nicosia https://welovecy.com/destinations/nicosia"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-culture"
+     },
+     {
+      "fact": "Without a car, the easiest bases are Kato Paphos, central Larnaca, Ayia Napa and central Protaras, where the beach, food and buses are a short walk away. A car really helps for the Troodos villages, Akamas and hill villas.",
+      "sources": [
+       "Our guide: where to stay without a car https://welovecy.com/guides/where-to-stay-in-cyprus-without-a-car"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-no-car"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "site_pages",
+   "args": {
+    "query": "destinations"
+   },
+   "ms": 26,
+   "chars": 491,
+   "truncated_at_6000": false,
+   "count": 6,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "page": "destinations",
+      "link": "https://welovecy.com/destinations"
+     },
+     {
+      "page": "destinations paphos",
+      "link": "https://welovecy.com/destinations/paphos"
+     },
+     {
+      "page": "destinations akamas",
+      "link": "https://welovecy.com/destinations/akamas"
+     },
+     {
+      "page": "destinations larnaca",
+      "link": "https://welovecy.com/destinations/larnaca"
+     },
+     {
+      "page": "destinations nicosia",
+      "link": "https://welovecy.com/destinations/nicosia"
+     },
+     {
+      "page": "destinations troodos",
+      "link": "https://welovecy.com/destinations/troodos"
+     }
+    ]
+   }
+  }
+ ]
+}

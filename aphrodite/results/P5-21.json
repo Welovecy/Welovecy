@@ -1,0 +1,91 @@
+{
+ "id": "P5-21",
+ "persona": "just arrived",
+ "q": "How do I get to Fig Tree Bay from my hotel?",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "distance",
+   "args": {
+    "from": "my base",
+    "to": "Fig Tree Bay"
+   },
+   "ms": 148,
+   "chars": 210,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "Grecian Park",
+    "to": "Fig Tree Bay",
+    "distance": "3.2 km",
+    "getting_there": "3.2 km · 8 min drive · €8–10 by taxi (estimate)",
+    "note": "Straight-line distance; roads add a bit. Times and fares are estimates."
+   }
+  },
+  {
+   "tool": "buses",
+   "args": {
+    "place": "my base",
+    "to": "Fig Tree Bay"
+   },
+   "ms": 364,
+   "chars": 1202,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 3,
+   "out": {
+    "from": "Grecian Park",
+    "to": "Fig Tree Bay",
+    "now": "21:49",
+    "direct": [
+     {
+      "route": "101",
+      "final_stop": "New Famagusta Central Bus Station",
+      "operator": "OSEA",
+      "board_at": "Konnou - Grecian Park Hotel",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "22:06",
+      "ride": "about 7 min (timetable)",
+      "get_off": "Protara - Kavo Gkreko Ave. - 14th Stop",
+      "then_walk": "400 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5639"
+     },
+     {
+      "route": "703",
+      "final_stop": "1st Stop E.A.C. Dhekelia",
+      "operator": "OSEA",
+      "board_at": "Konnou - Grecian Park Hotel",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "23:00",
+      "ride": "about 8 min (timetable)",
+      "get_off": "Protara - Fig Tree Bay",
+      "then_walk": "250 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5639"
+     },
+     {
+      "route": "706",
+      "final_stop": "British Base (near highway exit)",
+      "operator": "OSEA",
+      "board_at": "Konnou - Grecian Park Hotel",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "23:00",
+      "ride": "about 8 min (timetable)",
+      "get_off": "Protara - Fig Tree Bay",
+      "then_walk": "250 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5639"
+     }
+    ],
+    "dest_link": "https://welovecy.com/places/fig-tree-bay",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}

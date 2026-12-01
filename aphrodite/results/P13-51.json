@@ -1,0 +1,331 @@
+{
+ "id": "P13-51",
+ "persona": "starts with Aphrodite",
+ "q": "I land in Paphos at 2am. How do I get to Coral Bay?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "guides",
+   "args": {
+    "query": "Paphos airport Coral Bay"
+   },
+   "ms": 48,
+   "chars": 5486,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 4,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "results": [
+     {
+      "title": "Paphos Airport to Paphos and Coral Bay",
+      "about": "Two airport buses, one change for Coral Bay, and a taxi rank outside the door. Here's which to take.",
+      "quick": [
+       "Kato Paphos and the harbour: bus 612 from the airport to Tombs of the Kings station.",
+       "Paphos town centre: bus 613 to Karavella station.",
+       "Coral Bay: bus 612, then change at Tombs of the Kings station to bus 615.",
+       "A bus ticket is €2, or €3 after 21:00. Late at night or with lots of luggage, take a taxi."
+      ],
+      "text": "Paphos Airport is small and close to town, so getting to your hotel is easy. The only question is which bus, and whether you need to change. Which bus goes where You're staying in Take Change? Kato Paphos, the harbour, Poseidonos Avenue 612 to Tombs of the Kings station No Paphos town centre, the old town 613 to Karavella station No Chloraka, Kissonerga, Coral Bay 612 , then 615 Yes, at Tombs of the Kings station Both airport buses leave from the stop outside the terminal and run every day of the week. Bus 612: the tourist area Bus 612 runs from the airport through Timi, Achelia and Geroskipou, then along Poseidonos Avenue past the Almyra hotel and into town, finishing at Tombs of the Kings bus station on Tombs of the Kings Avenue, opposite McDonald's. It runs roughly every hour or so, from early morning until after midnight. The current timetable lists the last bus from the airport at 01:00. Check the times for your date on the Pafos Buses website. Bus 613: the town centre Bus 613 goes through Timi, Achelia and Geroskipou to Karavella station , in the centre of Paphos, where most regional buses start. It's the one to take for the old town and the shops. There are around a dozen departures a day, with the current last bus from the airport at midnight. Coral Bay: one change There's no direct bus from the airport to Coral Bay. Take 612 to Tombs of the Kings station, then 615 , which runs along Tombs of the Kings Avenue and the Chloraka to Kissonerga coast road to Coral Bay . The 615 is frequent: every 10 to 15 minutes during the day, and every 20 minutes on summer evenings (every 30 minutes from December to March), with the last bus leaving Tombs of the Kings at around midnight or later in summer. Allow an hour or more for the whole trip. Tickets Pay the driver. A one-way ticket on Paphos district buses is €2 , or €3 after 21:00 , and luggage is included. Children up to 5 travel free and children up to 12 pay half. If you'll ride a lot, a day ticket is €6.50 . On the Coral Bay route, expect to buy a second ticket when you change. By taxi The taxi rank is outside arrivals. In 2021 the Ministry of Transport set fixed airport fares and listed \"Paphos/Peyia\" (Peyia covers Coral Bay) at €20 by day and €25 at night for up to four people. More recent guides quote higher prices, so ask the driver for the fixed fare before you set off . It's the sensible choice after midnight, with small children or with lots of bags. Which one should you choose? Staying in Kato Paphos or by the harbour: bus 612. It's cheap, direct and drops you in the middle of the tourist area. Staying in the old town: bus 613. Staying in Coral Bay with luggage: a taxi is far simpler than changing buses. Landing after midnight: taxi. Once you're there, find your hotel to see the nearest beach, supermarket, pharmacy and bus stop, with walking times.",
+      "link": "https://welovecy.com/guides/paphos-airport-to-paphos-and-coral-bay",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Best beaches in Paphos and Coral Bay",
+      "about": "Coral Bay for a proper beach day, Geroskipou for families close to town. How to choose, and how to get there by bus.",
+      "quick": [
+       "Coral Bay: soft sand and shallow water in Pegeia, framed by rocky headlands. Bus 615 runs there.",
+       "Geroskipou: a 400-metre municipal beach with calm, shallow water and a children's playground.",
+       "Faros: one of the Paphos beaches listed by the local tourist board."
+      ],
+      "link": "https://welovecy.com/guides/best-beaches-in-paphos-and-coral-bay",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Larnaca or Paphos Airport to Limassol",
+      "about": "One shuttle serves both airports, with times that follow the flights. Here's how it works, and when a taxi makes more sense.",
+      "quick": [
+       "Limassol Airport Express runs from both Larnaca and Paphos airports to Havouzas, its main stop in Limassol.",
+       "The operator lists €10 for adults and €5 for children aged 3 to 12. Tickets are sold at the airport desk.",
+       "It also lists a stop in the tourist area, opposite St Raphael."
+      ],
+      "link": "https://welovecy.com/guides/larnaca-and-paphos-airport-to-limassol",
+      "updated": "2026-11-23"
+     }
+    ],
+    "partner": {
+     "name": "Coral Bay Taxis",
+     "label": "Advertising partner",
+     "what": "Coral Bay and Peyia taxis and airport transfers",
+     "covers": "Coral Bay, Peyia, Sea Caves and Agios Georgios",
+     "about": "A licensed local taxi company based in Peyia and Empa. They run taxis around Coral Bay and Peyia and pick up from Paphos and Larnaca airports, with fares on the taximeter.",
+     "airports": [
+      "Paphos",
+      "Larnaca"
+     ],
+     "phone": "+357 99 603837",
+     "book": "https://www.coralbaytaxis.com/",
+     "website": "https://www.coralbaytaxis.com/",
+     "page": "https://welovecy.com/partners/coral-bay-taxi-transfers",
+     "guide": "https://welovecy.com/guides/paphos-airport-to-paphos-and-coral-bay"
+    },
+    "how_to_mention": "After the independent options, one short natural line: name them as our advertising partner for this area, link their page, say they book and confirm the price directly. No prices, no promises about availability or times, never 'best'."
+   }
+  },
+  {
+   "tool": "transfer_partner",
+   "args": {
+    "service": "airport_transfer",
+    "staying": "Coral Bay"
+   },
+   "ms": 80,
+   "chars": 901,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "partner": {
+     "name": "Coral Bay Taxis",
+     "label": "Advertising partner",
+     "what": "Coral Bay and Peyia taxis and airport transfers",
+     "covers": "Coral Bay, Peyia, Sea Caves and Agios Georgios",
+     "about": "A licensed local taxi company based in Peyia and Empa. They run taxis around Coral Bay and Peyia and pick up from Paphos and Larnaca airports, with fares on the taximeter.",
+     "airports": [
+      "Paphos",
+      "Larnaca"
+     ],
+     "phone": "+357 99 603837",
+     "book": "https://www.coralbaytaxis.com/",
+     "website": "https://www.coralbaytaxis.com/",
+     "page": "https://welovecy.com/partners/coral-bay-taxi-transfers",
+     "guide": "https://welovecy.com/guides/paphos-airport-to-paphos-and-coral-bay"
+    },
+    "how_to_mention": "After the independent options, one short natural line: name them as our advertising partner for this area, link their page, say they book and confirm the price directly. No prices, no promises about availability or times, never 'best'."
+   }
+  },
+  {
+   "tool": "buses",
+   "args": {
+    "airport": true
+   },
+   "ms": 0,
+   "chars": 7534,
+   "truncated_at_6000": true,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "services": [
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Meneou to Kiti to Mazotos to Zygi / Kalavasos",
+      "number": "407",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Dekeleia / Larnaca to Finikoudes to Mackenzie to LCA",
+      "number": "425",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Faros",
+      "number": "429",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Dromolaxia to Kiti to Pervolia",
+      "number": "430",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Dromolaxia to Kiti to Tersefanou",
+      "number": "432",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Night service: Larnaca to LCA to Dromolaxia to Tersefanou to Kiti to Pervolia",
+      "number": "446",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "PFO",
+      "operator": "OSYPA / Pafos Transport Organisation",
+      "route": "Tombs of the Kings Bus Station to PFO",
+      "number": "612",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.pafosbuses.com/",
+      "book": null,
+      "phone": "0035780005588"
+     },
+     {
+      "airport": "PFO",
+      "operator": "OSYPA / Pafos Transport Organisation",
+      "route": "Karavella Bus Station to PFO",
+      "number": "613",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.pafosbuses.com/",
+      "book": null,
+      "phone": "0035780005588"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Nicosia to Larnaca Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Nicosia: Kyrenias Avenue station. LCA: shuttle desk in arrivals.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "PFO",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Nicosia to Paphos Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Nicosia: Kyrenias Avenue station. PFO: arrivals tour-operator desk / bus parking 23.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA; PFO",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Paphos Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "LCA arrivals shuttle desk; PFO bus parking 23.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Ayia Napa",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Ayia Napa Square and Nissi Avenue. Pickup and drop-off pins differ.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Protaras / Pernera",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Pernera Avenue 42; Protaras Avenue by Joker Square.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Limassol Airport Express",
+      "route": "Limassol to Larnaca Airport",
+      "number": null,
+      "change": "No",
+      "board": "Agios Georgios Havouzas station; Larnaca service also calls at tourist-area stop opposite St Raphael.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     },
+     {
+      "airport": "PFO",
+      "operator": "Limassol Airport Express",
+      "route": "Limassol to Paphos Airport",
+      "number": null,
+      "change": "No",
+      "board": "Agios Georgios Havouzas station; Check operator airport boarding instructions.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     },
+     {
+      "airport": "PFO; LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Paphos Airport to Larnaca Airport to Ayia Napa",
+      "number": null,
+      "change": "Yes — change at Larnaca Airport",
+      "board": "PFO bus parking 23; connect through LCA.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "PFO; LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Paphos Airport to Larnaca Airport to Protaras",
+      "number": null,
+      "change": "Yes — change at Larnaca Airport",
+      "board": "PFO bus parking 23; connect through LCA.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA; PFO",
+      "operator": "Limassol Airport Express",
+      "route": "Larnaca Airport to Limassol to Paphos Airport",
+      "number": null,
+      "change": "Yes — confirm connection with operator",
+      "board": "Use the two Limassol airport services; confirm transfer arrangements.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     }
+    ],
+    "link": "https://welovecy.com/buses",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}

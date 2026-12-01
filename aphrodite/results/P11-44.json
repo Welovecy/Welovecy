@@ -1,0 +1,143 @@
+{
+ "id": "P11-44",
+ "persona": "from Google (place page)",
+ "q": "How long is the walk here and is it OK with kids?",
+ "ctx": "PAGE_CAPEGRECO",
+ "page_context": "The visitor is looking at the page for Cape Greco. \"Here\" means Cape Greco.",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Cape Greco"
+   },
+   "ms": 67,
+   "chars": 2103,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 8,
+    "results": [
+     {
+      "n": "Cape Greco",
+      "kind": "National forest park",
+      "area": "Ayia Napa",
+      "facts": "Sea cliffs, caves and clear turquoise water at the island's south-east tip.",
+      "link": "https://welovecy.com/places/cape-greco"
+     },
+     {
+      "n": "Sea Caves to Agioi Anargyroi Nature Trail",
+      "kind": "nature",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Nature trail · 4 km, difficulty grade 1 (1 easiest to 3 hardest) · about 1.5 hours · one-way walk: plan the way back · A clifftop walk from the Ayia Napa sea caves to the Agioi Anargyroi chapel at Cape Greco. · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-trail-sea-caves"
+     },
+     {
+      "n": "Aphrodite Nature Trail, Cape Greco",
+      "kind": "nature",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Nature trail · 2 km, difficulty grade 1 (1 easiest to 3 hardest) · about 1 hour · A short trail from the Cape Greco national forest park visitor centre car park. Not the Akamas trail of the same name. · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-trail-aphrodite-cape-greco"
+     },
+     {
+      "n": "Blue Lagoon, Cape Greco",
+      "kind": "sight",
+      "area": "Ayia Napa",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p31"
+     },
+     {
+      "n": "Ayia Napa Sea Caves",
+      "kind": "Coastal landmark",
+      "area": "Ayia Napa",
+      "facts": "Caves carved into the cliffs between Ayia Napa and Cape Greco.",
+      "link": "https://welovecy.com/places/sea-caves"
+     },
+     {
+      "n": "Konnos Bay",
+      "kind": "Beach",
+      "area": "Protaras & Eastern Villages",
+      "facts": "A sheltered cove below pine-covered slopes, between Protaras and Cape Greco.",
+      "link": "https://welovecy.com/places/konnos"
+     },
+     {
+      "n": "Escape Apodrasi",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Hotel · 1* · 23, Elefterias street 2740, Palaichori · Palaichori · tel +357 22 642 300",
+      "link": "https://welovecy.com/listing/cy-03762"
+     },
+     {
+      "n": "Escape the Room Cyprus",
+      "kind": "activity",
+      "area": "Nicosia",
+      "facts": "Escape rooms · Escape rooms you book by session, on Theokritou Street in Nicosia. · 3AB Theokritou, Nicosia · tel +357 22433353 · website https://escapetheroom.com.cy/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-escape-the-room"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "Cape Greco",
+    "kind": "nature"
+   },
+   "ms": 36,
+   "chars": 1196,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "Cape Greco",
+     "link": "https://welovecy.com/places/cape-greco"
+    },
+    "results": [
+     {
+      "n": "Aphrodite Nature Trail, Cape Greco",
+      "about": "Nature trail",
+      "distance": "1.1 km",
+      "getting_there": "16 min walk (estimate)",
+      "link": "https://welovecy.com/listing/att-trail-aphrodite-cape-greco"
+     },
+     {
+      "n": "Sea Caves to Agioi Anargyroi Nature Trail",
+      "about": "Nature trail",
+      "distance": "1.2 km",
+      "getting_there": "1.2 km · 4 min drive · €5–7 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/att-trail-sea-caves"
+     },
+     {
+      "n": "Konnoi to Agioi Anargyroi Nature Trail",
+      "about": "Nature trail",
+      "distance": "1.7 km",
+      "getting_there": "1.7 km · 6 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/att-trail-konnoi-anargyroi"
+     },
+     {
+      "n": "Konnoi to Cyclops Cave Nature Trail",
+      "about": "Nature trail",
+      "distance": "2.5 km",
+      "getting_there": "2.5 km · 7 min drive · €7–9 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/att-trail-konnoi-cyclops"
+     },
+     {
+      "n": "Kyparissia to Germasogeia Dam Nature Trail",
+      "about": "Nature trail",
+      "distance": "87 km",
+      "getting_there": "87 km · 119 min drive · €111–139 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/att-trail-kyparissia"
+     }
+    ],
+    "see_all": "https://welovecy.com/around"
+   }
+  }
+ ]
+}

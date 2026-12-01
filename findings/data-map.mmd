@@ -1,0 +1,92 @@
+%% We Love Cyprus: entity relationship map (data audit, 1 Dec 2026)
+%% Solid = data exists and a page shows it. Dashed = data exists, not shown. Red = data or link missing.
+flowchart LR
+  DEST["Destinations<br/>8 areas + 16 localities"]
+  PLACE["Place pages<br/>71 (21 full write-ups)"]
+  BEACH["Beaches<br/>132 official records"]
+  HOTEL["Hotels + apartments<br/>770 (75% pinned)"]
+  EAT["Restaurants, cafés, bars<br/>3,072 (45% cuisine)"]
+  ATT["Attractions<br/>125 museums, walks, dive"]
+  PHARM["Pharmacies 670<br/>+ duty rota to 30 Apr"]
+  ESS["Supermarkets, clinics<br/>317"]
+  MOTOR["Petrol + car hire 548<br/>+ weekly fuel price"]
+  BUS["Bus stops 4,821<br/>timetable + live delays"]
+  EVENT["Events 48<br/>town + district only"]
+  WINTER["Winter items 72"]
+  UPD["Island Updates 4"]
+  GUIDE["Guides 36"]
+  WX["Weather<br/>live 8 areas + climate by month"]
+  KNOW["Know before you go<br/>68 facts"]
+  PART["Partners 4 + offers"]
+  PHOTO["Photos 153<br/>(0 hotels, 0 venues)"]
+  APH["Aphrodite<br/>14 tools"]
+  BASE["Your base / Where am I<br/>(on the phone only)"]
+  SAVED["Saved list<br/>(name + link only)"]
+  SEARCH["Site search index<br/>5,736 rows"]
+  DEST -->|"dest id"| PLACE
+  DEST -->|"area code d"| HOTEL
+  DEST -->|"area centre"| WX
+  DEST -->|"area code"| BEACH
+  DEST -->|"area + cuisine pages"| EAT
+  PLACE -->|"pin within 350 m"| BEACH
+  PLACE -->|"place field (walks)"| ATT
+  UPD -->|"places: slugs"| PLACE
+  GUIDE -->|"links in text (18 places)"| PLACE
+  BEACH -->|"hotels-near 1.5 km"| HOTEL
+  BEACH -->|"direct buses"| BUS
+  PLACE -->|"direct buses"| BUS
+  ATT -->|"inside list"| EAT
+  HOTEL -->|"district link"| PHARM
+  BUS -->|"near this stop"| HOTEL
+  EVENT -->|"guide field (6)"| GUIDE
+  MOTOR -->|"nearest by drive"| BASE
+  BASE -->|"distance + taxi range"| BEACH
+  BASE -->|"my base"| APH
+  PART -->|"airport guides slot"| GUIDE
+  WINTER -->|"record ids (16)"| ATT
+  APH -->|"tool"| PHARM
+  APH -->|"tool"| BUS
+  APH -->|"tool by district"| EVENT
+  APH -->|"tool"| UPD
+  APH -->|"tool"| GUIDE
+  APH -->|"tool"| KNOW
+  APH -->|"tool"| WX
+  APH -->|"tool"| PART
+  HOTEL -->|"around: distance"| EAT
+  BEACH -->|"around: distance"| EAT
+  PLACE -.->|"reverse of guide links"| GUIDE
+  HOTEL -.->|"93% have a stop in 400 m"| BUS
+  HOTEL -.->|"area code"| WX
+  BEACH -.->|"area code"| WX
+  EVENT -.->|"district + town"| DEST
+  EVENT -.->|"town string 37/48"| HOTEL
+  WX -.->|"indoor flag (Aphrodite only)"| ATT
+  WX -.->|"month overlap"| EVENT
+  BEACH -.->|"lifeguard, turtle, sea facts"| KNOW
+  HOTEL -.->|"airport guide by area"| GUIDE
+  HOTEL -.->|"hotels-near page by id"| BEACH
+  SEARCH -.->|"not indexed"| GUIDE
+  SEARCH -.->|"not indexed"| EVENT
+  SEARCH -.->|"not indexed"| UPD
+  BASE -.->|"area to district"| EVENT
+  BASE -.->|"area"| WX
+  APH -.->|"page context missing on guides"| GUIDE
+  SAVED -.->|"no pins saved"| BASE
+  UPD -.->|"no shared ids"| EVENT
+  PART -.->|"boat partner near harbour (approval lane)"| BEACH
+  EVENT -->|"no event pins"| BUS
+  PHOTO -->|"0 of 770"| HOTEL
+  PHOTO -->|"0 of 3,072"| EAT
+  BEACH -->|"no beach descriptions (0/132)"| DEST
+  EAT -->|"no opening hours (0%)"| APH
+  ATT -->|"no verified age or family data"| KNOW
+  WX -->|"no sea or wind state per beach"| BEACH
+  classDef core fill:#E8F1F6,stroke:#2E6E8E,color:#0f2a3a
+  classDef gap fill:#FBEAEA,stroke:#B3261E,color:#4a0f0b
+  classDef me fill:#FFF4DC,stroke:#A86B00,color:#3d2a00
+  class DEST,PLACE,BEACH,HOTEL,EAT,ATT,PHARM,ESS,MOTOR,BUS,WX,KNOW,GUIDE,UPD,EVENT,WINTER,PART core
+  class PHOTO gap
+  class APH,BASE,SAVED,SEARCH me
+  linkStyle 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30 stroke:#2E6E8E,stroke-width:2px
+  linkStyle 31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50 stroke:#8a8a8a,stroke-width:1.5px,stroke-dasharray:6 4
+  linkStyle 51,52,53,54,55,56,57 stroke:#B3261E,stroke-width:2.5px

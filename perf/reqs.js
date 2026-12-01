@@ -1,0 +1,23 @@
+const { chromium } = require("playwright");
+(async () => {
+  const path = process.argv[2] || "/";
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+  await ctx.addInitScript(() => { try { localStorage.setItem("wlc-consent", "no"); } catch {} });
+  const page = await ctx.newPage();
+  await page.addInitScript(() => { window.__lt = []; new PerformanceObserver(l => { for (const e of l.getEntries()) window.__lt.push([Math.round(e.startTime), Math.round(e.duration)]); }).observe({ type: "longtask", buffered: true }); });
+  await page.route(/wikimedia\.org/, r => r.abort());
+  const cdp = await ctx.newCDPSession(page); await cdp.send("Network.enable");
+  await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
+  const reqs = new Map(), rows = [];
+  cdp.on("Network.requestWillBeSent", e => reqs.set(e.requestId, { url: e.request.url, t: e.timestamp }));
+  cdp.on("Network.responseReceived", e => { const r = reqs.get(e.requestId); if (r) r.type = e.type; });
+  cdp.on("Network.loadingFinished", e => { const r = reqs.get(e.requestId); if (r) rows.push([Math.round(e.encodedDataLength / 1024), r.type, r.url.replace("http://localhost:3203", "").slice(0, 90)]); });
+  await page.goto("http://localhost:3203" + path, { waitUntil: "load" });
+  await page.waitForTimeout(6000);
+  rows.sort((a, b) => b[0] - a[0]);
+  for (const r of rows.slice(0, +(process.argv[3] || 25))) console.log(r.join("\t"));
+  console.log("count", rows.length);
+  console.log("longtasks", JSON.stringify(await page.evaluate(() => window.__lt)));
+  await b.close();
+})();

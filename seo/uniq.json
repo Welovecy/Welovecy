@@ -1,0 +1,254 @@
+{
+ "listing restaurant (cy, not stay)": {
+  "n": 3224,
+  "sampled": 40,
+  "medianMainWords": 219,
+  "medianUniqueShare": 0.62,
+  "medianUniqueShingles": 132,
+  "ex": [
+   {
+    "p": "/listing/cy-00651",
+    "words": 225,
+    "uniqShare": 0.6666666666666666,
+    "uniqWords": 146
+   },
+   {
+    "p": "/listing/cy-02394",
+    "words": 210,
+    "uniqShare": 0.6067961165048543,
+    "uniqWords": 125
+   }
+  ]
+ },
+ "listing hotel": {
+  "n": 571,
+  "sampled": 40,
+  "medianMainWords": 269,
+  "medianUniqueShare": 0.56,
+  "medianUniqueShingles": 146,
+  "ex": [
+   {
+    "p": "/listing/cy-03772",
+    "words": 250,
+    "uniqShare": 0.563265306122449,
+    "uniqWords": 138
+   },
+   {
+    "p": "/listing/cy-02995",
+    "words": 269,
+    "uniqShare": 0.569811320754717,
+    "uniqWords": 151
+   }
+  ]
+ },
+ "listing beach": {
+  "n": 128,
+  "sampled": 40,
+  "medianMainWords": 276,
+  "medianUniqueShare": 0.49,
+  "medianUniqueShingles": 133,
+  "ex": [
+   {
+    "p": "/listing/bea-01043",
+    "words": 268,
+    "uniqShare": 0.4573643410852713,
+    "uniqWords": 118
+   },
+   {
+    "p": "/listing/bea-00973",
+    "words": 267,
+    "uniqShare": 0.484,
+    "uniqWords": 121
+   }
+  ]
+ },
+ "listing pharmacy": {
+  "n": 660,
+  "sampled": 40,
+  "medianMainWords": 177,
+  "medianUniqueShare": 0.59,
+  "medianUniqueShingles": 102,
+  "ex": [
+   {
+    "p": "/listing/pha-00590",
+    "words": 197,
+    "uniqShare": 0.5780346820809249,
+    "uniqWords": 100
+   },
+   {
+    "p": "/listing/pha-00031",
+    "words": 71,
+    "uniqShare": 0.5373134328358209,
+    "uniqWords": 36
+   }
+  ]
+ },
+ "listing petrol (osm)": {
+  "n": 548,
+  "sampled": 40,
+  "medianMainWords": 173,
+  "medianUniqueShare": 0.62,
+  "medianUniqueShingles": 101,
+  "ex": [
+   {
+    "p": "/listing/osm-n890213727",
+    "words": 173,
+    "uniqShare": 0.6309523809523809,
+    "uniqWords": 106
+   },
+   {
+    "p": "/listing/osm-n4908550721",
+    "words": 169,
+    "uniqShare": 0.6181818181818182,
+    "uniqWords": 102
+   }
+  ]
+ },
+ "hotels-near": {
+  "n": 69,
+  "sampled": 40,
+  "medianMainWords": 509,
+  "medianUniqueShare": 0.61,
+  "medianUniqueShingles": 236,
+  "ex": [
+   {
+    "p": "/hotels-near/faros-beach",
+    "words": 586,
+    "uniqShare": 0.6554054054054054,
+    "uniqWords": 291
+   },
+   {
+    "p": "/hotels-near/loukkos-tou-mandi-beach",
+    "words": 1464,
+    "uniqShare": 0.7736777367773677,
+    "uniqWords": 629
+   }
+  ]
+ },
+ "eat-drink area/cuisine": {
+  "n": 103,
+  "sampled": 40,
+  "medianMainWords": 424,
+  "medianUniqueShare": 0.76,
+  "medianUniqueShingles": 274,
+  "ex": [
+   {
+    "p": "/eat-drink/nicosia/breakfast-brunch",
+    "words": 266,
+    "uniqShare": 0.6900826446280992,
+    "uniqWords": 167
+   },
+   {
+    "p": "/eat-drink/limassol/italian-pizza",
+    "words": 643,
+    "uniqShare": 0.8245614035087719,
+    "uniqWords": 376
+   }
+  ]
+ },
+ "distances route": {
+  "n": 38,
+  "sampled": 38,
+  "medianMainWords": 108,
+  "medianUniqueShare": 0.45,
+  "medianUniqueShingles": 49,
+  "ex": [
+   {
+    "p": "/distances/paphos-airport-to-paphos",
+    "words": 92,
+    "uniqShare": 0.7045454545454546,
+    "uniqWords": 62
+   },
+   {
+    "p": "/distances/paphos-airport-to-latchi",
+    "words": 106,
+    "uniqShare": 0.46078431372549017,
+    "uniqWords": 47
+   }
+  ]
+ },
+ "place page": {
+  "n": 71,
+  "sampled": 40,
+  "medianMainWords": 301,
+  "medianUniqueShare": 0.68,
+  "medianUniqueShingles": 200,
+  "ex": [
+   {
+    "p": "/places/archangelos-michael-pedoulas",
+    "words": 302,
+    "uniqShare": 0.6802721088435374,
+    "uniqWords": 200
+   },
+   {
+    "p": "/places/oenou-yi-winery",
+    "words": 236,
+    "uniqShare": 0.5689655172413793,
+    "uniqWords": 132
+   }
+  ]
+ },
+ "guide": {
+  "n": 36,
+  "sampled": 36,
+  "medianMainWords": 500,
+  "medianUniqueShare": 0.92,
+  "medianUniqueShingles": 454,
+  "ex": [
+   {
+    "p": "/guides/things-to-do-in-limassol",
+    "words": 540,
+    "uniqShare": 0.9274809160305344,
+    "uniqWords": 486
+   },
+   {
+    "p": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+    "words": 990,
+    "uniqShare": 0.9723360655737705,
+    "uniqWords": 949
+   }
+  ]
+ },
+ "weather month": {
+  "n": 12,
+  "sampled": 12,
+  "medianMainWords": 330,
+  "medianUniqueShare": 0.62,
+  "medianUniqueShingles": 197,
+  "ex": [
+   {
+    "p": "/weather/december",
+    "words": 346,
+    "uniqShare": 0.6137071651090342,
+    "uniqWords": 197
+   },
+   {
+    "p": "/weather/april",
+    "words": 335,
+    "uniqShare": 0.6206896551724138,
+    "uniqWords": 198
+   }
+  ]
+ },
+ "essentials area/kind": {
+  "n": 48,
+  "sampled": 40,
+  "medianMainWords": 191,
+  "medianUniqueShare": 0.82,
+  "medianUniqueShingles": 139,
+  "ex": [
+   {
+    "p": "/essentials/akamas/health",
+    "words": 80,
+    "uniqShare": 0.4342105263157895,
+    "uniqWords": 33
+   },
+   {
+    "p": "/essentials/protaras/market",
+    "words": 191,
+    "uniqShare": 0.7717391304347826,
+    "uniqWords": 142
+   }
+  ]
+ }
+}

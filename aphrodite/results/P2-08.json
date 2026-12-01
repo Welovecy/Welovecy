@@ -1,0 +1,31 @@
+{
+ "id": "P2-08",
+ "persona": "choosing",
+ "q": "How far is Paphos from Ayia Napa?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "distance",
+   "args": {
+    "from": "Paphos",
+    "to": "Ayia Napa"
+   },
+   "ms": 165,
+   "chars": 235,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "Paphos Harbour and Castle",
+    "to": "Ayia Napa Sea Caves",
+    "distance": "152 km",
+    "getting_there": "152 km · 204 min drive · €192–240 by taxi (estimate)",
+    "note": "Straight-line distance; roads add a bit. Times and fares are estimates."
+   }
+  }
+ ]
+}

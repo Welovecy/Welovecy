@@ -1,0 +1,178 @@
+{
+ "id": "P12-48",
+ "persona": "from Facebook",
+ "q": "Are the Christmas villages open yet?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "island_updates",
+   "args": {
+    "query": "Christmas villages"
+   },
+   "ms": 0,
+   "chars": 1984,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked_at": "2026-12-01T19:49:10.485Z",
+    "note": "Only live items. Say the status plainly: 'announced' means not decided yet; never present it as confirmed. Give the date it was updated and link the update.",
+    "updates": [
+     {
+      "title": "Christmas villages and markets are open",
+      "status": "Confirmed",
+      "category": "Events",
+      "summary": "Nine official Christmas villages run until 6 January, with town-square markets in Nicosia and Larnaca and a run of one-day fairs through December.",
+      "text": "Christmas in Cyprus is under way. The nine official Christmas villages, in Agros, Deryneia, Fikardou, Kakopetria, Kalopanagiotis, Kyperounta, Lefkara, Lofou and Statos-Agios Fotios, run from 21 November to 6 January, each with its own programme of stalls, local food and activities. In the towns, the Nicosia Christmas Market fills Eleftheria Square on set weekends and from 21 to 24 December, and the Larnaca market opens in Zouhouri Square on 11 December. In between there are one-day fairs, from Technopolis 20 in Paphos on 6 December to the Presidential Palace weekend on 19 and 20 December. What it means for you Pick a village for a weekend day out and a town market for an evening. Village programmes differ, so check the one you&#39;re heading to before you go. All dates, times and links are on our Christmas markets page.",
+      "published": "2026-12-01T17:40:00+02:00",
+      "updated": "2026-12-01T17:40:00+02:00",
+      "ends": "2027-01-06T23:59:00+02:00",
+      "sources": [
+       "Cyprus Mail: where Christmas villages will operate this season https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+       "Cyprus Mail: the complete guide to Cyprus' Christmas markets https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
+       "Politis: Nicosia Christmas Market 2026, dates and opening hours https://www.en.politis.com.cy/news/1074892/nicosia-christmas-market-2026-dates-opening-hours-and-what-to-expect"
+      ],
+      "link": "https://welovecy.com/updates/christmas-villages-and-markets-open"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "events",
+   "args": {
+    "type": "christmas"
+   },
+   "ms": 4,
+   "chars": 5121,
+   "truncated_at_6000": false,
+   "count": 10,
+   "error": null,
+   "links": 11,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "2026-12-01",
+    "to": "2027-01-30",
+    "results": [
+     {
+      "n": "Agros Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Agros",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Agros.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-agros-2026"
+     },
+     {
+      "n": "Christmas Strawberry Land, Deryneia",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Deryneia",
+      "about": "Deryneia's Christmas village: live music, shows, workshops, tours to the strawberry fields and a Pinocchio themed park.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/18/derynias-christmas-strawberry-land-arrives-this-weekend",
+      "link": "https://welovecy.com/explore/events#christmas-village-deryneia-2026"
+     },
+     {
+      "n": "Fikardou Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Fikardou",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Fikardou.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-fikardou-2026"
+     },
+     {
+      "n": "Kakopetria Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kakopetria",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kakopetria.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kakopetria-2026"
+     },
+     {
+      "n": "Kalopanayiotis Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kalopanayiotis",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kalopanayiotis.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kalopanayiotis-2026"
+     },
+     {
+      "n": "Kyperounta Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kyperounta",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kyperounta.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kyperounta-2026"
+     },
+     {
+      "n": "Lefkara Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Lefkara",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Lefkara.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-lefkara-2026"
+     },
+     {
+      "n": "Lofou Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Lofou",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Lofou.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-lofou-2026"
+     },
+     {
+      "n": "Statos-Agios Fotios Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Statos-Agios Fotios",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Statos-Agios Fotios.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-statos-2026"
+     },
+     {
+      "n": "Ayia Napa Marina Christmas Village",
+      "type": "christmas",
+      "when": "28 Nov to 6 Jan 2027",
+      "time": "Weekends 10:00 to 21:00, weekdays 16:00 to 20:00",
+      "town": "Ayia Napa",
+      "about": "A seaside Christmas village with a market, Santa's grotto, free kids' workshops, live music, dance and magic shows, and Christmas films in the evenings.",
+      "price": "Free entry and kids' workshops; adult workshops and cinema are paid",
+      "organiser": "https://marinaayianapa.com/christmas-village/",
+      "source": "https://marinaayianapa.com/christmas-village/",
+      "link": "https://welovecy.com/explore/events#ayia-napa-marina-christmas-village-2026"
+     }
+    ],
+    "dates_not_announced": [],
+    "link": "https://welovecy.com/explore/festivals"
+   }
+  }
+ ]
+}

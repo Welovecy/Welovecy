@@ -1,0 +1,67 @@
+{
+ "id": "P8-34",
+ "persona": "resident weekend",
+ "q": "Is there snow on Troodos for this weekend?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "island_updates",
+   "args": {
+    "query": "snow Troodos"
+   },
+   "ms": 0,
+   "chars": 1857,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked_at": "2026-12-01T19:49:09.743Z",
+    "note": "Only live items. Say the status plainly: 'announced' means not decided yet; never present it as confirmed. Give the date it was updated and link the update.",
+    "updates": [
+     {
+      "title": "First snow of the season on Troodos",
+      "status": "Developing",
+      "category": "Weather",
+      "summary": "Snow fell on the highest peaks overnight from 30 November, and forecasters expect more sleet or snow there this week.",
+      "text": "The season&#39;s first snow arrived on the Troodos peaks overnight from Monday 30 November into Tuesday 1 December, as storm Argos brought rain and thunderstorms across the island. The Department of Meteorology expects sleet or snow on the highest peaks again on Wednesday, and possibly through Thursday and Friday. Up in the highest mountains, daytime highs sit around 8 to 9°C and nights drop to about 3 to 4°C, with frost possible early in the morning. A colder spell is expected next week, though forecasters say its scale isn&#39;t clear yet. What it means for you It&#39;s a good week to see the first snow, but this is a light early fall on the peaks, not a ski season start. Bring warm layers, check the forecast on the morning you go, and drive carefully on the mountain roads. Buses to Troodos Square run only a few times a day, so check the times first.",
+      "published": "2026-12-01T17:40:00+02:00",
+      "updated": "2026-12-01T17:40:00+02:00",
+      "ends": "2026-12-06T23:59:00+02:00",
+      "sources": [
+       "Sigmalive: first snow falls in Troodos https://en.sigmalive.com/first-snow-falls-in-troodos-as-argos-brings-rain-and-storms-across-cyprus/",
+       "Politis: snow possible on Troodos peaks, Department of Meteorology forecast via CNA https://en.politis.com.cy/news/environment/1077331/cold-snap-to-follow-storm-argos-as-snow-possible-on-troodos-peaks"
+      ],
+      "link": "https://welovecy.com/updates/snow-on-troodos-first-of-the-season"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "weather",
+   "args": {
+    "area": "troodos"
+   },
+   "ms": 0,
+   "chars": 156,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "area": "Troodos & Mountain Villages",
+    "link": "https://welovecy.com/weather",
+    "forecast": "unavailable right now",
+    "today": {
+     "sunrise": "06:37",
+     "sunset": "16:37"
+    }
+   }
+  }
+ ]
+}

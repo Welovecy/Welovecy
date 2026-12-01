@@ -1,0 +1,28 @@
+{
+ "id": "X-72",
+ "persona": "resident",
+ "q": "Are dogs allowed on beaches?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "dogs beach"
+   },
+   "ms": 1,
+   "chars": 145,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "facts": [],
+    "note": "No checked fact for this. Try guides or site_pages, or say you don't know.",
+    "page": "https://welovecy.com/know-before-you-go"
+   }
+  }
+ ]
+}

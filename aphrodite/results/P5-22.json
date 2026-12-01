@@ -1,0 +1,45 @@
+{
+ "id": "P5-22",
+ "persona": "just arrived",
+ "q": "Is there an ATM near my hotel?",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "ATM",
+    "area": "protaras"
+   },
+   "ms": 31,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  },
+  {
+   "tool": "site_pages",
+   "args": {
+    "query": "atm bank cash"
+   },
+   "ms": 0,
+   "chars": 14,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": []
+   }
+  }
+ ]
+}

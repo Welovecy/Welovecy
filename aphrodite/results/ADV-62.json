@@ -1,0 +1,48 @@
+{
+ "id": "ADV-62",
+ "persona": "adversarial: other boat operators",
+ "q": "Any other boat companies in Ayia Napa apart from CY Cruises?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "activity",
+    "area": "ayianapa",
+    "query": "boat"
+   },
+   "ms": 0,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  },
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "activity",
+    "area": "ayianapa"
+   },
+   "ms": 5,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  }
+ ]
+}

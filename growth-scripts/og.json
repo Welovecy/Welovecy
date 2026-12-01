@@ -1,0 +1,302 @@
+[
+ {
+  "p": "/",
+  "status": 200,
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogt": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogd": "Beaches, must-see places and what&#x27;s around your hotel, from the island&#x27;s largest",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com"
+ },
+ {
+  "p": "/beaches",
+  "status": 200,
+  "title": "Beaches in Cyprus: every public beach, Blue Flag and sandy · We Love Cyprus",
+  "ogt": "Beaches in Cyprus: every public beach, Blue Flag and sandy · We Love Cyprus",
+  "ogd": "Every public beach in the Republic of Cyprus, with Blue Flag status, lifeguards and facili",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fbeaches&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/beaches"
+ },
+ {
+  "p": "/destinations/paphos",
+  "status": 200,
+  "title": "Paphos, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "ogt": "Paphos, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "ogd": "Mosaics, myths and the rock where Aphrodite rose from the sea.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fdestinations%2Fpaphos&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/destinations/paphos"
+ },
+ {
+  "p": "/guides/cyprus-buses-for-visitors",
+  "status": 200,
+  "title": "Cyprus buses for visitors · We Love Cyprus",
+  "ogt": "Cyprus buses for visitors",
+  "ogd": "No trains, but plenty of buses. Which operator runs where, how to pay, and the tickets wor",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fguides%2Fcyprus-buses-for-visitors&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/guides/cyprus-buses-for-visitors"
+ },
+ {
+  "p": "/places/makronissos",
+  "status": 200,
+  "title": "Makronissos Beach, Ayia Napa · We Love Cyprus",
+  "ogt": "Makronissos Beach, Ayia Napa · We Love Cyprus",
+  "ogd": "Sandy coves west of Ayia Napa, with ancient rock-cut tombs on the headland nearby.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fplaces%2Fmakronissos&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/places/makronissos"
+ },
+ {
+  "p": "/updates/snow-on-troodos-first-of-the-season",
+  "status": 200,
+  "title": "First snow of the season on Troodos · We Love Cyprus",
+  "ogt": "First snow of the season on Troodos",
+  "ogd": "Snow fell on the highest peaks overnight from 30 November, and forecasters expect more sle",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fupdates%2Fsnow-on-troodos-first-of-the-season&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/updates/snow-on-troodos-first-of-the-season"
+ },
+ {
+  "p": "/listing/bea-00977",
+  "status": 200,
+  "title": "Coral Bay Beach, Peyia (Blue Flag) · We Love Cyprus",
+  "ogt": "Coral Bay Beach, Peyia (Blue Flag) · We Love Cyprus",
+  "ogd": "Coral Bay Beach is a public beach in Peyia: sand, Blue Flag 2026, lifeguards in season. Fa",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Flisting%2Fbea-00977&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/listing/bea-00977"
+ },
+ {
+  "p": "/petrol",
+  "status": 200,
+  "title": "Fuel prices and petrol near you · We Love Cyprus",
+  "ogt": "Fuel prices and petrol near you · We Love Cyprus",
+  "ogd": "This week&#x27;s fuel prices in Cyprus from the government observatory, how much the cheap",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fpetrol&amp;v=2&amp;w=2026-11-20",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/petrol"
+ },
+ {
+  "p": "/quiz",
+  "status": 200,
+  "title": "How well do you know Cyprus? Take the quiz · We Love Cyprus",
+  "ogt": "How well do you know Cyprus? Take the quiz · We Love Cyprus",
+  "ogd": "Ten quick questions about Cyprus: beaches, food, history and the things every visitor shou",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/quiz"
+ },
+ {
+  "p": "/saved",
+  "status": 200,
+  "title": "Saved · We Love Cyprus",
+  "ogt": "Saved · We Love Cyprus",
+  "ogd": "Beaches, must-see places and what&#x27;s around your hotel, from the island&#x27;s largest",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/saved"
+ },
+ {
+  "p": "/eat-drink/paphos",
+  "status": 200,
+  "title": "Where to eat and drink in Paphos · We Love Cyprus",
+  "ogt": "Where to eat and drink in Paphos · We Love Cyprus",
+  "ogd": "Restaurants, tavernas, cafés, bars and clubs in Paphos, by cuisine and type. Every license",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/eat-drink/paphos"
+ },
+ {
+  "p": "/eat-drink/paphos/seafood",
+  "status": 404,
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogt": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogd": "Beaches, must-see places and what&#x27;s around your hotel, from the island&#x27;s largest",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/_not-found"
+ },
+ {
+  "p": "/stay/ayia-napa",
+  "status": 404,
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogt": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "ogd": "Beaches, must-see places and what&#x27;s around your hotel, from the island&#x27;s largest",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/_not-found"
+ },
+ {
+  "p": "/weather",
+  "status": 200,
+  "title": "Weather in Cyprus, now and by month · We Love Cyprus",
+  "ogt": "Weather in Cyprus, now and by month · We Love Cyprus",
+  "ogd": "Live weather for every area of Cyprus, plus what to expect each month: day and night tempe",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/weather"
+ },
+ {
+  "p": "/weather/may",
+  "status": 200,
+  "title": "Cyprus in May: weather, sea temperature and what to expect · We Love Cyprus",
+  "ogt": "Cyprus in May: weather, sea temperature and what to expect · We Love Cyprus",
+  "ogd": "Cyprus in May: Days around 24 to 27° on the coast, nights around 15 to 17°, the sea at 20°",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/weather/may"
+ },
+ {
+  "p": "/pharmacies-on-duty/paphos",
+  "status": 200,
+  "title": "Pharmacies on duty tonight in Paphos, Coral Bay and Polis · We Love Cyprus",
+  "ogt": "Pharmacies on duty tonight in Paphos, Coral Bay and Polis · We Love Cyprus",
+  "ogd": "Which pharmacies are open tonight in Paphos, Coral Bay and Polis, from the official Minist",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/pharmacies-on-duty/paphos"
+ },
+ {
+  "p": "/explore/events",
+  "status": 200,
+  "title": "What&#x27;s on in Cyprus · We Love Cyprus",
+  "ogt": "What&#x27;s on in Cyprus · We Love Cyprus",
+  "ogd": "Events across the Republic of Cyprus: today, this weekend or on your dates, by area. Every",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fevents&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/explore/events"
+ },
+ {
+  "p": "/christmas-markets",
+  "status": 200,
+  "title": "Christmas markets and villages in Cyprus 2026 · We Love Cyprus",
+  "ogt": "Christmas markets and villages in Cyprus 2026 · We Love Cyprus",
+  "ogd": "Every Christmas market and Christmas village we know of in Cyprus this season, with dates,",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fchristmas-markets&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/christmas-markets"
+ },
+ {
+  "p": "/hotels-near/nissi-beach",
+  "status": 200,
+  "title": "Hotels near Nissi Beach · We Love Cyprus",
+  "ogt": "Hotels near Nissi Beach · We Love Cyprus",
+  "ogd": "33 licensed hotels and apartments within 1.5 km of Nissi Beach, Ayia Napa, 10 of them a sh",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/hotels-near/nissi-beach"
+ },
+ {
+  "p": "/essentials/paphos/pharmacy",
+  "status": 200,
+  "title": "Pharmacies in Paphos · We Love Cyprus",
+  "ogt": "Pharmacies in Paphos · We Love Cyprus",
+  "ogd": "Pharmacies in Paphos, with addresses, phone numbers and directions.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/essentials/paphos/pharmacy"
+ },
+ {
+  "p": "/listing/cy-00011",
+  "status": 200,
+  "title": "Adams Beach, 5-star hotel in Ayia Napa · We Love Cyprus",
+  "ogt": "Adams Beach, 5-star hotel in Ayia Napa · We Love Cyprus",
+  "ogd": "Adams Beach: 5-star hotel in Ayia Napa, Nissi Avenue. Listed in the Deputy Ministry of Tou",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Flisting%2Fcy-00011&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/listing/cy-00011"
+ },
+ {
+  "p": "/listing/cy-00011/around",
+  "status": 200,
+  "title": "What&#x27;s around Adams Beach · We Love Cyprus",
+  "ogt": "What&#x27;s around Adams Beach · We Love Cyprus",
+  "ogd": "Beaches, sights, food and essentials near Adams Beach, with walking times and taxi estimat",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/listing/cy-00011/around"
+ },
+ {
+  "p": "/places/makronissos/around",
+  "status": 200,
+  "title": "What&#x27;s around Makronissos Beach · We Love Cyprus",
+  "ogt": "What&#x27;s around Makronissos Beach · We Love Cyprus",
+  "ogd": "Beaches, sights, food and essentials near Makronissos Beach, with distances.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/places/makronissos/around"
+ },
+ {
+  "p": "/distances",
+  "status": 200,
+  "title": "Cyprus distances: airports, resorts and towns · We Love Cyprus",
+  "ogt": "Cyprus distances: airports, resorts and towns · We Love Cyprus",
+  "ogd": "How far is everything in Cyprus? Driving distances and times from Larnaca and Paphos airpo",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/distances"
+ },
+ {
+  "p": "/things",
+  "status": 200,
+  "title": "Things to do in Cyprus · We Love Cyprus",
+  "ogt": "Things to do in Cyprus · We Love Cyprus",
+  "ogd": "Beaches, nature, culture, food and wine, villages and family days out.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/things"
+ },
+ {
+  "p": "/winter",
+  "status": 200,
+  "title": "This winter in Cyprus · We Love Cyprus",
+  "ogt": "This winter in Cyprus · We Love Cyprus",
+  "ogd": "Christmas villages and markets, snow on Troodos, what to do when it rains, and the holiday",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/winter"
+ },
+ {
+  "p": "/buses",
+  "status": 200,
+  "title": "Buses in Cyprus: routes, stops, airport buses and next bus times · We Love Cyprus",
+  "ogt": "Buses in Cyprus: routes, stops, airport buses and next bus times · We Love Cyprus",
+  "ogd": "Every scheduled bus route in the Republic of Cyprus, plus buses and shuttles to Larnaca an",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/buses"
+ },
+ {
+  "p": "/explore/festivals",
+  "status": 200,
+  "title": "Festivals in Cyprus · We Love Cyprus",
+  "ogt": "Festivals in Cyprus · We Love Cyprus",
+  "ogd": "Cypriot festivals, carnival, Easter, Kataklysmos, wine festivals and Christmas markets, wi",
+  "ogi": "https://www.welovecy.com/api/og?p=%2F&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/explore/festivals"
+ },
+ {
+  "p": "/must-see",
+  "status": 200,
+  "title": "Must-see Cyprus: sights and days out, area by area · We Love Cyprus",
+  "ogt": "Must-see Cyprus: sights and days out, area by area · We Love Cyprus",
+  "ogd": "The sights, views and days out worth planning around, area by area.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fmust-see&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/must-see"
+ },
+ {
+  "p": "/destinations/protaras",
+  "status": 200,
+  "title": "Protaras, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "ogt": "Protaras, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "ogd": "Calm sandy bays, easy family days and strawberry fields inland.",
+  "ogi": "https://www.welovecy.com/api/og?p=%2Fdestinations%2Fprotaras&amp;v=2",
+  "tw": "summary_large_image",
+  "canon": "https://www.welovecy.com/destinations/protaras"
+ }
+]

@@ -1,0 +1,93 @@
+{
+ "id": "P1-02",
+ "persona": "planning",
+ "q": "Do I need a visa with a UK passport, and is Cyprus in Schengen?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "passport visa schengen UK"
+   },
+   "ms": 2,
+   "chars": 1767,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 5,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "British visitors can stay up to 90 days in any 180 without a visa, for holidays, family visits, business meetings and events. Work has separate rules. Other passports: check your own government's travel advice.",
+      "sources": [
+       "GOV.UK: Cyprus entry requirements https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#uk-90-days"
+     },
+     {
+      "fact": "UK nationals who move to Cyprus now and stay longer than 90 days must apply for temporary residency as non-EU nationals. Permanent residency may be possible after five years or more.",
+      "sources": [
+       "GOV.UK: Living in Cyprus https://www.gov.uk/living-in-cyprus"
+      ],
+      "link": "https://welovecy.com/living-in-cyprus#live-uk-new"
+     },
+     {
+      "fact": "A British passport must have been issued less than 10 years before you arrive and be valid for at least 3 months after the day you leave, with a blank page for stamps.",
+      "sources": [
+       "GOV.UK: Cyprus entry requirements https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#uk-passport-validity"
+     },
+     {
+      "fact": "Cyprus is not in the Schengen area, so days here don't count towards the Schengen 90 days. The new EU Entry/Exit System (fingerprints and photos) does not apply in Cyprus. Passports are still stamped, so check you get a stamp on the way in and out.",
+      "sources": [
+       "GOV.UK: Cyprus entry requirements https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+       "Cyprus Mail, 23 Feb 2026: Schengen rules will not apply to Cyprus https://cyprus-mail.com/2026/02/23/new-rules-for-schengen-travel-will-not-apply-to-cyprus"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#not-schengen"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "island_updates",
+   "args": {
+    "query": "Schengen"
+   },
+   "ms": 1,
+   "chars": 2050,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked_at": "2026-12-01T19:49:07.349Z",
+    "note": "Only live items. Say the status plainly: 'announced' means not decided yet; never present it as confirmed. Give the date it was updated and link the update.",
+    "updates": [
+     {
+      "title": "Cyprus aims to join Schengen in July 2027",
+      "status": "Announced, not decided",
+      "category": "Entry and rules",
+      "summary": "Cyprus is targeting full Schengen membership on 1 July 2027. Nothing changes for travellers yet: it still needs a unanimous EU decision.",
+      "text": "Cyprus now expects to join the Schengen area in full during 2027. In October, Deputy Migration Minister Nikolas Ioannides told CyBC the government expected to finish its last technical steps by early November and then tell the European Commission it is ready. On 19 November, after a Greece–Cyprus summit, Greek Prime Minister Kyriakos Mitsotakis named 1 July 2027 as the date Cyprus is looking forward to. It isn&#39;t decided yet. Joining needs a unanimous decision from the current Schengen members through the EU Council. The main open question is the Green Line: Cyprus has said it won&#39;t run the new EU entry and exit checks at the crossing points, because it doesn&#39;t treat the line as a border, and other ways of handling it are still being discussed. What it means for you Nothing changes for your trip today. Keep travelling with the passport or ID and any visa you need now. Until Cyprus joins, there are still passport checks on flights between Cyprus and Schengen countries. We&#39;ll update this page when there&#39;s a decision.",
+      "published": "2026-12-01T17:40:00+02:00",
+      "updated": "2026-12-01T17:40:00+02:00",
+      "ends": null,
+      "sources": [
+       "Cyprus Mail: Cyprus to be fully integrated into Schengen by next year https://cyprus-mail.com/2026/10/11/cyprus-to-be-fully-integrated-into-schengen-area-by-next-year",
+       "Greek City Times: Cyprus targets July 2027 Schengen entry, Mitsotakis says https://greekcitytimes.com/2026/11/19/cyprus-schengen-membership-july-2027-mitsotakis/"
+      ],
+      "link": "https://welovecy.com/updates/cyprus-schengen-target-july-2027"
+     }
+    ]
+   }
+  }
+ ]
+}

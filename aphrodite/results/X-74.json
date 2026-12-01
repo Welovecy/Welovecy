@@ -1,0 +1,103 @@
+{
+ "id": "X-74",
+ "persona": "winter",
+ "q": "Are the flamingos at Larnaca Salt Lake now?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Salt Lake"
+   },
+   "ms": 66,
+   "chars": 1848,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 8,
+    "results": [
+     {
+      "n": "Larnaca Salt Lake",
+      "kind": "Wetland",
+      "area": "Larnaca & Villages",
+      "facts": "A wide salt lake on the edge of town, at its best in winter when it fills with water.",
+      "link": "https://welovecy.com/places/salt-lake"
+     },
+     {
+      "n": "Hala Sultan Tekke",
+      "kind": "Mosque and heritage site",
+      "area": "Larnaca & Villages",
+      "facts": "An Ottoman-era mosque among palms on the shore of the Salt Lake.",
+      "link": "https://welovecy.com/places/hala-sultan"
+     },
+     {
+      "n": "Achna Lake Donκey Park",
+      "kind": "eat",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Snack bar · Achna Damm, 5523, Dasaki Achnas · Dasaki Achnas · tel +357 99206277",
+      "link": "https://welovecy.com/listing/cy-00291"
+     },
+     {
+      "n": "Lakewood",
+      "kind": "eat",
+      "area": "Nicosia",
+      "facts": "Taverna · Cypriot and meze · Kampia - Lefkosia, 2644, Kampia · Kampia · tel 94046505 99624781",
+      "link": "https://welovecy.com/listing/cy-02166"
+     },
+     {
+      "n": "Restolake",
+      "kind": "eat",
+      "area": "Larnaca & Villages",
+      "facts": "Restaurant · Οδος Σπυρου Κυπριανου, 7040, Βοροκλινη, Λαρνακα · Voroklini · tel 24400654, 97771619",
+      "link": "https://welovecy.com/listing/cy-01116"
+     },
+     {
+      "n": "Salt & Fire",
+      "kind": "eat",
+      "area": "Nicosia",
+      "facts": "Restaurant · Οδος Κυριακου Ματση Αρ. 33, 2611, Αγιος Ιωαννης Μαλουντας · Agios Ioannis Malountas · tel +357 22435323",
+      "link": "https://welovecy.com/listing/cy-02714"
+     },
+     {
+      "n": "Salt & Pepper Museum",
+      "kind": "family",
+      "area": "Larnaca & Villages",
+      "facts": "Museum · Over 22,000 salt and pepper shakers from a private collection, with a café, near Agios Lazaros in Larnaca. · 51 Faneromenis Street, Larnaca · tel +357 99 053930 · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-salt-pepper-museum"
+     },
+     {
+      "n": "Sea'n Lake View",
+      "kind": "stay",
+      "area": "Larnaca & Villages",
+      "facts": "Hotel apartments · Nieche Street 6028, Larnaka · Larnaca · tel +357 24 623 777",
+      "link": "https://welovecy.com/listing/cy-00722"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "know",
+   "args": {
+    "query": "flamingos salt lake"
+   },
+   "ms": 1,
+   "chars": 145,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "facts": [],
+    "note": "No checked fact for this. Try guides or site_pages, or say you don't know.",
+    "page": "https://welovecy.com/know-before-you-go"
+   }
+  }
+ ]
+}

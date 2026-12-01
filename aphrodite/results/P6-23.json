@@ -1,0 +1,292 @@
+{
+ "id": "P6-23",
+ "persona": "no car",
+ "q": "Larnaca airport to Ayia Napa by bus at 11pm?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "guides",
+   "args": {
+    "query": "Larnaca airport Ayia Napa"
+   },
+   "ms": 87,
+   "chars": 5783,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 4,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "results": [
+     {
+      "title": "Larnaca Airport to Ayia Napa and Protaras",
+      "about": "Shuttle, bus or taxi. Which one suits your arrival time, your bags and where your hotel actually is.",
+      "quick": [
+       "Easiest: the Kapnos airport shuttle. It stops outside arrivals and runs straight to Ayia Napa (about 45 minutes) and Protaras (about an hour).",
+       "Cheapest: a local bus into Larnaca, then the Intercity bus to Ayia Napa and Paralimni. Allow two hours or more.",
+       "Late flight or lots of luggage: take a taxi from the rank outside arrivals, or book a transfer."
+      ],
+      "text": "You've landed. Here's the simplest way to get from the arrivals hall to your sunbed, depending on when you land and where you're staying. The three ways to do it Shuttle Bus Taxi From Stop outside arrivals Airport bus stop Rank outside arrivals Changes None One or two None Time to Ayia Napa About 45 minutes 2 hours or more About 45 minutes Best for Most people Light luggage, daytime, tight budget Late flights, families, groups By shuttle: the easy option The Kapnos Airport Shuttle leaves from its own stop directly outside the arrivals building, with a counter in the arrivals hall. It doesn't go door to door. It stops at fixed points: Ayia Napa: Ayia Napa Square (Arch. Makariou III 19) and Nissi Avenue 80, outside the Sunwing Sandy Bay hotel. About 45 minutes in normal traffic. Protaras: Pernera Avenue, about 150 metres from the Windmills hotel, and the Protaras Avenue stop by McDonald's. About an hour. Kapnos runs every day, roughly from the early hours until late evening, but the timetable changes with the season, so check the departure that fits your flight. You can book online up to an hour before departure, at the airport counter or from the driver. In June, July and August, book a few days ahead, because same-day seats can sell out. When you're booking, Kapnos lists fares from €13 for an adult to Ayia Napa, and €15 for an adult and €5 for a child (2 to 12) to Protaras. Prices can move with demand. From the stop to your hotel: open your hotel's page on We Love Cyprus to see how far it is from the nearest stop, with a walking time or a taxi estimate. By bus: the budget option There's no direct public bus from the airport to Ayia Napa or Protaras, so this takes a change in Larnaca. Airport to Larnaca: take a Larnaca town bus from the airport stop. Route 425 links the airport with Mackenzie, Finikoudes and Larnaca bus station. Larnaca to Ayia Napa and Paralimni: the Intercity bus leaves from Finikoudes (Larnaca Marina) . It takes about an hour and 15 minutes, calling at stops along the Ayia Napa coast before finishing in Paralimni. For Protaras: change in Paralimni to a local OSEA bus, or take a short taxi. Intercity buses run every day, with the first bus from Larnaca at 06:00 and the last at 21:00. A one-way ticket on this route is €5. This works best by day, with a small bag and time to spare. If your flight lands in the evening, the last connections can leave you stuck in Larnaca. By taxi: the late-flight option Taxis wait at the rank outside arrivals. In 2021 the Ministry of Transport set fixed airport fares. For up to four people, it listed Ayia Napa at €50 by day and €60 at night (20:30 to 06:00), and Protaras at €55 by day and €65 at night. Fares may have changed since, so agree the price with the driver before you set off . You can also pre-book a private transfer, which is handy with children or lots of luggage. Which one should you choose? Landing between breakfast and evening, travelling light: shuttle. It's the best balance of price and ease. Landing late at night: taxi or a pre-booked transfer. Check the last shuttle for your date before you rely on it. Staying in Protaras or Kapparis with children: shuttle to the nearest stop,",
+      "link": "https://welovecy.com/guides/larnaca-airport-to-ayia-napa-and-protaras",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Ayia Napa nightlife",
+      "about": "Bars and clubs around the square, beach parties at Nissi and quieter tavernas too. How a night out in Ayia Napa works.",
+      "quick": [
+       "The centre of the action is the area around the old monastery and the square, packed with bars, clubs and restaurants.",
+       "Nissi Beach has its own music, bars and beach parties in summer.",
+       "Getting back: OSEA buses publish resort timetables, and town taxis use meters and can be booked by phone."
+      ],
+      "link": "https://welovecy.com/guides/ayia-napa-nightlife",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Best beaches in Ayia Napa",
+      "about": "Nissi gets the fame, but there's a whole string of sandy bays along this coast. Here's how to pick yours.",
+      "quick": [
+       "Nissi Beach: the famous one. About 600 metres of sand in a natural bay, busy and lively.",
+       "Landa: halfway between Nissi Bay and Makronissos, a calmer choice with the same golden sand.",
+       "Vathia Gonia and Makronissos: east and west along the same coastal path, good for a beach-hopping walk."
+      ],
+      "link": "https://welovecy.com/guides/best-beaches-in-ayia-napa",
+      "updated": "2026-11-23"
+     }
+    ],
+    "partner": {
+     "name": "Go Airport Transfers",
+     "label": "Advertising partner",
+     "what": "East Coast airport transfers",
+     "covers": "Ayia Napa, Protaras and the east coast",
+     "about": "A Protaras-based company that meets you at the airport and drives you to your hotel or villa on the east coast, and back again at the end of your stay.",
+     "phone": "+357 99 388544",
+     "book": "https://goairporttransfers.com/transbook/",
+     "website": "https://goairporttransfers.com/",
+     "page": "https://welovecy.com/partners/go-airport-transfers",
+     "guide": "https://welovecy.com/guides/larnaca-airport-to-ayia-napa-and-protaras"
+    },
+    "how_to_mention": "After the independent options, one short natural line: name them as our advertising partner for this area, link their page, say they book and confirm the price directly. No prices, no promises about availability or times, never 'best'."
+   }
+  },
+  {
+   "tool": "buses",
+   "args": {
+    "airport": true
+   },
+   "ms": 0,
+   "chars": 7534,
+   "truncated_at_6000": true,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "services": [
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Meneou to Kiti to Mazotos to Zygi / Kalavasos",
+      "number": "407",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Dekeleia / Larnaca to Finikoudes to Mackenzie to LCA",
+      "number": "425",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Faros",
+      "number": "429",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Dromolaxia to Kiti to Pervolia",
+      "number": "430",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Larnaca to LCA to Dromolaxia to Kiti to Tersefanou",
+      "number": "432",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Cyprus Public Transport (Larnaca)",
+      "route": "Night service: Larnaca to LCA to Dromolaxia to Tersefanou to Kiti to Pervolia",
+      "number": "446",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10",
+      "book": null,
+      "phone": "0035722221416"
+     },
+     {
+      "airport": "PFO",
+      "operator": "OSYPA / Pafos Transport Organisation",
+      "route": "Tombs of the Kings Bus Station to PFO",
+      "number": "612",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.pafosbuses.com/",
+      "book": null,
+      "phone": "0035780005588"
+     },
+     {
+      "airport": "PFO",
+      "operator": "OSYPA / Pafos Transport Organisation",
+      "route": "Karavella Bus Station to PFO",
+      "number": "613",
+      "change": "No, on airport-serving variants",
+      "board": "Use the stop sequence for your selected trip; not every variant of a route necessarily calls at the airport.",
+      "timetable": "https://www.pafosbuses.com/",
+      "book": null,
+      "phone": "0035780005588"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Nicosia to Larnaca Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Nicosia: Kyrenias Avenue station. LCA: shuttle desk in arrivals.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "PFO",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Nicosia to Paphos Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Nicosia: Kyrenias Avenue station. PFO: arrivals tour-operator desk / bus parking 23.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA; PFO",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Paphos Airport",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "LCA arrivals shuttle desk; PFO bus parking 23.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Ayia Napa",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Ayia Napa Square and Nissi Avenue. Pickup and drop-off pins differ.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Larnaca Airport to Protaras / Pernera",
+      "number": null,
+      "change": "No connection indicated in operator route selector",
+      "board": "Pernera Avenue 42; Protaras Avenue by Joker Square.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA",
+      "operator": "Limassol Airport Express",
+      "route": "Limassol to Larnaca Airport",
+      "number": null,
+      "change": "No",
+      "board": "Agios Georgios Havouzas station; Larnaca service also calls at tourist-area stop opposite St Raphael.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     },
+     {
+      "airport": "PFO",
+      "operator": "Limassol Airport Express",
+      "route": "Limassol to Paphos Airport",
+      "number": null,
+      "change": "No",
+      "board": "Agios Georgios Havouzas station; Check operator airport boarding instructions.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     },
+     {
+      "airport": "PFO; LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Paphos Airport to Larnaca Airport to Ayia Napa",
+      "number": null,
+      "change": "Yes — change at Larnaca Airport",
+      "board": "PFO bus parking 23; connect through LCA.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "PFO; LCA",
+      "operator": "Kapnos Airport Shuttle",
+      "route": "Paphos Airport to Larnaca Airport to Protaras",
+      "number": null,
+      "change": "Yes — change at Larnaca Airport",
+      "board": "PFO bus parking 23; connect through LCA.",
+      "timetable": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "book": "https://booking.kapnosairportshuttle.com/coachtrip/?page=routesandfares",
+      "phone": "+357 24008718"
+     },
+     {
+      "airport": "LCA; PFO",
+      "operator": "Limassol Airport Express",
+      "route": "Larnaca Airport to Limassol to Paphos Airport",
+      "number": null,
+      "change": "Yes — confirm connection with operator",
+      "board": "Use the two Limassol airport services; confirm transfer arrangements.",
+      "timetable": "https://limassolairportexpress.eu/timetables/",
+      "book": null,
+      "phone": "+357 25338767; +357 97779090"
+     }
+    ],
+    "link": "https://welovecy.com/buses",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}

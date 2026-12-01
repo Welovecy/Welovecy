@@ -1,0 +1,87 @@
+{
+ "id": "X-79",
+ "persona": "just arrived",
+ "q": "Where can I watch the football tonight in Ayia Napa?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "night",
+    "area": "ayianapa",
+    "query": "sports bar"
+   },
+   "ms": 0,
+   "chars": 1625,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 13,
+    "results": [
+     {
+      "n": "Aloha Bar",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Pub · 26, Agias Mavris Street, 5330, Agia Napa · Ayia Napa · tel +357 23822059",
+      "link": "https://welovecy.com/listing/cy-00139"
+     },
+     {
+      "n": "Anonymous Pub & Sn. Bar ( Agia Nap",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Bar and snack bar · 38d, Agias Mavris Street, 5330, Agia Napa · Ayia Napa · tel +357 23721633",
+      "link": "https://welovecy.com/listing/cy-00140"
+     },
+     {
+      "n": "Aruba Cocktail Bar",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Bar and snack bar · 1, Ippokratous Street, 5330, Agia Napa · Ayia Napa · tel +357 23723216",
+      "link": "https://welovecy.com/listing/cy-00141"
+     },
+     {
+      "n": "Bar de Theatre",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Pub · 1, Louka Louka & Seferis Square, 5330, Agia Napa · Ayia Napa",
+      "link": "https://welovecy.com/listing/cy-00142"
+     },
+     {
+      "n": "Craigs Bar the Country",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Pub · 32, Agias Mavris Street, 5330, Agia Napa · Ayia Napa · tel +357 23721341",
+      "link": "https://welovecy.com/listing/cy-00157"
+     },
+     {
+      "n": "Eden Bar",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Pub · 10, Louka Louka, 5330, Agia Napa · Ayia Napa",
+      "link": "https://welovecy.com/listing/cy-00160"
+     },
+     {
+      "n": "Elements Bar Lounge",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Pub · 4, Louka Louka Street, 5330, Agia Napa · Ayia Napa · tel +357 23721105",
+      "link": "https://welovecy.com/listing/cy-00161"
+     },
+     {
+      "n": "Grabbarna Grus Bar",
+      "kind": "night",
+      "area": "Ayia Napa",
+      "facts": "Bar · 11, Tefkrou Anthia Street, 5330, Agia Napa · Ayia Napa · tel +357 96735771",
+      "link": "https://welovecy.com/listing/cy-00166"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

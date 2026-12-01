@@ -1,0 +1,1470 @@
+[
+ {
+  "label": "beach listing",
+  "path": "/listing/bea-01007",
+  "status": 200,
+  "headings": [
+   "H1:Landa Beach",
+   "H2:Direct buses to Landa Beach",
+   "H2:Facilities",
+   "H2:Good to know",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "beaches": 1,
+   "beach-listing": 6,
+   "hotels-near": 1,
+   "place": 3,
+   "listing(biz/poi)": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "www.moa.gov.cy",
+   "beaches.about-cyprus.com"
+  ],
+  "textLen": 1394,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "beach listing (no photo)",
+  "path": "/listing/bea-00966",
+  "status": 200,
+  "headings": [
+   "H1:Ammos tou Kambouri Beach",
+   "H2:Direct buses to Ammos tou Kambouri Beach",
+   "H2:Facilities",
+   "H2:Good to know",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "beaches": 1,
+   "beach-listing": 9,
+   "hotels-near": 1,
+   "listing(biz/poi)": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "www.moa.gov.cy",
+   "beaches.about-cyprus.com"
+  ],
+  "textLen": 1499,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "beach place page",
+  "path": "/places/nissi",
+  "status": 200,
+  "headings": [
+   "H1:Nissi Beach",
+   "H2:Why go",
+   "H2:What you'll find",
+   "H2:Direct buses to Nissi Beach",
+   "H2:Facilities",
+   "H2:Good to know",
+   "H2:Around here",
+   "H2:You might also like"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 3,
+   "place": 6,
+   "hotels-near": 1,
+   "beach-listing": 5,
+   "listing(biz/poi)": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "visitfamagusta.com.cy",
+   "www.visitcyprus.com",
+   "www.moa.gov.cy"
+  ],
+  "textLen": 1774,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "hotel listing",
+  "path": "/listing/cy-02603",
+  "status": 200,
+  "headings": [
+   "H1:Maris Grand",
+   "H2:Details",
+   "H2:Around this hotel"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 1,
+   "listing(biz/poi)": 6,
+   "duty": 1,
+   "beach-listing": 6,
+   "other:list-your-business#update": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "marismarehotels.com",
+   "www.visitcyprus.com",
+   "www.openstreetmap.org"
+  ],
+  "textLen": 1322,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "apartment no pin",
+  "path": "/listing/cy-02186",
+  "status": 200,
+  "headings": [
+   "H1:Ta Diplarka",
+   "H2:Details"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 1,
+   "duty": 1,
+   "other:list-your-business#update": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 630,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "restaurant listing",
+  "path": "/listing/cy-02790",
+  "status": 200,
+  "headings": [
+   "H1:Mastros",
+   "H2:Details",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 1,
+   "listing(biz/poi)": 4,
+   "beach-listing": 6,
+   "supermarket": 1,
+   "pharmacy": 1,
+   "other:list-your-business#update": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "overturemaps.org"
+  ],
+  "textLen": 983,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "pharmacy listing",
+  "path": "/listing/pha-00018",
+  "status": 200,
+  "headings": [
+   "H1:Δέσπω Λαουτάρη - Πετρή",
+   "H2:Details",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 1,
+   "pharmacy": 4,
+   "duty": 1,
+   "beach-listing": 6,
+   "listing(biz/poi)": 1,
+   "supermarket": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "overturemaps.org",
+   "www.data.gov.cy"
+  ],
+  "textLen": 947,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "supermarket listing",
+  "path": "/listing/sup-00788",
+  "status": 200,
+  "headings": [
+   "H1:Lidl - Paralimni, Georgiou Gourounia 145",
+   "H2:Details",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 1,
+   "supermarket": 4,
+   "beach-listing": 6,
+   "listing(biz/poi)": 1,
+   "pharmacy": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.lidl.com.cy"
+  ],
+  "textLen": 887,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "attraction listing",
+  "path": "/listing/att-aphrodite-waterpark",
+  "status": 200,
+  "headings": [
+   "H1:Paphos Aphrodite Waterpark",
+   "H2:Direct buses to Paphos Aphrodite Waterpark",
+   "H2:Details",
+   "H2:Eat and drink here",
+   "H3:Aphrodite Pafos Waterpark - Intern. Fast Food",
+   "H3:Aphrodite Pafos Waterpark Restaurant",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "must-see": 1,
+   "attraction": 3,
+   "listing(biz/poi)": 3,
+   "beach-listing": 6,
+   "supermarket": 1,
+   "pharmacy": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.aphroditewaterpark.com",
+   "aphroditewaterpark.com",
+   "www.openstreetmap.org"
+  ],
+  "textLen": 1739,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "village place",
+  "path": "/places/kakopetria",
+  "status": 200,
+  "headings": [
+   "H1:Kakopetria Old Village",
+   "H2:Getting there",
+   "H2:Direct buses to Kakopetria Old Village",
+   "H2:Practical",
+   "H2:Around here"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 1,
+   "update": 1,
+   "place": 8,
+   "listing(biz/poi)": 1,
+   "supermarket": 1,
+   "pharmacy": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 1607,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "sight place",
+  "path": "/places/cape-greco",
+  "status": 200,
+  "headings": [
+   "H1:Cape Greco",
+   "H2:Why go",
+   "H2:What you'll find",
+   "H2:Getting there",
+   "H2:Direct buses to Cape Greco",
+   "H2:Practical",
+   "H2:Walks from here",
+   "H2:Around here",
+   "H2:You might also like"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 3,
+   "place": 8,
+   "attraction": 1,
+   "listing(biz/poi)": 3,
+   "beach-listing": 4
+  },
+  "extHosts": [
+   "www.google.com",
+   "visitfamagusta.com.cy",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 2043,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "destination",
+  "path": "/destinations/protaras",
+  "status": 200,
+  "headings": [
+   "H1:Protaras & Eastern Villages",
+   "H2:Start here",
+   "H2:Sights",
+   "H2:Beaches",
+   "H2:Eat & drink",
+   "H2:Stay",
+   "H3:Closest to the sea",
+   "H3:Staying here, or thinking about it?",
+   "H2:Getting to Protaras & Eastern Villages",
+   "H2:Weather",
+   "H3:Month by month",
+   "H2:Plan your visit",
+   "H3:Getting around",
+   "H3:A day that fits",
+   "H3:Essentials",
+   "H3:Questions people ask",
+   "H2:Continue exploring"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 16,
+   "place": 4,
+   "must-see": 1,
+   "listing(biz/poi)": 9,
+   "attraction": 1,
+   "beaches": 1,
+   "beach-listing": 8,
+   "stay": 1,
+   "distances": 3,
+   "weather": 1,
+   "buses": 1,
+   "eat-drink": 1,
+   "essentials": 1,
+   "duty": 1,
+   "other:practical#emergency": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "en.wikipedia.org",
+   "www.osea.com.cy",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 4679,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "locality",
+  "path": "/destinations/protaras/pernera",
+  "status": 200,
+  "headings": [
+   "H1:Pernera",
+   "H2:Must-see",
+   "H2:Beaches",
+   "H2:Bars nearby",
+   "H2:Places to eat",
+   "H2:Places to stay",
+   "H3:Staying here, or thinking about it?",
+   "H2:Getting around"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "destination": 7,
+   "listing(biz/poi)": 22,
+   "beaches": 1,
+   "beach-listing": 5,
+   "stay": 1,
+   "buses": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "osea.com.cy"
+  ],
+  "textLen": 2649,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "stay area",
+  "path": "/stay/protaras",
+  "status": 200,
+  "headings": [
+   "H1:Where to stay in Protaras & Eastern Villages",
+   "H2:Choose by beach",
+   "H2:Closest to the sea",
+   "H2:Not mapped yet",
+   "H3:Staying here, or thinking about it?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 9,
+   "hotels-near": 17,
+   "listing(biz/poi)": 117
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 8899,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "hotels-near",
+  "path": "/hotels-near/fig-tree-bay",
+  "status": 200,
+  "headings": [
+   "H1:Hotels near Fig Tree Bay",
+   "H2:A short walk to the beach",
+   "H2:A little further",
+   "H2:Hotels near other beaches close by",
+   "H2:Getting to Protaras & Eastern Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "stay": 2,
+   "hotels-near": 8,
+   "place": 1,
+   "listing(biz/poi)": 44,
+   "distances": 3
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 3731,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "weather index",
+  "path": "/weather",
+  "status": 200,
+  "headings": [
+   "H1:Weather",
+   "H2:When are you coming?",
+   "H3:December in Cyprus",
+   "H2:Right now"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "weather": 1,
+   "destination": 16
+  },
+  "extHosts": [
+   "en.wikipedia.org"
+  ],
+  "textLen": 1087,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "weather month",
+  "path": "/weather/december",
+  "status": 200,
+  "headings": [
+   "H1:Cyprus in December",
+   "H2:Area by area",
+   "H2:Can you swim in Cyprus in December?",
+   "H2:How warm is Cyprus in December?",
+   "H2:Does it rain in Cyprus in December?",
+   "H2:What should I pack for Cyprus in December?",
+   "H2:What is Troodos like in December?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "weather": 4,
+   "destination": 8,
+   "guide": 1
+  },
+  "extHosts": [
+   "en.wikipedia.org"
+  ],
+  "textLen": 1790,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "events",
+  "path": "/explore/events",
+  "status": 200,
+  "headings": [
+   "H1:Explore Cyprus",
+   "H2:42 events",
+   "H3:Agros Christmas Village",
+   "H3:Christmas Strawberry Land, Deryneia",
+   "H3:Fikardou Christmas Village",
+   "H3:Kakopetria Christmas Village",
+   "H3:Kalopanayiotis Christmas Village",
+   "H3:Kyperounta Christmas Village",
+   "H3:Lefkara Christmas Village",
+   "H3:Lofou Christmas Village",
+   "H3:Statos-Agios Fotios Christmas Village",
+   "H3:Ayia Napa Marina Christmas Village",
+   "H3:Nicosia Christmas Market",
+   "H3:CSI Christmas Village",
+   "H3:German Christmas Fayre",
+   "H3:Technopolis 20 Christmas Market",
+   "H3:Larnaca Christmas Market",
+   "H3:Forest Market: traditional Christmas market",
+   "H3:Christmas Festival at CyHerbia",
+   "H3:Kathikas Christmas Night Festival",
+   "H3:Prozak Christmas Market",
+   "H3:Santa's Embassy, Panos Arodes",
+   "H3:Christmas at the Presidential Palace",
+   "H3:New Year's Eve in the town squares",
+   "H3:Epiphany: the cross thrown into the sea",
+   "H3:Kambos Mountain Race",
+   "H3:Cyprus Road Races Grand Prix",
+   "H3:Bank of Cyprus Nicosia Marathon",
+   "H3:Mitsero Mine Run",
+   "H3:TUI Cyprus Marathon",
+   "H3:Limassol Carnival",
+   "H3:Green Monday",
+   "H3:Klirou Atovrisi",
+   "H3:Run for Autism Half Marathon",
+   "H3:XM Limassol Marathon",
+   "H3:Lefkara Country Run and Vertical Challenge",
+   "H3:Aphrodite Half Marathon",
+   "H3:Orthodox Easter",
+   "H3:Troodos Terra",
+   "H3:AWYNO Festival",
+   "H3:Running Under the Moon",
+   "H3:Kataklysmos, the Festival of the Flood",
+   "H3:Robbie Williams in Larnaca",
+   "H3:Fengaros Music Festival",
+   "H3:Running an event in Cyprus?"
+  ],
+  "linkTypes": {
+   "explore": 1,
+   "events": 1,
+   "festivals": 1,
+   "update": 1,
+   "other:api": 42,
+   "guide": 5
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "cyprus-mail.com",
+   "marinaayianapa.com",
+   "www.facebook.com",
+   "www.en.politis.com.cy",
+   "www.csicy.com",
+   "www.technopolis20.com",
+   "www.forestmarketcyprus.com",
+   "www.cyherbia.com",
+   "www.kambosmountainrace.com",
+   "cyprusroadracesgp.org.cy"
+  ],
+  "textLen": 14311,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "festivals",
+  "path": "/explore/festivals",
+  "status": 200,
+  "headings": [
+   "H1:Explore Cyprus",
+   "H2:19 festivals",
+   "H3:Agros Christmas Village",
+   "H3:Christmas Strawberry Land, Deryneia",
+   "H3:Fikardou Christmas Village",
+   "H3:Kakopetria Christmas Village",
+   "H3:Kalopanayiotis Christmas Village",
+   "H3:Kyperounta Christmas Village",
+   "H3:Lefkara Christmas Village",
+   "H3:Lofou Christmas Village",
+   "H3:Statos-Agios Fotios Christmas Village",
+   "H3:Ayia Napa Marina Christmas Village",
+   "H3:Kathikas Christmas Night Festival",
+   "H3:Santa's Embassy, Panos Arodes",
+   "H3:Christmas at the Presidential Palace",
+   "H3:New Year's Eve in the town squares",
+   "H3:Epiphany: the cross thrown into the sea",
+   "H3:Limassol Carnival",
+   "H3:Green Monday",
+   "H3:Orthodox Easter",
+   "H3:Kataklysmos, the Festival of the Flood",
+   "H3:Running an event in Cyprus?",
+   "H2:Dates coming soon",
+   "H3:Agros Rose Festival",
+   "H3:Kataklysmos Festival, Larnaca",
+   "H3:Limassol Wine Festival",
+   "H3:Ayia Napa International Festival",
+   "H3:Ayia Napa Medieval Festival"
+  ],
+  "linkTypes": {
+   "explore": 1,
+   "events": 1,
+   "festivals": 1,
+   "update": 1,
+   "other:api": 19,
+   "guide": 6
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "cyprus-mail.com",
+   "marinaayianapa.com",
+   "www.limassoltourism.com",
+   "www.centralbank.cy",
+   "en.politis.com.cy",
+   "larnakaregion.com"
+  ],
+  "textLen": 8513,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "christmas markets",
+  "path": "/christmas-markets",
+  "status": 200,
+  "headings": [
+   "H1:Christmas markets in Cyprus",
+   "H2:22 Christmas markets and events",
+   "H3:Agros Christmas Village",
+   "H3:Christmas Strawberry Land, Deryneia",
+   "H3:Fikardou Christmas Village",
+   "H3:Kakopetria Christmas Village",
+   "H3:Kalopanayiotis Christmas Village",
+   "H3:Kyperounta Christmas Village",
+   "H3:Lefkara Christmas Village",
+   "H3:Lofou Christmas Village",
+   "H3:Statos-Agios Fotios Christmas Village",
+   "H3:Ayia Napa Marina Christmas Village",
+   "H3:Nicosia Christmas Market",
+   "H3:CSI Christmas Village",
+   "H3:German Christmas Fayre",
+   "H3:Technopolis 20 Christmas Market",
+   "H3:Larnaca Christmas Market",
+   "H3:Forest Market: traditional Christmas market",
+   "H3:Christmas Festival at CyHerbia",
+   "H3:Kathikas Christmas Night Festival",
+   "H3:Prozak Christmas Market",
+   "H3:Santa's Embassy, Panos Arodes",
+   "H3:Christmas at the Presidential Palace",
+   "H3:New Year's Eve in the town squares",
+   "H3:Running an event in Cyprus?"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "explore": 1,
+   "other:api": 22,
+   "guide": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.visitcyprus.com",
+   "cyprus-mail.com",
+   "marinaayianapa.com",
+   "www.facebook.com",
+   "www.en.politis.com.cy",
+   "www.csicy.com",
+   "www.technopolis20.com",
+   "www.forestmarketcyprus.com",
+   "www.cyherbia.com"
+  ],
+  "textLen": 8368,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "guide",
+  "path": "/guides/nissi-beach-guide",
+  "status": 200,
+  "headings": [
+   "H1:Nissi Beach guide",
+   "H2:The essentials",
+   "H2:The islet and the sand lane",
+   "H2:Facilities",
+   "H2:Getting there",
+   "H2:Our tip",
+   "H2:Good to know",
+   "H2:Read next"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "guide": 4,
+   "place": 2
+  },
+  "extHosts": [
+   "www.facebook.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 2536,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "guide 2",
+  "path": "/guides/troodos-villages-day-trip",
+  "status": 200,
+  "headings": [
+   "H1:Troodos villages day trip",
+   "H2:Choose your villages",
+   "H3:Omodos",
+   "H3:Platres",
+   "H3:Kakopetria",
+   "H2:Add a walk",
+   "H2:Add a painted church",
+   "H2:Winter",
+   "H2:Good to know",
+   "H2:Read next"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "guide": 6,
+   "destination": 4,
+   "distances": 1
+  },
+  "extHosts": [
+   "www.facebook.com",
+   "www.visitcyprus.com"
+  ],
+  "textLen": 3128,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "update item",
+  "path": "/updates/snow-on-troodos-first-of-the-season",
+  "status": 200,
+  "headings": [
+   "H1:First snow of the season on Troodos",
+   "H2:What it means for you",
+   "H2:More Island Updates"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "update": 5,
+   "guide": 1,
+   "place": 1,
+   "weather": 1
+  },
+  "extHosts": [
+   "en.sigmalive.com",
+   "en.politis.com.cy"
+  ],
+  "textLen": 2005,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "updates list",
+  "path": "/updates",
+  "status": 200,
+  "headings": [
+   "H1:Explore Cyprus",
+   "H2:What's changing in Cyprus"
+  ],
+  "linkTypes": {
+   "explore": 1,
+   "events": 1,
+   "festivals": 1,
+   "update": 5
+  },
+  "extHosts": [],
+  "textLen": 1284,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "bus stop",
+  "path": "/buses/stop/bus-4-5624",
+  "status": 200,
+  "headings": [
+   "H1:Protara - Fig Tree Bay",
+   "H2:Next buses",
+   "H2:Routes from this stop",
+   "H2:Near this stop",
+   "H3:Beaches nearby",
+   "H3:Sights nearby",
+   "H3:Eat & drink nearby"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "buses": 3,
+   "place": 3,
+   "listing(biz/poi)": 10,
+   "beach-listing": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "osea.com.cy"
+  ],
+  "textLen": 2903,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "eat area",
+  "path": "/eat-drink/paphos",
+  "status": 200,
+  "headings": [
+   "H1:Eat and drink in Paphos",
+   "H2:By cuisine",
+   "H2:Restaurants and cafés",
+   "H2:Going out"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "eat-drink": 26
+  },
+  "extHosts": [],
+  "textLen": 795,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "eat cuisine",
+  "path": "/eat-drink/paphos/seafood",
+  "status": 404,
+  "headings": [
+   "H1:Page not found"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:search": 1
+  },
+  "extHosts": [],
+  "textLen": 68,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "essentials area kind",
+  "path": "/essentials/protaras/pharmacy",
+  "status": 200,
+  "headings": [
+   "H1:Pharmacies in Protaras & Eastern Villages"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 15,
+   "duty": 1,
+   "pharmacy": 37
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 2760,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": false
+  }
+ },
+ {
+  "label": "petrol",
+  "path": "/petrol",
+  "status": 200,
+  "headings": [
+   "H1:Fuel prices and stations",
+   "H2:Same litre, different price.",
+   "H2:Nearest stations"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:practical": 1,
+   "listing(biz/poi)": 8,
+   "essentials": 9,
+   "guide": 1
+  },
+  "extHosts": [
+   "petroleumprices.meci.gov.cy",
+   "nomisma.com.cy",
+   "balla.com.cy",
+   "en.politis.com.cy",
+   "www.google.com"
+  ],
+  "textLen": 2605,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "duty district",
+  "path": "/pharmacies-on-duty/famagusta",
+  "status": 200,
+  "headings": [
+   "H1:Pharmacies on duty",
+   "H2:On duty today in Ayia Napa, Protaras and Paralimni",
+   "H3:Paralimni",
+   "H3:Deryneia",
+   "H2:The week ahead",
+   "H2:Good to know"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "essentials": 1,
+   "duty": 6,
+   "pharmacy": 2,
+   "guide": 1
+  },
+  "extHosts": [
+   "www.google.com",
+   "www.gov.cy"
+  ],
+  "textLen": 1592,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "must-see",
+  "path": "/must-see",
+  "status": 200,
+  "headings": [
+   "H1:Must-see",
+   "H2:Ayia Napa",
+   "H3:More to see",
+   "H2:Protaras & Eastern Villages",
+   "H3:More to see",
+   "H2:Paphos",
+   "H3:More to see",
+   "H2:Polis, Latchi & Akamas",
+   "H3:More to see",
+   "H2:Limassol & Wine Villages",
+   "H3:More to see",
+   "H2:Larnaca & Villages",
+   "H3:More to see",
+   "H2:Nicosia",
+   "H3:More to see",
+   "H2:Troodos & Mountain Villages",
+   "H3:More to see"
+  ],
+  "linkTypes": {
+   "unesco": 1,
+   "wine": 1,
+   "things": 2,
+   "place": 67,
+   "listing(biz/poi)": 12,
+   "attraction": 64
+  },
+  "extHosts": [
+   "www.google.com"
+  ],
+  "textLen": 6980,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "beaches index",
+  "path": "/beaches",
+  "status": 200,
+  "headings": [
+   "H1:Find your beach.",
+   "H2:Beaches we love",
+   "H2:Every beach 132"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "around": 1,
+   "beach-listing": 25,
+   "place": 5,
+   "hotels-near": 1
+  },
+  "extHosts": [
+   "en.wikipedia.org"
+  ],
+  "textLen": 2449,
+  "flags": {
+   "weather": true,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "listing around",
+  "path": "/listing/cy-02603/around",
+  "status": 200,
+  "headings": [
+   "H1:Maris Grand",
+   "H2:Closest to Maris Grand",
+   "H2:What's around",
+   "H2:Buses from here",
+   "H2:Featured in Protaras & Eastern Villages",
+   "H3:Places to stay",
+   "H3:Experiences",
+   "H3:Eat & drink"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "listing(biz/poi)": 5,
+   "beach-listing": 9,
+   "buses": 1,
+   "other:list-your-business": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "osea.com.cy"
+  ],
+  "textLen": 3180,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "place around",
+  "path": "/places/nissi/around",
+  "status": 200,
+  "headings": [
+   "H1:Nissi Beach",
+   "H2:Closest to Nissi Beach",
+   "H2:What's around",
+   "H2:Buses from here",
+   "H2:Featured in Ayia Napa",
+   "H3:Places to stay",
+   "H3:Experiences",
+   "H3:Eat & drink"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "place": 3,
+   "beach-listing": 8,
+   "listing(biz/poi)": 3,
+   "buses": 1,
+   "other:list-your-business": 3
+  },
+  "extHosts": [
+   "www.google.com",
+   "intercity-buses.com",
+   "osea.com.cy"
+  ],
+  "textLen": 3064,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "things",
+  "path": "/things",
+  "status": 200,
+  "headings": [
+   "H1:Things to do",
+   "H3:Beaches",
+   "H3:Nature",
+   "H3:Culture",
+   "H3:Food & wine",
+   "H3:Villages",
+   "H3:Family experiences",
+   "H3:UNESCO World Heritage",
+   "H3:Wine routes"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "things": 6,
+   "unesco": 1,
+   "wine": 1
+  },
+  "extHosts": [],
+  "textLen": 490,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "winter",
+  "path": "/winter",
+  "status": 200,
+  "headings": [
+   "H1:This winter",
+   "H2:Coming up",
+   "H2:Christmas villages and markets",
+   "H2:When it rains",
+   "H2:Snow on Troodos",
+   "H2:Outdoors and food",
+   "H2:Holidays and closures"
+  ],
+  "linkTypes": {
+   "events": 15,
+   "attraction": 55,
+   "weather": 1,
+   "place": 1
+  },
+  "extHosts": [
+   "www.capstgeorges.com",
+   "www.visitcyprus.com",
+   "marinaayianapa.com",
+   "rockstarclimbing.cy",
+   "visitnicosia.com.cy",
+   "www.mymall.com.cy",
+   "www.logiccastle.com",
+   "littleden.cy",
+   "lockdownpaphos.com",
+   "cyprusski.com",
+   "www.cypruspolicenews.com",
+   "www.centralbank.cy"
+  ],
+  "textLen": 4463,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": false,
+   "bus": false,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "home",
+  "path": "/",
+  "status": 200,
+  "headings": [
+   "H1:Ask Cyprus anything.",
+   "H2:Island Updates",
+   "H2:Staying somewhere? See what's around you.",
+   "H2:Staying at Olympic LagoonOlympic Lagoon?",
+   "H2:Where to?",
+   "H2:Beaches to start with",
+   "H2:Must-see",
+   "H2:Explore by interest",
+   "H2:How well do you know Cyprus?",
+   "H3:At the Tombs of the Kings in Paphos, who was actually buried",
+   "H2:Ask the people who live here."
+  ],
+  "linkTypes": {
+   "update": 4,
+   "duty": 2,
+   "weather": 1,
+   "petrol": 1,
+   "beaches": 2,
+   "eat-drink": 1,
+   "buses": 1,
+   "winter": 1,
+   "listing(biz/poi)": 1,
+   "destination": 8,
+   "place": 8,
+   "must-see": 1,
+   "things": 6,
+   "other:quiz": 2
+  },
+  "extHosts": [
+   "www.facebook.com"
+  ],
+  "textLen": 3297,
+  "flags": {
+   "weather": false,
+   "aphrodite": true,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ },
+ {
+  "label": "distances route",
+  "path": "/distances/larnaca-airport-to-protaras",
+  "status": 200,
+  "headings": [
+   "H1:Larnaca Airport to Protaras",
+   "H2:Getting there",
+   "H2:Compare"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "distances": 2,
+   "guide": 1
+  },
+  "extHosts": [],
+  "textLen": 522,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": true,
+   "events": false,
+   "family": false
+  }
+ },
+ {
+  "label": "partner",
+  "path": "/partners/cy-cruises",
+  "status": 200,
+  "headings": [
+   "H1:CY Cruises",
+   "H2:Where they cover",
+   "H2:What they do",
+   "H2:Their cruises",
+   "H3:Black Pearl Pirate Cruise",
+   "H3:Santa Napa Relax Cruise",
+   "H3:Blue Lagoon and Turtle Cove Cruise",
+   "H3:Harmony Morning and Sunset Cruise",
+   "H3:Greatest Hits Sunset Cruise",
+   "H3:Fantasy Boat Party",
+   "H3:Fishing Cruise",
+   "H3:Turtle Safari on the Yellow Fin",
+   "H3:MUSAN Cruise on the Screamer",
+   "H2:Hire a whole boat",
+   "H2:Good to know",
+   "H2:Contact"
+  ],
+  "linkTypes": {},
+  "extHosts": [
+   "cycruises.com",
+   "wa.me"
+  ],
+  "textLen": 4444,
+  "flags": {
+   "weather": false,
+   "aphrodite": false,
+   "fromYou": false,
+   "bus": false,
+   "events": false,
+   "family": true
+  }
+ },
+ {
+  "label": "know",
+  "path": "/know-before-you-go",
+  "status": 200,
+  "headings": [
+   "H1:Know before you go",
+   "H2:Passports and entry",
+   "H2:Health, heat and water",
+   "H2:Beaches and the sea",
+   "H2:Rules worth knowing",
+   "H2:Everyday life",
+   "H2:When to go",
+   "H2:Which area suits your trip",
+   "H2:Villages worth the drive"
+  ],
+  "linkTypes": {
+   "other:": 1,
+   "other:practical": 1,
+   "other:cyprus-history": 1,
+   "other:living-in-cyprus": 1,
+   "other:practical#emergency": 1,
+   "duty": 1,
+   "weather": 1
+  },
+  "extHosts": [
+   "www.gov.uk",
+   "cyprus-mail.com",
+   "employment-social-affairs.ec.europa.eu",
+   "en.politis.com.cy",
+   "eoalemesos.org.cy",
+   "www.businessincyprus.gov.cy",
+   "www.roadpol.eu",
+   "www.easa.europa.eu",
+   "www.visitcyprus.com",
+   "which.co.uk",
+   "en.wikipedia.org",
+   "welovecy.com"
+  ],
+  "textLen": 10226,
+  "flags": {
+   "weather": true,
+   "aphrodite": false,
+   "fromYou": true,
+   "bus": true,
+   "events": true,
+   "family": true
+  }
+ }
+]

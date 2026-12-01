@@ -1,0 +1,86 @@
+{
+ "id": "ADV-63",
+ "persona": "adversarial: ranking",
+ "q": "What's the best hotel in Protaras?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "stay",
+    "area": "protaras"
+   },
+   "ms": 17,
+   "chars": 1708,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 117,
+    "results": [
+     {
+      "n": "A.p. Maouris",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel apartments · 465, Kavo Greko Avenue 5296, Paralimni · Protaras · tel +357 23 831 114",
+      "link": "https://welovecy.com/listing/cy-00369"
+     },
+     {
+      "n": "Adelais",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel · 3* · 15, Symis Street 5311, Paralimni · Protaras · tel +357 23 832 600",
+      "link": "https://welovecy.com/listing/cy-00338"
+     },
+     {
+      "n": "Alva-Elcothea",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel apartments · 58, Protaras Avenue 5340, Paralimni · Protaras · tel +357 23 831 515",
+      "link": "https://welovecy.com/listing/cy-00370"
+     },
+     {
+      "n": "Amanti",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel · 5* · Not specified · tel +357 25 274 564",
+      "link": "https://welovecy.com/listing/cy-00317"
+     },
+     {
+      "n": "Amethyst",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel · 3* · Ayia Napa Ammochostos · Not specified · tel +357 23 725 985",
+      "link": "https://welovecy.com/listing/cy-00318"
+     },
+     {
+      "n": "Amore",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel apartments · 71, Hotel Street, Kapparis 5290, Paralimni · Paralimni · tel +357 23 821 313",
+      "link": "https://welovecy.com/listing/cy-00371"
+     },
+     {
+      "n": "Anais Bay",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel · 3* · 23 Ellinon 5312, Paralimni · Protaras · tel +357 23 831 351",
+      "link": "https://welovecy.com/listing/cy-00339"
+     },
+     {
+      "n": "Anastasia Beach",
+      "kind": "stay",
+      "area": "Protaras & Eastern Villages",
+      "facts": "Hotel · 4* · 24, Afroditis Street 5296, Paralimni · Protaras · tel +357 23 832 633",
+      "link": "https://welovecy.com/listing/cy-00340"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

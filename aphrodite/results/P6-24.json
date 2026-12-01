@@ -1,0 +1,33 @@
+{
+ "id": "P6-24",
+ "persona": "no car",
+ "q": "Bus from Paphos harbour to Coral Bay",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "buses",
+   "args": {
+    "place": "Paphos harbour",
+    "to": "Coral Bay"
+   },
+   "ms": 180,
+   "chars": 388,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "Paphos Harbour and Castle",
+    "to": "Coral Bay",
+    "now": "21:49",
+    "direct": [],
+    "none": "No direct bus in the next few hours. They may need to change buses: suggest the route pages, a taxi range, or ask what time they want to travel.",
+    "dest_link": "https://welovecy.com/buses/stop/bus-2-5550",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}

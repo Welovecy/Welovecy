@@ -1,0 +1,89 @@
+{
+ "id": "P1-01",
+ "persona": "planning",
+ "q": "Is December a good time to visit Cyprus? Can we still swim?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "best time to visit December swim"
+   },
+   "ms": 7,
+   "chars": 1654,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 5,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "The sea is 24°C or warmer from June to October, peaking at 27°C in August and September. July and August are the hottest months, with daytime highs around 33°C on the coast. May and October are warm without the peak heat, and November still has a 22°C sea. Winter is mild and green, with snow on Troodos from about January.",
+      "sources": [
+       "Cyprus Department of Meteorology averages, via Wikipedia: Climate of Cyprus https://en.wikipedia.org/wiki/Climate_of_Cyprus"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#best-time"
+     },
+     {
+      "fact": "Lifeguards are mainly on duty from June to September and hours vary by beach. Around Ayia Napa and Protaras most towers run from about 9:30 to 17:00, and four beaches are covered from 7:00 to 18:30 in summer. No lifeguard on duty means you swim at your own risk.",
+      "sources": [
+       "Cyprus Mail, 17 Aug 2026: lifeguard hours https://cyprus-mail.com/2026/08/17/criminal-to-close-lifeguard-towers-at-6pm-federation-chief-says"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#lifeguards"
+     },
+     {
+      "fact": "Cyprus time is GMT+2, and the clocks go forward an hour in summer.",
+      "sources": [
+       "Visit Cyprus: time and working hours https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#time"
+     },
+     {
+      "fact": "Dress modestly in churches and monasteries, with shoulders and knees covered.",
+      "sources": [
+       "Cyprus Mail: customs and useful words https://cyprus-mail.com/2025/12/16/essential-tips-customs-and-useful-words-for-cyprus-visitors"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#church-dress"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "weather",
+   "args": {
+    "area": "limassol",
+    "month": 12
+   },
+   "ms": 1,
+   "chars": 253,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "area": "Limassol & Wine Villages",
+    "link": "https://welovecy.com/weather",
+    "forecast": "unavailable right now",
+    "today": {
+     "sunrise": "06:36",
+     "sunset": "16:37"
+    },
+    "averages": {
+     "month": "December",
+     "high_c": 18.9,
+     "low_c": 10.1,
+     "rain_mm": 8.8,
+     "sea_c": 19,
+     "sun_hours": 186
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "P5-19",
+ "persona": "just arrived",
+ "q": "What's within walking distance of my hotel?",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "my base",
+    "kind": "eat"
+   },
+   "ms": 11,
+   "chars": 1048,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "Grecian Park",
+     "link": "https://welovecy.com/listing/cy-00353"
+    },
+    "results": [
+     {
+      "n": "Spartiatis Restaurant",
+      "about": "restaurant · Fish and seafood",
+      "distance": "100 m",
+      "getting_there": "1 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-00538"
+     },
+     {
+      "n": "Kafkaros Restaurant",
+      "about": "restaurant · Cypriot and meze",
+      "distance": "450 m",
+      "getting_there": "7 min walk (estimate)",
+      "link": "https://welovecy.com/listing/cy-00482"
+     },
+     {
+      "n": "Raviollis Italian Restaurant",
+      "about": "restaurant · Italian and pizza",
+      "distance": "550 m",
+      "getting_there": "8 min walk (estimate)",
+      "approx_pin": true,
+      "link": "https://welovecy.com/listing/cy-00526"
+     },
+     {
+      "n": "To Akroyiali",
+      "about": "restaurant",
+      "distance": "1.9 km",
+      "getting_there": "1.9 km · 6 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00549"
+     },
+     {
+      "n": "Irresistible Snack Bar",
+      "about": "bar",
+      "distance": "2.7 km",
+      "getting_there": "2.7 km · 8 min drive · €7–9 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00428"
+     }
+    ],
+    "see_all": "https://welovecy.com/listing/cy-00353/around"
+   }
+  },
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "my base",
+    "kind": "beach"
+   },
+   "ms": 0,
+   "chars": 983,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "Grecian Park",
+     "link": "https://welovecy.com/listing/cy-00353"
+    },
+    "results": [
+     {
+      "n": "Konnos Bay",
+      "about": "Beach",
+      "distance": "250 m",
+      "getting_there": "3 min walk (estimate)",
+      "link": "https://welovecy.com/places/konnos"
+     },
+     {
+      "n": "Glyfades Beach",
+      "about": "Sand",
+      "distance": "1.2 km",
+      "getting_there": "1.2 km · 4 min drive · €5–7 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-00988"
+     },
+     {
+      "n": "Green Bay",
+      "about": "Sand",
+      "distance": "1.6 km",
+      "getting_there": "1.6 km · 5 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-00991"
+     },
+     {
+      "n": "Nissia Beach",
+      "about": "Blue Flag · Sand",
+      "distance": "1.8 km",
+      "getting_there": "1.8 km · 6 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-01028"
+     },
+     {
+      "n": "Vyzakia Beach",
+      "about": "Blue Flag · Sand",
+      "distance": "2.0 km",
+      "getting_there": "2.0 km · 6 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-01074"
+     }
+    ],
+    "see_all": "https://welovecy.com/listing/cy-00353/around"
+   }
+  }
+ ]
+}

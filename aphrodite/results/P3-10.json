@@ -1,0 +1,37 @@
+{
+ "id": "P3-10",
+ "persona": "family toddlers",
+ "q": "Family hotels in Paphos with a kids club?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "stay",
+    "area": "paphos",
+    "query": "family kids club"
+   },
+   "ms": 1,
+   "chars": 169,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "total": 1,
+    "results": [
+     {
+      "n": "Club St. George Resort",
+      "kind": "stay",
+      "area": "Paphos",
+      "facts": "Hotel · Chloraka · Chloraka",
+      "link": "https://welovecy.com/listing/wlc-0018"
+     }
+    ]
+   }
+  }
+ ]
+}

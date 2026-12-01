@@ -1,0 +1,55 @@
+{
+ "id": "P11-43",
+ "persona": "from Google (hotel page)",
+ "q": "Is this hotel near the beach?",
+ "ctx": "PAGE_HOTEL",
+ "page_context": "The visitor is looking at the page for Grecian Park. \"Here\" or \"this place\" means Grecian Park.",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "Grecian Park",
+    "kind": "beach",
+    "limit": 3
+   },
+   "ms": 88,
+   "chars": 620,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 5,
+   "dead_links": [],
+   "cards": 3,
+   "out": {
+    "from": {
+     "n": "Grecian Park",
+     "link": "https://welovecy.com/listing/cy-00353"
+    },
+    "results": [
+     {
+      "n": "Konnos Bay",
+      "about": "Beach",
+      "distance": "250 m",
+      "getting_there": "3 min walk (estimate)",
+      "link": "https://welovecy.com/places/konnos"
+     },
+     {
+      "n": "Glyfades Beach",
+      "about": "Sand",
+      "distance": "1.2 km",
+      "getting_there": "1.2 km · 4 min drive · €5–7 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-00988"
+     },
+     {
+      "n": "Green Bay",
+      "about": "Sand",
+      "distance": "1.6 km",
+      "getting_there": "1.6 km · 5 min drive · €6–8 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-00991"
+     }
+    ],
+    "see_all": "https://welovecy.com/listing/cy-00353/around"
+   }
+  }
+ ]
+}

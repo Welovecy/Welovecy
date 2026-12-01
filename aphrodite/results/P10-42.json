@@ -1,0 +1,88 @@
+{
+ "id": "P10-42",
+ "persona": "hidden gems",
+ "q": "A proper meze taverna in a village near Paphos",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "eat",
+    "cuisine": "cypriot",
+    "area": "paphos",
+    "query": "meze"
+   },
+   "ms": 1,
+   "chars": 1700,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 122,
+    "results": [
+     {
+      "n": "Mezedopoleio to Pareaki",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · 70, Anavargou Avenue, 8025, Paphos · Paphos",
+      "link": "https://welovecy.com/listing/cy-03261"
+     },
+     {
+      "n": "Opa Live Meze",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Restaurant, tavern · Cypriot and meze · 13, Zinonos Street, 8010, Paphos · Paphos · tel +357 99557338",
+      "link": "https://welovecy.com/listing/cy-03281"
+     },
+     {
+      "n": "Acheleia Food & Drinks",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · Acheleia-Paphos, 8503, Acheleia · Acheleia · tel +357 99036786",
+      "link": "https://welovecy.com/listing/cy-02786"
+     },
+     {
+      "n": "Acropolis Tremithousa",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · 2, Afrodites Street, 8270, Trimithousa · Trimithousa · tel +357 26270314",
+      "link": "https://welovecy.com/listing/cy-03454"
+     },
+     {
+      "n": "Agia Varvara Restaurant",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · Αγια Βαρβαρα, Παφος 8501, Παφος · Paphos",
+      "link": "https://welovecy.com/listing/cy-03151"
+     },
+     {
+      "n": "Agios Demetrianos Taverna",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · Αγιος Δημητριανος, 8741, Παφος · Paphos",
+      "link": "https://welovecy.com/listing/cy-03152"
+     },
+     {
+      "n": "Al-Pa Welcome to the House",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · 115, Michalaki Kyprianou Avenue, 8560, Pegeia · Peyia · tel +357 99453229",
+      "link": "https://welovecy.com/listing/cy-03375"
+     },
+     {
+      "n": "Ambelitis Tavern",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · Στατος - Αγιος Φωτιος , Παφος 8651 Στατος - Αγιος Φωτιος · Statos",
+      "link": "https://welovecy.com/listing/cy-03502"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "P1-04",
+ "persona": "planning",
+ "q": "What's the weather like in Paphos in April?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "weather",
+   "args": {
+    "area": "paphos",
+    "month": 4
+   },
+   "ms": 0,
+   "chars": 232,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "area": "Paphos",
+    "link": "https://welovecy.com/weather",
+    "forecast": "unavailable right now",
+    "today": {
+     "sunrise": "06:39",
+     "sunset": "16:39"
+    },
+    "averages": {
+     "month": "April",
+     "high_c": 21.3,
+     "low_c": 11.3,
+     "rain_mm": 4.1,
+     "sea_c": 18,
+     "sun_hours": 270
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "P10-41",
+ "persona": "hidden gems",
+ "q": "Which painted churches should we see and how?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "guides",
+   "args": {
+    "query": "painted churches Troodos"
+   },
+   "ms": 0,
+   "chars": 3322,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "title": "Troodos painted churches route",
+      "about": "Ten mountain churches covered in Byzantine wall paintings, together a UNESCO World Heritage Site. How to plan your visit.",
+      "quick": [
+       "The Painted Churches in the Troodos Region are one UNESCO World Heritage Site of ten monuments, rich in wall paintings.",
+       "They include Asinou, Agios Nikolaos tis Stegis, Agios Ioannis Lampadistis and Panagia tou Arakou.",
+       "Don't try to see them all in a day. Two churches, with time inside each, make a better half day."
+      ],
+      "text": "From the outside, they look like barns with steep wooden roofs. Step inside and every wall is covered in paintings, some of them nearly a thousand years old. The ten churches The Painted Churches in the Troodos Region are a single UNESCO World Heritage Site, a complex of ten monuments , all richly decorated with murals . They include: Panagia Phorviotissa (Asinou) Agios Nikolaos tis Stegis , near Kakopetria Agios Ioannis Lampadistis monastery Panagia tou Arakou Archangel Michael Panagia Podithou Stavros tou Agiasmati (the Holy Cross) Ayia Sotira at Palaichori , added to the listing later UNESCO's own maps show exactly where each one is. Planning your route The churches are spread across the mountains, on slow roads. A good half day pairs Asinou with Agios Nikolaos tis Stegis and the Kakopetria area, if both are open. Our tip: two churches , with real time inside each, beat a long checklist. Before you go Opening times vary, and some churches are opened by a local keyholder. Check each one with the Department of Antiquities, or locally, before you set out. These are places of worship. Dress modestly, and check the rules on photography and admission at each one. Make a day of it Combine the churches with lunch in a mountain village. See the Troodos villages day trip .",
+      "link": "https://welovecy.com/guides/troodos-painted-churches-route",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Snow on Troodos: how to get there and what to bring",
+      "about": "A snow day in the Troodos mountains: roads, buses, chains, the ski slopes, what to wear and where to start. Checked against the police, the Cyprus Ski Club and Visit Cyprus.",
+      "quick": [
+       "Head for Troodos Square, about 1,725 m up. Trails, the forest information centre and the buses all start there.",
+       "After snowfall, the police often allow only cars with snow chains or four-wheel drive on the roads up. Check before you set off.",
+       "Skiing usually runs from early January to the end of March, when there's enough snow. On 1 December 2026 all pistes were closed.",
+       "It's around 10 degrees colder than the coast, and close to freezing at night. Bring a warm coat, gloves and shoes with grip."
+      ],
+      "link": "https://welovecy.com/guides/snow-on-troodos",
+      "updated": "2026-12-01"
+     },
+     {
+      "title": "Troodos villages day trip",
+      "about": "Mountain air, stone villages and a forest walk. How to plan a day in the Troodos, from Omodos to Kakopetria.",
+      "quick": [
+       "Pick two or three villages: Omodos for its big square, Platres as the mountain base, Kakopetria for its old quarter and village museums.",
+       "Add a walk: the Artemis trail is a 7 km circular route, signed off the Troodos to Prodromos road.",
+       "In winter, temperatures in the mountains often drop below freezing. Check the roads."
+      ],
+      "link": "https://welovecy.com/guides/troodos-villages-day-trip",
+      "updated": "2026-11-23"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "site_pages",
+   "args": {
+    "query": "unesco"
+   },
+   "ms": 0,
+   "chars": 68,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "page": "unesco",
+      "link": "https://welovecy.com/unesco"
+     }
+    ]
+   }
+  }
+ ]
+}

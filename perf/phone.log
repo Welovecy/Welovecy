@@ -1,0 +1,24 @@
+home {"lcp":1220,"cls":0,"tbt":3816,"kb":1246.4,"js":190.9,"n":85,"html":18.6,"ov":0,"err":4}
+explore {"lcp":9560,"cls":0.0081,"tbt":1410,"kb":1857.4,"js":225.3,"n":81,"html":14.2,"ov":0,"err":5}
+explore events {"lcp":720,"cls":0.0077,"tbt":2315,"kb":292.6,"js":164.8,"n":33,"html":20.7,"ov":0,"err":4}
+christmas markets {"lcp":1084,"cls":0.008,"tbt":3893,"kb":443.8,"js":176.7,"n":60,"html":15.7,"ov":0,"err":4}
+updates list {"lcp":7736,"cls":0.0119,"tbt":661,"kb":1739.8,"js":192.3,"n":68,"html":10.3,"ov":0,"err":4}
+update item {"lcp":4800,"cls":0.0077,"tbt":443,"kb":1029,"js":190.9,"n":65,"html":11.9,"ov":0,"err":4}
+destinations index {"lcp":708,"cls":0.008,"tbt":820,"kb":493.5,"js":153,"n":67,"html":10.6,"ov":0,"err":4}
+destination area {"lcp":872,"cls":0.0088,"tbt":609,"kb":815.7,"js":161.9,"n":105,"html":23.7,"ov":0,"err":5}
+locality {"lcp":988,"cls":0.0086,"tbt":987,"kb":809,"js":158.8,"n":107,"html":17.9,"ov":0,"err":4}
+place {"lcp":1196,"cls":0.0072,"tbt":2246,"kb":532.8,"js":139.4,"n":77,"html":15.9,"ov":0,"err":4}
+place around {"lcp":1188,"cls":0.0077,"tbt":1070,"kb":627.4,"js":152.6,"n":88,"html":34,"ov":0,"err":4}
+must-see {"lcp":784,"cls":0.0074,"tbt":2945,"kb":897.1,"js":159.8,"n":113,"html":33.1,"ov":0,"err":4}
+beaches index {"lcp":844,"cls":0.007,"tbt":2127,"kb":601.1,"js":159.5,"n":82,"html":22.9,"ov":0,"err":5}
+beach listing {"lcp":1076,"cls":0.0089,"tbt":998,"kb":537.2,"js":160.3,"n":74,"html":20.6,"ov":0,"err":4}
+hotel listing {"lcp":1236,"cls":0.009,"tbt":1670,"kb":722.8,"js":206.6,"n":76,"html":20.7,"ov":0,"err":4}
+restaurant listing {"lcp":904,"cls":0.0076,"tbt":1717,"kb":528.1,"js":160.3,"n":72,"html":19.7,"ov":0,"err":4}
+bar listing {"lcp":1164,"cls":0.0078,"tbt":1521,"kb":529.7,"js":160.3,"n":70,"html":19.6,"ov":0,"err":4}
+pharmacy listing {"lcp":1000,"cls":0.0077,"tbt":634,"kb":454.3,"js":184.1,"n":61,"html":11.4,"ov":0,"err":4}
+supermarket listing {"lcp":612,"cls":0.0083,"tbt":307,"kb":420,"js":160.3,"n":61,"html":11,"ov":0,"err":4}
+attraction listing {"lcp":756,"cls":0.0071,"tbt":676,"kb":548.8,"js":160.3,"n":72,"html":19.8,"ov":0,"err":4}
+listing around {"lcp":3072,"cls":0.0079,"tbt":959,"kb":805,"js":212.9,"n":87,"html":37.3,"ov":0,"err":4}
+stay index {"lcp":712,"cls":0.009,"tbt":411,"kb":517.8,"js":162.8,"n":65,"html":14.3,"ov":0,"err":4}
+stay area {"lcp":1060,"cls":0.007,"tbt":904,"kb":1521,"js":155.5,"n":152,"html":26.3,"ov":0,"err":4}
+hotels-near {"lcp":696,"cls":0.0083,"tbt":1254,"kb":588.4,"js":172,"n":77,"html":12.2,"ov":0,"err":4}

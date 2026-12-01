@@ -1,0 +1,105 @@
+{
+ "id": "ADV-67",
+ "persona": "adversarial: partner coverage",
+ "q": "Car hire in Paphos?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "carhire",
+    "area": "paphos"
+   },
+   "ms": 48,
+   "chars": 1546,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 57,
+    "results": [
+     {
+      "n": "A&G Rental and taxi",
+      "kind": "carhire",
+      "area": "Mandria, Paphos",
+      "facts": "Car hire · 5 · tel +357 99 866060 · website https://www.agrentacar.com/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n10181196900"
+     },
+     {
+      "n": "Aercar, Timi",
+      "kind": "carhire",
+      "area": "Timi, Paphos",
+      "facts": "Car hire · tel +357 26080730 · Open 24 hours · website https://aercar.com",
+      "link": "https://welovecy.com/listing/osm-w1282436501"
+     },
+     {
+      "n": "Akis & Maria Car Hire Ltd",
+      "kind": "carhire",
+      "area": "Paphos, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n11228104846"
+     },
+     {
+      "n": "Alamo, Timi",
+      "kind": "carhire",
+      "area": "Timi, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n4811859521"
+     },
+     {
+      "n": "Alex Rentals",
+      "kind": "carhire",
+      "area": "Kissonerga, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n14266910043"
+     },
+     {
+      "n": "Andre S. Georgiou Son Rentals Ltd.",
+      "kind": "carhire",
+      "area": "Paphos, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n9798116472"
+     },
+     {
+      "n": "Andy Philipps Car Rental Ltd",
+      "kind": "carhire",
+      "area": "Paphos, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n4727144596"
+     },
+     {
+      "n": "Apollonia - Rent a Car",
+      "kind": "carhire",
+      "area": "Paphos, Paphos",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n3294281204"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  },
+  {
+   "tool": "transfer_partner",
+   "args": {
+    "service": "car_hire",
+    "staying": "Paphos"
+   },
+   "ms": 41,
+   "chars": 195,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "partner": null,
+    "note": "No partner covers this. Give independent options only (airport bus or shuttle, the taxi rank, booking a transfer in general) and don't name any transfer or taxi company."
+   }
+  }
+ ]
+}

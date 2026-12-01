@@ -1,0 +1,119 @@
+{
+ "id": "P13-52",
+ "persona": "starts with Aphrodite",
+ "q": "Where can I hire a car at Larnaca airport?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "carhire",
+    "area": "larnaca",
+    "query": "airport"
+   },
+   "ms": 2,
+   "chars": 1622,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 18,
+    "results": [
+     {
+      "n": "Astra, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n11928124529"
+     },
+     {
+      "n": "Astra, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n14208157475"
+     },
+     {
+      "n": "Avis, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · Open 24 hours",
+      "link": "https://welovecy.com/listing/osm-n2038747686"
+     },
+     {
+      "n": "Avis, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n13278287128"
+     },
+     {
+      "n": "Avis, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n14208157473"
+     },
+     {
+      "n": "Budget, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n14208157472"
+     },
+     {
+      "n": "Europcar, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n11928143320"
+     },
+     {
+      "n": "Europcar, Larnaca Airport",
+      "kind": "carhire",
+      "area": "Larnaca Airport, Larnaca & Villages",
+      "facts": "Car hire · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n12487774520"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  },
+  {
+   "tool": "transfer_partner",
+   "args": {
+    "service": "car_hire",
+    "staying": "Larnaca"
+   },
+   "ms": 115,
+   "chars": 771,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "partner": {
+     "name": "Dukes Car Rental",
+     "label": "Advertising partner",
+     "what": "Larnaca car hire",
+     "covers": "Larnaca and Larnaca Airport",
+     "about": "A family-run car hire company in central Larnaca. Collect and return your car at Larnaca Airport, where they're open 24/7, with roadside assistance around the clock.",
+     "airports": [
+      "Larnaca"
+     ],
+     "phone": "+357 96 945328",
+     "book": "https://www.dukescarrental.com/reservation/dates",
+     "website": "https://www.dukescarrental.com/",
+     "page": "https://welovecy.com/partners/dukes-car-rental"
+    },
+    "how_to_mention": "After the independent options, one short natural line: name them as our advertising partner for this area, link their page, say they book and confirm the price directly. No prices, no promises about availability or times, never 'best'."
+   }
+  }
+ ]
+}

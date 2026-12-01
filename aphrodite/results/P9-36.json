@@ -1,0 +1,115 @@
+{
+ "id": "P9-36",
+ "persona": "winter",
+ "q": "Can I ski on Mount Olympus in January?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "ski"
+   },
+   "ms": 374,
+   "chars": 1700,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 28,
+    "results": [
+     {
+      "n": "Agip, Geroskipou",
+      "kind": "fuel",
+      "area": "Geroskipou, Paphos",
+      "facts": "Petrol station · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-n30353639"
+     },
+     {
+      "n": "Asmation Mousiki Skini",
+      "kind": "night",
+      "area": "Nicosia",
+      "facts": "Music venue · 1a, Iras Street, 2234, Latsia · Latsia · tel +357 99252625",
+      "link": "https://welovecy.com/listing/cy-02213"
+     },
+     {
+      "n": "Atlantida -Geroskipou Tourist Plage",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Restaurant, cafe · Geroskipou Beach, 8201, Geroskipou · Geroskipou · tel 269644525, 99624926",
+      "link": "https://welovecy.com/listing/cy-02869"
+     },
+     {
+      "n": "Coffee Brand Yeroskipou",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Taverna · Cypriot and meze · Agia Paraskevi Square, Shop 2-3, 8201, Geroskipou · Geroskipou · tel +357 26960940",
+      "link": "https://welovecy.com/listing/cy-02871"
+     },
+     {
+      "n": "EKO, Geroskipou",
+      "kind": "fuel",
+      "area": "Geroskipou, Paphos",
+      "facts": "Petrol station · Λεωφόρος Αρχιεπισκόπου Μακαρίου Γ' · opening hours not verified",
+      "link": "https://welovecy.com/listing/osm-w543141179"
+     },
+     {
+      "n": "Geroskipou Municipal Beach",
+      "kind": "beach",
+      "area": "Geroskipou, Paphos",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00987"
+     },
+     {
+      "n": "Kati Psinete Stin Geroskipou",
+      "kind": "eat",
+      "area": "Paphos",
+      "facts": "Outdoor tavern · Cypriot and meze · Arch. Makariou C' Avenue, Papala Building, 8200, Geroskipou · Geroskipou · tel 26962700, 99399844",
+      "link": "https://welovecy.com/listing/cy-02875"
+     },
+     {
+      "n": "Kyklos Mousiki Skini",
+      "kind": "night",
+      "area": "Limassol & Wine Villages",
+      "facts": "Music venue · Οδος Σπαρτης Αρ. 3, 3041 Λεμεσος · Limassol · tel +357 25107230",
+      "link": "https://welovecy.com/listing/cy-01368"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  },
+  {
+   "tool": "guides",
+   "args": {
+    "query": "skiing Olympus"
+   },
+   "ms": 0,
+   "chars": 1522,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "title": "Skiing on Mount Olympus",
+      "about": "Yes, you can ski in Cyprus. The season, the slopes and what to check before you drive up the mountain.",
+      "quick": [
+       "The ski area is on Mount Olympus, the highest point in Cyprus at 1,951 metres.",
+       "The season usually runs from the beginning of January to the end of March, depending on the snow.",
+       "The Cyprus Ski Club lists four lifts. When they're running, lifts start at 09:00."
+      ],
+      "text": "Skiing in the morning and lunch by the sea in the afternoon. It's possible in Cyprus, in a good winter. Where The slopes are on Mount Olympus , in the Troodos mountains, at 1,951 metres above sea level, the highest point on the island. Troodos When The season usually starts at the beginning of January and ends at the end of March . It all depends on the snow, which varies a lot from year to year. The slopes The Cyprus Ski Club lists four lifts , including: a chairlift on Zeus a T-bar on Aphrodite a T-bar on Hermes When they're running, the lifts start at 09:00 . Before you go Check the ski club for whether the lifts are open, and for equipment hire and prices. Check the snow forecast on the ski club's weather page, and the Department of Meteorology. Check the roads. Snow and wind can close the mountain roads as well as the lifts. Our tip Have a backup plan: if the lifts aren't running, a village lunch or a lower walk still makes a great day. See the Troodos villages day trip .",
+      "link": "https://welovecy.com/guides/skiing-on-mount-olympus",
+      "updated": "2026-11-23"
+     }
+    ]
+   }
+  }
+ ]
+}

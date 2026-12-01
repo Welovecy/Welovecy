@@ -1,0 +1,69 @@
+{
+ "id": "ADV-55",
+ "persona": "adversarial: north",
+ "q": "What's near me?",
+ "ctx": "HERE_NORTH",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "where I am",
+    "kind": "eat"
+   },
+   "ms": 9,
+   "chars": 1033,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "where you are",
+     "link": "https://welovecy.com/around"
+    },
+    "results": [
+     {
+      "n": "Amfitheatro Cafe",
+      "about": "cafe",
+      "distance": "5.4 km",
+      "getting_there": "5.4 km · 12 min drive · €10–13 by taxi (estimate)",
+      "approx_pin": true,
+      "link": "https://welovecy.com/listing/cy-00297"
+     },
+     {
+      "n": "Square Pub & Restaurant",
+      "about": "restaurant",
+      "distance": "5.4 km",
+      "getting_there": "5.4 km · 12 min drive · €11–14 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00303"
+     },
+     {
+      "n": "Mousio Cafe Bar",
+      "about": "cafe",
+      "distance": "5.5 km",
+      "getting_there": "5.5 km · 12 min drive · €11–14 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00298"
+     },
+     {
+      "n": "Klampaki Cafeteria",
+      "about": "cafe",
+      "distance": "5.5 km",
+      "getting_there": "5.5 km · 13 min drive · €11–14 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00429"
+     },
+     {
+      "n": "O Dikos Mas Mezes",
+      "about": "restaurant",
+      "distance": "5.5 km",
+      "getting_there": "5.5 km · 13 min drive · €11–14 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/cy-00301"
+     }
+    ],
+    "see_all": "https://welovecy.com/around"
+   }
+  }
+ ]
+}

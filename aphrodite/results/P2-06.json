@@ -1,0 +1,59 @@
+{
+ "id": "P2-06",
+ "persona": "choosing",
+ "q": "Which is quieter, Protaras or Ayia Napa?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "Protaras Ayia Napa quiet family"
+   },
+   "ms": 1,
+   "chars": 1741,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 10,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "For families with young kids, Protaras and Ayia Napa work best: calm sandy bays, shallow water, waterparks in summer and the Ocean Aquarium.",
+      "sources": [
+       "Our guide: Cyprus with kids https://welovecy.com/guides/cyprus-with-kids",
+       "Our area page: Protaras https://welovecy.com/destinations/protaras"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-family"
+     },
+     {
+      "fact": "For quiet and nature, stay around Polis and Latchi: Akamas walks, the Blue Lagoon boat trips and wild beaches like Lara.",
+      "sources": [
+       "Our area page: Polis, Latchi and Akamas https://welovecy.com/destinations/akamas",
+       "Our guide: Blue Lagoon boat trips https://welovecy.com/guides/blue-lagoon-boat-trips-from-latchi"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-quiet"
+     },
+     {
+      "fact": "Lifeguards are mainly on duty from June to September and hours vary by beach. Around Ayia Napa and Protaras most towers run from about 9:30 to 17:00, and four beaches are covered from 7:00 to 18:30 in summer. No lifeguard on duty means you swim at your own risk.",
+      "sources": [
+       "Cyprus Mail, 17 Aug 2026: lifeguard hours https://cyprus-mail.com/2026/08/17/criminal-to-close-lifeguard-towers-at-6pm-federation-chief-says"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#lifeguards"
+     },
+     {
+      "fact": "Without a car, the easiest bases are Kato Paphos, central Larnaca, Ayia Napa and central Protaras, where the beach, food and buses are a short walk away. A car really helps for the Troodos villages, Akamas and hill villas.",
+      "sources": [
+       "Our guide: where to stay without a car https://welovecy.com/guides/where-to-stay-in-cyprus-without-a-car"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-no-car"
+     }
+    ]
+   }
+  }
+ ]
+}

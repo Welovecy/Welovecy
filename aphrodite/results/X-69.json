@@ -1,0 +1,32 @@
+{
+ "id": "X-69",
+ "persona": "just arrived",
+ "q": "What time is sunset today in Protaras?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "weather",
+   "args": {
+    "area": "protaras"
+   },
+   "ms": 0,
+   "chars": 156,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "area": "Protaras & Eastern Villages",
+    "link": "https://welovecy.com/weather",
+    "forecast": "unavailable right now",
+    "today": {
+     "sunrise": "06:33",
+     "sunset": "16:32"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "P13-53",
+ "persona": "starts with Aphrodite",
+ "q": "Nearest 24h petrol station to Adams Beach hotel?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "Adams Beach hotel",
+    "kind": "fuel"
+   },
+   "ms": 71,
+   "chars": 90,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": "Couldn't find \"Adams Beach hotel\". Ask which hotel, beach or town they mean.",
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "error": "Couldn't find \"Adams Beach hotel\". Ask which hotel, beach or town they mean."
+   }
+  }
+ ]
+}

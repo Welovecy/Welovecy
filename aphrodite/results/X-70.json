@@ -1,0 +1,50 @@
+{
+ "id": "X-70",
+ "persona": "resident",
+ "q": "How do I get a yellow slip?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "yellow slip residence"
+   },
+   "ms": 1,
+   "chars": 1238,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 4,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "EU citizens staying more than three months must apply for a registration certificate (form MEU1, the \"yellow slip\") within four months of arriving. The fee is €20 and the certificate has no expiry date. Documents must be officially translated and certified.",
+      "sources": [
+       "Civil Registry and Migration Department: EU citizens https://moi.gov.cy/MOI/CRMD/crmd.nsf/All/0C6B5279E8E5086CC22589330037689E"
+      ],
+      "link": "https://welovecy.com/living-in-cyprus#live-eu-yellow-slip"
+     },
+     {
+      "fact": "To stay longer than three months, an EU citizen must be working or self-employed, or have enough money and full health insurance.",
+      "sources": [
+       "Civil Registry and Migration Department: EU citizens https://moi.gov.cy/MOI/CRMD/crmd.nsf/All/0C6B5279E8E5086CC22589330037689E"
+      ],
+      "link": "https://welovecy.com/living-in-cyprus#live-eu-conditions"
+     },
+     {
+      "fact": "UK nationals who move to Cyprus now and stay longer than 90 days must apply for temporary residency as non-EU nationals. Permanent residency may be possible after five years or more.",
+      "sources": [
+       "GOV.UK: Living in Cyprus https://www.gov.uk/living-in-cyprus"
+      ],
+      "link": "https://welovecy.com/living-in-cyprus#live-uk-new"
+     }
+    ]
+   }
+  }
+ ]
+}

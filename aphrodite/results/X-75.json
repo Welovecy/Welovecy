@@ -1,0 +1,57 @@
+{
+ "id": "X-75",
+ "persona": "just arrived",
+ "q": "Next bus from my hotel to Ayia Napa",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "buses",
+   "args": {
+    "place": "my base",
+    "to": "Ayia Napa"
+   },
+   "ms": 118,
+   "chars": 859,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 2,
+   "out": {
+    "from": "Grecian Park",
+    "to": "Ayia Napa Sea Caves",
+    "now": "21:49",
+    "direct": [
+     {
+      "route": "102",
+      "final_stop": "Ag. Theklas - Waterpark",
+      "operator": "OSEA",
+      "board_at": "Konnou - Grecian Park Hotel",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "21:59",
+      "ride": "about 5 min (timetable)",
+      "get_off": "Sea Caves",
+      "then_walk": "600 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5638"
+     },
+     {
+      "route": "711",
+      "final_stop": "Mall Metropolis",
+      "operator": "OSEA",
+      "board_at": "Konnou - Grecian Park Hotel",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "05:50 tomorrow",
+      "ride": "about 3 min (timetable)",
+      "get_off": "Protara - Kavo Gkreko Ave. - 21th Stop",
+      "then_walk": "800 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5638"
+     }
+    ],
+    "dest_link": "https://welovecy.com/places/sea-caves",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}

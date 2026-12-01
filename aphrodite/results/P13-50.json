@@ -1,0 +1,139 @@
+{
+ "id": "P13-50",
+ "persona": "starts with Aphrodite",
+ "q": "Plan me 3 days in Paphos",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "guides",
+   "args": {
+    "query": "things to do in Paphos"
+   },
+   "ms": 1,
+   "chars": 3421,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "title": "Things to do in Paphos in one or two days",
+      "about": "Roman mosaics, royal tombs cut into rock and a harbour made for sunset. How to fit the best of Paphos into a day or two.",
+      "quick": [
+       "Day one: the Archaeological Park of Kato Paphos (Roman mosaics), then the harbour and the castle.",
+       "Day two: the Tombs of the Kings, ideally early, then a beach afternoon.",
+       "Both sites are part of the UNESCO World Heritage listing for Paphos."
+      ],
+      "text": "Paphos was once the capital of Cyprus, and it shows. Some of the finest Roman mosaics in the Mediterranean lie a few minutes' walk from the harbour cafés. Day one: mosaics and the harbour The Archaeological Park of Kato Paphos Start here, by the harbour. The ancient city moved to this spot near the harbour, and its Roman villas still have their floor mosaics, scenes from myth laid in tiny stones. The park is part of the UNESCO World Heritage listing. Kato Paphos Archaeological Park The harbour and the castle Walk out to Paphos Castle at the end of the harbour, then pick a seat for sunset. This is the classic Paphos evening. Paphos Castle Day two: the Tombs of the Kings North of the harbour, the Tombs of the Kings are cut into solid rock. Some imitate the houses of the living, with rooms opening onto a courtyard lined with columns. Despite the name, the people buried here were nobles and high officials, not kings. Tombs of the Kings Go early, while it's cool. There's little shade. Tickets and opening hours Visit Cyprus lists admission at €4.50 for the Archaeological Park and €2.50 for the Tombs of the Kings. Both open 08:30 to 19:30 from 16 April to 15 September , and 08:30 to 17:00 from 16 September to 15 April . Holidays can change this, so check before you go. Accessibility Both sites are partly accessible to wheelchairs. At the Tombs of the Kings, the accessible view is from above. Getting around Kato Paphos is easy on foot. Karavella station in the town centre serves both town and Intercity buses, and Tombs of the Kings station serves the coast, including Coral Bay.",
+      "link": "https://welovecy.com/guides/things-to-do-in-paphos",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "New flights to Cyprus: routes announced for this winter and 2027",
+      "about": "The new direct routes to Larnaca and Paphos announced for winter 2026 and 2027, with start dates and how often they fly. From airline and government announcements.",
+      "quick": [
+       "This winter: Cyprus Airways starts year-round flights from Larnaca to Rome on 11 December and to Munich on 17 December, twice a week each.",
+       "From 31 March 2027: easyJet flies Newcastle–Larnaca once a week, on Wednesdays.",
+       "From 23 April 2027: Cyprus Airways flies daily between Larnaca and London Stansted, all year.",
+       "Summer 2027: the first direct flights from Portugal, Porto to Larnaca every Sunday from 6 June to 12 September."
+      ],
+      "link": "https://welovecy.com/guides/new-flights-to-cyprus",
+      "updated": "2026-12-01"
+     },
+     {
+      "title": "Aphrodite's Rock",
+      "about": "Petra tou Romiou, where the goddess of love was born from the sea, according to myth. The story, and how to visit.",
+      "quick": [
+       "Aphrodite's Rock, or Petra tou Romiou, is a rock formation on the southwest coast of the Paphos district.",
+       "Myth says Aphrodite was born from the sea foam here, and came ashore on a shell.",
+       "The name means Rock of the Greek, linked to the hero Digenis Akritas."
+      ],
+      "link": "https://welovecy.com/guides/aphrodites-rock",
+      "updated": "2026-11-23"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "find_places",
+   "args": {
+    "area": "paphos",
+    "kind": "sight"
+   },
+   "ms": 2,
+   "chars": 1848,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 20,
+    "results": [
+     {
+      "n": "Agia Moni Monastery",
+      "kind": "Monastery",
+      "area": "Paphos",
+      "facts": "A small monastery in the hills near Pano Panagia.",
+      "link": "https://welovecy.com/places/agia-moni"
+     },
+     {
+      "n": "Agios Georgios Archaeological Site",
+      "kind": "Archaeological site",
+      "area": "Paphos",
+      "facts": "Excavations on the coast at Agios Georgios, beyond Coral Bay.",
+      "link": "https://welovecy.com/places/agios-georgios-pegeia"
+     },
+     {
+      "n": "Agios Neophytos Monastery",
+      "kind": "Monastery",
+      "area": "Paphos",
+      "facts": "A monastery near Tala with the hermit's Enkleistra cut into the rock.",
+      "link": "https://welovecy.com/places/agios-neophytos"
+     },
+     {
+      "n": "Aphrodite's Rock",
+      "kind": "Coastal landmark",
+      "area": "Paphos",
+      "facts": "The sea stack where, the legend goes, Aphrodite rose from the foam.",
+      "link": "https://welovecy.com/places/aphrodite-rock"
+     },
+     {
+      "n": "Avakas Gorge",
+      "kind": "Gorge",
+      "area": "Paphos",
+      "facts": "NOTICE: The Department of Forests closed the Avakas Gorge trail for safety, after falling rocks and landslides. It was still closed in May 2026 and we have found no reopening since. Don't enter while it is closed. A narrow limestone gorge in the Akamas foothills.",
+      "link": "https://welovecy.com/places/avakas-gorge"
+     },
+     {
+      "n": "Chrysorrogiatissa Monastery",
+      "kind": "Monastery",
+      "area": "Paphos",
+      "facts": "A hillside monastery near Pano Panagia, in the inland wine country.",
+      "link": "https://welovecy.com/places/chrysorrogiatissa"
+     },
+     {
+      "n": "Kato Paphos Archaeological Park",
+      "kind": "Archaeological site",
+      "area": "Paphos",
+      "facts": "Roman villas by the sea, with some of the finest floor mosaics in the Mediterranean.",
+      "link": "https://welovecy.com/places/kato-paphos"
+     },
+     {
+      "n": "Maa-Palaiokastro",
+      "kind": "Archaeological site",
+      "area": "Paphos",
+      "facts": "An archaeological site on the headland at Coral Bay.",
+      "link": "https://welovecy.com/places/maa-palaiokastro"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

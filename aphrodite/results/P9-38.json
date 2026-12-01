@@ -1,0 +1,86 @@
+{
+ "id": "P9-38",
+ "persona": "winter",
+ "q": "Things to do in Larnaca on a rainy day",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "indoor": true,
+    "area": "larnaca"
+   },
+   "ms": 1,
+   "chars": 3081,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 10,
+    "results": [
+     {
+      "n": "Fun Factory Playground",
+      "kind": "family",
+      "area": "Larnaca & Villages",
+      "facts": "Indoor play · An indoor playground on Spyrou Kyprianou Avenue, Larnaca. · 65 Spyrou Kyprianou, Larnaca · tel +357 70004095 · Mon–Thu 10:00–21:00, Fri–Sun 09:30–22:00 (Visit Cyprus) · website https://www.funfactorylarnaca.com",
+      "link": "https://welovecy.com/listing/att-fun-factory"
+     },
+     {
+      "n": "Kato Drys Bee & Embroidery Museum",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Museum · A village museum about beekeeping and embroidery in Kato Drys, near Lefkara. · tel +357 99 892677 · Wednesday to Sunday 10:00 to 15:00, closed Monday and Tuesday (Larnaka Tourism Board)",
+      "link": "https://welovecy.com/listing/att-kato-drys-bee"
+     },
+     {
+      "n": "Kyriazis Medical Museum",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Museum · A small medical history museum in Larnaca. · Stadiou 35 Λάρνακα · tel +357 97606424 · Wed and Sat 09:00–12:00. Closed public holidays · website https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/medical-museum-kyriazi-larnaka-larnaca/",
+      "link": "https://welovecy.com/listing/att-kyriazis-museum"
+     },
+     {
+      "n": "Larnaka Medieval Museum",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "NOTICE: Closed for renovation until further notice (Larnaka Tourism Board). · Museum · The museum on the upper floor of Larnaca's medieval castle, at the end of the Finikoudes promenade. · Larnaka · tel +357 24 304576 · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-larnaca-medieval-museum"
+     },
+     {
+      "n": "Larnaka Municipal Gallery",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Art gallery · A free gallery in an 1881 building on Europe Square, at the start of Finikoudes, with changing exhibitions. · tel +357 24 658848 · Monday to Friday mornings and late afternoons, Saturday 10:00 to 13:00, closed Sunday (Larnaka Tourism Board)",
+      "link": "https://welovecy.com/listing/att-larnaca-municipal-gallery"
+     },
+     {
+      "n": "Lefkara Museum of Traditional Embroidery and Silversmithing",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Museum · Lefkara lace, silverwork and village life in the restored House of Patsalos. Free. · Ξένη Αναστασιαδη 9 Πάνω Λεύκαρα · tel +357 24 342326 · Daily 08:30 to 16:00 in winter, 09:30 to 17:00 from mid-April to mid-September (Visit Cyprus) · website https://www.lefkara.org.cy/en/visitors/guided-tour/museum-of-lefkara",
+      "link": "https://welovecy.com/listing/att-lefkara-museum"
+     },
+     {
+      "n": "Local Rural Museum of Kato Drys",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Museum · A small museum of village life in Kato Drys, near Lefkara. · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-kato-drys-rural"
+     },
+     {
+      "n": "Metropolis Mall Larnaca",
+      "kind": "sight",
+      "area": "Larnaca & Villages",
+      "facts": "Shopping centre · A shopping centre on Evropaikis Enosis Avenue, Larnaca. · Evropaikis Enosis Avenue 5 Larnaca · tel +357 24 257610 · website https://metropolismall.com.cy/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-metropolis-mall"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

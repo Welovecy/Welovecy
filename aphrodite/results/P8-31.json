@@ -1,0 +1,87 @@
+{
+ "id": "P8-31",
+ "persona": "resident weekend",
+ "q": "Christmas markets in Nicosia this month",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "events",
+   "args": {
+    "type": "christmas",
+    "district": "nicosia",
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+   },
+   "ms": 1,
+   "chars": 2421,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "2026-12-01",
+    "to": "2026-12-31",
+    "results": [
+     {
+      "n": "Fikardou Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Fikardou",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Fikardou.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-fikardou-2026"
+     },
+     {
+      "n": "Kakopetria Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kakopetria",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kakopetria.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kakopetria-2026"
+     },
+     {
+      "n": "Kalopanayiotis Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kalopanayiotis",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kalopanayiotis.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kalopanayiotis-2026"
+     },
+     {
+      "n": "Christmas at the Presidential Palace",
+      "type": "christmas",
+      "when": "19 to 20 Dec 2026",
+      "time": "11:00 to 20:00",
+      "town": "Nicosia",
+      "about": "The Presidential Palace opens its grounds for a Christmas weekend.",
+      "source": "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
+      "link": "https://welovecy.com/explore/events#presidential-palace-christmas-2026"
+     },
+     {
+      "n": "New Year's Eve in the town squares",
+      "type": "christmas",
+      "when": "Thu, 31 Dec 2026",
+      "town": "Island-wide",
+      "about": "Free nights in the town centres with live music and a countdown to midnight. Each municipality publishes its programme in December. Shops close by 18:00.",
+      "price": "Free",
+      "source": "https://www.visitcyprus.com/wp-content/uploads/2026/05/ANNUAL_EVENTS_9_2026.pdf",
+      "link": "https://welovecy.com/explore/events#new-years-eve-2026"
+     }
+    ],
+    "dates_not_announced": [],
+    "link": "https://welovecy.com/explore/festivals"
+   }
+  }
+ ]
+}

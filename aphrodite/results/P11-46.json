@@ -1,0 +1,112 @@
+{
+ "id": "P11-46",
+ "persona": "from Google (beach page)",
+ "q": "Does this beach have a lifeguard and sunbeds?",
+ "ctx": "PAGE_BEACH",
+ "page_context": "The visitor is looking at the page for Ammos tou Kambouri Beach. \"Here\" or \"this place\" means Ammos tou Kambouri Beach.",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Ammos tou Kambouri"
+   },
+   "ms": 151,
+   "chars": 1998,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 128,
+    "results": [
+     {
+      "n": "Ammos tou Kambouri Beach",
+      "kind": "beach",
+      "area": "Ayia Napa, Ayia Napa",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00966"
+     },
+     {
+      "n": "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori",
+      "kind": "Painted church",
+      "area": "Troodos & Mountain Villages",
+      "facts": "The painted Church of the Transfiguration of the Saviour in Palaichori.",
+      "link": "https://welovecy.com/places/ayia-sotira-palaichori"
+     },
+     {
+      "n": "Panagia tou Araka",
+      "kind": "Painted church",
+      "area": "Troodos & Mountain Villages",
+      "facts": "A painted church outside Lagoudera in the Pitsilia hills.",
+      "link": "https://welovecy.com/places/panagia-tou-araka"
+     },
+     {
+      "n": "Panagia tou Moutoulla",
+      "kind": "Painted church",
+      "area": "Troodos & Mountain Villages",
+      "facts": "A small painted church in Moutoullas, in the Marathasa Valley.",
+      "link": "https://welovecy.com/places/panagia-tou-moutoulla"
+     },
+     {
+      "n": "Stavros tou Agiasmati",
+      "kind": "Painted church",
+      "area": "Troodos & Mountain Villages",
+      "facts": "A painted church in the countryside outside Platanistasa.",
+      "link": "https://welovecy.com/places/stavros-tou-agiasmati"
+     },
+     {
+      "n": "Agia Eirini to Limeria Nature Trail",
+      "kind": "nature",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Nature trail · 5 km, difficulty grade 3 (1 easiest to 3 hardest) · about 2.5 hours · one-way walk: plan the way back · A steep uphill trail in the Adelfoi forest, from Agia Eirini village to Limeria. · Agia Eirini village · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-trail-agia-eirini"
+     },
+     {
+      "n": "Al Ritrovo Italian Touch Restaurant & Bar",
+      "kind": "eat",
+      "area": "Ayia Napa",
+      "facts": "Restaurant, bar · Italian and pizza · 1, Melissi Street, 5330, Agia Napa · Ayia Napa · tel 23721425, 99-596764",
+      "link": "https://welovecy.com/listing/cy-00198"
+     },
+     {
+      "n": "Ammos Restaurant",
+      "kind": "eat",
+      "area": "Larnaca & Villages",
+      "facts": "Restaurant, music and dance · Οδος Μακενζυ 6028, Λαρνακα · Larnaca · tel 24828844, 96550323",
+      "link": "https://welovecy.com/listing/cy-00836"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  },
+  {
+   "tool": "know",
+   "args": {
+    "query": "lifeguards"
+   },
+   "ms": 4,
+   "chars": 572,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "Lifeguards are mainly on duty from June to September and hours vary by beach. Around Ayia Napa and Protaras most towers run from about 9:30 to 17:00, and four beaches are covered from 7:00 to 18:30 in summer. No lifeguard on duty means you swim at your own risk.",
+      "sources": [
+       "Cyprus Mail, 17 Aug 2026: lifeguard hours https://cyprus-mail.com/2026/08/17/criminal-to-close-lifeguard-towers-at-6pm-federation-chief-says"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#lifeguards"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "P4-15",
+ "persona": "premium couple",
+ "q": "Romantic dinner with a sea view in Limassol",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "eat",
+    "area": "limassol",
+    "query": "sea view"
+   },
+   "ms": 16,
+   "chars": 701,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 3,
+   "out": {
+    "total": 3,
+    "results": [
+     {
+      "n": "My View by Rodi Damalis",
+      "kind": "eat",
+      "area": "Limassol & Wine Villages",
+      "facts": "Restaurant · Οδος Καλοσιης Αρ. 37, 4524, Μοναγρουλι, Λεμεσος · Monagrouli · tel +357 25745017",
+      "link": "https://welovecy.com/listing/cy-01907"
+     },
+     {
+      "n": "Seashells",
+      "kind": "eat",
+      "area": "Limassol & Wine Villages",
+      "facts": "Snack bar · Λεωφ. Αμαθουντας Αρ. 502, 4529, Πυργος, Λεμεσος · Pyrgos · tel +357 25834262",
+      "link": "https://welovecy.com/listing/cy-01968"
+     },
+     {
+      "n": "The Seablings Cy",
+      "kind": "eat",
+      "area": "Limassol & Wine Villages",
+      "facts": "Outdoor restaurant · 107, Georgiou A' Street, 4048, Germasogeia, Limassol · Germasogeia · tel +357 95175390",
+      "link": "https://welovecy.com/listing/cy-01269"
+     }
+    ]
+   }
+  }
+ ]
+}

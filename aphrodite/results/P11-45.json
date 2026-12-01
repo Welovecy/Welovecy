@@ -1,0 +1,86 @@
+{
+ "id": "P11-45",
+ "persona": "from Google (guide page)",
+ "q": "Where should we stay for this?",
+ "ctx": "PAGE_GUIDE_TROODOS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "stay",
+    "area": "troodos"
+   },
+   "ms": 1,
+   "chars": 1810,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 108,
+    "results": [
+     {
+      "n": "Agia Marina",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Kalopanagiotis 2862, Nicosia · Nicosia · tel +357 22 952 444",
+      "link": "https://welovecy.com/listing/cy-03720"
+     },
+     {
+      "n": "Agios Andronikos",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · 11, Agios Andronikos Street 2862, Kalopanagiotis · Kalopanayiotis · tel +357 99 646 151",
+      "link": "https://welovecy.com/listing/cy-03659"
+     },
+     {
+      "n": "Agios Kyriakos Kato Geitonia",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Kalopanagiotis 2862, Nicosia · Nicosia · tel +357 99 819 242",
+      "link": "https://welovecy.com/listing/cy-03721"
+     },
+     {
+      "n": "Agios Nicolaos River Park",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Gregori Auxentiou 4779, Pera Pedi, Limassol · Pera Pedi · tel +357 97 620 789",
+      "link": "https://welovecy.com/listing/cy-03778"
+     },
+     {
+      "n": "Agrovino Lofou Studio No. 1",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Tsindouri Street 4716, Lofou · Lofou · tel +357 25 470 202",
+      "link": "https://welovecy.com/listing/cy-03713"
+     },
+     {
+      "n": "Agrovino Lofou Studio No. 2",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Tsindouri Street 4716, Lofou · Lofou · tel +357 25 470 202",
+      "link": "https://welovecy.com/listing/cy-03714"
+     },
+     {
+      "n": "Ambelikos",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Hotel · N/A · Potamitissa 4879, Limassol · Limassol · tel +357 25 522 211",
+      "link": "https://welovecy.com/listing/cy-03689"
+     },
+     {
+      "n": "Apanemia",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · 13, Pontou Lofou, Limassol · Limassol",
+      "link": "https://welovecy.com/listing/cy-03694"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

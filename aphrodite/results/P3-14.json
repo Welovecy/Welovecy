@@ -1,0 +1,105 @@
+{
+ "id": "P3-14",
+ "persona": "family toddlers",
+ "q": "My son has a fever. Which pharmacy is open now near my hotel?",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "pharmacies_on_duty",
+   "args": {
+    "district": "famagusta",
+    "date": "2026-12-01"
+   },
+   "ms": 1,
+   "chars": 901,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 2,
+   "out": {
+    "district": "Ayia Napa, Protaras and Paralimni",
+    "date": "Tuesday 1 December",
+    "hours": "13:30 to 15:00 and 18:30 to 22:00 (weekday hours)",
+    "pharmacies": [
+     {
+      "town": "Paralimni",
+      "address": "Αγίου Γεωργίου 7",
+      "phone": "+357 23822577",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%91%CE%B3%CE%AF%CE%BF%CF%85%20%CE%93%CE%B5%CF%89%CF%81%CE%B3%CE%AF%CE%BF%CF%85%207%20%CE%A0%CE%B1%CF%81%CE%B1%CE%BB%CE%AF%CE%BC%CE%BD%CE%B9"
+     },
+     {
+      "town": "Deryneia",
+      "address": "Μακαρίου Γ', 36",
+      "phone": "+357 23730725",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%9C%CE%B1%CE%BA%CE%B1%CF%81%CE%AF%CE%BF%CF%85%20%CE%93'%2C%2036%20%CE%94%CE%B5%CF%81%CF%8D%CE%BD%CE%B5%CE%B9%CE%B1"
+     }
+    ],
+    "emergency": "112",
+    "source": "Ministry of Health duty rota",
+    "link": "https://welovecy.com/pharmacies-on-duty/famagusta"
+   }
+  },
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "my base",
+    "kind": "pharmacy"
+   },
+   "ms": 13,
+   "chars": 1016,
+   "truncated_at_6000": false,
+   "count": 5,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 5,
+   "out": {
+    "from": {
+     "n": "Grecian Park",
+     "link": "https://welovecy.com/listing/cy-00353"
+    },
+    "results": [
+     {
+      "n": "Pharmacy",
+      "about": "Pharmacy",
+      "distance": "3.0 km",
+      "getting_there": "3.0 km · 8 min drive · €8–10 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/p49"
+     },
+     {
+      "n": "Μάριος Λοίζου",
+      "about": "Pharmacy",
+      "distance": "3.8 km",
+      "getting_there": "3.8 km · 10 min drive · €8–10 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/pha-00020"
+     },
+     {
+      "n": "Κατερίνα Αλεξάντρου",
+      "about": "Pharmacy",
+      "distance": "4.0 km",
+      "getting_there": "4.0 km · 10 min drive · €9–12 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/pha-00003"
+     },
+     {
+      "n": "Pharmacy Pernera-Protaras",
+      "about": "Pharmacy",
+      "distance": "5.3 km",
+      "getting_there": "5.3 km · 12 min drive · €10–13 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/p47"
+     },
+     {
+      "n": "Pharmacy",
+      "about": "Pharmacy",
+      "distance": "5.5 km",
+      "getting_there": "5.5 km · 13 min drive · €11–14 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/p51"
+     }
+    ],
+    "see_all": "https://welovecy.com/listing/cy-00353/around"
+   }
+  }
+ ]
+}

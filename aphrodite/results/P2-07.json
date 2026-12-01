@@ -1,0 +1,110 @@
+{
+ "id": "P2-07",
+ "persona": "choosing",
+ "q": "We don't drive. Which area is best to stay in?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "no car"
+   },
+   "ms": 1,
+   "chars": 1681,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "Without a car, the easiest bases are Kato Paphos, central Larnaca, Ayia Napa and central Protaras, where the beach, food and buses are a short walk away. A car really helps for the Troodos villages, Akamas and hill villas.",
+      "sources": [
+       "Our guide: where to stay without a car https://welovecy.com/guides/where-to-stay-in-cyprus-without-a-car"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-no-car"
+     },
+     {
+      "fact": "In a heatwave the Health Ministry advises staying out of the sun from 11:00 to 17:00, drinking water even when you're not thirsty, and never leaving children or pets in a parked car, even for a few minutes.",
+      "sources": [
+       "Politis, 14 Jul 2026: Health Ministry heat advice https://en.politis.com.cy/news/cy-news/1019139/cyprus-bakes-in-heatwave-health-ministry-issues-safety-advice"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#heat"
+     },
+     {
+      "fact": "Smoking is banned indoors in bars, clubs and other enclosed public places, and in a car with anyone under 18. The on-the-spot fine for a smoker is €85. Smoking outdoors and on terraces is allowed.",
+      "sources": [
+       "Cyprus Mail, 2 Aug 2024: smoking fines https://cyprus-mail.com/2024/08/02/smoking-fines-add-e1-5m-to-state-coffers-over-last-decade"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#smoking"
+     },
+     {
+      "fact": "UK visitors need a GHIC or EHIC for medically necessary state healthcare. It doesn't replace travel insurance: it won't cover private clinics or getting flown home.",
+      "sources": [
+       "GOV.UK: Cyprus health advice https://www.gov.uk/foreign-travel-advice/cyprus/health"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#ghic"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "guides",
+   "args": {
+    "query": "where to stay without a car"
+   },
+   "ms": 0,
+   "chars": 4233,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "title": "Where to stay in Cyprus without a car",
+      "about": "Cyprus has no trains, but you can have a brilliant holiday on buses and your own two feet. Here's where it works best.",
+      "quick": [
+       "Easiest bases without a car: Kato Paphos, central Larnaca, Ayia Napa and central Protaras.",
+       "Cyprus has buses between and within towns, and taxis with meters, but no trains or metro.",
+       "Before you book, check the walk from your hotel to the beach, a supermarket and the bus stop back."
+      ],
+      "text": "You don't need a car for a great week in Cyprus. You just need the right base. Cyprus has no trains or metro, but every major town has buses, both within town and between towns, and urban taxis run on meters. Some summer resort services run later into the evening, too. The trick is choosing a hotel where the things you need every day are a short walk away. The best bases without a car Kato Paphos The easiest place on the island to go car-free. Airport bus 612 runs straight from Paphos Airport to Tombs of the Kings station, and from there bus 615 runs along the coast to Coral Bay. The harbour, the mosaics and the seafront are all walkable. See Paphos Airport to Paphos and Coral Bay . Central Larnaca Small, flat and right by the airport, just 6 km away. Route 425 links the airport with the hotels, Mackenzie and Finikoudes. The seafront, the Church of Saint Lazarus and the market are all close together, and Intercity buses leave Finikoudes for Ayia Napa, Limassol and Nicosia. Ayia Napa Compact, with a busy centre, and the beaches run in a line along the coast. Stay near the centre or Nissi Avenue and you can walk to most of what you'll want. Local OSEA buses link the resort with Protaras and Paralimni. Central Protaras A seafront promenade of more than 4 km links the Agios Nikolaos fishing shelter with Fig Tree Bay, and much of resort life happens along it. Stay close to that stretch and you can walk to the beach, restaurants and shops. Kapparis and the far end of Pernera are quieter, but further from everything. Where a car really helps Troodos villages and the painted churches. Buses are limited and the roads are mountain roads. Akamas, Lara and the remote beaches. Villas up in the hills above any resort. Staying in one of these? Plan a day or two of car hire, or book a tour, rather than a whole week. Before you book: the 3-minute check Open the hotel's page on We Love Cyprus and look at: The nearest beach, with the walking time. The nearest supermarket and pharmacy. The nearest bus stop, and where its buses go. Check the return, not just the outward trip, and when the last bus leaves. If the walk to the bus stop or the supermarket is more than 15 minutes, budget for taxis.",
+      "link": "https://welovecy.com/guides/where-to-stay-in-cyprus-without-a-car",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Cyprus with kids: days out by resort",
+      "about": "Waterparks, an aquarium, luna parks and rainy-day backups. What to do with the family, wherever you're staying.",
+      "quick": [
+       "Ayia Napa: WaterWorld waterpark, and Parko Paliatso luna park on Nissi Avenue.",
+       "Protaras: the Ocean Aquarium at 19 Cavo Greco, Protara Avenue.",
+       "Too hot or too wet? The official family directory also lists bowling, indoor play, mini golf and CyHerbia botanical park."
+      ],
+      "link": "https://welovecy.com/guides/cyprus-with-kids",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Christmas, New Year and Epiphany in Cyprus 2026 to 2027",
+      "about": "What's on from Christmas Eve to Epiphany, what closes on each day, where New Year's Eve happens, and where to watch the cross thrown into the sea on 6 January.",
+      "quick": [
+       "Christmas Day is Friday 25 December and Boxing Day Saturday 26 December. New Year's Day is Friday 1 January, Epiphany Wednesday 6 January.",
+       "Shops must close by 18:00 on Christmas Eve and New Year's Eve. In the resorts, many shops stay open on the holidays themselves.",
+       "Every town counts down on New Year's Eve in a central square. The 2026 programmes come out in December and we add them here as they do.",
+       "On Epiphany morning, processions walk from the church to the sea and the cross is thrown into the water. Swimmers dive to bring it back."
+      ],
+      "link": "https://welovecy.com/guides/christmas-new-year-and-epiphany-in-cyprus",
+      "updated": "2026-12-01"
+     }
+    ]
+   }
+  }
+ ]
+}

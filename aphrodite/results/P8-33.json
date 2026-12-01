@@ -1,0 +1,75 @@
+{
+ "id": "P8-33",
+ "persona": "resident weekend",
+ "q": "Late pharmacy in Nicosia tonight",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "pharmacies_on_duty",
+   "args": {
+    "district": "nicosia",
+    "date": "2026-12-01"
+   },
+   "ms": 0,
+   "chars": 2509,
+   "truncated_at_6000": false,
+   "count": 6,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 6,
+   "out": {
+    "district": "Nicosia",
+    "date": "Tuesday 1 December",
+    "hours": "13:30 to 15:00 and 18:30 to 22:00 (weekday hours)",
+    "pharmacies": [
+     {
+      "town": "Lakatamia",
+      "address": "Χάρη Γρούτα 8, Κατ. 5",
+      "landmark": "Πάροδος Οδού Πεύκου, πίσω από το πρατήριο STAR OIL",
+      "phone": "+357 22521168",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%A7%CE%AC%CF%81%CE%B7%20%CE%93%CF%81%CE%BF%CF%8D%CF%84%CE%B1%208%20%CE%9B%CE%B1%CE%BA%CE%B1%CF%84%CE%AC%CE%BC%CE%B5%CE%B9%CE%B1"
+     },
+     {
+      "town": "Egkomi",
+      "address": "Αγίας Παρασκευής 22Α",
+      "landmark": "Δίπλα από Απολλώνειο Νοσοκομείο.",
+      "phone": "+357 22103884",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%91%CE%B3%CE%AF%CE%B1%CF%82%20%CE%A0%CE%B1%CF%81%CE%B1%CF%83%CE%BA%CE%B5%CF%85%CE%AE%CF%82%2022%CE%91%20%CE%88%CE%B3%CE%BA%CF%89%CE%BC%CE%B7"
+     },
+     {
+      "town": "Egkomi",
+      "address": "Ψαρών 3Α",
+      "landmark": "Έναντι Ιπποκράτειου Νοσοκομείου, Έγκωμη",
+      "phone": "+357 22106044",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%A8%CE%B1%CF%81%CF%8E%CE%BD%203%CE%91%20%CE%88%CE%B3%CE%BA%CF%89%CE%BC%CE%B7"
+     },
+     {
+      "town": "Strovolos",
+      "address": "Πειραιώς 12 ΓΔ",
+      "landmark": "Πάροδος Λεωφόρου Αθαλάσσας προς Οδό Περικλέους 500μ πιο πάνω από το Δημοτικό Σχολείο Περνέρα",
+      "phone": "+357 22255665",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%A0%CE%B5%CE%B9%CF%81%CE%B1%CE%B9%CF%8E%CF%82%2012%20%CE%93%CE%94%20%CE%A3%CF%84%CF%81%CF%8C%CE%B2%CE%BF%CE%BB%CE%BF%CF%82"
+     },
+     {
+      "town": "Strovolos",
+      "address": "Χρυσάνθου Μυλωνά 13",
+      "landmark": "Πάροδος λεωφόρου Λεμεσού και Αρμενίας, μεταξύ Pahit ice και κτήριο Τσεριώτη (πρώην Unicars)",
+      "phone": "+357 22777117",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%A7%CF%81%CF%85%CF%83%CE%AC%CE%BD%CE%B8%CE%BF%CF%85%20%CE%9C%CF%85%CE%BB%CF%89%CE%BD%CE%AC%2013%20%CE%A3%CF%84%CF%81%CF%8C%CE%B2%CE%BF%CE%BB%CE%BF%CF%82"
+     },
+     {
+      "town": "Lympia",
+      "address": "Λεωφ. Ελευθερίας 12Β",
+      "phone": "+357 22048098",
+      "map": "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%B1%CF%81%CE%BC%CE%B1%CE%BA%CE%B5%CE%AF%CE%BF%20%CE%9B%CE%B5%CF%89%CF%86.%20%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%B5%CF%81%CE%AF%CE%B1%CF%82%2012%CE%92%20%CE%9B%CF%8D%CE%BC%CF%80%CE%B9%CE%B1"
+     }
+    ],
+    "emergency": "112",
+    "source": "Ministry of Health duty rota",
+    "link": "https://welovecy.com/pharmacies-on-duty/nicosia"
+   }
+  }
+ ]
+}

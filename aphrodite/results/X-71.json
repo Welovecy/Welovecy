@@ -1,0 +1,113 @@
+{
+ "id": "X-71",
+ "persona": "resident",
+ "q": "Dentist in Paralimni",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "health",
+    "query": "Paralimni dentist"
+   },
+   "ms": 1,
+   "chars": 171,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "total": 1,
+    "results": [
+     {
+      "n": "Santa Marina Polyclinic Paralimni",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p62"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "health",
+    "area": "protaras"
+   },
+   "ms": 1,
+   "chars": 1401,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 11,
+    "results": [
+     {
+      "n": "Ammochostos (Famagusta) Hospital Health Centre",
+      "kind": "health",
+      "area": "Paralimni, Protaras & Eastern Villages",
+      "facts": "Christou Kkeli 25, 5310, Paralimni · tel 23200014 / 23200018",
+      "link": "https://welovecy.com/listing/pub-00751"
+     },
+     {
+      "n": "Avgorou Health Centre",
+      "kind": "health",
+      "area": "Avgorou, Protaras & Eastern Villages",
+      "facts": "Karyon 77, 5510 Avgorou, Famagusta · tel 23922081",
+      "link": "https://welovecy.com/listing/pub-00754"
+     },
+     {
+      "n": "Doctor 24/7 Protaras",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p60"
+     },
+     {
+      "n": "Famagusta General Hospital",
+      "kind": "health",
+      "area": "Paralimni, Protaras & Eastern Villages",
+      "facts": "Ιπποκράτους 5310 Παραλίμνι · tel 23200000",
+      "link": "https://welovecy.com/listing/pub-00743"
+     },
+     {
+      "n": "Lito Private Hospital",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p63"
+     },
+     {
+      "n": "Santa Marina Polyclinic Paralimni",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p62"
+     },
+     {
+      "n": "Santa Marina Protaras Medical Center",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p59"
+     },
+     {
+      "n": "Valessia Clinic",
+      "kind": "health",
+      "area": "Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/p61"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

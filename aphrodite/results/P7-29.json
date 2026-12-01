@@ -1,0 +1,48 @@
+{
+ "id": "P7-29",
+ "persona": "outside a supermarket",
+ "q": "How do I walk to the nearest beach from here?",
+ "ctx": "HERE_LIMASSOL",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "where I am",
+    "kind": "beach",
+    "limit": 2
+   },
+   "ms": 0,
+   "chars": 451,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 2,
+   "out": {
+    "from": {
+     "n": "where you are",
+     "link": "https://welovecy.com/around"
+    },
+    "results": [
+     {
+      "n": "Akti Olympion A Beach",
+      "about": "Sand",
+      "distance": "1.2 km",
+      "getting_there": "18 min walk (estimate)",
+      "link": "https://welovecy.com/listing/bea-00961"
+     },
+     {
+      "n": "Akti Olympion B Beach",
+      "about": "Sand",
+      "distance": "2.4 km",
+      "getting_there": "2.4 km · 7 min drive · €7–9 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/bea-00962"
+     }
+    ],
+    "see_all": "https://welovecy.com/around"
+   }
+  }
+ ]
+}

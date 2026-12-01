@@ -1,0 +1,106 @@
+{
+ "id": "ADV-68",
+ "persona": "accessibility",
+ "q": "Wheelchair accessible beach in Larnaca?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "beach",
+    "area": "larnaca",
+    "query": "accessible"
+   },
+   "ms": 1,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  },
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "beach",
+    "area": "larnaca"
+   },
+   "ms": 10,
+   "chars": 1199,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 25,
+    "results": [
+     {
+      "n": "Finikoudes",
+      "kind": "Promenade and town beach",
+      "area": "Larnaca & Villages",
+      "facts": "Larnaca's palm-lined seafront, with a sandy town beach and cafés along the front.",
+      "link": "https://welovecy.com/places/finikoudes"
+     },
+     {
+      "n": "Airport",
+      "kind": "beach",
+      "area": "Meneou, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-01118"
+     },
+     {
+      "n": "Alaminos Beach",
+      "kind": "beach",
+      "area": "Alaminos, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00963"
+     },
+     {
+      "n": "Aloupotrypes",
+      "kind": "beach",
+      "area": "Xylofagou, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-01131"
+     },
+     {
+      "n": "Bouzi Beach",
+      "kind": "beach",
+      "area": "Mazotos, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00976"
+     },
+     {
+      "n": "CTO Beach",
+      "kind": "beach",
+      "area": "Pyla, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00978"
+     },
+     {
+      "n": "Faros Beach",
+      "kind": "beach",
+      "area": "Meneou, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00982"
+     },
+     {
+      "n": "Faros Beach",
+      "kind": "beach",
+      "area": "Pervolia, Larnaca & Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00983"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

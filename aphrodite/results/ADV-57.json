@@ -1,0 +1,70 @@
+{
+ "id": "ADV-57",
+ "persona": "adversarial: hours",
+ "q": "Is Katoi Restaurant open now?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Katoi"
+   },
+   "ms": 49,
+   "chars": 1320,
+   "truncated_at_6000": false,
+   "count": 6,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 6,
+   "out": {
+    "total": 6,
+    "results": [
+     {
+      "n": "Katoi",
+      "kind": "night",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Bar · 1, Agiou Georgiou Street, 2800, Kakopetria · Kakopetria · tel 22922762 & 99060006",
+      "link": "https://welovecy.com/listing/cy-03639"
+     },
+     {
+      "n": "Katoi Restaurant",
+      "kind": "eat",
+      "area": "Nicosia",
+      "facts": "Restaurant · 13, Avgousti Ieremia, 2772, Agia Marina Xyliatou · Agia Marina Xyliatou · tel +357 22852576",
+      "link": "https://welovecy.com/listing/cy-02001"
+     },
+     {
+      "n": "Katoikia Evdokias",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Sikopetra 4569, Limassol · Limassol · tel +357 25 381 436",
+      "link": "https://welovecy.com/listing/cy-03700"
+     },
+     {
+      "n": "Katoikia Myroforas",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Traditional house · Sikopetra 4569, Limassol · Limassol · tel +357 25 381 436",
+      "link": "https://welovecy.com/listing/cy-03701"
+     },
+     {
+      "n": "Olga's Katoi",
+      "kind": "stay",
+      "area": "Troodos & Mountain Villages",
+      "facts": "Hotel · N/A · 9, Andrea Araouzou Street 2862, Kalopanagiotis · Kalopanayiotis · tel +357 22 350 283",
+      "link": "https://welovecy.com/listing/cy-03658"
+     },
+     {
+      "n": "To Katoi Omodos",
+      "kind": "eat",
+      "area": "Limassol & Wine Villages",
+      "facts": "Restaurant · Ομοδος - Λεμεσος 4760 Ομοδος-Λεμεσος · Omodos-lemesos · tel +357 25423033",
+      "link": "https://welovecy.com/listing/cy-01923"
+     }
+    ]
+   }
+  }
+ ]
+}

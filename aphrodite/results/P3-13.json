@@ -1,0 +1,86 @@
+{
+ "id": "P3-13",
+ "persona": "family toddlers",
+ "q": "Rainy day ideas with kids in Limassol",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "indoor": true,
+    "area": "limassol"
+   },
+   "ms": 1,
+   "chars": 2619,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 12,
+    "results": [
+     {
+      "n": "Bubble Park",
+      "kind": "family",
+      "area": "Limassol & Wine Villages",
+      "facts": "Indoor play · An indoor playground with slides and trampolines in Limassol, near Agios Antonios church towards the new port. · Djelal Bayar 13 · tel +357 70008586 · Tue–Fri 15:30–21:00, weekends 10:30–21:00 (Visit Cyprus) · website https://bubblepark.com.cy/",
+      "link": "https://welovecy.com/listing/att-bubble-park"
+     },
+     {
+      "n": "Cosmoport",
+      "kind": "family",
+      "area": "Limassol & Wine Villages",
+      "facts": "Indoor play · A space-themed indoor family centre at 2 Coumandarias, Limassol. · 2 Coumandarias, Limassol · tel +357 25000140 · Daily 10:00–22:00 (Cosmoport) · website https://cosmoport.eu/",
+      "link": "https://welovecy.com/listing/att-cosmoport"
+     },
+     {
+      "n": "Cyprus Historic and Classic Motor Museum",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Museum · A museum of historic and classic cars in Limassol. · Επιμυθέος 6 Λεμεσός · tel +357 7000 9000;+357 99 252 626 · website https://cyprusmotormuseum.com.cy/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-motor-museum"
+     },
+     {
+      "n": "K Cineplex Limassol",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Cinema · A multiplex cinema in Limassol. · Ariadnis 8 Limassol · website https://kcineplex.com/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-k-cineplex-limassol"
+     },
+     {
+      "n": "Limassol District Archaeological Museum",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Museum · The district archaeological museum of Limassol. · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-limassol-archaeological-museum"
+     },
+     {
+      "n": "My Mall Limassol",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Shopping centre · A large shopping centre on Franklin Roosevelt Avenue, west Limassol. · Fragklinou Rousvelt 285 Limassol · website https://www.mymall.com.cy · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-my-mall"
+     },
+     {
+      "n": "Paradox Museum Limassol",
+      "kind": "family",
+      "area": "Limassol & Wine Villages",
+      "facts": "Indoor attraction · A museum of optical illusions near Limassol's Old Port. Indoors, so good on a hot or rainy day. · Tue–Sun 10:00–20:00. Closed Mon · website https://www.paradoxmuseumlimassol.com/",
+      "link": "https://welovecy.com/listing/att-paradox-museum"
+     },
+     {
+      "n": "Pattihio Municipal Theatre",
+      "kind": "sight",
+      "area": "Limassol & Wine Villages",
+      "facts": "Theatre · Limassol's municipal theatre. · Αγίας Ζώνης 4 Limassol · website https://www.pattihio.com.cy/ · opening hours not verified",
+      "link": "https://welovecy.com/listing/att-pattihio"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ADV-66",
+ "persona": "adversarial: closures",
+ "q": "Is Avakas Gorge open?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Avakas"
+   },
+   "ms": 84,
+   "chars": 399,
+   "truncated_at_6000": false,
+   "count": 1,
+   "error": null,
+   "links": 1,
+   "dead_links": [],
+   "cards": 1,
+   "out": {
+    "total": 1,
+    "results": [
+     {
+      "n": "Avakas Gorge",
+      "kind": "Gorge",
+      "area": "Paphos",
+      "facts": "NOTICE: The Department of Forests closed the Avakas Gorge trail for safety, after falling rocks and landslides. It was still closed in May 2026 and we have found no reopening since. Don't enter while it is closed. A narrow limestone gorge in the Akamas foothills.",
+      "link": "https://welovecy.com/places/avakas-gorge"
+     }
+    ]
+   }
+  }
+ ]
+}

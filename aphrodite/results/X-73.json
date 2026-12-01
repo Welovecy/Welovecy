@@ -1,0 +1,29 @@
+{
+ "id": "X-73",
+ "persona": "premium couple",
+ "q": "Vegan restaurant in Larnaca",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "eat",
+    "cuisine": "vegan",
+    "area": "larnaca"
+   },
+   "ms": 0,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  }
+ ]
+}

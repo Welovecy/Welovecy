@@ -1,0 +1,570 @@
+[
+ {
+  "u": "/",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "title": "We Love Cyprus: a guide to the Republic of Cyprus",
+  "h1": [
+   "Ask Cyprus anything."
+  ],
+  "h2": [
+   "Island Updates",
+   "Staying somewhere? See what's around you.",
+   "Staying at Olympic Lagoon Olympic Lagoon ?",
+   "Where to?",
+   "Beaches to start with",
+   "Must-see",
+   "Explore by interest",
+   "How well do you know Cyprus?",
+   "Ask the people who live here."
+  ],
+  "words": 553,
+  "intLinks": 39,
+  "uniqLinks": 36,
+  "linkPrefixes": [
+   "/updates",
+   "/pharmacies-on-duty",
+   "/weather",
+   "/petrol",
+   "/beaches",
+   "/eat-drink",
+   "/buses",
+   "/winter",
+   "/listing",
+   "/destinations",
+   "/places",
+   "/must-see",
+   "/things",
+   "/quiz"
+  ],
+  "overflow": false,
+  "docH": 6135,
+  "buttons": [
+   "Pharmacies open tonight",
+   "Fuel this week",
+   "What's on this weekend",
+   "Rainy day ideas",
+   "Where am I? Your town and the next bus ›",
+   "Wealthy officials and aristocrats, not kings",
+   "Crusader knights",
+   "Roman emperors",
+   "Every king of Cyprus"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 21
+ },
+ {
+  "u": "/explore",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Explore Cyprus · We Love Cyprus",
+  "h1": [
+   "Explore Cyprus"
+  ],
+  "h2": [
+   "This weekend",
+   "Pick an area"
+  ],
+  "words": 229,
+  "intLinks": 21,
+  "uniqLinks": 21,
+  "linkPrefixes": [
+   "/explore",
+   "/updates",
+   "/places",
+   "/christmas-markets",
+   "/guides",
+   "/beaches",
+   "/things",
+   "/must-see",
+   "/destinations"
+  ],
+  "overflow": false,
+  "docH": 2788,
+  "buttons": [
+   "‹",
+   "›",
+   "Plan my weekend Ask Aphrodite"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 11
+ },
+ {
+  "u": "/explore/events",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "What's on in Cyprus · We Love Cyprus",
+  "h1": [
+   "Explore Cyprus"
+  ],
+  "h2": [
+   "42 events"
+  ],
+  "words": 2315,
+  "intLinks": 51,
+  "uniqLinks": 49,
+  "linkPrefixes": [
+   "/explore",
+   "/updates",
+   "/api",
+   "/guides"
+  ],
+  "overflow": false,
+  "docH": 16632,
+  "buttons": [
+   "All upcoming",
+   "Today",
+   "This weekend",
+   "Next 30 days",
+   "Pick dates"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/explore/festivals",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Festivals in Cyprus · We Love Cyprus",
+  "h1": [
+   "Explore Cyprus"
+  ],
+  "h2": [
+   "19 festivals",
+   "Dates coming soon"
+  ],
+  "words": 1334,
+  "intLinks": 29,
+  "uniqLinks": 26,
+  "linkPrefixes": [
+   "/explore",
+   "/updates",
+   "/api",
+   "/guides"
+  ],
+  "overflow": false,
+  "docH": 10485,
+  "buttons": [
+   "All upcoming",
+   "Today",
+   "This weekend",
+   "Next 30 days",
+   "Pick dates"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/christmas-markets",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Christmas markets and villages in Cyprus 2026 · We Love Cyprus",
+  "h1": [
+   "Christmas markets in Cyprus"
+  ],
+  "h2": [
+   "22 Christmas markets and events"
+  ],
+  "words": 1336,
+  "intLinks": 25,
+  "uniqLinks": 25,
+  "linkPrefixes": [
+   "/",
+   "/explore",
+   "/api",
+   "/guides"
+  ],
+  "overflow": false,
+  "docH": 10085,
+  "buttons": [
+   "All upcoming",
+   "Today",
+   "This weekend",
+   "Next 30 days",
+   "Pick dates"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/updates",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Island Updates: what's changing in Cyprus · We Love Cyprus",
+  "h1": [
+   "Explore Cyprus"
+  ],
+  "h2": [
+   "What's changing in Cyprus"
+  ],
+  "words": 215,
+  "intLinks": 8,
+  "uniqLinks": 8,
+  "linkPrefixes": [
+   "/explore",
+   "/updates"
+  ],
+  "overflow": false,
+  "docH": 2541,
+  "buttons": [
+   "All",
+   "Weather",
+   "Events",
+   "Entry and rules"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 2
+ },
+ {
+  "u": "/updates/yellow-warning-thunderstorms-1-december",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Yellow warning for thunderstorms tonight · We Love Cyprus",
+  "h1": [
+   "Yellow warning for thunderstorms tonight"
+  ],
+  "h2": [
+   "What it means for you",
+   "More Island Updates"
+  ],
+  "words": 336,
+  "intLinks": 7,
+  "uniqLinks": 6,
+  "linkPrefixes": [
+   "/",
+   "/updates",
+   "/weather"
+  ],
+  "overflow": false,
+  "docH": 3694,
+  "buttons": [
+   "Share",
+   "Facebook",
+   "Copy link",
+   "Copy post"
+  ],
+  "robots": "index, follow, max-image-preview:large",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 2
+ },
+ {
+  "u": "/destinations",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Where to go in Cyprus: resorts, towns and the mountains · We Love Cyprus",
+  "h1": [
+   "Destinations"
+  ],
+  "h2": [],
+  "words": 124,
+  "intLinks": 9,
+  "uniqLinks": 9,
+  "linkPrefixes": [
+   "/",
+   "/destinations"
+  ],
+  "overflow": false,
+  "docH": 5987,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 8
+ },
+ {
+  "u": "/destinations/ayianapa",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Ayia Napa, Cyprus: beaches, sights, food and where to stay · We Love Cyprus",
+  "h1": [
+   "Ayia Napa"
+  ],
+  "h2": [
+   "Start here",
+   "Sights",
+   "Beaches",
+   "Eat & drink",
+   "Stay",
+   "Getting to Ayia Napa",
+   "Weather",
+   "Plan your visit",
+   "Continue exploring"
+  ],
+  "words": 887,
+  "intLinks": 54,
+  "uniqLinks": 54,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/places",
+   "/listing",
+   "/must-see#ms-ayianapa",
+   "/beaches",
+   "/stay",
+   "/distances",
+   "/weather",
+   "/buses",
+   "/eat-drink",
+   "/essentials",
+   "/pharmacies-on-duty",
+   "/practical#emergency"
+  ],
+  "overflow": false,
+  "docH": 9997,
+  "buttons": [
+   "Save"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 19
+ },
+ {
+  "u": "/places/cape-greco",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "title": "Cape Greco, Ayia Napa · We Love Cyprus",
+  "h1": [
+   "Cape Greco"
+  ],
+  "h2": [
+   "Why go",
+   "What you'll find",
+   "Getting there",
+   "Direct buses to Cape Greco",
+   "Practical",
+   "Walks from here",
+   "Around here",
+   "You might also like"
+  ],
+  "words": 377,
+  "intLinks": 20,
+  "uniqLinks": 16,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/places",
+   "/listing"
+  ],
+  "overflow": false,
+  "docH": 5114,
+  "buttons": [
+   "Save",
+   "Share",
+   "Ask",
+   "From where I am",
+   "How long do I need at Cape Greco? ›",
+   "How do I get to Cape Greco? ›",
+   "What else is near Cape Greco? ›",
+   "Beaches",
+   "Sights",
+   "Eat & drink"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 5
+ },
+ {
+  "u": "/places/cape-greco/around",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "What's around Cape Greco · We Love Cyprus",
+  "h1": [
+   "Cape Greco"
+  ],
+  "h2": [
+   "Closest to Cape Greco",
+   "What's around",
+   "Buses from here",
+   "Featured in Protaras & Eastern Villages"
+  ],
+  "words": 473,
+  "intLinks": 19,
+  "uniqLinks": 15,
+  "linkPrefixes": [
+   "/",
+   "/places",
+   "/listing",
+   "/buses",
+   "/list-your-business"
+  ],
+  "overflow": false,
+  "docH": 5812,
+  "buttons": [
+   "Start from here",
+   "Beaches",
+   "Sights",
+   "Eat & drink",
+   "Bars & nightlife",
+   "Family",
+   "Diving & activities",
+   "Walks & nature",
+   "Supermarkets",
+   "Pharmacies",
+   "Buses",
+   "Petrol",
+   "Car hire",
+   "Doctors",
+   "Tourist info",
+   "Hotels",
+   "Show more"
+  ],
+  "robots": "noindex, follow",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/must-see",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Must-see Cyprus: sights and days out, area by area · We Love Cyprus",
+  "h1": [
+   "Must-see"
+  ],
+  "h2": [
+   "Ayia Napa",
+   "Protaras & Eastern Villages",
+   "Paphos",
+   "Polis, Latchi & Akamas",
+   "Limassol & Wine Villages",
+   "Larnaca & Villages",
+   "Nicosia",
+   "Troodos & Mountain Villages"
+  ],
+  "words": 1089,
+  "intLinks": 147,
+  "uniqLinks": 147,
+  "linkPrefixes": [
+   "/unesco",
+   "/wine",
+   "/things",
+   "/places",
+   "/listing"
+  ],
+  "overflow": false,
+  "docH": 8427,
+  "buttons": [],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 70
+ },
+ {
+  "u": "/beaches",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Beaches in Cyprus: every public beach, Blue Flag and sandy · We Love Cyprus",
+  "h1": [
+   "Find your beach."
+  ],
+  "h2": [
+   "Beaches we love",
+   "Every beach 132"
+  ],
+  "words": 397,
+  "intLinks": 33,
+  "uniqLinks": 23,
+  "linkPrefixes": [
+   "/",
+   "/around",
+   "/listing",
+   "/places",
+   "/hotels-near"
+  ],
+  "overflow": false,
+  "docH": 5162,
+  "buttons": [
+   "All of Cyprus",
+   "Ayia Napa",
+   "Protaras",
+   "Paphos",
+   "Akamas and Latchi",
+   "Limassol",
+   "Larnaca",
+   "Near me",
+   "Blue Flag",
+   "Sandy",
+   "Lifeguards",
+   "Kids' playground",
+   "Sunbeds",
+   "Food and drinks",
+   "Pebbles",
+   "Wheelchair access",
+   "Which beach is calmest today?",
+   "Best sandy beach for kids?",
+   "A quiet beach away from the crowds?",
+   "Show all 132"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 31
+ }
+]

@@ -1,0 +1,55 @@
+{
+ "id": "P5-20",
+ "persona": "just arrived",
+ "q": "Nearest supermarket to my hotel?",
+ "ctx": "BASE_PROTARAS",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "whats_near",
+   "args": {
+    "place": "my base",
+    "kind": "market",
+    "limit": 3
+   },
+   "ms": 3,
+   "chars": 647,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 5,
+   "dead_links": [],
+   "cards": 3,
+   "out": {
+    "from": {
+     "n": "Grecian Park",
+     "link": "https://welovecy.com/listing/cy-00353"
+    },
+    "results": [
+     {
+      "n": "Mesana Supermarket",
+      "about": "Supermarket",
+      "distance": "600 m",
+      "getting_there": "9 min walk (estimate)",
+      "link": "https://welovecy.com/listing/p78"
+     },
+     {
+      "n": "Chryso Supermarket",
+      "about": "Supermarket",
+      "distance": "2.6 km",
+      "getting_there": "2.6 km · 7 min drive · €7–9 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/p81"
+     },
+     {
+      "n": "Tony's Supermarket",
+      "about": "Supermarket",
+      "distance": "2.8 km",
+      "getting_there": "2.8 km · 8 min drive · €7–9 by taxi (estimate)",
+      "link": "https://welovecy.com/listing/p77"
+     }
+    ],
+    "see_all": "https://welovecy.com/listing/cy-00353/around"
+   }
+  }
+ ]
+}

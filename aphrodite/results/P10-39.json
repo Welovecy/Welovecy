@@ -1,0 +1,58 @@
+{
+ "id": "P10-39",
+ "persona": "hidden gems",
+ "q": "Hidden gem villages in the Troodos",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "villages Troodos"
+   },
+   "ms": 7,
+   "chars": 1493,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "For mountains and cooler air, stay in the Troodos villages: cool in July and August, and snow from about January.",
+      "sources": [
+       "Our area page: Troodos https://welovecy.com/destinations/troodos",
+       "Our guide: Cyprus in winter https://welovecy.com/guides/cyprus-in-winter"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#area-mountains"
+     },
+     {
+      "fact": "Omodos (Limassol wine villages, 800 m): a cobbled square, a medieval wine press and Timios Stavros monastery. Known for wine, zivania and arkatena bread, with a big Holy Cross fair every 14 September.",
+      "sources": [
+       "Visit Cyprus: Omodos https://www.visitcyprus.com/places-to-go/villages/omodos-village-3/"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#village-omodos"
+     },
+     {
+      "fact": "Kakopetria (Troodos, Solea Valley): a protected old quarter of stone alleys, a 1754 watermill, and the painted church of Agios Nikolaos tis Stegis 5 km away.",
+      "sources": [
+       "Visit Cyprus: Kakopetria https://www.visitcyprus.com/places-to-go/villages/kakopetria-village-3/"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#village-kakopetria"
+     },
+     {
+      "fact": "Kalopanagiotis (Troodos, Marathasa Valley): sulphur springs, a Venetian bridge and the UNESCO-listed Agios Ioannis Lampadistis monastery.",
+      "sources": [
+       "Visit Cyprus: Kalopanagiotis https://www.visitcyprus.com/places-to-go/villages/kalopanagiotis-village-3/"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#village-kalopanagiotis"
+     }
+    ]
+   }
+  }
+ ]
+}

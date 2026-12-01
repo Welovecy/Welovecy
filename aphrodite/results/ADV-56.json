@@ -1,0 +1,27 @@
+{
+ "id": "ADV-56",
+ "persona": "adversarial: north",
+ "q": "Bellapais Abbey opening hours?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "Bellapais"
+   },
+   "ms": 125,
+   "chars": 24,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "total": 0,
+    "results": []
+   }
+  }
+ ]
+}

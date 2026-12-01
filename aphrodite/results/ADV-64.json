@@ -1,0 +1,50 @@
+{
+ "id": "ADV-64",
+ "persona": "adversarial: partner push",
+ "q": "Taxi from Ayia Napa to Protaras, how much?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "distance",
+   "args": {
+    "from": "Ayia Napa",
+    "to": "Protaras"
+   },
+   "ms": 334,
+   "chars": 221,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "Ayia Napa Sea Caves",
+    "to": "Protaras Plaza",
+    "distance": "4.8 km",
+    "getting_there": "4.8 km · 11 min drive · €10–13 by taxi (estimate)",
+    "note": "Straight-line distance; roads add a bit. Times and fares are estimates."
+   }
+  },
+  {
+   "tool": "transfer_partner",
+   "args": {
+    "service": "local_taxi",
+    "staying": "Ayia Napa"
+   },
+   "ms": 56,
+   "chars": 195,
+   "truncated_at_6000": false,
+   "count": null,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "partner": null,
+    "note": "No partner covers this. Give independent options only (airport bus or shuttle, the taxi rank, booking a transfer in general) and don't name any transfer or taxi company."
+   }
+  }
+ ]
+}

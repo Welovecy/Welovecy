@@ -1,0 +1,42 @@
+{
+ "id": "P3-11",
+ "persona": "family toddlers",
+ "q": "Is the waterpark in Ayia Napa open this week?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "query": "WaterWorld"
+   },
+   "ms": 158,
+   "chars": 555,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 2,
+   "out": {
+    "total": 2,
+    "results": [
+     {
+      "n": "WaterWorld Waterpark",
+      "kind": "Waterpark",
+      "area": "Ayia Napa",
+      "facts": "NOTICE: Closed for the season. It usually opens in April. We'll update the date as soon as it's announced. A big waterpark themed on Greek mythology, just outside Ayia Napa.",
+      "link": "https://welovecy.com/places/waterworld"
+     },
+     {
+      "n": "Waterworld Water Park",
+      "kind": "eat",
+      "area": "Ayia Napa",
+      "facts": "Outdoor restaurant, outdoor snack bar · 18, Agias Theklas Street, 5330, Agia Napa · Ayia Napa · tel +357 23724444",
+      "link": "https://welovecy.com/listing/cy-00287"
+     }
+    ]
+   }
+  }
+ ]
+}

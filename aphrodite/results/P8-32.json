@@ -1,0 +1,50 @@
+{
+ "id": "P8-32",
+ "persona": "resident weekend",
+ "q": "Where is petrol cheapest this week?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "fuel_prices",
+   "args": {},
+   "ms": 0,
+   "chars": 590,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "week_of": "2026-11-20",
+    "fuels": [
+     {
+      "fuel": "Unleaded 95",
+      "average": 1.617,
+      "cheapest": 1.525,
+      "dearest": 1.782,
+      "unit": "euro a litre"
+     },
+     {
+      "fuel": "Diesel",
+      "average": 1.979,
+      "cheapest": 1.885,
+      "dearest": 2.066,
+      "unit": "euro a litre"
+     },
+     {
+      "fuel": "Heating oil",
+      "average": 1.511,
+      "cheapest": 1.399,
+      "dearest": 1.688,
+      "unit": "euro a litre"
+     }
+    ],
+    "note": "Island-wide figures for that week. Prices change daily and differ by station. For a station's price today, the observatory site lists every station (free, no sign-in, a verification code per search).",
+    "check_today": "https://petroleumprices.meci.gov.cy/",
+    "link": "/petrol"
+   }
+  }
+ ]
+}

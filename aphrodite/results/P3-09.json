@@ -1,0 +1,138 @@
+{
+ "id": "P3-09",
+ "persona": "family toddlers",
+ "q": "Which beaches in Protaras are shallow and calm for a 2-year-old?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "find_places",
+   "args": {
+    "kind": "beach",
+    "area": "protaras"
+   },
+   "ms": 23,
+   "chars": 1322,
+   "truncated_at_6000": false,
+   "count": 8,
+   "error": null,
+   "links": 8,
+   "dead_links": [],
+   "cards": 8,
+   "out": {
+    "total": 22,
+    "results": [
+     {
+      "n": "Fig Tree Bay",
+      "kind": "Beach",
+      "area": "Protaras & Eastern Villages",
+      "facts": "A sandy bay with a small islet a short swim from the shore.",
+      "link": "https://welovecy.com/places/fig-tree-bay"
+     },
+     {
+      "n": "Konnos Bay",
+      "kind": "Beach",
+      "area": "Protaras & Eastern Villages",
+      "facts": "A sheltered cove below pine-covered slopes, between Protaras and Cape Greco.",
+      "link": "https://welovecy.com/places/konnos"
+     },
+     {
+      "n": "Agia Triada Beach",
+      "kind": "beach",
+      "area": "Kapparis, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00957"
+     },
+     {
+      "n": "Armyropigado Beach",
+      "kind": "beach",
+      "area": "Kapparis, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00973"
+     },
+     {
+      "n": "Ellines Beach",
+      "kind": "beach",
+      "area": "Kapparis, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00981"
+     },
+     {
+      "n": "Fig Tree Bay",
+      "kind": "beach",
+      "area": "Protaras, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00985"
+     },
+     {
+      "n": "Glyfades Beach",
+      "kind": "beach",
+      "area": "Protaras, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00988"
+     },
+     {
+      "n": "Green Bay",
+      "kind": "beach",
+      "area": "Protaras, Protaras & Eastern Villages",
+      "facts": "",
+      "link": "https://welovecy.com/listing/bea-00991"
+     }
+    ],
+    "note": "More on the site's area pages."
+   }
+  },
+  {
+   "tool": "guides",
+   "args": {
+    "query": "beaches Protaras kids"
+   },
+   "ms": 12,
+   "chars": 3407,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": [
+     {
+      "title": "Best beaches in Protaras, Pernera and Kapparis",
+      "about": "Fig Tree Bay is the star, but every part of this coast has its own beach. Choose your neighbourhood, then your sand.",
+      "quick": [
+       "Fig Tree Bay: Protaras's main beach, with toilets, changing rooms, parking and lifeguards from April to October.",
+       "Konnos Bay: a 200-metre cove on the road between Cape Greco and Protaras.",
+       "Pernera, Louma, Kapparis and Agia Triada are all official municipal beaches, each quieter than Fig Tree Bay."
+      ],
+      "text": "Protaras isn't one beach, it's a coastline of small ones. The best approach: pick your part of town, then choose between two or three beaches within a short walk. Fig Tree Bay: the main event Central Protaras's best-known beach, named after a fig tree said to have grown here for centuries. The official listing includes toilets, changing rooms, parking, lifeguards from April to October , and a special beach wheelchair at the lifeguard post. The seafront promenade runs here from the Agios Nikolaos fishing shelter. Fig Tree Bay Konnos Bay: the cove everyone photographs On the road between Cape Greco and Protaras, Konnos is a 200-metre cove of pale sand below pine-covered slopes. Lovely for snorkelling. Arrive early in summer. Konnos Bay Pernera and Louma North of the centre, Pernera has its own small beaches, including Pernera and Louma , both on the municipality's official beach list. It's a quieter base with an easy walk into Protaras along the coast. Pernera neighbourhood Kapparis and Agia Triada Further north again, Kapparis has its own sandy bay, and Agia Triada sits beside the small church of the same name. Both are municipal beaches, and quieter than anything in central Protaras. Kapparis neighbourhood Which one for you? Everything on hand, families, first visit: Fig Tree Bay. The photo, the snorkel: Konnos. A quiet base with walkable beaches: Pernera. Away from it all: Kapparis. Good to know Lifeguard months are published per beach, but check the flag and the tower when you arrive. Need step-free access? Fig Tree Bay's beach wheelchair is kept at the lifeguard post. Ask the lifeguard. Going further? Try best beaches in Ayia Napa , 15 minutes down the coast.",
+      "link": "https://welovecy.com/guides/best-beaches-in-protaras-pernera-and-kapparis",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Best beaches in Ayia Napa",
+      "about": "Nissi gets the fame, but there's a whole string of sandy bays along this coast. Here's how to pick yours.",
+      "quick": [
+       "Nissi Beach: the famous one. About 600 metres of sand in a natural bay, busy and lively.",
+       "Landa: halfway between Nissi Bay and Makronissos, a calmer choice with the same golden sand.",
+       "Vathia Gonia and Makronissos: east and west along the same coastal path, good for a beach-hopping walk."
+      ],
+      "link": "https://welovecy.com/guides/best-beaches-in-ayia-napa",
+      "updated": "2026-11-23"
+     },
+     {
+      "title": "Best beaches in Paphos and Coral Bay",
+      "about": "Coral Bay for a proper beach day, Geroskipou for families close to town. How to choose, and how to get there by bus.",
+      "quick": [
+       "Coral Bay: soft sand and shallow water in Pegeia, framed by rocky headlands. Bus 615 runs there.",
+       "Geroskipou: a 400-metre municipal beach with calm, shallow water and a children's playground.",
+       "Faros: one of the Paphos beaches listed by the local tourist board."
+      ],
+      "link": "https://welovecy.com/guides/best-beaches-in-paphos-and-coral-bay",
+      "updated": "2026-11-23"
+     }
+    ]
+   }
+  }
+ ]
+}

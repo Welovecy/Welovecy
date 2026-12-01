@@ -1,0 +1,644 @@
+[
+ {
+  "u": "/things",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Things to do in Cyprus · We Love Cyprus",
+  "h1": [
+   "Things to do"
+  ],
+  "h2": [],
+  "words": 78,
+  "intLinks": 9,
+  "uniqLinks": 9,
+  "linkPrefixes": [
+   "/",
+   "/things",
+   "/unesco",
+   "/wine"
+  ],
+  "overflow": false,
+  "docH": 2709,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/things/family",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Family experiences in Cyprus · We Love Cyprus",
+  "h1": [
+   "Family experiences"
+  ],
+  "h2": [],
+  "words": 209,
+  "intLinks": 12,
+  "uniqLinks": 12,
+  "linkPrefixes": [
+   "/",
+   "/things",
+   "/places"
+  ],
+  "overflow": false,
+  "docH": 5866,
+  "buttons": [
+   "Save",
+   "Save",
+   "Save",
+   "Save",
+   "Save",
+   "Save",
+   "Save",
+   "Save",
+   "Save"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 9
+ },
+ {
+  "u": "/unesco",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/speed-insights/script.js' because its MIME type ('text/htm"
+  ],
+  "title": "UNESCO World Heritage sites in Cyprus · We Love Cyprus",
+  "h1": [
+   "UNESCO World Heritage"
+  ],
+  "h2": [
+   "Paphos",
+   "Choirokoitia",
+   "Painted Churches in the Troodos Region"
+  ],
+  "words": 242,
+  "intLinks": 17,
+  "uniqLinks": 17,
+  "linkPrefixes": [
+   "/",
+   "/must-see",
+   "/places",
+   "/around"
+  ],
+  "overflow": false,
+  "docH": 4384,
+  "buttons": [],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 14
+ },
+ {
+  "u": "/wine",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Cyprus wine routes and wineries · We Love Cyprus",
+  "h1": [
+   "Wine routes"
+  ],
+  "h2": [
+   "Laona-Akamas",
+   "Vouni Panagias-Ambelitis",
+   "Diarizos Valley",
+   "Krasochoria of Limassol",
+   "Commandaria",
+   "Pitsilia",
+   "Mountainous Larnaca-Nicosia"
+  ],
+  "words": 430,
+  "intLinks": 12,
+  "uniqLinks": 12,
+  "linkPrefixes": [
+   "/",
+   "/things",
+   "/places"
+  ],
+  "overflow": false,
+  "docH": 6458,
+  "buttons": [],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 3
+ },
+ {
+  "u": "/winter",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "This winter in Cyprus · We Love Cyprus",
+  "h1": [
+   "This winter"
+  ],
+  "h2": [
+   "Coming up",
+   "Christmas villages and markets",
+   "When it rains",
+   "Snow on Troodos",
+   "Outdoors and food",
+   "Holidays and closures"
+  ],
+  "words": 761,
+  "intLinks": 72,
+  "uniqLinks": 72,
+  "linkPrefixes": [
+   "/explore",
+   "/listing",
+   "/weather",
+   "/places"
+  ],
+  "overflow": false,
+  "docH": 7355,
+  "buttons": [
+   "Show all 23",
+   "Nicosia",
+   "Limassol",
+   "Larnaca",
+   "Paphos",
+   "Ayia Napa & Protaras",
+   "Which Christmas village this weekend? ›",
+   "Something indoors for kids when it rains ›",
+   "Is there snow on Troodos? ›"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 1
+ },
+ {
+  "u": "/quiz",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "How well do you know Cyprus? Take the quiz · We Love Cyprus",
+  "h1": [
+   "How well do you know Cyprus?"
+  ],
+  "h2": [
+   "Which animals come ashore to nest on the beaches of the Akamas, around Lara Bay?"
+  ],
+  "words": 44,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 2114,
+  "buttons": [
+   "Penguins",
+   "Sea turtles",
+   "Seals",
+   "Crocodiles"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/search",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Search · We Love Cyprus",
+  "h1": [
+   "Search"
+  ],
+  "h2": [
+   "Find nearby"
+  ],
+  "words": 35,
+  "intLinks": 8,
+  "uniqLinks": 8,
+  "linkPrefixes": [
+   "/beaches",
+   "/eat-drink",
+   "/must-see",
+   "/pharmacies-on-duty",
+   "/essentials",
+   "/buses",
+   "/petrol",
+   "/stay"
+  ],
+  "overflow": false,
+  "docH": 1237,
+  "buttons": [
+   "Quiet beach near Protaras",
+   "Pharmacy open tonight",
+   "Plan a rainy day"
+  ],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 1
+ },
+ {
+  "u": "/saved",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Saved · We Love Cyprus",
+  "h1": [
+   "Your Cyprus"
+  ],
+  "h2": [
+   "Start your list."
+  ],
+  "words": 25,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/must-see"
+  ],
+  "overflow": false,
+  "docH": 1137,
+  "buttons": [],
+  "robots": "noindex",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 3
+ },
+ {
+  "u": "/about",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "About We Love Cyprus · We Love Cyprus",
+  "h1": [
+   "About"
+  ],
+  "h2": [
+   "Get in touch"
+  ],
+  "words": 97,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 2142,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/list-your-business",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "List your business · We Love Cyprus",
+  "h1": [
+   "List your business"
+  ],
+  "h2": [
+   "Already licensed? You're probably here.",
+   "Something out of date?"
+  ],
+  "words": 126,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 2427,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/partners/cy-cruises",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "CY Cruises: Boat trips from Ayia Napa · We Love Cyprus",
+  "h1": [
+   "CY Cruises"
+  ],
+  "h2": [
+   "Where they cover",
+   "What they do",
+   "Their cruises",
+   "Hire a whole boat",
+   "Good to know",
+   "Contact"
+  ],
+  "words": 752,
+  "intLinks": 0,
+  "uniqLinks": 0,
+  "linkPrefixes": [],
+  "overflow": false,
+  "docH": 9979,
+  "buttons": [],
+  "robots": "noindex, nofollow",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 10
+ },
+ {
+  "u": "/partners/go-airport-transfers",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "title": "Go Airport Transfers: East Coast airport transfers · We Love Cyprus",
+  "h1": [
+   "Go Airport Transfers"
+  ],
+  "h2": [
+   "Where they cover",
+   "What they do",
+   "Contact"
+  ],
+  "words": 156,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/guides"
+  ],
+  "overflow": false,
+  "docH": 3223,
+  "buttons": [],
+  "robots": "noindex, nofollow",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 1
+ },
+ {
+  "u": "/makers/silver-sample",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/speed-insights/script.js' because its MIME type ('text/htm"
+  ],
+  "title": "Lefkara silver workshop · We Love Cyprus",
+  "h1": [
+   "[Lefkara silver workshop]"
+  ],
+  "h2": [
+   "What they offer",
+   "Gallery",
+   "Contact and hours"
+  ],
+  "words": 89,
+  "intLinks": 4,
+  "uniqLinks": 4,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/list-your-business#update",
+   "/places"
+  ],
+  "overflow": false,
+  "docH": 3439,
+  "buttons": [
+   "Save"
+  ],
+  "robots": "noindex",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 4
+ },
+ {
+  "u": "/stories",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Cyprus stories: people, traditions and small businesses · We Love Cyprus",
+  "h1": [
+   "Stories"
+  ],
+  "h2": [],
+  "words": 60,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 1980,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/around",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "What's around your hotel in Cyprus · We Love Cyprus",
+  "h1": [
+   "Around you"
+  ],
+  "h2": [
+   "Where are you staying?"
+  ],
+  "words": 72,
+  "intLinks": 14,
+  "uniqLinks": 8,
+  "linkPrefixes": [
+   "/stay"
+  ],
+  "overflow": false,
+  "docH": 1436,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 8
+ },
+ {
+  "u": "/offline",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Offline · We Love Cyprus",
+  "h1": [
+   "You're offline."
+  ],
+  "h2": [],
+  "words": 25,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/saved"
+  ],
+  "overflow": false,
+  "docH": 1679,
+  "buttons": [],
+  "robots": "noindex",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/credits",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Photo credits · We Love Cyprus",
+  "h1": [
+   "Photo credits"
+  ],
+  "h2": [],
+  "words": 1225,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 13218,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/privacy",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Refused to execute script from 'http://localhost:3201/_vercel/insights/script.js' because its MIME type ('text/html') is"
+  ],
+  "title": "Privacy · We Love Cyprus",
+  "h1": [
+   "Privacy"
+  ],
+  "h2": [
+   "What we measure",
+   "Cookies",
+   "Saved places",
+   "Ask",
+   "If you email us",
+   "Your rights"
+  ],
+  "words": 359,
+  "intLinks": 1,
+  "uniqLinks": 1,
+  "linkPrefixes": [
+   "/"
+  ],
+  "overflow": false,
+  "docH": 3334,
+  "buttons": [],
+  "robots": "",
+  "hasSave": false,
+  "hasOrb": true,
+  "imgs": 0
+ },
+ {
+  "u": "/places/nissi",
+  "st": 200,
+  "errs": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "title": "Nissi Beach, Ayia Napa · We Love Cyprus",
+  "h1": [
+   "Nissi Beach"
+  ],
+  "h2": [
+   "Why go",
+   "What you'll find",
+   "Direct buses to Nissi Beach",
+   "Facilities",
+   "Good to know",
+   "Around here",
+   "You might also like"
+  ],
+  "words": 330,
+  "intLinks": 19,
+  "uniqLinks": 15,
+  "linkPrefixes": [
+   "/",
+   "/destinations",
+   "/places",
+   "/hotels-near",
+   "/listing"
+  ],
+  "overflow": false,
+  "docH": 4893,
+  "buttons": [
+   "Save",
+   "Share",
+   "Ask",
+   "From where I am",
+   "Is Nissi Beach good for kids? ›",
+   "How do I get to Nissi Beach without a car? ›",
+   "Where can I eat near Nissi Beach? ›",
+   "Beaches",
+   "Sights",
+   "Eat & drink"
+  ],
+  "robots": "",
+  "hasSave": true,
+  "hasOrb": true,
+  "imgs": 4
+ }
+]

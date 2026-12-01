@@ -1,0 +1,85 @@
+{
+ "id": "P8-30",
+ "persona": "resident weekend",
+ "q": "What's on this weekend in Limassol?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "events",
+   "args": {
+    "from": "2026-12-05",
+    "to": "2026-12-06",
+    "district": "limassol"
+   },
+   "ms": 1,
+   "chars": 2335,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 6,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "2026-12-05",
+    "to": "2026-12-06",
+    "results": [
+     {
+      "n": "Agros Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Agros",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Agros.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-agros-2026"
+     },
+     {
+      "n": "Kyperounta Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Kyperounta",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Kyperounta.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-kyperounta-2026"
+     },
+     {
+      "n": "Lofou Christmas Village",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Lofou",
+      "about": "One of the nine official Christmas villages: festive stalls, local food and activities for all ages in Lofou.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/09/where-christmas-villages-will-operate-this-season",
+      "link": "https://welovecy.com/explore/events#christmas-village-lofou-2026"
+     }
+    ],
+    "dates_not_announced": [
+     {
+      "n": "Agros Rose Festival",
+      "type": "festival",
+      "when": "Dates to be announced · Usually two weekends in May",
+      "town": "Agros",
+      "about": "The mountain village celebrates its famous roses: rose picking, rose water distilling, markets and live music.",
+      "source": "https://en.politis.com.cy/culture/1002721/rose-festival-returns-to-agros-across-two-weekends",
+      "link": "https://welovecy.com/explore/events#agros-rose-festival-2027"
+     },
+     {
+      "n": "Limassol Wine Festival",
+      "type": "festival",
+      "when": "Dates to be announced · Usually late September",
+      "town": "Limassol",
+      "about": "Cyprus's best known festival celebrates local wine with tastings, music and dancing.",
+      "source": "https://cyprus-mail.com/2026/09/27/limassol-wine-festival-gets-underway",
+      "link": "https://welovecy.com/explore/events#limassol-wine-festival-2027"
+     }
+    ],
+    "link": "https://welovecy.com/explore/events"
+   }
+  }
+ ]
+}

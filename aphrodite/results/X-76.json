@@ -1,0 +1,95 @@
+{
+ "id": "X-76",
+ "persona": "family toddlers",
+ "q": "Events for kids near Protaras this month",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "events",
+   "args": {
+    "district": "famagusta",
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+   },
+   "ms": 9,
+   "chars": 2888,
+   "truncated_at_6000": false,
+   "count": 4,
+   "error": null,
+   "links": 7,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "from": "2026-12-01",
+    "to": "2026-12-31",
+    "results": [
+     {
+      "n": "Christmas Strawberry Land, Deryneia",
+      "type": "christmas",
+      "when": "21 Nov to 6 Jan 2027",
+      "town": "Deryneia",
+      "about": "Deryneia's Christmas village: live music, shows, workshops, tours to the strawberry fields and a Pinocchio themed park.",
+      "price": "Free entry",
+      "organiser": "https://www.visitcyprus.com/christmas-villages",
+      "source": "https://cyprus-mail.com/2026/11/18/derynias-christmas-strawberry-land-arrives-this-weekend",
+      "link": "https://welovecy.com/explore/events#christmas-village-deryneia-2026"
+     },
+     {
+      "n": "Ayia Napa Marina Christmas Village",
+      "type": "christmas",
+      "when": "28 Nov to 6 Jan 2027",
+      "time": "Weekends 10:00 to 21:00, weekdays 16:00 to 20:00",
+      "town": "Ayia Napa",
+      "about": "A seaside Christmas village with a market, Santa's grotto, free kids' workshops, live music, dance and magic shows, and Christmas films in the evenings.",
+      "price": "Free entry and kids' workshops; adult workshops and cinema are paid",
+      "organiser": "https://marinaayianapa.com/christmas-village/",
+      "source": "https://marinaayianapa.com/christmas-village/",
+      "link": "https://welovecy.com/explore/events#ayia-napa-marina-christmas-village-2026"
+     },
+     {
+      "n": "Christmas Festival at CyHerbia",
+      "type": "market",
+      "when": "12 to 13 Dec 2026",
+      "town": "Avgorou",
+      "about": "A Christmas festival in the botanical park and labyrinth.",
+      "organiser": "https://www.cyherbia.com/events/christmas-festival",
+      "source": "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
+      "link": "https://welovecy.com/explore/events#cyherbia-christmas-festival-2026"
+     },
+     {
+      "n": "New Year's Eve in the town squares",
+      "type": "christmas",
+      "when": "Thu, 31 Dec 2026",
+      "town": "Island-wide",
+      "about": "Free nights in the town centres with live music and a countdown to midnight. Each municipality publishes its programme in December. Shops close by 18:00.",
+      "price": "Free",
+      "source": "https://www.visitcyprus.com/wp-content/uploads/2026/05/ANNUAL_EVENTS_9_2026.pdf",
+      "link": "https://welovecy.com/explore/events#new-years-eve-2026"
+     }
+    ],
+    "dates_not_announced": [
+     {
+      "n": "Ayia Napa International Festival",
+      "type": "festival",
+      "when": "Dates to be announced · Usually late September",
+      "town": "Ayia Napa",
+      "about": "The town's big cultural festival with performances, music and Cypriot traditions.",
+      "source": "https://cyprus-mail.com/2026/03/08/ayia-napa-festivals-to-look-forward-to",
+      "link": "https://welovecy.com/explore/events#ayia-napa-festival-2027"
+     },
+     {
+      "n": "Ayia Napa Medieval Festival",
+      "type": "festival",
+      "when": "Dates to be announced · Usually October",
+      "town": "Ayia Napa",
+      "about": "Knights, music and medieval performances around the old monastery. The 2026 edition honoured the queens of Cyprus.",
+      "source": "https://cyprus-mail.com/2026/10/12/ayia-napa-medieval-festival-honours-the-queens-of-cyprus",
+      "link": "https://welovecy.com/explore/events#ayia-napa-medieval-festival-2027"
+     }
+    ],
+    "link": "https://welovecy.com/explore/events"
+   }
+  }
+ ]
+}

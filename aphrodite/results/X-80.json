@@ -1,0 +1,61 @@
+{
+ "id": "X-80",
+ "persona": "planning",
+ "q": "What should I budget per day in Ayia Napa?",
+ "ctx": null,
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "know",
+   "args": {
+    "query": "budget cost prices"
+   },
+   "ms": 1,
+   "chars": 1218,
+   "truncated_at_6000": false,
+   "count": 2,
+   "error": null,
+   "links": 3,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "checked": "2026-11-27",
+    "page": "https://welovecy.com/know-before-you-go",
+    "facts": [
+     {
+      "fact": "With an EHIC, a state GP visit costs €3, a specialist €6, an A&E visit €10 and each prescribed medicine €0.50 at a state pharmacy. Ambulances are free when you show the card. Hospital admission is through a state A&E or a public-system doctor's referral.",
+      "sources": [
+       "European Commission: EHIC in Cyprus https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/cyprus-european-health-insurance-card_en"
+      ],
+      "link": "https://welovecy.com/know-before-you-go#ehic-costs"
+     },
+     {
+      "fact": "GESY isn't free. Co-payments are €1 per prescribed medicine, €6 for a specialist with a GP referral, €25 without one and €10 at A&E. You get a set number of free GP visits a year depending on your age, then up to €15 a visit.",
+      "sources": [
+       "GOV.UK: Healthcare in Cyprus https://www.gov.uk/guidance/healthcare-in-cyprus",
+       "Cyprus Mail, 28 Jan 2026: GESY explained https://cyprus-mail.com/2026/01/28/how-healthcare-works-in-cyprus-gesy-explained-costs-compared-and-who-qualifies"
+      ],
+      "link": "https://welovecy.com/living-in-cyprus#live-gesy-costs"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "site_pages",
+   "args": {
+    "query": "budget"
+   },
+   "ms": 0,
+   "chars": 14,
+   "truncated_at_6000": false,
+   "count": 0,
+   "error": null,
+   "links": 0,
+   "dead_links": [],
+   "cards": 0,
+   "out": {
+    "results": []
+   }
+  }
+ ]
+}

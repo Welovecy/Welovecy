@@ -1,0 +1,69 @@
+{
+ "id": "P7-27",
+ "persona": "outside a supermarket",
+ "q": "I'm outside the supermarket. When's the next bus to Nissi Beach?",
+ "ctx": "HERE_NAPA",
+ "page_context": "",
+ "calls": [
+  {
+   "tool": "buses",
+   "args": {
+    "place": "where I am",
+    "to": "Nissi Beach"
+   },
+   "ms": 40,
+   "chars": 1137,
+   "truncated_at_6000": false,
+   "count": 3,
+   "error": null,
+   "links": 2,
+   "dead_links": [],
+   "cards": 3,
+   "out": {
+    "from": "where you are",
+    "to": "Nissi Beach",
+    "now": "21:49",
+    "direct": [
+     {
+      "route": "102",
+      "final_stop": "Ag. Theklas - Waterpark",
+      "operator": "OSEA",
+      "board_at": "Ag. Napa Monastery - Square",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "22:15",
+      "ride": "about 7 min (timetable)",
+      "get_off": "Nissi Bay Beach",
+      "then_walk": "200 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5847"
+     },
+     {
+      "route": "502",
+      "final_stop": "Deryneia (Green Line)",
+      "operator": "OSEA",
+      "board_at": "Ag. Napa Monastery - Square",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "22:36",
+      "ride": "about 8 min (timetable)",
+      "get_off": "Nissi Bay Beach",
+      "then_walk": "200 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5847"
+     },
+     {
+      "route": "704",
+      "final_stop": "1st Stop E.A.C. Dhekelia",
+      "operator": "OSEA",
+      "board_at": "Ag. Napa Monastery - Square",
+      "walk_to_stop": "2 min walk (estimate)",
+      "leaves": "23:02",
+      "ride": "about 5 min (timetable)",
+      "get_off": "Nissi Bay Beach",
+      "then_walk": "200 m",
+      "stop_link": "https://welovecy.com/buses/stop/bus-4-5847"
+     }
+    ],
+    "dest_link": "https://welovecy.com/places/nissi",
+    "source": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)"
+   }
+  }
+ ]
+}
