@@ -1,31 +1,822 @@
 {
- "File:Toxeftra_Beach_kz01.jpg": {
-  "title": "File:Toxeftra Beach kz01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Toxeftra_Beach_kz01.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Toxeftra_Beach_kz01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Toxeftra_Beach_kz01.jpg/960px-Toxeftra_Beach_kz01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4505,
-  "h": 2970,
-  "artist": "Krzysztof Ziarnek, Kenraiz",
+ "File:A@a Troodos Sports and Fun Festival - panoramio (45).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (45).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(45).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2845%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161102090952/http://www.panoramio.com/photo/91874789",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923387",
+   "32.880481"
+  ],
+  "coords": [
+   [
+    34.923387,
+    32.880481
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__45_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (46).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (46).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(46).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2846%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161102090951/http://www.panoramio.com/photo/91874787",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923392",
+   "32.880519"
+  ],
+  "coords": [
+   [
+    34.923392,
+    32.880519
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__46_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (52).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (52).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(52).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2852%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 654,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161028233546/http://www.panoramio.com/photo/91874803",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923510",
+   "32.880599"
+  ],
+  "coords": [
+   [
+    34.92351,
+    32.880599
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__52_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (60).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (60).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(60).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2860%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029062534/http://www.panoramio.com/photo/91874836",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923198",
+   "32.880186"
+  ],
+  "coords": [
+   [
+    34.923198,
+    32.880186
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__60_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (62).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (62).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(62).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2862%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2862%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2862%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029062423/http://www.panoramio.com/photo/91874830",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923198",
+   "32.880262"
+  ],
+  "coords": [
+   [
+    34.923198,
+    32.880262
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__62_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (70).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (70).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(70).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2870%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161030000323/http://www.panoramio.com/photo/91874860",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923199",
+   "32.880133"
+  ],
+  "coords": [
+   [
+    34.923199,
+    32.880133
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__70_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (71).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (71).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(71).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2871%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029135358/http://www.panoramio.com/photo/91874857",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923194",
+   "32.880257"
+  ],
+  "coords": [
+   [
+    34.923194,
+    32.880257
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__71_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (73).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (73).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(73).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2873%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029120322/http://www.panoramio.com/photo/91874840",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923185",
+   "32.880235"
+  ],
+  "coords": [
+   [
+    34.923185,
+    32.880235
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__73_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (74).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (74).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(74).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2874%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029135352/http://www.panoramio.com/photo/91874854",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923199",
+   "32.880154"
+  ],
+  "coords": [
+   [
+    34.923199,
+    32.880154
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__74_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (76).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (76).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(76).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2876%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029120429/http://www.panoramio.com/photo/91874848",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923198",
+   "32.880192"
+  ],
+  "coords": [],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__76_.jpg.jpg"
+ },
+ "File:A@a Troodos Sports and Fun Festival - panoramio (79).jpg": {
+  "title": "File:A@a Troodos Sports and Fun Festival - panoramio (79).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_Sports_and_Fun_Festival_-_panoramio_(79).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2879%29.jpg/960px-A%40a_Troodos_Sports_and_Fun_Festival_-_panoramio_%2879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1024,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029120425/http://www.panoramio.com/photo/91874842",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos Sports and Fun Festival",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.923172",
+   "32.880326"
+  ],
+  "coords": [],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_Sports_and_Fun_Festival_-_panoramio__79_.jpg.jpg"
+ },
+ "File:BMW 518i (E28) 1981-88 (29708283286).jpg": {
+  "title": "File:BMW 518i (E28) 1981-88 (29708283286).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_518i_(E28)_1981-88_(29708283286).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_518i_%28E28%29_1981-88_%2829708283286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BMW_518i_%28E28%29_1981-88_%2829708283286%29.jpg/960px-BMW_518i_%28E28%29_1981-88_%2829708283286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3649,
+  "h": 2338,
+  "artist": "Andrew Bone from Weymouth, England",
+  "credit": "BMW 518i (E28) 1981-88",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "usage": "Creative Commons Attribution 2.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus",
+  "date": "2016-09-17 13:16",
+  "gps": [
+   "34.922798",
+   "32.879733"
+  ],
+  "coords": [],
+  "categories": "Flickr images reviewed by FlickreviewR|Photographs by Andrew Bone|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2016-09-17|BMW 518 (E28)|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+  "prev": "BMW_518i__E28__1981-88__29708283286_.jpg.jpg"
+ },
+ "File:Chypre Col Troodos Hotel - panoramio.jpg": {
+  "title": "File:Chypre Col Troodos Hotel - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chypre_Col_Troodos_Hotel_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Chypre_Col_Troodos_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chypre_Col_Troodos_Hotel_-_panoramio.jpg/960px-Chypre_Col_Troodos_Hotel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600,
+  "h": 1200,
+  "artist": "rene boulay",
+  "credit": "https://web.archive.org/web/20161031175644/http://www.panoramio.com/photo/112606053",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Chypre Col Troodos Hotel",
+  "date": "Taken on 16 June 2014",
+  "gps": [
+   "34.923099",
+   "32.881064"
+  ],
+  "coords": [],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2014-06-16|Photos from Panoramio ID 7081175",
+  "prev": "Chypre_Col_Troodos_Hotel_-_panoramio.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (31).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (31).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(31).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Troodos%2C_Cyprus_-_panoramio_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Troodos%2C_Cyprus_-_panoramio_%2831%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161031205737/http://www.panoramio.com/photo/119419086",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.922622",
+   "32.880363"
+  ],
+  "coords": [],
+  "categories": "Troodos (community)|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Dappled light and shadow in Cyprus|Photos from Panoramio ID 177",
+  "prev": "Troodos__Cyprus_-_panoramio__31_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (33).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (33).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(33).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Troodos%2C_Cyprus_-_panoramio_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Troodos%2C_Cyprus_-_panoramio_%2833%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161102203429/http://www.panoramio.com/photo/119419102",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.923546",
+   "32.880653"
+  ],
+  "coords": [],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__33_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (34).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (34).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(34).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Troodos%2C_Cyprus_-_panoramio_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Troodos%2C_Cyprus_-_panoramio_%2834%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161102204907/http://www.panoramio.com/photo/119419091",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.923699",
+   "32.880914"
+  ],
+  "coords": [],
+  "categories": "Troodos (community)|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__34_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (35).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (35).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(35).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Troodos%2C_Cyprus_-_panoramio_%2835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Troodos%2C_Cyprus_-_panoramio_%2835%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4482,
+  "h": 2984,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161101170609/http://www.panoramio.com/photo/119419136",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.923715",
+   "32.880750"
+  ],
+  "coords": [],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__35_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (36).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (36).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(36).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Troodos%2C_Cyprus_-_panoramio_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Troodos%2C_Cyprus_-_panoramio_%2836%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4489,
+  "h": 2993,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161102061136/http://www.panoramio.com/photo/119419145",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.923668",
+   "32.880867"
+  ],
+  "coords": [],
+  "categories": "Troodos (community)|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__36_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (37).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (37).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(37).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Troodos%2C_Cyprus_-_panoramio_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Troodos%2C_Cyprus_-_panoramio_%2837%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161031101856/http://www.panoramio.com/photo/119419153",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.924197",
+   "32.881157"
+  ],
+  "coords": [],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__37_.jpg.jpg"
+ },
+ "File:Troodos in winter, Cyprus - panoramio (6).jpg": {
+  "title": "File:Troodos in winter, Cyprus - panoramio (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos_in_winter,_Cyprus_-_panoramio_(6).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg/960px-Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1280,
+  "artist": "Dmitry Panov",
+  "credit": "https://web.archive.org/web/20161015095221/http://www.panoramio.com/photo/35794217",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos in winter, Cyprus",
+  "date": "21 May 2010 (original upload date)",
+  "gps": [
+   "34.923335",
+   "32.879966"
+  ],
+  "coords": [
+   [
+    34.923335,
+    32.879966
+   ]
+  ],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 11 December 2016|Files with coordinates missing SDC location of creation",
+  "prev": "Troodos_in_winter__Cyprus_-_panoramio__6_.jpg.jpg"
+ },
+ "File:A@a Troodos cyprus - panoramio (11).jpg": {
+  "title": "File:A@a Troodos cyprus - panoramio (11).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A@a_Troodos_cyprus_-_panoramio_(11).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/A%40a_Troodos_cyprus_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/A%40a_Troodos_cyprus_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 868,
+  "h": 768,
+  "artist": "An. Antoniou",
+  "credit": "https://web.archive.org/web/20161029033136/http://www.panoramio.com/photo/91874345",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usage": "Creative Commons Attribution-Share Alike 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "a@a Troodos cyprus",
+  "date": "Taken on 8 June 2013",
+  "gps": [
+   "34.921654",
+   "32.880219"
+  ],
+  "coords": [
+   [
+    34.921654,
+    32.880219
+   ]
+  ],
+  "categories": "Taken with Sony DSC-H1|Troodos|Limassol District|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 23 February 2017|Files with coordinates missing SDC location of creation|Cyprus photographs taken on ",
+  "prev": "A_a_Troodos_cyprus_-_panoramio__11_.jpg.jpg"
+ },
+ "File:BMW 518i (E28) 1981-88 (29708239996).jpg": {
+  "title": "File:BMW 518i (E28) 1981-88 (29708239996).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_518i_(E28)_1981-88_(29708239996).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/BMW_518i_%28E28%29_1981-88_%2829708239996%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/BMW_518i_%28E28%29_1981-88_%2829708239996%29.jpg/960px-BMW_518i_%28E28%29_1981-88_%2829708239996%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3199,
+  "h": 1978,
+  "artist": "Andrew Bone from Weymouth, England",
+  "credit": "BMW 518i (E28) 1981-88",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "usage": "Creative Commons Attribution 2.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Cyprus",
+  "date": "2016-09-17 13:16",
+  "gps": [
+   "34.922798",
+   "32.879733"
+  ],
+  "coords": [
+   [
+    34.922798,
+    32.879733
+   ]
+  ],
+  "categories": "Flickr images reviewed by FlickreviewR|Photographs by Andrew Bone|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2016-09-17|BMW 518 (E28)",
+  "prev": "BMW_518i__E28__1981-88__29708239996_.jpg.jpg"
+ },
+ "File:Trodos - panoramio.jpg": {
+  "title": "File:Trodos - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trodos_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Trodos_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Trodos_-_panoramio.jpg/960px-Trodos_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161102182712/http://www.panoramio.com/photo/119419072",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Trodos",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.922052",
+   "32.880076"
+  ],
+  "coords": [
+   [
+    34.922052,
+    32.880076
+   ]
+  ],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Trodos_-_panoramio.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio.jpg": {
+  "title": "File:Troodos, Cyprus - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Troodos%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Troodos%2C_Cyprus_-_panoramio.jpg/960px-Troodos%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3648,
+  "artist": "Dmitry Panov",
+  "credit": "https://web.archive.org/web/20161025233518/http://www.panoramio.com/photo/88222556",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 1 April 2013",
+  "gps": [
+   "34.922578",
+   "32.879195"
+  ],
+  "coords": [
+   [
+    34.92257833,
+    32.879195
+   ]
+  ],
+  "categories": "Trees in Cyprus|Pinus nigra subsp. nigra|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Cyprus photographs taken on 2013-04-01",
+  "prev": "Troodos__Cyprus_-_panoramio.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (30).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (30).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(30).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Troodos%2C_Cyprus_-_panoramio_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Troodos%2C_Cyprus_-_panoramio_%2830%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161031205633/http://www.panoramio.com/photo/119419083",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.922031",
+   "32.880545"
+  ],
+  "coords": [
+   [
+    34.922031,
+    32.880545
+   ]
+  ],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__30_.jpg.jpg"
+ },
+ "File:Troodos, Cyprus - panoramio (32).jpg": {
+  "title": "File:Troodos, Cyprus - panoramio (32).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(32).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Troodos%2C_Cyprus_-_panoramio_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Troodos%2C_Cyprus_-_panoramio_%2832%29.jpg/960px-Troodos%2C_Cyprus_-_panoramio_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4496,
+  "h": 3000,
+  "artist": "Mandic Milan",
+  "credit": "https://web.archive.org/web/20161102182747/http://www.panoramio.com/photo/119419078",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos, Cyprus",
+  "date": "Taken on 25 April 2015",
+  "gps": [
+   "34.922132",
+   "32.880584"
+  ],
+  "coords": [
+   [
+    34.922132,
+    32.880584
+   ]
+  ],
+  "categories": "Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Cyprus photographs taken on 2015-04-25|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 177049",
+  "prev": "Troodos__Cyprus_-_panoramio__32_.jpg.jpg"
+ },
+ "File:Troodos Visitor Centre, Troodos.jpg": {
+  "title": "File:Troodos Visitor Centre, Troodos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos_Visitor_Centre,_Troodos.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Troodos_Visitor_Centre%2C_Troodos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Troodos_Visitor_Centre%2C_Troodos.jpg/960px-Troodos_Visitor_Centre%2C_Troodos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4624,
+  "h": 3472,
+  "artist": "Fry72, Karel Frydrýšek",
   "credit": "Own work",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "usage": "Creative Commons Attribution-Share Alike 4.0",
   "attribution_required": "true",
   "restrictions": "",
-  "desc": "Toxeftra Beach north from Agios Georgios Pegeias (West Cyprus). On the shore Matthiola tricuspidata and Medicago marina",
-  "date": "2017-03-26 11:44:50",
+  "desc": "Troodos Visitor Centre (návštěvnické centrum), Troodos, distrikt Lemesos, Kypr 2023",
+  "date": "2023-03-08 11:44:27",
   "gps": [
-   "34.920327",
-   "32.326803"
+   "34.922002",
+   "32.878000"
   ],
   "coords": [
    [
-    34.920327,
-    32.326803
+    34.922002,
+    32.878
    ]
   ],
-  "categories": "Matthiola tricuspidata|Medicago marina|Self-published work|Cyprus in 2017 by Kenraiz|Files with coordinates missing SDC location of creation|Toxeftra Beach",
-  "prev": "Toxeftra_Beach_kz01.jpg.jpg"
+  "categories": "Self-published work|Files with coordinates missing SDC location of creation|Troodos Visitor Centre, Troodos|Files by Fry72 from Cyprus/2023",
+  "prev": "Troodos_Visitor_Centre__Troodos.jpg.jpg"
+ },
+ "File:Troodos in summer, Cyprus - panoramio.jpg": {
+  "title": "File:Troodos in summer, Cyprus - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos_in_summer,_Cyprus_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Troodos_in_summer%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Troodos_in_summer%2C_Cyprus_-_panoramio.jpg/960px-Troodos_in_summer%2C_Cyprus_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1280,
+  "artist": "Dmitry Panov",
+  "credit": "https://web.archive.org/web/20161014153852/http://www.panoramio.com/photo/35793139",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos in summer, Cyprus",
+  "date": "21 May 2010 (original upload date)",
+  "gps": [
+   "34.922613",
+   "32.878641"
+  ],
+  "coords": [
+   [
+    34.922613,
+    32.878641
+   ]
+  ],
+  "categories": "Cedrus libani var. brevifolia|Pinus nigra subsp. nigra|Limassol|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation",
+  "prev": "Troodos_in_summer__Cyprus_-_panoramio.jpg.jpg"
+ },
+ "File:Troodos in winter, Cyprus - panoramio (4).jpg": {
+  "title": "File:Troodos in winter, Cyprus - panoramio (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos_in_winter,_Cyprus_-_panoramio_(4).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Troodos_in_winter%2C_Cyprus_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Troodos_in_winter%2C_Cyprus_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 720,
+  "h": 1080,
+  "artist": "Dmitry Panov",
+  "credit": "https://web.archive.org/web/20161015025905/http://www.panoramio.com/photo/35794119",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos in winter, Cyprus",
+  "date": "21 May 2010 (original upload date)",
+  "gps": [
+   "34.923194",
+   "32.879140"
+  ],
+  "coords": [
+   [
+    34.923194,
+    32.87914
+   ]
+  ],
+  "categories": "Limassol|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 11 December 2016|Files with coordinates missing SDC location of creation",
+  "prev": "Troodos_in_winter__Cyprus_-_panoramio__4_.jpg.jpg"
+ },
+ "File:Troodos in winter, Cyprus - panoramio (5).jpg": {
+  "title": "File:Troodos in winter, Cyprus - panoramio (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Troodos_in_winter,_Cyprus_-_panoramio_(5).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Troodos_in_winter%2C_Cyprus_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Troodos_in_winter%2C_Cyprus_-_panoramio_%285%29.jpg/960px-Troodos_in_winter%2C_Cyprus_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1920,
+  "h": 1280,
+  "artist": "Dmitry Panov",
+  "credit": "https://web.archive.org/web/20161015000701/http://www.panoramio.com/photo/35794157",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
+  "attribution_required": "true",
+  "restrictions": "",
+  "desc": "Troodos in winter, Cyprus",
+  "date": "21 May 2010 (original upload date)",
+  "gps": [
+   "34.923035",
+   "32.877531"
+  ],
+  "coords": [
+   [
+    34.923035,
+    32.877531
+   ]
+  ],
+  "categories": "Limassol|Troodos|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 11 December 2016|Files with coordinates missing SDC location of creation",
+  "prev": "Troodos_in_winter__Cyprus_-_panoramio__5_.jpg.jpg"
  }
 }
