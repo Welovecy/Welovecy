@@ -12,4 +12,4 @@ const LICENCE_URL: Record<string, string> = {
 };
 export const licenceUrl = (l: string) => LICENCE_URL[l];
 /** Credit lines that need no licence link: permission from the owner, or public domain. */
-export const NO_LINK = new Set(["Public domain", "Courtesy of the venue", "Courtesy of the operator", ""]);
+export const NO_LINK = new Set(["Public domain", "Courtesy of the venue", "Courtesy of the operator", "With the contributor's permission", ""]);

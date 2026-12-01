@@ -5,6 +5,7 @@ import { getUpdate } from "./updates";
 import { CATEGORY_LABEL, STATUS_LABEL } from "./updatesMeta";
 import type { LL } from "./types";
 import { fuelWeek, saving } from "./fuel";
+import { getContributor, coverOf, badge } from "./contributors";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
@@ -45,6 +46,10 @@ export function ogFor(path: string): OgCard {
   }
   if (SECTIONS[p]) return { tint: "#2E6E8E", ...SECTIONS[p], img: big(SECTIONS[p].img) };
   const [a, b] = seg;
+  if (a === "contributors" && b) {
+    const c = getContributor(b);
+    if (c) return { title: `${c.name}'s Cyprus`, eyebrow: `${badge(c)} · ${c.area}`, img: coverOf(c)?.f, tint: "#2E6E8E", chips: [`${c.photos.length} photo${c.photos.length === 1 ? "" : "s"}`] };
+  }
   if (a === "places" && b) {
     const x = getPlace(b);
     if (x) {

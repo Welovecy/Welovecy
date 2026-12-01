@@ -17,12 +17,15 @@ export default function Privacy() {
         <h2>Ask</h2>
         <p>Questions you type into Ask are answered by an AI model from Anthropic, using our guide. They aren&apos;t used to train it. We keep a record of the questions people ask, with numbers and email addresses removed, to see what visitors need and improve the guide. Please don&apos;t type personal details.</p>
         <p>Your last conversation with Aphrodite is kept in your own browser for up to a week, so you can reopen it from &ldquo;Previous chat&rdquo;. It isn&apos;t sent to us, and you can delete it with the cross next to it.</p>
+        <h2 id="contributors">If you send us photos</h2>
+        <p>Founding Contributors send their name, the area they love, a line about themselves, an email address, an optional Instagram name and their photos. The photos are made smaller and saved again in your browser before they&apos;re sent, which leaves out the camera&apos;s location data. Everything waits in private storage until we&apos;ve looked at it, and nothing is public until we email you.</p>
+        <p>Once approved, your name, area, line, Instagram link and photos show on your profile and, with your name, on the pages of the places they show. Your email is never shown; we use it only about your profile. You keep the copyright. Ask us to take down any photo, or your whole profile, at any time and we&apos;ll do it.</p>
         <h2>If you email us</h2>
         <p>We keep your message and address to reply and for our records. We don&apos;t add you to any mailing list without asking.</p>
         <h2>Your rights</h2>
         <p>You can ask what we hold about you, ask us to correct or delete it, or object to how it&apos;s used. Write to <a href={`mailto:${EMAIL_HELLO}`}>{EMAIL_HELLO}</a>. We Love Cyprus is run by The One Experience Adufe Ltd, Paralimni, Cyprus.</p>
         <p className="muted small">You also have the right to lodge a complaint with the Office of the Commissioner for Personal Data Protection in Cyprus.</p>
-        <p className="muted small">Last updated 27 November 2026.</p>
+        <p className="muted small">Last updated 2 December 2026.</p>
       </div>
     </PageHead>
   );

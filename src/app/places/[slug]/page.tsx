@@ -10,6 +10,7 @@ import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { DirectBuses } from "@/components/DirectBuses";
+import { ContribPhotos } from "@/components/ContribCredit";
 import { UpdateTile } from "@/components/Updates";
 import { card, updatesFor } from "@/lib/updates";
 import { KindIcon } from "@/components/KindIcon";
@@ -80,6 +81,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
         <SeasonBanner k={`place-${p.slug}`} built={cyMonth()} />
         <ActionBar dir={p.ll ? directionsTo(p.ll) : undefined} around={p.ll ? `${href}/around` : undefined} save={{ key: href, n: p.name, href, sub: `${p.cat} · ${d.name}` }} ask={`Tell me about ${p.name}`} />
         {p.ll ? <FromYou ll={p.ll} /> : null}
+        <ContribPhotos keys={[`place-${p.slug}`, beach ? `beach-${beach.i}` : ""]} name={p.name} />
         <div className="dprose">
           {p.why ? <><h2>Why go</h2><p>{p.why}</p></> : null}
           {p.features.length ? <><h2>What you&apos;ll find</h2><ul>{p.features.map((x) => <li key={x}>{x}</li>)}</ul></> : null}

@@ -19,6 +19,7 @@ import { InHotel } from "@/components/InHotel";
 import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
+import { ContribPhotos } from "@/components/ContribCredit";
 import { beachFacts } from "@/components/BeachFacts";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -140,6 +141,7 @@ function PoiView({ id }: { id: string }) {
         <SeasonBanner k={r.i} built={cyMonth()} />
         <ActionBar dir={r.sea ? undefined : poiDirections(r)} around={r.ll ? `${href}/around` : undefined} tel={telOf(r.ph ? String(r.ph) : undefined)} web={r.web ?? undefined} save={{ key: href, n: r.n, href, sub: poiSub(r) }} ask={isBeach ? `What's ${r.n} like?` : `Tell me about ${r.n}`} />
         {r.ll && r.pr !== "approx" ? <FromYou ll={r.ll} /> : null}
+        <ContribPhotos keys={[isBeach ? `beach-${r.i}` : `poi-${r.i}`]} name={r.n} />
         {r.k === "pharmacy" ? (
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>
         ) : null}
