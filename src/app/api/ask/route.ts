@@ -79,6 +79,7 @@ function context(ctx: Ctx) {
   const hour = Number(new Date().toLocaleTimeString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Asia/Nicosia" }));
   return [
     `Today in Cyprus is ${fmtDay(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })} (${today}), around ${hour}:00.`,
+    ctx.here ? `The visitor shared where they are right now for this chat. "Near me", "here", "where I am" and "the next bus" mean that spot: pass "where I am" as the place to tools. Never repeat coordinates.` : "",
     ctx.base ? (ctx.base.kind === "start" ? `The visitor chose ${ctx.base.n} as their starting point. "Near me" or "from here" means there.` : `The visitor told the site they are staying at ${ctx.base.n}. "Near me" or "my hotel" means there.`) : "You don't know where the visitor is staying. If it matters, ask, or use the page they are on.",
     pageContext(ctx.page),
   ].filter(Boolean).join("\n");
@@ -159,7 +160,7 @@ export async function POST(req: Request) {
   const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "anon";
   if (limited(ip)) return NextResponse.json({ answer: "That's a lot of questions in a short time. Give it a few minutes and try again." }, { status: 429 });
 
-  let input: { messages?: { role: string; text: string }[]; base?: { n: string; ll: LL; href: string; kind?: string } | null; page?: string };
+  let input: { messages?: { role: string; text: string }[]; base?: { n: string; ll: LL; href: string; kind?: string } | null; here?: unknown; page?: string };
   try { input = await req.json(); } catch { return NextResponse.json({ answer: "Something went wrong." }, { status: 400 }); }
 
   const history = (input.messages ?? [])
@@ -173,6 +174,9 @@ export async function POST(req: Request) {
   const ctx: Ctx = {
     base: b && typeof b.n === "string" && Array.isArray(b.ll) && b.ll.length === 2 && b.ll.every((x) => typeof x === "number")
       ? { n: b.n.slice(0, 100), ll: b.ll, href: typeof b.href === "string" && b.href.startsWith("/") ? b.href : "/around", ...(b.kind === "start" ? { kind: "start" as const } : {}) } : null,
+    // shared only after the visitor taps "Use where I am"; rounded on the phone, used for this answer, never logged or stored
+    here: Array.isArray(input.here) && input.here.length === 2 && input.here.every((x) => typeof x === "number" && Number.isFinite(x)) && (input.here as number[])[0] > 34.4 && (input.here as number[])[0] < 35.8 && (input.here as number[])[1] > 32.2 && (input.here as number[])[1] < 34.7
+      ? { n: "where you are", ll: [(input.here as number[])[0], (input.here as number[])[1]] as LL, href: "/around" } : null,
     page: typeof input.page === "string" ? input.page.slice(0, 200) : undefined,
     earlier: history.filter((m) => m.role === "assistant").map((m) => m.content).join("\n").slice(-4000),
   };

@@ -6,6 +6,7 @@ import { track } from "@vercel/analytics";
 import { setBase, useBase } from "@/lib/store";
 import { FB_GROUP } from "@/lib/site";
 import type { LL } from "@/lib/types";
+import { locate } from "@/lib/here";
 
 /**
  * Aphrodite, the AI guide. A calm orb button on every page, a glass sheet with answers from /api/ask,
@@ -225,6 +226,16 @@ export function Ask() {
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState(false);
   const [prev, setPrev] = useState<Saved | null>(null);
+  // where the visitor is, only after they tap to share it; kept for this chat only, never saved
+  const [here, setHere] = useState<LL | null>(null);
+  const [loc, setLoc] = useState<"" | "busy" | "off">("");
+  const shareHere = async () => {
+    setLoc("busy");
+    const ll = await locate();
+    if (!ll) { setLoc("off"); try { track("Ask location", { result: "denied" }); } catch {} return; }
+    setHere([Math.round(ll[0] * 1000) / 1000, Math.round(ll[1] * 1000) / 1000]); setLoc("");
+    try { track("Ask location", { result: "shared" }); } catch {}
+  };
   const [calm, setCalm] = useState(false); // hidden while scrolling down, back on scroll up
   const [mini, setMini] = useState(false); // label shows briefly on each page, then she's just the orb
   useEffect(() => { setMini(false); const t = setTimeout(() => setMini(true), 4000); return () => clearTimeout(t); }, [path]);
@@ -288,7 +299,7 @@ export function Ask() {
     try {
       const r = await fetch("/api/ask", {
         method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ messages: next.map(({ role, text }) => ({ role, text })), base: base ? { n: base.n, ll: base.ll, href: base.href, kind: base.kind } : null, page: path }),
+        body: JSON.stringify({ messages: next.map(({ role, text }) => ({ role, text })), base: base ? { n: base.n, ll: base.ll, href: base.href, kind: base.kind } : null, here, page: path }),
       });
       const j = (await r.json().catch(() => ({}))) as { answer?: string; cards?: Card[]; follow?: string[] };
       const done: Msg[] = [...next, { role: "assistant", text: j.answer || "I couldn't answer just now. Please try again.", cards: j.cards, follow: j.follow, fresh: true }];
@@ -302,6 +313,7 @@ export function Ask() {
   function show() {
     // Each time she opens it's a fresh chat; the last one waits behind a "Previous chat" line.
     setMsgs([]);
+    setHere(null); setLoc("");
     setPrev(loadLast());
     setOpen(true);
     try { track("Ask open", { page: path.slice(0, 100) }); } catch {}
@@ -382,6 +394,20 @@ export function Ask() {
                 ? <div key={i} className="aph-msg user">{m.text}</div>
                 : <Answer key={i} m={m} baseId={base?.id} onNav={close} onAsk={send} onDone={i === lastFresh ? scrollDown : () => {}} />)}
               {busy && <Thinking q={[...msgs].reverse().find((m) => m.role === "user")?.text ?? ""} />}
+            </div>
+            <div className="aph-loc">
+              {here ? (
+                <span className="aph-loc-on">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5 3.8 10.6c-.8.4-.7 1.5.1 1.7l6.6 1.6 1.6 6.6c.2.8 1.3.9 1.7.1L20.5 3.5Z" /></svg>
+                  Using where you are for this chat
+                  <button type="button" onClick={() => setHere(null)}>Stop</button>
+                </span>
+              ) : (
+                <button type="button" className="aph-loc-btn" onClick={shareHere} disabled={loc === "busy"}>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5 3.8 10.6c-.8.4-.7 1.5.1 1.7l6.6 1.6 1.6 6.6c.2.8 1.3.9 1.7.1L20.5 3.5Z" /></svg>
+                  {loc === "busy" ? "Finding you…" : loc === "off" ? "Location is off in your browser" : "Use where I am"}
+                </button>
+              )}
             </div>
             <form className="aph-form" onSubmit={(e) => { e.preventDefault(); send(q); }}>
               <textarea ref={field} rows={1} value={q} maxLength={500} placeholder="Ask Aphrodite" aria-label="Your question" enterKeyHint="send"

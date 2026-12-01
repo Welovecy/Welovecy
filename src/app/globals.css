@@ -1478,6 +1478,13 @@ details.fold[open] summary{display:none}
   .now-tiles strong{font-size:24px}
 }
 
+/* Aphrodite: share location for this chat */
+.aph-loc{display:flex;min-height:30px;align-items:center;padding:6px 14px 0}
+.aph-loc-btn,.aph-loc-on{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:14px;font:600 12.5px var(--body);border:1px solid var(--line);background:var(--card);color:var(--accent);cursor:pointer}
+.aph-loc-btn:disabled{opacity:.7;cursor:default}
+.aph-loc-on{background:var(--accent-soft);border-color:transparent;cursor:default}
+.aph-loc-on button{border:0;background:none;color:var(--fg);font:600 12.5px var(--body);text-decoration:underline;cursor:pointer;padding:0 0 0 4px}
+
 /* Island Updates */
 .up-page .up-intro{margin-top:18px}
 .up-h{margin:0;font:700 clamp(26px,6vw,36px)/1.1 var(--display);letter-spacing:-.02em;text-wrap:balance}

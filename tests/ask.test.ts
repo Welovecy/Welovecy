@@ -95,3 +95,14 @@ describe("buses tool: next times and direct buses", () => {
     expect(r.to).toMatch(/Konnos/);
   });
 });
+
+describe("shared location", () => {
+  it("'where I am' resolves to the shared spot, and plain names don't", async () => {
+    const ctx = { here: { n: "where you are", ll: [35.04944, 33.97697] as [number, number], href: "/around" } };
+    const r = (await runTool("buses", { place: "where I am" }, ctx)) as { from: string; stops: { n: string }[] };
+    expect(r.from).toBe("where you are");
+    expect(r.stops[0].n).toMatch(/Griva Digeni/);
+    const n = (await runTool("buses", { place: "Nissi Beach" }, ctx)) as { from: string };
+    expect(n.from).not.toBe("where you are");
+  });
+});
