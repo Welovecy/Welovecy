@@ -1,4 +1,6 @@
 import { ogMeta } from "@/lib/og";
+import { WarningBar } from "@/components/Updates";
+import { card, liveUpdates } from "@/lib/updates";
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -65,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <Header />
+        <WarningBar items={liveUpdates().filter((u) => u.warning).map(card)} />
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer />
         <TabBar />

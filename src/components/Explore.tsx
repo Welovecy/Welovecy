@@ -10,8 +10,8 @@ import type { DestId } from "@/lib/types";
 import { DISTRICT_LABEL, DISTRICT_OF, TYPE_LABEL, cyToday, eventMap, overlaps, whenText, type CyEvent, type District, type EventType } from "@/lib/events";
 
 /* ---------- Tabs ---------- */
-export function ExploreTabs({ on }: { on: "places" | "events" | "festivals" }) {
-  const tabs: [typeof on, string, string][] = [["places", "Places", "/explore"], ["events", "Events", "/explore/events"], ["festivals", "Festivals", "/explore/festivals"]];
+export function ExploreTabs({ on }: { on: "places" | "events" | "festivals" | "updates" }) {
+  const tabs: [typeof on, string, string][] = [["places", "Places", "/explore"], ["events", "Events", "/explore/events"], ["festivals", "Festivals", "/explore/festivals"], ["updates", "Updates", "/updates"]];
   return (
     <nav className="ex-tabs" aria-label="Explore">
       {tabs.map(([k, label, href]) => (

@@ -1,6 +1,8 @@
 import { getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
 import { getPartner } from "./partners";
 import { getGuide } from "./guides";
+import { getUpdate } from "./updates";
+import { CATEGORY_LABEL, STATUS_LABEL } from "./updatesMeta";
 import type { LL } from "./types";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
@@ -14,6 +16,7 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/must-see": { title: "Must-see Cyprus", eyebrow: "Sights worth the trip", img: photoFor("place-kourion")?.u, chips: [] },
   "/around": { title: "What's around your hotel", eyebrow: "Beaches, food, pharmacies and buses, by walk or drive", chips: [] },
   "/petrol": { title: "Petrol near you", eyebrow: "The nearest stations by drive time", chips: [] },
+  "/updates": { title: "Island Updates", eyebrow: "What's changing in Cyprus, checked and sourced", tint: "#3A4656", chips: [] },
   "/christmas-markets": { title: "Christmas markets in Cyprus", eyebrow: "Villages, squares and fairs, with dates", tint: "#2F4A3A", chips: ["Christmas 2026"] },
   "/pharmacies-on-duty": { title: "Pharmacies on duty tonight", eyebrow: "From the official rota", chips: [] },
   "/know-before-you-go": { title: "Know before you go", eyebrow: "Checked facts for visiting Cyprus", chips: [] },
@@ -54,6 +57,10 @@ export function ogFor(path: string): OgCard {
   if (a === "partners" && b) {
     const x = getPartner(b);
     if (x) return { title: x.name, eyebrow: x.kind, img: x.id === "cy-cruises" ? "/img/partners/cycruises/black-pearl-og.jpg" : undefined, tint: "#2E6E8E", chips: ["Advertising partner"] };
+  }
+  if (a === "updates" && b) {
+    const u = getUpdate(b);
+    if (u) return { title: u.title, eyebrow: `Island Updates · ${CATEGORY_LABEL[u.category]}`, img: u.image, tint: u.category === "weather" ? "#2E5A7A" : u.category === "events" ? "#2F4A3A" : "#3A4656", chips: [STATUS_LABEL[u.status]] };
   }
   if (a === "guides" && b) {
     const g = getGuide(b);
