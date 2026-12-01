@@ -27,6 +27,17 @@ export interface Feature {
 
 export const FEATURES: Feature[] = [
   {
+    id: "christmas-to-epiphany",
+    eyebrow: "24 December to 6 January",
+    title: "Christmas to Epiphany",
+    line: "What closes on each day, where the towns count down, and where the cross goes into the sea.",
+    href: "/guides/christmas-new-year-and-epiphany-in-cyprus",
+    cta: "See the holiday guide",
+    tone: "#16324A",
+    from: "2026-12-07",
+    until: "2027-01-06",
+  },
+  {
     id: "troodos-snow",
     eyebrow: "Troodos · first snow",
     title: "Snow on Troodos",

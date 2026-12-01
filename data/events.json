@@ -766,6 +766,38 @@
    "source": "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
    "sourceName": "Cyprus Mail: the complete guide to Cyprus' Christmas markets",
    "checked": "2026-12-01"
+  },
+  {
+   "id": "new-years-eve-2026",
+   "name": "New Year's Eve in the town squares",
+   "type": "christmas",
+   "status": "confirmed",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Island-wide",
+   "district": "all",
+   "desc": "Free nights in the town centres with live music and a countdown to midnight. Each municipality publishes its programme in December. Shops close by 18:00.",
+   "price": "Free",
+   "source": "https://www.visitcyprus.com/wp-content/uploads/2026/05/ANNUAL_EVENTS_9_2026.pdf",
+   "sourceName": "Deputy Ministry of Tourism: annual events 2026",
+   "guide": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "epiphany-2027",
+   "name": "Epiphany: the cross thrown into the sea",
+   "type": "festival",
+   "status": "confirmed",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Island-wide",
+   "district": "all",
+   "desc": "Processions walk from the church to the sea, usually around 10:30, and the cross is thrown into the water at Limassol old port, Larnaca marina, Paphos harbour, Latchi and Ayia Napa harbour. A public holiday.",
+   "price": "Free",
+   "source": "https://www.visitcyprus.com/wp-content/uploads/2026/05/ANNUAL_EVENTS_9_2026.pdf",
+   "sourceName": "Deputy Ministry of Tourism: annual events 2026 (venues); Central Bank of Cyprus: bank holidays 2027 (date)",
+   "guide": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+   "checked": "2026-12-01"
   }
  ]
 }
