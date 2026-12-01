@@ -41,7 +41,7 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
         <button type="button" className="fp-share" onClick={share}>{msg || "Share"}</button>
       </div>
       <h2 id="h-fuel" title={`Prices for ${dayLabel}`}>Same litre, different price.</h2>
-      <p className="fp-lead">The gap between the cheapest and dearest pump in Cyprus last week, from the government&apos;s fuel price observatory.</p>
+      <p className="fp-lead">The gap between the cheapest and dearest pump in Cyprus in the week of {short(week.date)}, from the government&apos;s fuel price observatory. New figures come out once a week.</p>
 
       <div className="fp-seg t-pills" role="tablist" aria-label="Fuel">
         <SlidePill k={k} />

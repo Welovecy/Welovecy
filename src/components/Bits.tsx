@@ -48,7 +48,7 @@ export function Sources({ list, reviewed, title = "Sources" }: { list: Source[];
   );
 }
 
-export function PageHead({ title, lead, crumbs, children }: { title: string; lead?: string; crumbs: [string, string?][]; children?: React.ReactNode }) {
+export function PageHead({ title, lead, crumbs, children }: { title: React.ReactNode; lead?: string; crumbs: [string, string?][]; children?: React.ReactNode }) {
   return (
     <div className="wrap">
       <Crumbs items={crumbs} />

@@ -20,7 +20,7 @@ export default function Petrol() {
   const week = fuelWeek();
   return (
     <>
-      <PageHead title="Fuel prices and stations" lead={`What fuel cost last week, how much the cheapest pump saves you, and the nearest of ${stations.length} stations.`} crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Fuel prices and stations"]]} />
+      <PageHead title="Fuel prices and stations" lead={`What fuel cost in the latest week, how much the cheapest pump saves you, and the nearest of ${stations.length} stations.`} crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Fuel prices and stations"]]} />
       <div className="wrap pad-top">
         <FuelPrices week={week} dayLabel={dayText(week.date)} />
         <div className="fp-more">

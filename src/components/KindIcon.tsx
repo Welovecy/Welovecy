@@ -20,6 +20,9 @@ const D: Partial<Record<AroundKind | "stay", string>> = {
   carhire: "M5 16V11l2-5h10l2 5v5ZM5 16v3M19 16v3M5 11h14M8 13.5h.01M16 13.5h.01",
 };
 
+/** Old letter badges ("H", "E", "B") mapped to the kind glyph that replaces them. */
+export const MONO_KIND: Record<string, AroundKind> = { B: "beach", H: "stay", E: "eat", N: "night", S: "sight", "+": "pharmacy" };
+
 export function KindIcon({ k, size = 40 }: { k: AroundKind; size?: number }) {
   const K = KINDS[k];
   return (

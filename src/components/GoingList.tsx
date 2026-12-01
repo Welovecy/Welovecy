@@ -1,4 +1,5 @@
 "use client";
+import { KindIcon, MONO_KIND } from "./KindIcon";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { LL } from "@/lib/types";
@@ -52,7 +53,7 @@ export function GoingList({ rows, origins, mono, color }: { rows: GoingRow[]; or
         {mapped.slice(0, shown).map(({ r, d }) => (
           <li key={r.i}>
             <Link prefetch={false} className="row" href={r.href}>
-              <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>
+              {MONO_KIND[mono] ? <KindIcon k={MONO_KIND[mono]} size={44} /> : <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>}
               <span className="rowtxt"><strong>{r.n}</strong><span>{[far(d!, r.approx), r.sub].filter(Boolean).join(" · ")}</span></span>
             </Link>
             <a className="dirlink" href={r.dir} target="_blank" rel="noopener noreferrer" aria-label={`Directions to ${r.n}`}><GoIcon /></a>
@@ -71,7 +72,7 @@ export function GoingList({ rows, origins, mono, color }: { rows: GoingRow[]; or
             {unmapped.map(({ r }) => (
               <li key={r.i}>
                 <Link prefetch={false} className="row" href={r.href}>
-                  <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>
+                  {MONO_KIND[mono] ? <KindIcon k={MONO_KIND[mono]} size={44} /> : <span className="mono k" aria-hidden="true" style={{ background: color }}>{mono}</span>}
                   <span className="rowtxt"><strong>{r.n}</strong><span>{r.sub}</span></span>
                 </Link>
                 <a className="dirlink" href={r.dir} target="_blank" rel="noopener noreferrer" aria-label={`Directions to ${r.n}`}><GoIcon /></a>

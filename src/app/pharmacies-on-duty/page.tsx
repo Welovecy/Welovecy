@@ -1,3 +1,4 @@
+import { KindIcon } from "@/components/KindIcon";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -30,7 +31,7 @@ export default function DutyIndex() {
             return (
               <li key={d.id}>
                 <Link className="row" href={dutyHref(d.id)}>
-                  <span className="mono k" aria-hidden="true" style={{ background: "var(--k-pharm)" }}>+</span>
+                  <KindIcon k="pharmacy" size={44} />
                   <span className="rowtxt"><strong>{d.name}</strong><span>{list.length ? `${list.length} on duty today: ${[...new Set(list.map((x) => x.te))].join(", ")}` : "Rota not published for today"}</span></span>
                 </Link>
               </li>

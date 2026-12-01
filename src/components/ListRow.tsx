@@ -3,7 +3,7 @@ import { GoIcon } from "./Icons";
 import { SaveButton } from "./SaveButton";
 import { SeasonTag } from "./Season";
 import { seasonFor, cyMonth } from "@/lib/season";
-import { KindIcon } from "./KindIcon";
+import { KindIcon, MONO_KIND } from "./KindIcon";
 import type { AroundKind } from "@/lib/types";
 
 interface Props {
@@ -23,7 +23,7 @@ export function ListRow({ href, n, sub, mono, color, dir, save, sk, k, img }: Pr
         {img ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img className="row-img" src={img} alt="" loading="lazy" decoding="async" width={52} height={52} />
-        ) : k ? <KindIcon k={k} size={44} /> : <span className={`mono${color ? " k" : ""}`} aria-hidden="true" style={color ? { ["--kc" as string]: color } : undefined}>{mono}</span>}
+        ) : (k ?? MONO_KIND[mono]) ? <KindIcon k={(k ?? MONO_KIND[mono])!} size={44} /> : <span className={`mono${color ? " k" : ""}`} aria-hidden="true" style={color ? { ["--kc" as string]: color } : undefined}>{mono}</span>}
         <span className="rowtxt"><strong>{n}</strong><span>{sub}</span>{sk && seasonFor(sk) ? <SeasonTag k={sk} built={cyMonth()} /> : null}</span>
       </Link>
       {save ? <SaveButton compact item={{ key: href, n, href, sub }} /> : null}

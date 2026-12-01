@@ -1,3 +1,4 @@
+import { KindIcon } from "@/components/KindIcon";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DESTINATIONS } from "@/lib/data";
@@ -28,7 +29,7 @@ export default function HotelsNearIndex() {
               return (
                 <li key={b.slug}>
                   <Link className="row" href={hotelsNearHref(b.slug)}>
-                    <span className="mono k" aria-hidden="true" style={{ background: "#2E6E8E" }}>B</span>
+                    <KindIcon k="beach" size={44} />
                     <span className="rowtxt"><strong>Hotels near {b.name}</strong><span>{[b.town, close ? `${close} a short walk away` : null, `${b.hotels.length} within ${NEAR_KM} km`].filter(Boolean).join(" · ")}</span></span>
                   </Link>
                 </li>

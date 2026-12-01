@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DISTRICTS, cyToday, dutyHref, dutyOn, getDistrict } from "@/lib/duty";
+import { DISTRICTS, cyToday, dutyHref, dutyOn, fmtDay, getDistrict } from "@/lib/duty";
 import { PageHead } from "@/components/Bits";
 import { DutyView } from "@/components/DutyView";
 import { JsonLd } from "@/components/JsonLd";
@@ -13,11 +13,18 @@ export const dynamicParams = false;
 export const revalidate = 600;
 export function generateStaticParams() { return DISTRICTS.map((d) => ({ district: d.id })); }
 
+/** Keeps the title under about 65 characters: the brand goes on only when it fits. */
+function dutyTitle(name: string, date: string) {
+  const t = `Duty pharmacies in ${name} tonight, ${date}`;
+  return t.length + 17 <= 65 ? `${t} · We Love Cyprus` : t;
+}
+
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const d = getDistrict((await params).district);
   if (!d) return {};
   return {
-    title: `Pharmacies on duty tonight in ${d.name}`,
+    // dated, like the searches people make ("duty pharmacy Paphos tonight"); rebuilt every 10 minutes
+    title: { absolute: dutyTitle(d.name, fmtDay(cyToday(), { day: "numeric", month: "short" })) },
     description: `Which pharmacies are open tonight in ${d.name}, from the official Ministry of Health rota. Addresses, phone numbers, directions and today's opening hours.`,
     alternates: { canonical: dutyHref(d.id) },
   };
@@ -37,7 +44,7 @@ export default async function DutyDistrict({ params }: P) {
   return (
     <>
       <JsonLd data={ld} />
-      <PageHead title="Pharmacies on duty" crumbs={[["Home", "/"], ["Essentials", "/essentials"], ["Pharmacies on duty", "/pharmacies-on-duty"], [d.short]]}>
+      <PageHead title={<>Pharmacies on duty tonight <span className="h1-sub">{d.name} · {fmtDay(cyToday(), { weekday: "short", day: "numeric", month: "short" })}</span></>} crumbs={[["Home", "/"], ["Essentials", "/essentials"], ["Pharmacies on duty", "/pharmacies-on-duty"], [d.short]]}>
         <div className="chips" role="navigation" aria-label="Area">
           {DISTRICTS.map((x) => <Link key={x.id} className="chip stay-chip" href={dutyHref(x.id)} aria-current={x.id === d.id ? "page" : undefined}>{x.name}</Link>)}
         </div>

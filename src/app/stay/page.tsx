@@ -1,3 +1,4 @@
+import { KindIcon } from "@/components/KindIcon";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DESTINATIONS, DEST_CENTRE, photoFor } from "@/lib/data";
@@ -31,7 +32,7 @@ export default function Stay() {
                   {img ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img className="row-img" src={img} alt="" loading="lazy" decoding="async" width={52} height={52} />
-                  ) : <span className="mono" aria-hidden="true">{d.name[0]}</span>}
+                  ) : <KindIcon k="stay" size={44} />}
                   <span className="rowtxt"><strong>{d.name}</strong><span>{n} licensed places to stay</span></span>
                   <span className="chev" aria-hidden="true">›</span>
                 </Link>
