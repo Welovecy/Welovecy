@@ -1,0 +1,686 @@
+[
+ {
+  "type": "petrol",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 7.0,
+   "Organic search potential": 6.0,
+   "Shareability": 7.0,
+   "Reasons to return": 7.0,
+   "Overall visitor experience": 7.5
+  },
+  "avg": 6.7
+ },
+ {
+  "type": "buses (index, stop page)",
+  "scores": {
+   "Practical usefulness": 8.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 7.0,
+   "Organic search potential": 6.0,
+   "Shareability": 3.0,
+   "Reasons to return": 7.0,
+   "Overall visitor experience": 7.5
+  },
+  "avg": 6.7
+ },
+ {
+  "type": "pharmacies-on-duty",
+  "scores": {
+   "Practical usefulness": 8.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 4.0,
+   "Organic search potential": 7.0,
+   "Shareability": 4.0,
+   "Reasons to return": 7.0,
+   "Overall visitor experience": 8.0
+  },
+  "avg": 6.6
+ },
+ {
+  "type": "beaches index",
+  "scores": {
+   "Practical usefulness": 8.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 7.0,
+   "Organic search potential": 7.0,
+   "Shareability": 4.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 8.0
+  },
+  "avg": 6.6
+ },
+ {
+  "type": "home",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 7.0,
+   "Personalisation potential": 6.0,
+   "Organic search potential": 5.0,
+   "Shareability": 4.0,
+   "Reasons to return": 6.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 6.3
+ },
+ {
+  "type": "winter",
+  "scores": {
+   "Practical usefulness": 8.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 7.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 6.0,
+   "Shareability": 3.0,
+   "Reasons to return": 5.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 6.2
+ },
+ {
+  "type": "updates (list, item)",
+  "scores": {
+   "Practical usefulness": 8.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 5.0,
+   "Shareability": 7.0,
+   "Reasons to return": 6.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 6.2
+ },
+ {
+  "type": "explore (, events festivals christmas-markets)",
+  "scores": {
+   "Practical usefulness": null,
+   "Visual quality and premium feel": null,
+   "Ease of navigation": null,
+   "Mobile experience": null,
+   "Information accuracy and depth": null,
+   "Discoverability": null,
+   "Connection to other relevant features": null,
+   "Personalisation potential": null,
+   "Organic search potential": null,
+   "Shareability": null,
+   "Reasons to return": null,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 6.0
+ },
+ {
+  "type": "beach listing (/listing/bea-*)",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 6.0,
+   "Organic search potential": 6.0,
+   "Shareability": 6.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 6.0
+ },
+ {
+  "type": "places (place page, around page)",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 7.0,
+   "Personalisation potential": 6.0,
+   "Organic search potential": 6.0,
+   "Shareability": 5.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 7.5
+  },
+  "avg": 5.9
+ },
+ {
+  "type": "hotel listing (/listing/cy-* hotels)",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 7.0,
+   "Organic search potential": 4.0,
+   "Shareability": 5.0,
+   "Reasons to return": 5.0,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 5.8
+ },
+ {
+  "type": "aphrodite (sheet, answers)",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 7.5,
+   "Ease of navigation": 6.5,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 7.5,
+   "Organic search potential": 1.5,
+   "Shareability": 2.5,
+   "Reasons to return": 5.5,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 5.8
+ },
+ {
+  "type": "listing around page",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 7.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 7.0,
+   "Personalisation potential": 6.0,
+   "Organic search potential": 1.0,
+   "Shareability": 3.0,
+   "Reasons to return": 6.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.7
+ },
+ {
+  "type": "explore (, events, festivals, christmas-markets)",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 3.0,
+   "Personalisation potential": 3.0,
+   "Organic search potential": 6.0,
+   "Shareability": 4.0,
+   "Reasons to return": 6.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.7
+ },
+ {
+  "type": "know-before-you-go",
+  "scores": {
+   "Practical usefulness": 9.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 6.0,
+   "Shareability": 4.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.6
+ },
+ {
+  "type": "guides (index, guide)",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 7.0,
+   "Shareability": 6.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.6
+ },
+ {
+  "type": "destinations (index, area, locality)",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 8.0,
+   "Personalisation potential": 3.0,
+   "Organic search potential": 6.0,
+   "Shareability": 3.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 5.6
+ },
+ {
+  "type": "unesco",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 8.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 5.0,
+   "Shareability": 3.0,
+   "Reasons to return": 1.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.3
+ },
+ {
+  "type": "must-see",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 5.0,
+   "Shareability": 4.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 5.3
+ },
+ {
+  "type": "weather (index, month)",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 5.0,
+   "Shareability": 3.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 5.2
+ },
+ {
+  "type": "saved",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 5.0,
+   "Organic search potential": 1.0,
+   "Shareability": 4.0,
+   "Reasons to return": 6.0,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 5.1
+ },
+ {
+  "type": "living-in-cyprus",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 5.0,
+   "Shareability": 4.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 7.0
+  },
+  "avg": 5.1
+ },
+ {
+  "type": "hotels-near (beach)",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 3.0,
+   "Organic search potential": 6.0,
+   "Shareability": 3.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 5.1
+ },
+ {
+  "type": "essentials",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 4.0,
+   "Ease of navigation": 5.0,
+   "Mobile experience": 5.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 3.0,
+   "Organic search potential": 4.0,
+   "Shareability": 2.0,
+   "Reasons to return": 4.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 4.9
+ },
+ {
+  "type": "wine",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 5.0,
+   "Shareability": 3.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 4.8
+ },
+ {
+  "type": "stay (index, area)",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 4.0,
+   "Ease of navigation": 5.0,
+   "Mobile experience": 4.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 8.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 4.0,
+   "Organic search potential": 5.0,
+   "Shareability": 3.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 5.0
+  },
+  "avg": 4.8
+ },
+ {
+  "type": "practical",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 4.0,
+   "Shareability": 2.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 7.5
+  },
+  "avg": 4.8
+ },
+ {
+  "type": "pharmacy/supermarket listing",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 4.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 6.0,
+   "Personalisation potential": 4.0,
+   "Organic search potential": 1.0,
+   "Shareability": 2.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 5.5
+  },
+  "avg": 4.8
+ },
+ {
+  "type": "cyprus-history",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.5,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 3.0,
+   "Shareability": 4.0,
+   "Reasons to return": 1.0,
+   "Overall visitor experience": 7.5
+  },
+  "avg": 4.8
+ },
+ {
+  "type": "search",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 9.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 5.0,
+   "Organic search potential": 1.0,
+   "Shareability": 1.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 5.5
+  },
+  "avg": 4.7
+ },
+ {
+  "type": "distances (index, route)",
+  "scores": {
+   "Practical usefulness": 7.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 5.0,
+   "Connection to other relevant features": 3.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 4.0,
+   "Shareability": 3.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 6.0
+  },
+  "avg": 4.7
+ },
+ {
+  "type": "eat-drink (area, area/cuisine)",
+  "scores": {
+   "Practical usefulness": 4.0,
+   "Visual quality and premium feel": 5.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 5.0,
+   "Shareability": 3.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 5.5
+  },
+  "avg": 4.6
+ },
+ {
+  "type": "quiz",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.0,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 1.0,
+   "Shareability": 5.0,
+   "Reasons to return": 3.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 4.5
+ },
+ {
+  "type": "things (index, category)",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 4.0,
+   "Ease of navigation": 5.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 7.0,
+   "Connection to other relevant features": 5.0,
+   "Personalisation potential": 2.0,
+   "Organic search potential": 3.0,
+   "Shareability": 2.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 5.5
+  },
+  "avg": 4.3
+ },
+ {
+  "type": "restaurant/bar listing",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 4.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.5,
+   "Information accuracy and depth": 5.0,
+   "Discoverability": 4.0,
+   "Connection to other relevant features": 4.0,
+   "Personalisation potential": 4.0,
+   "Organic search potential": 2.0,
+   "Shareability": 4.0,
+   "Reasons to return": 2.0,
+   "Overall visitor experience": 5.5
+  },
+  "avg": 4.3
+ },
+ {
+  "type": "partners page",
+  "scores": {
+   "Practical usefulness": 6.0,
+   "Visual quality and premium feel": 7.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 6.0,
+   "Information accuracy and depth": 7.0,
+   "Discoverability": 3.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 3.0,
+   "Organic search potential": 1.0,
+   "Shareability": 3.0,
+   "Reasons to return": 1.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 4.3
+ },
+ {
+  "type": "about/list-your-business",
+  "scores": {
+   "Practical usefulness": 5.0,
+   "Visual quality and premium feel": 6.0,
+   "Ease of navigation": 6.0,
+   "Mobile experience": 7.5,
+   "Information accuracy and depth": 6.0,
+   "Discoverability": 6.0,
+   "Connection to other relevant features": 2.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 3.0,
+   "Shareability": 2.0,
+   "Reasons to return": 1.0,
+   "Overall visitor experience": 6.5
+  },
+  "avg": 4.3
+ },
+ {
+  "type": "experiences",
+  "scores": {
+   "Practical usefulness": 3.0,
+   "Visual quality and premium feel": 3.0,
+   "Ease of navigation": 4.0,
+   "Mobile experience": 5.0,
+   "Information accuracy and depth": 3.0,
+   "Discoverability": 2.0,
+   "Connection to other relevant features": 1.0,
+   "Personalisation potential": 1.0,
+   "Organic search potential": 1.0,
+   "Shareability": 1.0,
+   "Reasons to return": 1.0,
+   "Overall visitor experience": 3.0
+  },
+  "avg": 2.3
+ }
+]

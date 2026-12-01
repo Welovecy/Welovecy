@@ -1,0 +1,98 @@
+flowchart TB
+  subgraph SRC["1. Sources (official first)"]
+    direction LR
+    REG["Tourism registers<br/>hotels, venues (PDF)"]
+    OFF["Beaches, Blue Flag, EEA water,<br/>pharmacy register + duty rota"]
+    GTFS["Bus GTFS (7 feeds)<br/>+ GTFS-RT live"]
+    OSM["OSM / Overture<br/>pins, coastline, attractions"]
+    ED["Our writing: guides, places,<br/>knowledge, events, winter, updates"]
+    PART["Partners + offers<br/>(public facts only)"]
+  end
+
+  subgraph FRESH["2. Freshness jobs (GitHub Actions + scheduled tasks)"]
+    direction LR
+    J1["weekly: bus-times, fuel week"]
+    J2["monthly: osm-refresh, overture,<br/>attractions, register watcher"]
+    J3["twice daily + hourly:<br/>Island Updates, warnings"]
+    J4["daily 06:37: live check<br/>+ staleness report"]
+  end
+
+  subgraph BUILD["3. Build: one entity and edge index (npm run data / prebuild)"]
+    direction LR
+    G["build_graph.ts"]
+    ENT["entities.json<br/>id, type, name, aliases, area,<br/>ll + precision, tags, when,<br/>facts with src + checked"]
+    EDG["edges.json<br/>near, inside, bus_direct, covers,<br/>mentions, during, same_as<br/>(how + conf on every edge)"]
+    PAS["passages.json<br/>guide sections, updates, facts<br/>with one context line (BM25)"]
+    ALI["alias table<br/>towns first, Greek spellings,<br/>north list refused"]
+    SH["client shards<br/>search per type, near per area,<br/>stops, here-index"]
+    CHK{"build checks (Vitest)<br/>no dangling ids, every fact sourced,<br/>approx labelled, nothing north,<br/>stale facts flagged"}
+  end
+
+  subgraph RUN["4. Runtime readers"]
+    direction LR
+    PG["Pages (SSG + ISR)<br/>related(id, rel, n)<br/>facts-first headers"]
+    CL["Phone (no account)<br/>base, saved ids, Where am I,<br/>trip(from, to, when)"]
+    SE["Search<br/>names, intents, pages;<br/>no result: hand to Aphrodite"]
+    AP["Aphrodite /api/ask (Haiku)<br/>page brief + base + opt-in here<br/>tools: resolve, about, related,<br/>trip, passages, duty, events"]
+    LIVE["Live: MET Norway wind,<br/>GTFS-RT delays"]
+  end
+
+  subgraph EVAL["5. Evaluation and telemetry"]
+    direction LR
+    U["unit: resolver, drive bands,<br/>last bus back, no partial hits"]
+    GS["golden set (74+) on every<br/>approval-lane preview, x-wlc-test"]
+    TL["Ask telemetry: tools, missing[],<br/>no-result, corrections, cost"]
+    AR["Arrive event: src, page<br/>(UTM workaround)"]
+  end
+
+  REG --> J2
+  OSM --> J2
+  GTFS --> J1
+  OFF --> J4
+  ED --> J3
+  PART --> G
+  J1 --> G
+  J2 --> G
+  J3 --> G
+  ED --> G
+  OFF --> G
+  G --> ENT
+  G --> EDG
+  G --> PAS
+  G --> ALI
+  ENT --> SH
+  EDG --> SH
+  ENT --> CHK
+  EDG --> CHK
+  CHK -->|"pass = deploy"| PG
+  ENT --> PG
+  EDG --> PG
+  SH --> CL
+  SH --> SE
+  ENT --> AP
+  EDG --> AP
+  PAS --> AP
+  ALI --> AP
+  ALI --> SE
+  LIVE --> CL
+  LIVE --> AP
+  SE -->|"fallback"| AP
+  AP -->|"actions: set base, save,<br/>open stop, calendar"| CL
+  CL -->|"base + saved ids"| AP
+  J4 -->|"staleness"| CHK
+  AP --> TL
+  CL --> AR
+  CHK <-.-|"unit tests"| U
+  AP <-.-|"gate on preview"| GS
+  ED <-.-|"weekly: new golden rows, data gaps"| TL
+
+  classDef src fill:#EEF3F7,stroke:#5B7A90,color:#10222e
+  classDef job fill:#FFF4DC,stroke:#A86B00,color:#3d2a00
+  classDef core fill:#E3F1E8,stroke:#2F7D4F,color:#0d2a18
+  classDef run fill:#E8EEFB,stroke:#3756A8,color:#101c3d
+  classDef ev fill:#F6E8F3,stroke:#8A3B7A,color:#2e0f28
+  class REG,OFF,GTFS,OSM,ED,PART src
+  class J1,J2,J3,J4 job
+  class G,ENT,EDG,PAS,ALI,SH,CHK core
+  class PG,CL,SE,AP,LIVE run
+  class U,GS,TL,AR ev
