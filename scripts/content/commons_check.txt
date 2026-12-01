@@ -1,23 +1,12 @@
-geo:35.03414|34.0401|250
-geo:35.04059|34.03396|250
-geo:35.00674|34.06228|250
-geo:34.77343|33.46261|250
-geo:34.81944|33.60404|250
-geo:34.84725|33.62168|250
-geo:34.97883|33.70135|250
-geo:34.9697|33.8142|250
-geo:34.72846|33.34057|250
-geo:34.70761|33.12661|250
-geo:34.71269|33.15395|250
-geo:34.69383|33.08975|250
-geo:34.68628|33.06564|250
-geo:34.71734|33.2748|250
-geo:35.1844|32.69252|250
-geo:35.07501|32.31776|250
-geo:34.70272|32.52481|250
-geo:34.81308|32.39384|250
-geo:34.82453|32.38776|250
-geo:35.0439|32.4181|250
-geo:35.06327|32.46282|250
-geo:34.70111|33.10424|250
-geo:34.70889|33.13489|250
+File:Chypre Agia Trias Trinity Beach 13062014 - panoramio.jpg
+File:Beach in Protaras near hotel Anastasia 3.jpg
+File:Akamas Peninsula, Cyprus - panoramio (24).jpg
+File:Katsarka Beach in November 2021.jpg
+File:Chypre Polis Bain Aphrodite Plage - panoramio.jpg
+File:Chypre Pomos Plage - panoramio.jpg
+File:Chypre Pacchyammos Plage - panoramio.jpg
+File:Кипр, залив Лара Бей - panoramio (2).jpg
+File:Chypre Mandria Plage 19062014 - panoramio.jpg
+File:Governors Beach - panoramio - Arnold Schott (1).jpg
+File:Kissonerga beach 03.jpg
+File:PolisChrysochousBeach.JPG
