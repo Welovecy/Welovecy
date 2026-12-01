@@ -5,8 +5,9 @@ import { KindIcon } from "./KindIcon";
 import type { AroundKind } from "@/lib/types";
 import { norm } from "@/lib/text";
 
-/** One entry of /search-index.json. t: a = area, p = place or beach, h = hotel or apartment, v = restaurant, café, bar or club. */
-export interface IndexEntry { t: "a" | "p" | "h" | "v"; n: string; s: string; h: string; q: string; d?: string; m?: 1 }
+/** One entry of /search-index.json. t: a = area, p = place or beach, h = hotel or apartment, v = restaurant, café, bar or club,
+ * e = everyday place (supermarket, pharmacy, clinic, petrol, car hire), s = bus stop (from /stops-index.json). */
+export interface IndexEntry { t: "a" | "p" | "h" | "v" | "e" | "s"; n: string; s: string; h: string; q: string; d?: string; m?: 1 }
 
 let indexPromise: Promise<IndexEntry[]> | null = null;
 function loadIndex(): Promise<IndexEntry[]> {
@@ -17,6 +18,14 @@ function loadIndex(): Promise<IndexEntry[]> {
       .catch((e) => { indexPromise = null; throw e; });
   }
   return indexPromise;
+}
+/** Bus stops come in a second, smaller file once the main index is in, so the first results never wait for them. */
+let stopsPromise: Promise<IndexEntry[]> | null = null;
+function loadStopEntries(): Promise<IndexEntry[]> {
+  return (stopsPromise ??= fetch("/stops-index.json")
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((list: [string, number, number, string, string][]) => list.map(([i, , , n, to]) => ({ t: "s" as const, n, s: to ? `Bus stop · ${to}` : "Bus stop", h: `/buses/stop/${i}`, q: norm(`${n} bus stop ${to}`) })))
+    .catch((e) => { stopsPromise = null; throw e; }));
 }
 
 interface Props {
@@ -31,8 +40,8 @@ interface Props {
   idle?: ReactNode;
 }
 
-const GROUPS: [IndexEntry["t"], string, number][] = [["a", "Areas", 3], ["p", "Places and beaches", 5], ["v", "Eat, drink and nightlife", 6], ["h", "Hotels and apartments", 8]];
-const ICON: Record<IndexEntry["t"], AroundKind> = { a: "info", p: "sight", h: "stay", v: "eat" };
+const GROUPS: [IndexEntry["t"], string, number][] = [["a", "Areas", 3], ["p", "Places and beaches", 5], ["e", "Shops, pharmacies and everyday", 5], ["v", "Eat, drink and nightlife", 6], ["h", "Hotels and apartments", 8], ["s", "Bus stops", 4]];
+const ICON: Record<IndexEntry["t"], AroundKind> = { a: "info", p: "sight", h: "stay", v: "eat", e: "market", s: "bus" };
 
 export function SearchIcon({ t }: { t: IndexEntry["t"] }) {
   if (t !== "a") return <KindIcon k={ICON[t]} size={40} />;
@@ -64,8 +73,11 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
   const start = useCallback(() => {
     if (started.current) return;
     started.current = true;
-    loadIndex().then(setIndex).catch(() => { started.current = false; setFailed(true); });
-  }, []);
+    loadIndex().then((main) => {
+      setIndex(main);
+      if (scope === "all") loadStopEntries().then((st) => setIndex([...main, ...st])).catch(() => {});
+    }).catch(() => { started.current = false; setFailed(true); });
+  }, [scope]);
   useEffect(() => { if (autoFocus) start(); }, [autoFocus, start]);
 
   const nq = norm(q);

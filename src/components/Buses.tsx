@@ -4,6 +4,7 @@ import { BUS, busRoutesAt, getBusStop, spots } from "@/lib/data";
 import { nearestOf } from "@/lib/around";
 import { directionsTo, howFar } from "@/lib/geo";
 import { NextBuses } from "./NextBuses";
+import { towards } from "@/lib/stopDir";
 
 const AIRPORT: Record<string, string> = { LCA: "Larnaca Airport", PFO: "Paphos Airport" };
 
@@ -59,14 +60,14 @@ function joinWords(list: string[]) {
 /** Nearest stops in plain words. Route numbers and timetables sit behind "See routes". */
 export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL; here?: string; title?: string }) {
   const near = nearestOf(ll, spots(), "bus", 8).filter((n) => n.d <= 1.2);
-  // the same stop on both sides of the road counts once
-  const groups: { name: string; d: number; ll: LL; keys: string[]; ids: string[] }[] = [];
+  // each side of the road is its own stop, labelled by where its buses go, so nobody waits on the wrong side
+  const groups: { name: string; d: number; ll: LL; keys: string[]; ids: string[]; to: string }[] = [];
   for (const n of near) {
     const s = getBusStop(n.s.key);
     if (!s) continue;
-    const g = groups.find((x) => x.name === s.n && n.d - x.d < 0.15);
-    if (g) { g.keys = [...new Set([...g.keys, ...s.rk])]; g.ids.push(s.i); }
-    else groups.push({ name: s.n, d: n.d, ll: s.ll, keys: [...s.rk], ids: [s.i] });
+    const to = towards(s.i);
+    if (!to) continue; // last stops only: nothing leaves from here
+    groups.push({ name: s.n, d: n.d, ll: s.ll, keys: [...s.rk], ids: [s.i], to });
   }
   return (
     <section className="wrap" id="buses" aria-labelledby="h-buses">
@@ -79,11 +80,12 @@ export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL
             const routes = busRoutesAt(g.keys);
             const places = servedPlaces(routes, here);
             return (
-              <div key={g.name + g.d} className="stop">
+              <div key={g.ids[0]} className="stop">
                 <div className="stop-head">
                   <span className="mono k k-bus" aria-hidden="true" style={{ background: "var(--k-bus)" }}>BUS</span>
                   <div style={{ minWidth: 0 }}>
                     <p className="stop-name">{g.name}</p>
+                    <p className="stop-dir">{g.to}</p>
                     <p className="muted small">{howFar(g.d)}</p>
                   </div>
                   <a className="dirlink" href={directionsTo(g.ll)} target="_blank" rel="noopener noreferrer" aria-label={`Walking directions to ${g.name}`}>

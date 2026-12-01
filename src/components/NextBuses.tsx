@@ -68,7 +68,9 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
                 <span className="nb-to">{d.to}</span>
                 <span className="nb-right">
                   <span className={`nb-when${d.at + (d.late ?? 0) - clock!.mins < 60 ? " soon" : ""}`}><span key={whenText(d.at + (d.late ?? 0), clock!.mins)} className="t-subtle">{whenText(d.at + (d.late ?? 0), clock!.mins)}</span></span>
-                  {d.late !== undefined ? <span className={`nb-live${d.late >= 3 ? " late" : ""}`}><i aria-hidden="true" />{lateText(d.late)}</span> : null}
+                  {d.late !== undefined
+                    ? <span className={`nb-live${d.late >= 3 ? " late" : ""}`}><i aria-hidden="true" />Live · {lateText(d.late)}</span>
+                    : <span className="nb-live nb-sched">Timetable</span>}
                 </span>
               </li>
             ))
@@ -76,7 +78,7 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
             ? <li className="nb-empty">{failed ? "No departures listed for this stop." : outOfDate ? "We're updating the timetable. Check the operator's timetable for now." : "No buses due from here for a while. Check the timetable for tomorrow."}</li>
             : rows.map((_, i) => <li key={i} className="nb-row nb-ghost" aria-hidden="true"><span className="busnum nb-num" /><span className="nb-to" /><span className="nb-when" /></li>)}
       </ol>
-      {note ? <p className="nb-note">Times from the official timetable, with live delays where the bus is reporting. Buses can still run late.</p> : null}
+      {note ? <p className="nb-note">“Timetable” is the official scheduled time at this stop. “Live” means the bus is reporting where it is, so the time includes its delay.</p> : null}
     </div>
   );
 }

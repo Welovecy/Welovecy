@@ -8,6 +8,7 @@ import { AroundBlock } from "@/components/AroundBlock";
 import { FromBase } from "@/components/FromBase";
 import { directionsTo } from "@/lib/geo";
 import { NextBuses } from "@/components/NextBuses";
+import { towards } from "@/lib/stopDir";
 
 type P = { params: Promise<{ id: string }> };
 /** 4,800 stops: each page renders on first visit, then stays cached. */
@@ -16,13 +17,14 @@ export function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = getBusStop((await params).id);
-  return s ? { title: `${s.n} bus stop`, description: `Bus routes that call at ${s.n}, with directions and what's nearby.`, robots: { index: false } } : {};
+  return s ? { title: `${s.n} bus stop`, description: `Next buses and routes from ${s.n}${towards(s.i) ? ` (${towards(s.i).toLowerCase()})` : ""}, with directions and what's nearby.`, robots: { index: false } } : {};
 }
 
 export default async function BusStopPage({ params }: P) {
   const s = getBusStop((await params).id);
   if (!s) notFound();
   const routes = busRoutesAt(s.rk);
+  const to = towards(s.i, 3);
   return (
     <>
       <div className="wrap">
@@ -30,6 +32,7 @@ export default async function BusStopPage({ params }: P) {
         <div className="around-head">
           <p className="eyebrow">Bus stop{s.g && s.g !== s.n ? ` · ${s.g}` : ""}</p>
           <h1>{s.n}</h1>
+          <p className="stop-dir big">{to || "Last stop: buses end their journey here"}</p>
           <FromBase ll={s.ll} />
           <div className="actions">
             <a className="btn btn-primary" href={directionsTo(s.ll)} target="_blank" rel="noopener noreferrer">Walking directions</a>
