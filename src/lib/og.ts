@@ -14,6 +14,7 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/must-see": { title: "Must-see Cyprus", eyebrow: "Sights worth the trip", img: photoFor("place-kourion")?.u, chips: [] },
   "/around": { title: "What's around your hotel", eyebrow: "Beaches, food, pharmacies and buses, by walk or drive", chips: [] },
   "/petrol": { title: "Petrol near you", eyebrow: "The nearest stations by drive time", chips: [] },
+  "/christmas-markets": { title: "Christmas markets in Cyprus", eyebrow: "Villages, squares and fairs, with dates", tint: "#2F4A3A", chips: ["Christmas 2026"] },
   "/pharmacies-on-duty": { title: "Pharmacies on duty tonight", eyebrow: "From the official rota", chips: [] },
   "/know-before-you-go": { title: "Know before you go", eyebrow: "Checked facts for visiting Cyprus", chips: [] },
   "/living-in-cyprus": { title: "Living in Cyprus", eyebrow: "Residence, health, driving, bills and schools", chips: [] },

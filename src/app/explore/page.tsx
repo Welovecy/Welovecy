@@ -3,7 +3,8 @@ import Link from "next/link";
 import { DESTINATIONS, photoFor } from "@/lib/data";
 import { Photo } from "@/components/Photo";
 import { ExploreTabs, ThisWeekend, Tiles } from "@/components/Explore";
-import { FEATURE } from "@/lib/explore";
+import { featuresOn } from "@/lib/explore";
+import { FeatureSlides } from "@/components/FeatureSlides";
 import { overlaps, upcoming, weekend } from "@/lib/events";
 import { addDays, cyToday } from "@/lib/duty";
 
@@ -25,15 +26,7 @@ export default function Explore() {
       <h1 className="ex-h1">Explore Cyprus</h1>
       <ExploreTabs on="places" />
 
-      <Link href={FEATURE.href} className="ex-feature">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={FEATURE.img} alt={FEATURE.alt} fetchPriority="high" width={1600} height={900} />
-        <span className="ex-feature-txt">
-          <span className="ex-feature-eye">{FEATURE.eyebrow}</span>
-          <b>{FEATURE.title}</b>
-          <span className="ex-feature-cta">{FEATURE.cta} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
-        </span>
-      </Link>
+      <FeatureSlides slides={featuresOn(today)} />
 
       <Tiles />
       <ThisWeekend events={thisWeekend} days={days} />
