@@ -12,6 +12,10 @@ export interface Feature {
   cta: string;
   img?: string;
   alt?: string;
+  /** a smaller copy for phones, 900px wide */
+  small?: string;
+  /** CSS object-position for the photo, so the subject stays in a wide crop */
+  pos?: string;
   /** background when there is no photo */
   tone?: string;
   /** where a timely claim comes from, shown under the slides */
@@ -29,8 +33,10 @@ export const FEATURES: Feature[] = [
     line: "The season's first snow fell on the peaks overnight from 30 November, and more is forecast this week.",
     href: "/places/troodos-square",
     cta: "Plan a snow day",
-    img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg/1280px-Troodos_in_winter%2C_Cyprus_-_panoramio_%286%29.jpg",
-    alt: "Snow on the pine forest slopes near Troodos Square",
+    img: "/img/explore/feature-snow.jpg",
+    small: "/img/explore/feature-snow-900.jpg",
+    alt: "Deep snow under the pine trees on Troodos, with a clear blue sky",
+    pos: "50% 55%",
     src: { t: "Department of Meteorology forecast, via Politis", u: "https://en.politis.com.cy/news/environment/1077331/cold-snap-to-follow-storm-argos-as-snow-possible-on-troodos-peaks" },
     until: "2026-12-06",
   },
@@ -41,7 +47,11 @@ export const FEATURES: Feature[] = [
     line: "Nine Christmas villages in the hills and markets in the town squares, with every date.",
     href: "/christmas-markets",
     cta: "See every market",
-    tone: "linear-gradient(135deg,#1F3B2D 0%,#2F5A40 55%,#7A2E2A 130%)",
+    img: "/img/explore/feature-christmas.jpg",
+    small: "/img/explore/feature-christmas-900.jpg",
+    alt: "The giant lit Christmas tree at the Paralimni Christmas market at night",
+    pos: "50% 22%",
+    tone: "#1F3B2D",
     until: "2027-01-06",
   },
   {

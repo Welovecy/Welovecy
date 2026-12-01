@@ -41,7 +41,7 @@ export function FeatureSlides({ slides }: { slides: Feature[] }) {
             style={f.img ? undefined : { background: f.tone }} onClick={() => { try { track("Feature", { id: f.id, slot: String(i + 1) }); } catch {} }}>
             {f.img ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={f.img} alt={f.alt ?? ""} fetchPriority={i === 0 ? "high" : "low"} loading={i === 0 ? "eager" : "lazy"} width={1600} height={900} />
+              <img src={f.img} srcSet={f.small ? `${f.small} 900w, ${f.img} 1932w` : undefined} sizes={f.small ? "(max-width: 759px) 92vw, 1180px" : undefined} alt={f.alt ?? ""} style={f.pos ? { objectPosition: f.pos } : undefined} fetchPriority={i === 0 ? "high" : "low"} loading={i === 0 ? "eager" : "lazy"} width={1600} height={900} />
             ) : <span className="fs-glow" aria-hidden="true" />}
             <span className="ex-feature-txt">
               <span className="ex-feature-eye">{f.eyebrow}</span>
