@@ -1667,6 +1667,248 @@
      "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/metamorfosis-tou-sotiros-church/"
     }
    ]
+  },
+  "idalion": {
+   "why": "The hilltop capital of an ancient kingdom near Nicosia, with a modern visitor centre for its finds.",
+   "features": [
+    "An ancient kingdom that flourished until the mid-5th century BC, when the Phoenician kings of Kition took it.",
+    "A museum and visitor centre showing finds from the site.",
+    "Many of its finds are now in major museums around the world."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Monday to Friday 08:30 to 16:00. Closed weekends and public holidays.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Wheelchair accessible.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Ancient Idalion Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/ancient-idalion-archaeological-site/"
+    }
+   ]
+  },
+  "tamassos": {
+   "why": "An ancient city with a temple of Aphrodite and two royal tombs, in the foothills south-west of Nicosia.",
+   "features": [
+    "The temple of Aphrodite, with a sanctuary and altar from around 600 to 475 BC.",
+    "Two royal tombs.",
+    "Part of the city's fortifications."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Monday to Friday. 16 Sep to 15 Apr 08:30 to 16:00, 16 Apr to 15 Sep 09:30 to 17:00. Closed weekends and public holidays.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Wheelchair accessible.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Tamasos Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/tamasos-archaeological-site-2/"
+    }
+   ]
+  },
+  "baths-of-aphrodite": {
+   "why": "A shaded natural grotto where, the story goes, Aphrodite bathed and Adonis fell in love with her.",
+   "features": [
+    "A natural grotto under an old fig tree, past Latsi harbour towards the tip of Akamas.",
+    "Legend says Adonis stopped to drink here while hunting and fell for Aphrodite.",
+    "A botanical garden beside the grotto. An audio guide is available."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open area.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 30 minutes, longer with a walk (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Baths of Aphrodite",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/baths-of-aphrodite/"
+    }
+   ]
+  },
+  "avakas-gorge": {
+   "why": "A gorge on the Akamas coast, with the last stretch walked in the stream bed.",
+   "features": [
+    "A 1.2 km trail along the Avgas river through Pegeia state forest, about 45 minutes, grade 1 to 2.",
+    "A Natura 2000 area, home to the endangered Akamas centaury, found only in Cyprus.",
+    "The last stretch runs in the stream, which usually flows all year."
+   ],
+   "practical": [
+    [
+     "Status",
+     "Visit Cyprus lists the trail as temporarily closed. Check before you go.",
+     false
+    ],
+    [
+     "Getting there",
+     "From Agios Georgios Pegeias take the Toxeftra road for 2.5 km, then head inland where Toxeftra Bay begins.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1.5 hours there and back (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Avakas Gorge nature trail",
+     "u": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/"
+    }
+   ]
+  },
+  "famagusta-gate": {
+   "why": "A great vaulted Venetian gate in the old city walls, now a free cultural centre.",
+   "features": [
+    "Designed in 1567 by Giulio Savorgnano as part of the Venetian walls, first called Porta Giuliana.",
+    "Renamed because it opened onto the road to Famagusta, then the island's main port.",
+    "The Nicosia Municipal Multicultural Centre fills the vaulted passage and two side rooms."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Monday to Friday. October to April 10:00 to 13:00 and 16:00 to 19:00, May to September 10:00 to 13:00 and 17:00 to 20:00. Closed weekends and public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 30 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Famagusta Gate (Pyli Ammochostou)",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/"
+    }
+   ]
+  },
+  "laiki-geitonia": {
+   "why": "A few car-free lanes of restored old houses in the walled city, good for a slow walk and lunch.",
+   "features": [
+    "Houses from the 18th century, restored as homes, shops, tavernas and craft workshops.",
+    "A pedestrian neighbourhood inside the Venetian walls.",
+    "200 metres east of Eleftheria Square."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open area. Shop and taverna hours vary.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Laiki Geitonia",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/laiki-geitonia-traditional-neighbourhood/"
+    }
+   ]
+  },
+  "agios-georgios-pegeia": {
+   "why": "Early Christian ruins on a clifftop by the sea, next to a small medieval chapel.",
+   "features": [
+    "Three Early Christian basilicas, a baptistery and a 6th-century bath.",
+    "A rock-cut cemetery along the cliff edge.",
+    "A small chapel of Agios Georgios from the late 13th or early 14th century."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Daily. Visit Cyprus lists 16 Apr to 15 Sep 08:30 to 16:00 and 16 Sep to 15 Apr 09:30 to 17:00. Closed on public holidays. Check before you go.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Partly accessible.",
+     false
+    ],
+    [
+     "Getting there",
+     "Pegeia, 11 km north of Paphos.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Agios Georgios Pegeia Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/agios-georgios-pegeia-archaeological-site-2/"
+    }
+   ]
   }
  }
 }
