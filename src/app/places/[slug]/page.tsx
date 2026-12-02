@@ -12,6 +12,7 @@ import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/component
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { DirectBuses } from "@/components/DirectBuses";
 import { ContribPhotos } from "@/components/ContribCredit";
+import { BeachNotes } from "@/components/BeachNotes";
 import { slidesFor } from "@/lib/contributors";
 import { UpdateTile } from "@/components/Updates";
 import { card, updatesFor } from "@/lib/updates";
@@ -93,6 +94,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           {p.unesco ? <p className="dfine">One of the sites in the <Link href={`/unesco#${p.unesco}`}>{UNESCO_NAMES[p.unesco]}</Link> World Heritage property.</p> : null}
         </div>
         {p.ll ? <DirectBuses ll={p.ll} name={p.name} /> : null}
+        {beach ? <BeachNotes r={beach} area={d.name} /> : null}
         {beach ? <Facilities list={beach.fac ?? []} /> : null}
         {beach ? <InfoList rows={beachFacts(beach).filter(([l]) => l !== "Facilities" && l !== "Blue Flag" && l !== "Shore")} title="Good to know" /> : null}
         <InfoList rows={beach ? p.practical.filter(([l]) => !["Facilities", "Lifeguards", "Accessibility"].includes(l)) : p.practical} title="Practical" />

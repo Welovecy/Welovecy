@@ -1,0 +1,21 @@
+/* Beaches pack: notes on each beach page and the list pages (kept out of globals.css on purpose) */
+.bn{display:grid;gap:16px}
+.bn-desc{margin:0;font-size:17px;line-height:1.55}
+.bn-kids{display:grid;gap:6px}
+.bn-kids-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bn-kids-top h2{margin:0;font-size:18px}
+.bn-v{background:var(--accent-soft);color:var(--accent)}
+.bn-v.care{background:var(--gold-soft,#F6ECD6);color:var(--gold,#9A6B12)}
+.bn-v.older{background:var(--surface);color:var(--muted)}
+.bn-kids p{margin:0;line-height:1.5}
+.bn-basis{font-size:13px;color:var(--muted)}
+.bn-water{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
+.bl-thumb{width:56px;height:56px;border-radius:12px;object-fit:cover;flex:none;background:var(--surface)}
+.bl-ico{width:56px;height:56px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--accent-soft)}
+.bl-caps{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.bl-links{display:flex;flex-wrap:nowrap;gap:8px;margin-bottom:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.bl-links::-webkit-scrollbar{display:none}
+.bl-links .chip{flex:none;white-space:nowrap}
+.bl-note{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
+.bl-col{display:grid;gap:22px;padding-block:8px 32px}
+@media (min-width:900px){.bl-col,.bn{max-width:760px}}

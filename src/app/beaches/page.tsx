@@ -5,6 +5,8 @@ import { DESTINATIONS, POIS, getDest, getPlace, listingHref, photoFor, placeForP
 import { DEST_CENTRE } from "@/lib/centres";
 import { CLIMATE, CLIMATE_SOURCE } from "@/lib/weather";
 import { Crumbs } from "@/components/Bits";
+import { BeachListLinks } from "@/components/BeachList";
+import { AREA_NAME, beachAreas } from "@/lib/beachLists";
 import { BeachExplorer, type Beach, type AreaInfo } from "@/components/BeachExplorer";
 import type { DestId } from "@/lib/types";
 
@@ -46,6 +48,7 @@ export default function Beaches() {
         <Crumbs items={[["Home", "/"], ["Beaches"]]} />
         <h1 className="bx-title">Find your beach.</h1>
         <p className="bx-lead">{beaches.length} beaches across the Republic of Cyprus. Tap the map, pick what matters, and see the closest first.</p>
+        <BeachListLinks here="/beaches" areas={beachAreas().map((d) => ({ d, name: AREA_NAME[d] }))} />
       </section>
       <section className="wrap bx-wrap">
         <BeachExplorer beaches={beaches} areas={areas} month={month} />

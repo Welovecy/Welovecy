@@ -14,6 +14,7 @@ import { monthIndex } from "./months";
 import { MONTHS } from "./weather";
 import { thisWeekend } from "./weekend";
 import { tripStops } from "./trip";
+import { AREA_NAME, beachAreas, blueFlag, forFamilies, inArea } from "./beachLists";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
@@ -75,6 +76,14 @@ export function ogFor(path: string): OgCard {
     };
   }
   if (SECTIONS[p]) return { tint: "#2E6E8E", ...SECTIONS[p], img: big(SECTIONS[p].img) };
+  if (p === "/beaches/blue-flag") return { title: "Blue Flag beaches in Cyprus", eyebrow: `${blueFlag().length} beaches · 2026`, img: photoFor("place-nissi")?.u, tint: "#2E6E8E", chips: ["Blue Flag 2026", "By area"] };
+  if (p === "/beaches/for-families") return { title: "Beaches for families", eyebrow: `${forFamilies().length} with lifeguards and sand`, img: photoFor("place-fig-tree-bay")?.u, tint: "#2E6E8E", chips: ["Lifeguards", "Sandy"] };
+  if (seg[0] === "beaches" && seg[1] && AREA_NAME[seg[1]] && beachAreas().includes(seg[1])) {
+    const b = seg[1];
+    const list = inArea(b);
+    const lead = list.find((r) => r.bf && photoFor(`beach-${r.i}`)) ?? list.find((r) => photoFor(`beach-${r.i}`));
+    return { title: `Beaches in ${AREA_NAME[b]}`, eyebrow: `${list.length} beaches · ${list.filter((r) => r.bf).length} Blue Flag`, img: lead ? photoFor(`beach-${lead.i}`)?.u : undefined, tint: "#2E6E8E", chips: [] };
+  }
   if (p === "/this-weekend") {
     const w = thisWeekend();
     const f = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });

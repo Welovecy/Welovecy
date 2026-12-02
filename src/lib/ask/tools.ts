@@ -730,6 +730,10 @@ export function pageContext(path?: string): string {
   if (p.startsWith("/know-before-you-go") || p.startsWith("/living-in-cyprus")) return said("our checked facts for visitors and residents", [], "Call know first.");
   const cm = /^\/contributors\/([^/]+)/.exec(p);
   if (cm) { const c = getContributor(cm[1]); if (c) return said(`the profile of ${c.name}, a Founding Contributor`, [c.area], "If they ask about places in it, use our pages for those places."); }
+  if (p === "/beaches/blue-flag") return said("the list of Blue Flag beaches for 2026", [], "Suggest from Blue Flag beaches first (find_places kind beach).");
+  if (p === "/beaches/for-families") return said("the list of beaches for families (lifeguards in season and sand)", [], "Suggest from beaches with lifeguards and sand first.");
+  const bm = /^\/beaches\/([a-z]+)$/.exec(p);
+  if (bm && getDest(bm[1])) return said(`the beaches in ${getDest(bm[1])!.name}`, [], "Suggest beaches in that area first.");
   if (p === "/beaches") return said("the list of beaches");
   if (p.startsWith("/must-see")) return said("the must-see sights");
   return "";

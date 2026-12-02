@@ -22,6 +22,7 @@ import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { ContribPhotos } from "@/components/ContribCredit";
+import { BeachNotes } from "@/components/BeachNotes";
 import { slidesFor } from "@/lib/contributors";
 import { beachFacts } from "@/components/BeachFacts";
 import { SeasonBanner } from "@/components/Season";
@@ -151,6 +152,7 @@ function PoiView({ id }: { id: string }) {
         ) : null}
         {r.k === "health" ? <p className="dnote">In an emergency call <strong>112</strong> or <strong>199</strong>.</p> : null}
         {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <DirectBuses ll={r.ll} name={r.n} /> : null}
+        {isBeach ? <BeachNotes r={r} area={getDest(r.d)?.name} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
         <InfoList rows={facts} title={isBeach ? "Good to know" : "Details"} />
         {near ? <Link className="dcard" href={hotelsNearHref(near.slug)}><b>Hotels near {r.n}</b><span>Places to stay within an easy walk</span><i aria-hidden="true">›</i></Link> : null}
