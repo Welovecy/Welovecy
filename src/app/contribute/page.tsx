@@ -4,11 +4,13 @@ import { AppHead } from "@/components/Bits";
 import { ContributeForm, type PlaceOpt } from "@/components/ContributeForm";
 import { PLACES, POIS, getDest } from "@/lib/data";
 import { spotsLeft } from "@/lib/contributors";
+import { ogMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Become a Founding Contributor",
   description: "Your best photos of Cyprus, on your own profile, credited on the places they show. Twenty founding spots.",
   robots: { index: false, follow: true },
+  openGraph: ogMeta("/contribute"),
   alternates: { canonical: "/contribute" },
 };
 

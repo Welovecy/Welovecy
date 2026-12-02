@@ -84,6 +84,11 @@ export function ogFor(path: string): OgCard {
     return { title: "Founding Contributors", eyebrow: "Cyprus through our community's eyes", img: c ? coverOf(c)?.f : undefined, tint: "#9A6B12", chips: [`${spotsLeft()} of ${SPOTS} spots left`] };
   }
   const [a, b] = seg;
+  if (a === "contribute") {
+    const first = CONTRIBUTORS[0];
+    const left = spotsLeft();
+    return { title: "Become a Founding Contributor", eyebrow: `${left} of ${SPOTS} spots left · We Love Cyprus`, img: first ? coverOf(first)?.f : undefined, tint: "#2E6E8E", chips: ["Your own profile", "Your name on the places"] };
+  }
   if (a === "contributors" && b) {
     const c = getContributor(b);
     if (c) return { title: `${c.name}'s Cyprus`, eyebrow: `${badge(c)} · ${c.area}`, img: coverOf(c)?.f, tint: "#2E6E8E", chips: [`${c.photos.length} photo${c.photos.length === 1 ? "" : "s"}`] };
