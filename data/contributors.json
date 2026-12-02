@@ -1,1 +1,78 @@
-{ "spots": 20, "people": [] }
+{
+ "spots": 20,
+ "people": [
+  {
+   "slug": "pearl",
+   "no": 1,
+   "name": "Pearl",
+   "area": "East Coast",
+   "bio": "Owner of ‘We Love Cyprus Group’",
+   "ig": "welovecyprus",
+   "avatar": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/avatar",
+   "cover": 2,
+   "joined": "2026-12-02",
+   "photos": [
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/1",
+     "w": 1536,
+     "h": 2048,
+     "where": "Tochni village"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/2",
+     "w": 1536,
+     "h": 2048,
+     "at": "place-makronissos"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/3",
+     "w": 2048,
+     "h": 1536,
+     "at": "place-sea-caves"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/4",
+     "w": 2048,
+     "h": 1536,
+     "at": "place-sea-caves"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/5",
+     "w": 1536,
+     "h": 2048,
+     "at": "place-konnos"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/6",
+     "w": 2048,
+     "h": 1536,
+     "at": "place-konnos"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/7",
+     "w": 1536,
+     "h": 2048,
+     "at": "beach-bea-00986"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/8",
+     "w": 2048,
+     "h": 1536,
+     "at": "poi-att-camel-park"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/9",
+     "w": 1536,
+     "h": 2048,
+     "at": "place-fig-tree-bay"
+    },
+    {
+     "f": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/10",
+     "w": 1536,
+     "h": 2048,
+     "at": "place-fig-tree-bay"
+    }
+   ]
+  }
+ ]
+}
