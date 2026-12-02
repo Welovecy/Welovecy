@@ -994,6 +994,365 @@
      "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/maa-palaeokastro-archaeological-site-and-museum/"
     }
    ]
+  },
+  "kykkos": {
+   "why": "The island's best-known monastery, high in the Troodos forest, with a rich museum of icons and treasures.",
+   "features": [
+    "An icon of the Virgin Mary attributed to Saint Luke, sent by Emperor Alexios I Komnenos and kept in a tortoiseshell and mother-of-pearl shrine.",
+    "Archbishop Makarios III, the first President of Cyprus, served here as a novice.",
+    "A museum of icons, church vessels, manuscripts and Cypriot antiquities."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "November to May 10:00 to 16:00, June to October 10:00 to 18:00. Closed on public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Monastery free. Museum €5, groups €3 each.",
+     false
+    ],
+    [
+     "Getting there",
+     "In the Marathasa valley, 13 km from Pedoulas, about 1,318 m up.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1.5 hours with the museum (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kykkos Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/"
+    },
+    {
+     "t": "Visit Cyprus: Museum of Kykkos Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/museum-of-kykkos-monastery/"
+    }
+   ]
+  },
+  "stavrovouni": {
+   "why": "A monastery on a rocky peak 750 m up, said to be founded by St Helena. Men only inside.",
+   "features": [
+    "Tradition says St Helena founded it in the 4th century and left a piece of the Holy Cross.",
+    "The monks follow strict rules like those of Mount Athos.",
+    "A festival for the Raising of the Holy Cross every 14 September."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "September to March 07:00 to 11:00 and 14:00 to 17:00. April to August 07:00 to 12:00 and 15:00 to 19:00. Closed on public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Who can go in",
+     "Men only. Women aren't allowed inside the monastery.",
+     false
+    ],
+    [
+     "Rules",
+     "No cameras or video. Men must be dressed modestly.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Stavrovouni Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/stavrovouni-monastery/"
+    }
+   ]
+  },
+  "machairas": {
+   "why": "A royal monastery in the pine forest of the Machairas valley, built round a cave where hermits found an old icon.",
+   "features": [
+    "Built where the hermits Ignatios and Neophytos found the cave and icon around 1145.",
+    "The icon of the Virgin of Machairas, attributed to Saint Luke. The name comes from machairi, the Greek for knife.",
+    "Old books, manuscripts and icons in the restored vestry basement."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Monday to Friday 09:30 to 18:00, except Wednesdays. Saturday and Sunday 06:30 to 18:00.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Rules",
+     "No photos or video.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Machairas Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/machairas-monastery/"
+    }
+   ]
+  },
+  "chrysorrogiatissa": {
+   "why": "A hillside monastery above Paphos that still makes its own wine.",
+   "features": [
+    "Founded in 1152 by the monk Ignatios. The present church dates from 1770.",
+    "An old winery making vintage wines.",
+    "A gold and silver-plated icon of the Virgin believed to be by Saint Luke, and a treasury of icons."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "May to August 09:30 to 12:30 and 13:30 to 18:30. September to April 10:00 to 12:30 and 13:30 to 16:00. Treasury on request.",
+     false
+    ],
+    [
+     "Entry",
+     "Free. Donations welcome.",
+     false
+    ],
+    [
+     "Getting there",
+     "37 km north-east of Paphos.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Chrysorrogiatissa Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/chrysorrogiatissa-monastery/"
+    }
+   ]
+  },
+  "trooditissa": {
+   "why": "A working monastery in the pines between Platres and Prodromos. The church is open, the rest is for prayer.",
+   "features": [
+    "The present church was built in 1731.",
+    "A silver-leaf icon of the Virgin said to come from Asia Minor, prayed to by couples hoping for a child.",
+    "Set among pine trees on the southern slopes of Troodos."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Church only, daily 09:00 to 12:00 and 14:00 to 16:00. Closed on public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Wheelchair accessible.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 30 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Trooditissa Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/trooditissa-monastery/"
+    }
+   ]
+  },
+  "timios-stavros-omodos": {
+   "why": "The heart of Omodos: a monastery on the cobbled square of one of the prettiest wine villages.",
+   "features": [
+    "Old icons and fine woodcarving.",
+    "On the cobbled square, which holds the Holy Cross fair every 14 September.",
+    "A medieval wine press and local wineries a short walk away."
+   ],
+   "practical": [
+    [
+     "Time to allow",
+     "About 45 minutes, longer with the village (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Omodos village",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/omodos-village-2/"
+    }
+   ]
+  },
+  "agios-neophytos": {
+   "why": "A cave cell cut into the hillside by a 12th-century hermit, covered in Byzantine paintings.",
+   "features": [
+    "Founded in the second half of the 12th century by Neophytos, a Cypriot recluse and writer.",
+    "The Enkleistra, his cave cell, with frescoes from the 12th to 15th centuries.",
+    "A church with 16th-century icons and a museum of relics and icons."
+   ],
+   "practical": [
+    [
+     "Entry fee",
+     "€2 for the museum and the Enkleistra.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Agios Neophytos Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-neophytos-monastery/"
+    },
+    {
+     "t": "Visit Cyprus: Agios Neophytos Monastery Museum",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/agios-neophytos-monastery-museum/"
+    }
+   ]
+  },
+  "platres": {
+   "why": "The classic Troodos hill village, about 1,100 m up, with forest trails and one of the island's highest waterfalls nearby.",
+   "features": [
+    "About 1,100 metres above sea level, among pine forest.",
+    "Caledonia waterfall, one of the highest in Cyprus, named after Scottish or English visitors in 1878.",
+    "The poet Giorgos Seferis wrote about Platres in one of his best-known poems."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open village.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day with a walk (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Platres village",
+     "u": "https://www.visitcyprus.com/places-to-go/villages/platres-village-3/"
+    }
+   ]
+  },
+  "kakopetria": {
+   "why": "A protected old quarter of stone lanes and wooden balconies in the Solea valley, with a painted church nearby.",
+   "features": [
+    "The old quarter, protected as cultural heritage, with restored stone houses and wooden balconies.",
+    "The Mylos tis Gonias watermill, grinding grain from 1754 and restored in 1980.",
+    "Agios Nikolaos tis Stegis, about 5 km away, with murals from the 11th to the 17th century."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open village.",
+     false
+    ],
+    [
+     "Time to allow",
+     "2 to 3 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kakopetria village",
+     "u": "https://www.visitcyprus.com/places-to-go/villages/kakopetria-village-3/"
+    }
+   ]
+  },
+  "kalopanagiotis": {
+   "why": "A Marathasa valley village with sulphur springs, an old stone bridge and a UNESCO-listed monastery across the river.",
+   "features": [
+    "The Monastery of Agios Ioannis Lampadistis, on the UNESCO list, with frescoes from the 9th to the 15th century.",
+    "A 16th-century Venetian stone bridge, long the only way across to the monastery.",
+    "Sulphur springs, and the Kykko watermill, a listed monument."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open village.",
+     false
+    ],
+    [
+     "Getting there",
+     "About 70 km from Nicosia.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kalopanagiotis village",
+     "u": "https://www.visitcyprus.com/places-to-go/villages/kalopanagiotis-village-3/"
+    }
+   ]
+  },
+  "agios-ioannis-lampadistis": {
+   "why": "Three churches under one wooden roof, painted over five centuries. One of the richest of the Troodos painted churches.",
+   "features": [
+    "Agios Irakleidios, built in the 11th century, with frescoes from the 13th and 16th centuries.",
+    "A Latin chapel with the most complete set of Italo-Byzantine paintings in Cyprus.",
+    "An old wooden templon carved with a Lusignan lion and a Byzantine eagle."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "16 Apr to 15 Sep Tuesday to Saturday 10:00 to 13:00 and 14:00 to 17:30, Sunday 11:00 to 16:30. 16 Sep to 15 Apr Tuesday to Saturday 10:00 to 16:30, Sunday 11:00 to 16:30. Closed Mondays and public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Church free. Byzantine museum €1.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Entrance ramp.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Agios Ioannis Lampadistis Church",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-ioannis-lampadistis-church/"
+    }
+   ]
   }
  }
 }
