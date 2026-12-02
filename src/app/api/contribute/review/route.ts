@@ -1,4 +1,5 @@
 import { get, list } from "@vercel/blob";
+import sharp from "sharp";
 
 /**
  * Submissions waiting for review, for the team only. It answers only on our *.vercel.app addresses,
@@ -15,6 +16,27 @@ export async function GET(req: Request) {
   const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(":")[0];
   if (!OK_HOST.test(host)) return new Response("Not found", { status: 404 });
   const u = new URL(req.url);
+  // one contact sheet of a submission's photos, numbered, small enough to look at; plus each photo's size
+  const sheet = u.searchParams.get("sheet");
+  if (sheet) {
+    if (!/^[0-9a-f-]{36}$/.test(sheet)) return new Response("Bad id", { status: 400 });
+    const names = ["avatar", ...Array.from({ length: 10 }, (_, i) => String(i + 1))];
+    const cell = 240, cols = 4;
+    const tiles: { name: string; buf: Buffer; w: number; h: number }[] = [];
+    for (const name of names) {
+      const r = await get(`submissions/${sheet}/${name}.jpg`, { access: "private" }).catch(() => null);
+      if (!r?.stream) continue;
+      const raw = Buffer.from(await new Response(r.stream).arrayBuffer());
+      const meta = await sharp(raw).rotate().metadata();
+      const label = Buffer.from(`<svg width="${cell}" height="${cell}"><rect x="0" y="0" width="64" height="30" fill="#000" opacity="0.7"/><text x="8" y="22" font-size="20" font-family="sans-serif" fill="#fff">${name === "avatar" ? "face" : name}</text></svg>`);
+      const buf = await sharp(raw).rotate().resize(cell, cell, { fit: "cover" }).composite([{ input: label }]).jpeg({ quality: 70 }).toBuffer();
+      tiles.push({ name, buf, w: meta.autoOrient?.width ?? meta.width ?? 0, h: meta.autoOrient?.height ?? meta.height ?? 0 });
+    }
+    const rows = Math.ceil(tiles.length / cols);
+    const img = await sharp({ create: { width: cols * cell, height: rows * cell, channels: 3, background: "#ffffff" } })
+      .composite(tiles.map((t, i) => ({ input: t.buf, left: (i % cols) * cell, top: Math.floor(i / cols) * cell }))).jpeg({ quality: 70 }).toBuffer();
+    return Response.json({ sizes: tiles.map(({ name, w, h }) => ({ name, w, h })), b64: img.toString("base64") }, { headers: { "cache-control": "private, no-store" } });
+  }
   const file = u.searchParams.get("file");
   if (file) {
     if (!FILE.test(file)) return new Response("Bad file", { status: 400 });

@@ -10,8 +10,9 @@ describe("Founding Contributors data", () => {
     expect(new Set(nos).size).toBe(nos.length);
     for (const n of nos) expect(n >= 1 && n <= SPOTS).toBe(true);
   });
-  it("every photo and face is a file we host", () => {
+  it("every photo and face is a file we host or an approved private photo", () => {
     for (const c of CONTRIBUTORS) for (const f of [c.avatar, ...c.photos.map((p) => p.f)]) {
+      if (f.startsWith("/api/cimg/")) { expect(f).toMatch(/^\/api\/cimg\/[0-9a-f-]{36}\/(avatar|\d{1,2})$/); continue; }
       expect(f.startsWith(`/img/contributors/${c.slug}/`)).toBe(true);
       expect(existsSync(join(process.cwd(), "public", f))).toBe(true);
     }
