@@ -726,6 +726,7 @@ export function pageContext(path?: string): string {
   if (p.startsWith("/pharmacies-on-duty")) return said("the pharmacies on duty page", [], "Call pharmacies_on_duty.");
   if (p.startsWith("/petrol")) return said("the fuel prices and petrol stations page", [], "Call fuel_prices for prices.");
   if (/^\/(explore\/events|explore\/festivals|events|christmas-markets|winter|this-weekend)/.test(p)) return said("what's on", [], "Call events for dates; say when a date isn't confirmed.");
+  if (p.startsWith("/cats-of-cyprus")) return said("our Cats of Cyprus page (the 9,500-year-old cat burial, Saint Helena and the Monastery of the Cats at Cape Gata, being kind to street cats)", [], "Call know with \"cats\" first, and link /cats-of-cyprus.");
   if (p.startsWith("/know-before-you-go") || p.startsWith("/living-in-cyprus")) return said("our checked facts for visitors and residents", [], "Call know first.");
   const cm = /^\/contributors\/([^/]+)/.exec(p);
   if (cm) { const c = getContributor(cm[1]); if (c) return said(`the profile of ${c.name}, a Founding Contributor`, [c.area], "If they ask about places in it, use our pages for those places."); }

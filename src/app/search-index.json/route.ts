@@ -58,6 +58,7 @@ export function GET() {
   // Guides, what's on, Island Updates and the topic pages, so "christmas market", "snow" or "bus" find an answer
   const TOPICS: [string, string, string, string][] = [
     ["Buses", "Timetables, stops near you, airport buses", "/buses", "bus buses timetable timetables route routes intercity airport bus coach"],
+    ["Cats of Cyprus", "9,500 years of cats, and the monastery of the cats", "/cats-of-cyprus", "cat cats kitten kittens street cats stray monastery cape gata saint helena nicholas akrotiri"],
     ["Pharmacies on duty", "Open tonight, by district", "/pharmacies-on-duty", "pharmacy pharmacies chemist duty tonight open late night farmakeio"],
     ["Petrol and fuel prices", "This week's prices, stations near you", "/petrol", "petrol fuel diesel unleaded gas station prices"],
     ["Weather", "Today, the week and month by month", "/weather", "weather forecast rain wind sunny temperature sea temperature"],
