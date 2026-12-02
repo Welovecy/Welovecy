@@ -1076,5 +1076,19 @@
   "l": "With the contributor's permission",
   "p": "/contributors/pearl",
   "t": "Tochni village"
+ },
+ "own-cat-tabby": {
+  "u": "/img/own/cat-tabby.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "p": "/cats-of-cyprus",
+  "t": "A tabby cat asleep on a sunny windowsill"
+ },
+ "own-cat-ginger": {
+  "u": "/img/own/cat-ginger.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "p": "/cats-of-cyprus",
+  "t": "A ginger cat resting by a blue door"
  }
 }

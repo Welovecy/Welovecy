@@ -1901,3 +1901,22 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 @media (min-width:600px){.duty-actions .btn-primary{flex:0 0 auto}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .duty-map svg{background:#16303D}}
 :root[data-theme="dark"] .duty-map svg{background:#16303D}
+
+/* Cats of Cyprus */
+.cats-cover{height:min(70vw,440px);background:var(--surface);overflow:hidden}
+.cats-cover img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.cats-tl{list-style:none;margin:0;padding:0;display:grid;gap:0;background:var(--card);border-radius:14px;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.cats-step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;padding:16px;position:relative}
+.cats-step+.cats-step::before{content:"";position:absolute;top:0;left:62px;right:0;height:1px;background:var(--line)}
+.cats-dot{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:15px}
+.cats-when{margin:0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.cats-step h3{margin:2px 0 6px;font-size:19px;line-height:1.25}
+.cats-step p{margin:0;line-height:1.55}
+.cats-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cats-pics figure{margin:0;display:grid;gap:6px}
+.cats-pics img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:14px;background:var(--surface);display:block}
+.cats-pics figcaption{font-size:14px;color:var(--muted);padding:0 4px}
+.cats-h3{margin:0;font-size:20px}
+.cats-page .ios-card>p:not(.ios-big){margin:0;line-height:1.55}
+.cats-src .ios-row-t span{color:var(--fg);font-size:15px}
+@media (min-width:900px){.cats-cover{height:min(46vw,520px)}.cats-page .app-head{max-width:760px}}

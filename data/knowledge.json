@@ -1000,6 +1000,34 @@
      "u": "https://moec.gov.cy/dme/en/infoserv_secondary_general_information.html"
     }
    ]
+  },
+  {
+   "id": "cats-why",
+   "sec": "daily",
+   "q": "cats cat many cats street cats stray why so many cats cyprus kittens history",
+   "t": "Cats and Cyprus go back about 9,500 years: the oldest known grave of a person buried with a cat was found at Shillourokambos, near Limassol. Cats aren't native, so people brought them. Today street cats are fed in villages everywhere, and the government runs an island-wide sterilisation scheme. The full story: https://welovecy.com/cats-of-cyprus",
+   "src": [
+    {
+     "t": "National Geographic: Oldest known pet cat? 9,500-year-old burial found on Cyprus",
+     "u": "https://www.nationalgeographic.com/animals/article/oldest-known-pet-cat-9500-year-old-burial-found-on-cyprus"
+    },
+    {
+     "t": "Cyprus Mail: Applications open for stray cat sterilisation scheme (2026)",
+     "u": "https://cyprus-mail.com/2026/06/12/applications-open-for-stray-cat-sterilisation-scheme"
+    }
+   ]
+  },
+  {
+   "id": "cats-monastery",
+   "sec": "daily",
+   "q": "monastery of the cats saint nicholas agios nikolaos ton gaton cape gata akrotiri saint helena snakes cats",
+   "t": "Agios Nikolaos ton Gaton (Saint Nicholas of the Cats) on Cape Gata, about 15 km west of Limassol, is a convent where many cats live. Tradition says cats were brought to fight snakes in Saint Helena's time. Open daily 07:00 to 12:00 and 14:00 to 17:00, free; the church itself is temporarily closed. More: https://welovecy.com/cats-of-cyprus",
+   "src": [
+    {
+     "t": "Deputy Ministry of Tourism: Agios Nikolaos ton Gaton Convent",
+     "u": "https://www.visitcyprus.com/?p=469129"
+    }
+   ]
   }
  ]
 }
