@@ -9,7 +9,7 @@ export const runtime = "nodejs";
 
 const SID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
-// 40 photos an hour per visitor is plenty for one profile (10 photos and a face, with retries).
+// 80 photos an hour per visitor is plenty for one profile (30 photos and a face, with retries).
 const hits = new Map<string, number[]>();
 function limited(ip: string) {
   const now = Date.now(), win = 60 * 60e3;
@@ -17,7 +17,7 @@ function limited(ip: string) {
   list.push(now);
   hits.set(ip, list);
   if (hits.size > 5000) hits.clear();
-  return list.length > 40;
+  return list.length > 80;
 }
 
 export async function POST(req: Request) {

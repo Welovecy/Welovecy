@@ -22,6 +22,7 @@ import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { ContribPhotos } from "@/components/ContribCredit";
+import { slidesFor } from "@/lib/contributors";
 import { beachFacts } from "@/components/BeachFacts";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -135,7 +136,7 @@ function PoiView({ id }: { id: string }) {
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} />
+      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} more={slidesFor(r.n, isBeach ? `beach-${r.i}` : `poi-${r.i}`)} />
       <div className="wrap dwrap">
         <Crumbs items={[["Home", "/"], [isBeach ? "Beaches" : sightish ? "Must-see" : "Essentials", isBeach ? "/beaches" : sightish ? "/must-see" : `/essentials/${r.d}/${r.k}`], [r.n]]} />
         {r.desc ? <p className="dlead">{r.desc}</p> : null}

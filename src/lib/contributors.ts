@@ -65,4 +65,15 @@ export function contributionsFor(...keys: string[]) {
   return out;
 }
 
+/** Who took a photo, when it's one of our contributors' (by its served path). */
+export function byOf(u: string): { name: string; href: string; avatar: string } | undefined {
+  for (const c of CONTRIBUTORS) if (c.photos.some((p) => p.f === u)) return { name: c.name, href: contributorHref(c.slug), avatar: c.avatar };
+  return undefined;
+}
+
+/** Contributor photos of a place as hero slides, each with who took it. */
+export function slidesFor(name: string, ...keys: string[]) {
+  return contributionsFor(...keys).map(({ c, p }) => ({ u: p.f, t: p.cap || `${name}, photo by ${c.name}`, by: { name: c.name, href: contributorHref(c.slug), avatar: c.avatar } }));
+}
+
 export { LIMITS } from "./contributorLimits";

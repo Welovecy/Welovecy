@@ -1,5 +1,6 @@
 import { get, list } from "@vercel/blob";
 import sharp from "sharp";
+import { LIMITS } from "@/lib/contributorLimits";
 
 /**
  * Submissions waiting for review, for the team only. It answers only on our *.vercel.app addresses,
@@ -20,7 +21,7 @@ export async function GET(req: Request) {
   const sheet = u.searchParams.get("sheet");
   if (sheet) {
     if (!/^[0-9a-f-]{36}$/.test(sheet)) return new Response("Bad id", { status: 400 });
-    const names = ["avatar", ...Array.from({ length: 10 }, (_, i) => String(i + 1))];
+    const names = ["avatar", ...Array.from({ length: LIMITS.photos }, (_, i) => String(i + 1))];
     const cell = 240, cols = 4;
     const tiles: { name: string; buf: Buffer; w: number; h: number }[] = [];
     for (const name of names) {

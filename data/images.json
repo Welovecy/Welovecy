@@ -91,11 +91,11 @@
   "t": "Cape Greco"
  },
  "place-sea-caves": {
-  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sea_Caves_near_Ayia_Napa%2C_Cyprus_-_panoramio_%282%29.jpg/1280px-Sea_Caves_near_Ayia_Napa%2C_Cyprus_-_panoramio_%282%29.jpg",
-  "a": "Dmitry Panov",
-  "l": "CC BY 3.0",
-  "p": "https://commons.wikimedia.org/wiki/File:Sea_Caves_near_Ayia_Napa,_Cyprus_-_panoramio_(2).jpg",
-  "t": "Ayia Napa sea caves"
+  "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/3",
+  "a": "Pearl, Founding Contributor",
+  "l": "With the contributor's permission",
+  "p": "/contributors/pearl",
+  "t": "The sea caves near Cape Greco"
  },
  "place-nissi": {
   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nissi_Beach_20180401_img14.jpg/1280px-Nissi_Beach_20180401_img14.jpg",
@@ -126,11 +126,11 @@
   "t": "Fig Tree Bay"
  },
  "place-konnos": {
-  "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Konnos_Bay_Ayia_Napa.jpg/1280px-Konnos_Bay_Ayia_Napa.jpg",
-  "a": "Motorsporteditor",
-  "l": "CC BY-SA 4.0",
-  "p": "https://commons.wikimedia.org/wiki/File:Konnos_Bay_Ayia_Napa.jpg",
-  "t": "Konnos Bay"
+  "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/6",
+  "a": "Pearl, Founding Contributor",
+  "l": "With the contributor's permission",
+  "p": "/contributors/pearl",
+  "t": "Konnos Bay from the path down"
  },
  "place-profitis-ilias": {
   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg/1280px-Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg",

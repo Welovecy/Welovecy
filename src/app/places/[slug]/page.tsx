@@ -12,6 +12,7 @@ import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/component
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { DirectBuses } from "@/components/DirectBuses";
 import { ContribPhotos } from "@/components/ContribCredit";
+import { slidesFor } from "@/lib/contributors";
 import { UpdateTile } from "@/components/Updates";
 import { card, updatesFor } from "@/lib/updates";
 import { KindIcon } from "@/components/KindIcon";
@@ -67,7 +68,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={p.ll} tint={p.tint} eyebrow={`${p.cat} · ${p.loc ?? d.name}`} title={p.name} chips={chips} kind={beach ? "beach" : "sight"} />
+      <DetailHero photo={photo} ll={p.ll} tint={p.tint} eyebrow={`${p.cat} · ${p.loc ?? d.name}`} title={p.name} chips={chips} kind={beach ? "beach" : "sight"} more={slidesFor(p.name, `place-${p.slug}`, beach ? `beach-${beach.i}` : "")} />
       <div className="wrap dwrap">
         <Crumbs items={crumbs} />
         {p.unesco ? <UnescoBadge id={p.unesco} /> : null}

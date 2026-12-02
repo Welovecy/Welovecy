@@ -6,22 +6,40 @@ import { aroundData } from "@/lib/views";
 import { driveMinutes, walkMinutes, WALK_MAX_KM, directionsTo } from "@/lib/geo";
 import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { formatDate } from "@/lib/text";
+import { HeroSlides, type Slide } from "./HeroSlides";
 import { KindIcon } from "./KindIcon";
+import { byOf } from "@/lib/contributors";
 import { NearbyTabs, type NearItem } from "./DetailClient";
 
 /** Short distance words for cards: "4 min walk" or "12 min drive". */
 export const shortFar = (d: number) => (d <= WALK_MAX_KM ? `${walkMinutes(d)} min walk` : `${driveMinutes(d)} min drive`);
 
 /* ---------- Hero: a full-bleed photo, or a small map of where it is ---------- */
-export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips = [], kind }: {
+export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips = [], kind, more = [] }: {
   photo?: Photo; ll?: LL; tint?: string; eyebrow: string; title: string; chips?: string[]; kind?: AroundKind;
+  /** more photos of the place (contributors'), swiped inside the hero */
+  more?: Slide[];
 }) {
   const chipRow = chips.length ? <div className="dh-chips">{chips.map((c) => <span key={c}>{c}</span>)}</div> : null;
-  if (photo) {
+  const extra = more.filter((m) => m.u !== photo?.u);
+  if (photo || extra.length) {
+    const first: Slide | undefined = photo ? { u: photo.u, t: photo.t, by: byOf(photo.u) } : undefined;
+    const slides = [...(first ? [first] : []), ...extra];
     return (
-      <header className="dh dh-photo">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={photo.u} alt={photo.t} fetchPriority="high" decoding="async" />
+      <header className={`dh dh-photo${slides.length > 1 ? " dh-slides" : ""}`}>
+        {slides.length > 1 ? <HeroSlides slides={slides} place={title} /> : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={slides[0].u} alt={slides[0].t} fetchPriority="high" decoding="async" />
+        )}
+        {slides.length === 1 && slides[0].by ? (
+          <div className="hs-top">
+            <Link className="hs-by" href={slides[0].by.href}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={slides[0].by.avatar} alt="" width={24} height={24} />
+              <span>Photo by <b>{slides[0].by.name}</b></span>
+            </Link>
+          </div>
+        ) : null}
         <div className="dh-over">
           <div className="wrap">
             <p className="dh-eye">{eyebrow}</p>
