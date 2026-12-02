@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHead } from "@/components/Bits";
+import { AppHead } from "@/components/Bits";
 import { ContributeForm, type PlaceOpt } from "@/components/ContributeForm";
 import { PLACES, POIS, getDest } from "@/lib/data";
 import { spotsLeft } from "@/lib/contributors";
@@ -23,18 +23,18 @@ export default function Contribute() {
   }
   places.sort((a, b) => a.n.localeCompare(b.n));
   return (
-    <PageHead
-      title="Founding Contributors"
-      lead="Your best photos of Cyprus deserve better than a feed that scrolls away. Get your own profile on We Love Cyprus, with your name on every place you've shown."
-      crumbs={[["Home", "/"], ["Founding Contributors", "/contributors"], ["Join"]]}
-    >
-      <div className="cf-why">
-        <div><b>Your own page</b><span>All your photos in one place, with a link to share.</span></div>
-        <div><b>Your name on the places</b><span>Your photo of a beach or village shows on its page, credited to you.</span></div>
-        <div><b>Only twenty</b><span>Founding numbers 1 to 20 are never given out again.</span></div>
+    <>
+      <AppHead title="Become a Founding Contributor" sub="Only twenty spots" crumbs={[["Home", "/"], ["Founding Contributors", "/contributors"], ["Join", "/contribute"]]} />
+      <div className="wrap ios ios-col">
+        <p className="ios-lead">Your best photos of Cyprus deserve better than a feed that scrolls away. Get your own profile, with your name on every place you&apos;ve shown.</p>
+        <ul className="ios-group cf2-why">
+          <li><div className="ios-row"><span className="cf2-ico" aria-hidden="true">★</span><span className="ios-row-t"><strong>Your own page</strong><span>All your photos in one place, with a link to share.</span></span></div></li>
+          <li><div className="ios-row"><span className="cf2-ico" aria-hidden="true">⌖</span><span className="ios-row-t"><strong>Your name on the places</strong><span>Your photo of a beach or village shows on its page, credited to you.</span></span></div></li>
+          <li><div className="ios-row"><span className="cf2-ico" aria-hidden="true">20</span><span className="ios-row-t"><strong>Only twenty</strong><span>Founding numbers 1 to 20 are never given out again.</span></span></div></li>
+        </ul>
+        <ContributeForm places={places} spots={spotsLeft()} />
+        <p className="ios-foot">No followers, likes or rankings. Nothing here is paid for. <Link href="/contributors">See the Founding Contributors</Link>.</p>
       </div>
-      <ContributeForm places={places} spots={spotsLeft()} />
-      <p className="muted small" style={{ maxWidth: 760 }}>No followers, likes or rankings. Nothing here is paid for. <Link href="/contributors">See the Founding Contributors</Link>.</p>
-    </PageHead>
+    </>
   );
 }

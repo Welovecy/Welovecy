@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PageHead } from "@/components/Bits";
+import { AppHead } from "@/components/Bits";
 import { WeekendView } from "@/components/Weekend";
 import { thisWeekend, weekendPost, dayName } from "@/lib/weekend";
 import { absolute } from "@/lib/site";
@@ -20,10 +20,13 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function ThisWeekendPage() {
   const w = thisWeekend();
   const f = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
-  const lead = w.days.length ? `${f(w.days[0])} to ${f(w.days[w.days.length - 1])}. ${w.items.length} dated things and ${w.runs.length} places open all weekend, each checked against its source.` : "";
   return (
-    <PageHead title="This weekend in Cyprus" lead={lead} crumbs={[["Home", "/"], ["Explore", "/explore"], ["This weekend"]]}>
-      <WeekendView days={w.days} items={w.items} runs={w.runs} post={weekendPost(w, absolute("/this-weekend?utm_source=facebook&utm_medium=group"))} />
-    </PageHead>
+    <>
+      <AppHead title="This weekend" sub={w.days.length ? `${f(w.days[0])} to ${f(w.days[w.days.length - 1])}` : undefined} crumbs={[["Home", "/"], ["Explore", "/explore"], ["This weekend", "/this-weekend"]]} />
+      <div className="wrap ios-col">
+        <p className="ios-lead wk2-lead">{w.items.length} dated things and {w.runs.length} places open all weekend, each checked against its source.</p>
+        <WeekendView days={w.days} items={w.items} runs={w.runs} post={weekendPost(w, absolute("/this-weekend?utm_source=facebook&utm_medium=group"))} />
+      </div>
+    </>
   );
 }
