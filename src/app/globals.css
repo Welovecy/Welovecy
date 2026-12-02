@@ -1996,5 +1996,17 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .wed-wx td.good{background:var(--accent-soft)}
 .wed-wx td.hot b{color:var(--danger)}
 .wed .ios-card>p:not(.ios-big){margin:0;line-height:1.55}
+.wed-towns{display:grid;gap:10px}
+.wed-town{border-radius:14px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.wed-town>summary{list-style:none;cursor:pointer}
+.wed-town>summary::-webkit-details-marker{display:none}
+.wed-town>summary .ios-chev{transition:transform var(--duration-fast) var(--ease-smooth-out)}
+.wed-town[open]>summary .ios-chev{transform:rotate(90deg)}
+.wed-town-in{padding:0 12px 14px;display:grid;gap:10px}
+.wed-sub{margin:6px 4px 0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.wed-office{display:grid;gap:4px;background:var(--surface)}
+.wed-office p{margin:0}
+.wed .sel{user-select:all;word-break:break-all}
+@media (prefers-reduced-motion:reduce){.wed-town>summary .ios-chev{transition:none}}
 @media (prefers-reduced-motion:reduce){.wed-door{transition:none}}
 @media (min-width:900px){.wed .app-head{max-width:760px}}

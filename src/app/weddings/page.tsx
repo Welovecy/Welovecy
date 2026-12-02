@@ -6,6 +6,15 @@ import { ShareButton } from "@/components/ShareButton";
 import { ogMeta } from "@/lib/og";
 import { absolute } from "@/lib/site";
 import { CLIMATE, CLIMATE_SOURCE, MON } from "@/lib/weather";
+import { BUSINESSES, listingHref } from "@/lib/data";
+import wed from "@data/wedding_venues.json";
+
+type WTown = { id: string; name: string; area: string; tel: string; email: string; hours?: string | null; also?: string | null; src: string };
+type WVenue = { id: string; n: string; town: string; kind: string; src: string; io?: string; cap?: number; note?: string; biz?: string };
+const TOWNS = wed.towns as WTown[];
+const VENUES = wed.venues as WVenue[];
+const BIZ = new Map(BUSINESSES.map((b) => [b.i, b]));
+const telHref = (t: string) => `tel:${t.replace(/[^+\d]/g, "")}`;
 
 const TITLE = "Getting married in Cyprus";
 const DESC = "How to marry in Cyprus, step by step from official sources: the 15-day notice, documents, civil and religious ceremonies, indoor and outdoor venues, the weather by month, and a link that gets every guest sorted.";
@@ -27,7 +36,6 @@ const SRC = {
   moiUnion: { t: "Ministry of Interior, Civil Registry: Civil unions", u: "https://moi.gov.cy/moi/CRMD/crmd.nsf/civillunion_en/href=" },
   limassol: { t: "Limassol Municipality: Civil weddings", u: "https://www.limassol.org.cy/en/civil-weddings" },
   paralimni: { t: "Paralimni Municipality: Civil marriages", u: "https://paralimni.org.cy/index.php/el/civil-marriages" },
-  marina: { t: "Ayia Napa Marina: Weddings", u: "https://marinaayianapa.com/events/weddings/" },
 };
 
 const STEPS: { title: string; text: string }[] = [
@@ -47,18 +55,6 @@ const DOCS: { t: string; s: string }[] = [
   { t: "Name changed before?", s: "Bring the deed poll." },
 ];
 
-type Venue = { n: string; where: string; what: string; inout: "Indoor" | "Outdoor" | "Indoor and outdoor"; src: keyof typeof SRC };
-const VENUES: Venue[] = [
-  { n: "Paralimni Town Hall", where: "Paralimni", what: "The town's wedding hall, with weekend and evening ceremonies possible.", inout: "Indoor", src: "paralimni" },
-  { n: "Traditional House", where: "Paralimni", what: "The municipality's traditional village house.", inout: "Indoor", src: "paralimni" },
-  { n: "St. Elias garden", where: "Protaras", what: "A garden venue in Protaras.", inout: "Outdoor", src: "paralimni" },
-  { n: "Pernera Blue Waters", where: "Protaras", what: "By the sea at Pernera.", inout: "Outdoor", src: "paralimni" },
-  { n: "Ayia Napa Marina", where: "Ayia Napa", what: "Licensed for civil weddings on site: a glass Event Center (up to 220 seated) and a waterfront Event Plaza (up to 550 seated).", inout: "Indoor and outdoor", src: "marina" },
-  { n: "Limassol Town Hall", where: "Limassol", what: "The wedding room holds up to 50 guests and you can decorate it.", inout: "Indoor", src: "limassol" },
-  { n: "Historical Archive", where: "Limassol", what: "The old District Officer's residence, at an extra charge.", inout: "Indoor", src: "limassol" },
-  { n: "Seafront docks", where: "Limassol", what: "By the sea, at an extra charge.", inout: "Outdoor", src: "limassol" },
-];
-
 // Weather areas worth showing for weddings, all from climate.json (Department of Meteorology averages).
 const WX: [keyof typeof CLIMATE, string][] = [["ayianapa", "Ayia Napa & Protaras"], ["larnaca", "Larnaca"], ["limassol", "Limassol"], ["paphos", "Paphos"], ["troodos", "Troodos villages"]];
 
@@ -73,6 +69,10 @@ const GUEST: { href: string; t: string; s: string }[] = [
 
 export default function Weddings() {
   const all = Object.values(SRC);
+  const TOWN_NAMES: Record<string, string> = { "https://en.politis.com.cy/news/cy-news/1012988/civil-weddings-surge-in-protaras-as-bookings-reach-2028": "Politis: Civil weddings surge in Protaras (17 June 2026)" };
+  const seen = new Set(all.map((x) => x.u));
+  const extra = [...TOWNS.map((t) => ({ t: `${t.name}: the municipality's civil wedding page`, u: t.src })), ...VENUES.map((v) => ({ t: TOWN_NAMES[v.src] ?? "", u: v.src }))].filter((x) => x.t && !seen.has(x.u) && (seen.add(x.u), true));
+  const srcs = [...all, ...extra, CLIMATE_SOURCE];
   const ld = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -136,18 +136,51 @@ export default function Weddings() {
         </section>
 
         <section className="ios-sec" aria-labelledby="h-venues">
-          <h2 id="h-venues" className="ios-h">Indoor or outdoor</h2>
+          <h2 id="h-venues" className="ios-h">Where you can say I do</h2>
           <div className="ios-card wed-pic">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/own/chapel-white-900.jpg" srcSet="/img/own/chapel-white-900.jpg 900w, /img/own/chapel-white.jpg 1600w" sizes="(min-width:900px) 760px, 100vw" alt="A small white chapel above the sea at Cape Greco" width={900} height={600} loading="lazy" decoding="async" />
-            <p>Beaches, gardens, marinas, castles, wineries and village squares all host weddings. Outdoor needs an indoor plan B from November to March, and shade in July and August.</p>
+            <p>Every town has its own spots: town halls, beaches, gardens, old houses, docks and hotels. Pick the town first. Outdoor needs an indoor plan B from November to March, and shade in July and August.</p>
           </div>
-          <ul className="ios-group">
-            {VENUES.map((v) => (
-              <li key={v.n}><a className="ios-row" href={SRC[v.src].u} target="_blank" rel="noopener noreferrer"><span className="ios-row-t"><span className="capsule wed-cap">{v.inout}</span><strong>{v.n}</strong><span>{v.where} · {v.what}</span></span><span className="ios-chev" aria-hidden="true">↗</span></a></li>
-            ))}
-          </ul>
-          <p className="ios-foot">Official ceremony spots from the towns&apos; own pages, plus a venue that says it&apos;s licensed for civil weddings. More towns are being added. Every municipality has its own list, so ask its Marriage Officer.</p>
+          <div className="wed-towns">
+            {TOWNS.map((t) => {
+              const list = VENUES.filter((v) => v.town === t.id);
+              const hotels = list.filter((v) => v.kind === "Hotel");
+              const spots = list.filter((v) => v.kind !== "Hotel");
+              return (
+                <details key={t.id} className="wed-town" id={`town-${t.id}`}>
+                  <summary className="ios-row press"><span className="ios-row-t"><strong>{t.name}</strong><span>{spots.length} ceremony spot{spots.length === 1 ? "" : "s"}{hotels.length ? ` · ${hotels.length} hotels` : ""}</span></span><span className="ios-chev" aria-hidden="true">›</span></summary>
+                  <div className="wed-town-in">
+                    <ul className="ios-group">
+                      {spots.map((v) => (
+                        <li key={v.id}><div className="ios-row"><span className="ios-row-t"><span className="capsule wed-cap">{v.kind}{v.io === "out" ? " · outdoor" : v.io === "in" ? " · indoor" : ""}</span><strong>{v.n}</strong>{v.note || v.cap ? <span>{[v.note, v.cap ? `Up to ${v.cap} guests` : ""].filter(Boolean).join(" · ")}</span> : null}</span></div></li>
+                      ))}
+                    </ul>
+                    {hotels.length ? (
+                      <>
+                        <p className="wed-sub">Hotels licensed for ceremonies</p>
+                        <ul className="ios-group">
+                          {hotels.map((v) => {
+                            const b = v.biz ? BIZ.get(v.biz) : undefined;
+                            return <li key={v.id}>{b ? <Link prefetch={false} className="ios-row" href={listingHref(b.i)}><span className="ios-row-t"><strong>{v.n}</strong><span>Rooms for guests too · {b.tw}</span></span><span className="ios-chev" aria-hidden="true">›</span></Link> : <div className="ios-row"><span className="ios-row-t"><strong>{v.n}</strong></span></div>}</li>;
+                          })}
+                        </ul>
+                      </>
+                    ) : null}
+                    {t.also ? <p className="ios-foot">{t.also}</p> : null}
+                    <div className="ios-card wed-office">
+                      <strong>Wedding office</strong>
+                      <p><a href={telHref(t.tel)}>{t.tel}</a></p>
+                      <p className="sel">{t.email}</p>
+                      {t.hours ? <p className="small muted">{t.hours}</p> : null}
+                      <a className="small" href={t.src} target="_blank" rel="noopener noreferrer">The town&apos;s own page ↗</a>
+                    </div>
+                  </div>
+                </details>
+              );
+            })}
+          </div>
+          <p className="ios-foot">{VENUES.length} official ceremony spots from {TOWNS.length} towns&apos; own pages, checked {new Date(wed.checked + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}. Other towns marry couples too; ask their Marriage Officer for the list.</p>
         </section>
 
         <section className="ios-sec" aria-labelledby="h-wx">
@@ -191,9 +224,9 @@ export default function Weddings() {
 
         <section className="ios-sec" aria-labelledby="h-src">
           <details className="cats-srcbox">
-            <summary className="ios-row press"><span className="ios-row-t"><strong id="h-src">Sources</strong><span>{all.length + 1} checked sources for this page</span></span><span className="ios-chev" aria-hidden="true">›</span></summary>
+            <summary className="ios-row press"><span className="ios-row-t"><strong id="h-src">Sources</strong><span>{srcs.length} checked sources for this page</span></span><span className="ios-chev" aria-hidden="true">›</span></summary>
             <ul className="ios-group cats-src">
-              {[...all, CLIMATE_SOURCE].map((s) => (
+              {srcs.map((s) => (
                 <li key={s.u}><a className="ios-row" href={s.u} target="_blank" rel="noopener noreferrer"><span className="ios-row-t"><span>{s.t}</span></span><span className="ios-chev" aria-hidden="true">↗</span></a></li>
               ))}
             </ul>

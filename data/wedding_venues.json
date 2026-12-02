@@ -1,0 +1,519 @@
+{
+ "checked": "2026-12-02",
+ "note": "Official municipal ceremony venues; built by scripts/data/build_weddings.py",
+ "towns": [
+  {
+   "id": "ayia-napa",
+   "name": "Ayia Napa",
+   "area": "ayianapa",
+   "tel": "+357 23 816309",
+   "email": "weddings@agianapa.org.cy",
+   "hours": "Monday to Friday 11:00 to 18:00, Saturday 11:00 to 14:00, not on bank holidays",
+   "also": null,
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons"
+  },
+  {
+   "id": "paralimni",
+   "name": "Paralimni & Protaras",
+   "area": "protaras",
+   "tel": "+357 23 744268",
+   "email": "marriage@paralimni.org.cy",
+   "hours": "Office Monday to Friday 07:30 to 15:00; town hall ceremonies also at weekends and evenings",
+   "also": null,
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/"
+  },
+  {
+   "id": "larnaca",
+   "name": "Larnaca",
+   "area": "larnaca",
+   "tel": "+357 24 816311",
+   "email": "civilmarriage@larnaka.com",
+   "hours": null,
+   "also": null,
+   "src": "https://www.larnaka.org.cy/en/service/civil-marriage/"
+  },
+  {
+   "id": "limassol",
+   "name": "Limassol",
+   "area": "limassol",
+   "tel": "+357 25 884354",
+   "email": "weddings@limassol.org.cy",
+   "hours": "Saturdays and out of hours for an extra charge",
+   "also": null,
+   "src": "https://www.limassol.org.cy/en/civil-weddings"
+  },
+  {
+   "id": "paphos",
+   "name": "Paphos",
+   "area": "paphos",
+   "tel": "+357 26 822350",
+   "email": "civil.marriages@pafos.org.cy",
+   "hours": null,
+   "also": "Also hotels, yachts in Paphos harbour, beaches and private villas, wineries and estates.",
+   "src": "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf"
+  },
+  {
+   "id": "peyia",
+   "name": "Peyia & Coral Bay",
+   "area": "paphos",
+   "tel": "+357 26 621113",
+   "email": "info@akamasmunicipality.org.cy",
+   "hours": "Monday to Friday, not on public holidays",
+   "also": "Also a chapel, hotels, beaches and a spot near the sea caves.",
+   "src": "https://akamasmunicipality.org.cy/en/civil-weddings/"
+  },
+  {
+   "id": "polis",
+   "name": "Polis & Latchi",
+   "area": "akamas",
+   "tel": "+357 26 321321",
+   "email": "info@polis.org.cy",
+   "hours": null,
+   "also": null,
+   "src": "https://www.polis.org.cy/en/ceremony-venues"
+  },
+  {
+   "id": "nicosia",
+   "name": "Nicosia",
+   "area": "nicosia",
+   "tel": "+357 22 797238",
+   "email": "civilmarriages@nicosiamunicipality.org.cy",
+   "hours": null,
+   "also": "Also other municipal venues, function halls and hotels in the city, for an extra charge.",
+   "src": "https://www.nicosia.org.cy/en-GB/municipality/civil-marriages/"
+  },
+  {
+   "id": "athienou",
+   "name": "Athienou",
+   "area": "larnaca",
+   "tel": "+357 24 811370",
+   "email": "mail@athienou.org.cy",
+   "hours": null,
+   "also": null,
+   "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/"
+  }
+ ],
+ "venues": [
+  {
+   "id": "ayia-napa-ayia-napa-town-hall",
+   "n": "Ayia Napa Town Hall",
+   "town": "ayia-napa",
+   "kind": "Town hall",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "in"
+  },
+  {
+   "id": "ayia-napa-ammos-kampouri-beach-venue",
+   "n": "Ammos (Kampouri) Beach Venue",
+   "town": "ayia-napa",
+   "kind": "Beach",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "out"
+  },
+  {
+   "id": "ayia-napa-votsalo-ziatzi-beach-venue",
+   "n": "Votsalo (Ziatzi) Beach Venue",
+   "town": "ayia-napa",
+   "kind": "Beach",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "out"
+  },
+  {
+   "id": "ayia-napa-adams-beach-hotel",
+   "n": "Adams Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00011"
+  },
+  {
+   "id": "ayia-napa-atlantica-aeneas-resort-and-spa",
+   "n": "Atlantica Aeneas Resort & Spa",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00017"
+  },
+  {
+   "id": "ayia-napa-alion-beach-hotel",
+   "n": "Alion Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00012"
+  },
+  {
+   "id": "ayia-napa-asterias-beach-hotel",
+   "n": "Asterias Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00016"
+  },
+  {
+   "id": "ayia-napa-bella-napa-bay-hotel",
+   "n": "Bella Napa Bay Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons"
+  },
+  {
+   "id": "ayia-napa-sunwing-sandy-bay-village",
+   "n": "Sunwing Sandy Bay Village",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00129"
+  },
+  {
+   "id": "ayia-napa-christofinia-hotel",
+   "n": "Christofinia Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00019"
+  },
+  {
+   "id": "ayia-napa-dome-beach-hotel-and-resort",
+   "n": "Dome Beach Hotel & Resort",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00024"
+  },
+  {
+   "id": "ayia-napa-faros-hotel",
+   "n": "Faros Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00026"
+  },
+  {
+   "id": "ayia-napa-grecian-bay-hotel",
+   "n": "Grecian Bay Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00030"
+  },
+  {
+   "id": "ayia-napa-grecian-sands-hotel",
+   "n": "Grecian Sands Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00031"
+  },
+  {
+   "id": "ayia-napa-napa-mermaid-hotel-and-suites",
+   "n": "Napa Mermaid Hotel & Suites",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00039"
+  },
+  {
+   "id": "ayia-napa-napa-plaza-hotel",
+   "n": "Napa Plaza Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00040"
+  },
+  {
+   "id": "ayia-napa-nestor-hotel",
+   "n": "Nestor Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00045"
+  },
+  {
+   "id": "ayia-napa-nissi-beach-hotel",
+   "n": "Nissi Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00047"
+  },
+  {
+   "id": "ayia-napa-olympic-lagoon-resort",
+   "n": "Olympic Lagoon Resort",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00052"
+  },
+  {
+   "id": "ayia-napa-pavlo-napa-beach-hotel",
+   "n": "Pavlo Napa Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00054"
+  },
+  {
+   "id": "ayia-napa-atlantica-club-sungarden-beach-hotel",
+   "n": "Atlantica Club Sungarden Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "biz": "cy-00060"
+  },
+  {
+   "id": "ayia-napa-pierre-anne-beach-hotel",
+   "n": "Pierre Anne Beach Hotel",
+   "town": "ayia-napa",
+   "kind": "Hotel",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons"
+  },
+  {
+   "id": "ayia-napa-aphrodite-beach-venue",
+   "n": "Aphrodite Beach Venue",
+   "town": "ayia-napa",
+   "kind": "Beach",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "out"
+  },
+  {
+   "id": "ayia-napa-paradise-beach",
+   "n": "Paradise Beach",
+   "town": "ayia-napa",
+   "kind": "Beach",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "out"
+  },
+  {
+   "id": "ayia-napa-eden-beach-asterias-beach-hotel",
+   "n": "Eden Beach (Asterias Beach Hotel)",
+   "town": "ayia-napa",
+   "kind": "Beach",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
+   "io": "out"
+  },
+  {
+   "id": "ayia-napa-christatsos-restaurant",
+   "n": "Christatsos Restaurant",
+   "town": "ayia-napa",
+   "kind": "Venue",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons"
+  },
+  {
+   "id": "ayia-napa-the-garden-of-eden-restaurant",
+   "n": "The Garden Of Eden Restaurant",
+   "town": "ayia-napa",
+   "kind": "Venue",
+   "src": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons"
+  },
+  {
+   "id": "paralimni-paralimni-town-hall",
+   "n": "Paralimni Town Hall",
+   "town": "paralimni",
+   "kind": "Town hall",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "io": "in"
+  },
+  {
+   "id": "paralimni-garden-of-prophet-elias",
+   "n": "Garden of Prophet Elias",
+   "town": "paralimni",
+   "kind": "Garden",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "io": "out"
+  },
+  {
+   "id": "paralimni-traditional-house",
+   "n": "Traditional House",
+   "town": "paralimni",
+   "kind": "Historic",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/"
+  },
+  {
+   "id": "paralimni-pernera-blue-waters",
+   "n": "Pernera - Blue Waters",
+   "town": "paralimni",
+   "kind": "Venue",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/"
+  },
+  {
+   "id": "paralimni-capo-bay-hotel",
+   "n": "Capo Bay Hotel",
+   "town": "paralimni",
+   "kind": "Hotel",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "biz": "cy-00561"
+  },
+  {
+   "id": "paralimni-cavo-maris-beach-hotel",
+   "n": "Cavo Maris Beach Hotel",
+   "town": "paralimni",
+   "kind": "Hotel",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "biz": "cy-00346"
+  },
+  {
+   "id": "paralimni-constantinos-the-great-hotel",
+   "n": "Constantinos The Great Hotel",
+   "town": "paralimni",
+   "kind": "Hotel",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "biz": "cy-00348"
+  },
+  {
+   "id": "paralimni-crystal-springs-beach-hotel",
+   "n": "Crystal Springs Beach Hotel",
+   "town": "paralimni",
+   "kind": "Hotel",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "biz": "cy-00349"
+  },
+  {
+   "id": "paralimni-golden-coast-beach-hotel",
+   "n": "Golden Coast Beach Hotel",
+   "town": "paralimni",
+   "kind": "Hotel",
+   "src": "https://www.paralimni.org.cy/en/civil-weddings/",
+   "biz": "cy-00352"
+  },
+  {
+   "id": "larnaca-multispace-of-creativity-and-culture",
+   "n": "Multispace of Creativity and Culture",
+   "town": "larnaca",
+   "kind": "Venue",
+   "src": "https://www.larnaka.org.cy/en/service/civil-marriage/"
+  },
+  {
+   "id": "limassol-limassol-town-hall",
+   "n": "Limassol Town Hall",
+   "town": "limassol",
+   "kind": "Town hall",
+   "src": "https://www.limassol.org.cy/en/civil-weddings",
+   "io": "in",
+   "cap": 50
+  },
+  {
+   "id": "limassol-historical-archive-of-the-city",
+   "n": "Historical Archive of the city",
+   "town": "limassol",
+   "kind": "Historic",
+   "src": "https://www.limassol.org.cy/en/civil-weddings"
+  },
+  {
+   "id": "limassol-seafront-docks",
+   "n": "Seafront docks",
+   "town": "limassol",
+   "kind": "Venue",
+   "src": "https://www.limassol.org.cy/en/civil-weddings"
+  },
+  {
+   "id": "paphos-paphos-municipal-gallery",
+   "n": "Paphos Municipal Gallery",
+   "town": "paphos",
+   "kind": "Historic",
+   "src": "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf"
+  },
+  {
+   "id": "paphos-paphos-ethnographic-museum",
+   "n": "Paphos Ethnographic Museum",
+   "town": "paphos",
+   "kind": "Historic",
+   "src": "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf"
+  },
+  {
+   "id": "paphos-vrisi-of-lemba-lemba-bridge",
+   "n": "Vrisi of Lemba - Lemba Bridge",
+   "town": "paphos",
+   "kind": "Historic",
+   "src": "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf"
+  },
+  {
+   "id": "peyia-peyia-town-hall",
+   "n": "Peyia Town Hall",
+   "town": "peyia",
+   "kind": "Town hall",
+   "src": "https://akamasmunicipality.org.cy/en/civil-weddings/",
+   "io": "in"
+  },
+  {
+   "id": "peyia-vrisi-ton-peyiotisson",
+   "n": "Vrisi ton Peyiotisson",
+   "town": "peyia",
+   "kind": "Historic",
+   "src": "https://akamasmunicipality.org.cy/en/civil-weddings/"
+  },
+  {
+   "id": "nicosia-nicosia-town-hall-wedding-venue",
+   "n": "Nicosia Town Hall wedding venue",
+   "town": "nicosia",
+   "kind": "Town hall",
+   "src": "https://www.nicosia.org.cy/en-GB/municipality/civil-marriages/",
+   "io": "in"
+  },
+  {
+   "id": "polis-polis-town-hall",
+   "n": "Polis Town Hall",
+   "town": "polis",
+   "kind": "Town hall",
+   "src": "https://www.polis.org.cy/en/ceremony-venues",
+   "io": "in"
+  },
+  {
+   "id": "polis-ayios-andronikos-park",
+   "n": "Ayios Andronikos Park",
+   "town": "polis",
+   "kind": "Garden",
+   "src": "https://www.polis.org.cy/en/ceremony-venues",
+   "io": "out"
+  },
+  {
+   "id": "polis-baths-of-aphrodite-amphitheatre",
+   "n": "Baths of Aphrodite amphitheatre",
+   "town": "polis",
+   "kind": "Garden",
+   "src": "https://www.polis.org.cy/en/ceremony-venues",
+   "io": "out"
+  },
+  {
+   "id": "polis-limni-dock",
+   "n": "Limni Dock",
+   "town": "polis",
+   "kind": "Beach",
+   "src": "https://www.polis.org.cy/en/ceremony-venues",
+   "io": "out"
+  },
+  {
+   "id": "athienou-kallinikeio-municipal-building",
+   "n": "Kallinikeio Municipal Building",
+   "town": "athienou",
+   "kind": "Town hall",
+   "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/",
+   "io": "in"
+  },
+  {
+   "id": "athienou-constantineio-municipal-park",
+   "n": "Constantineio Municipal Park",
+   "town": "athienou",
+   "kind": "Garden",
+   "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/",
+   "io": "out"
+  },
+  {
+   "id": "paralimni-ayia-triada-beach-venue",
+   "n": "Ayia Triada beach venue",
+   "town": "paralimni",
+   "kind": "Beach",
+   "src": "https://en.politis.com.cy/news/cy-news/1012988/civil-weddings-surge-in-protaras-as-bookings-reach-2028",
+   "io": "out",
+   "note": "On the sand in front of Ayia Triada church"
+  },
+  {
+   "id": "athienou-agrotouristic-lodgement",
+   "n": "Agrotouristic lodgement",
+   "town": "athienou",
+   "kind": "Historic",
+   "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/",
+   "note": "Ceremony in the indoor yard or inside"
+  }
+ ]
+}
