@@ -1,0 +1,25 @@
+name: Aphrodite exam
+# On demand: asks Aphrodite every question in exam/golden.jsonl (livecheck branch) on the live site,
+# marked as a test so it never counts as a visitor, grades the answers and saves both to the livecheck branch.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: livecheck }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Ask
+        run: OUT=exam/answers.jsonl node exam/grade.mjs exam/golden.jsonl --collect https://www.welovecy.com
+      - name: Grade
+        run: node exam/grade.mjs exam/golden.jsonl exam/answers.jsonl > exam/report.txt || true
+      - name: Save
+        run: |
+          git config user.name "We Love Cyprus"; git config user.email "welovecy@users.noreply.github.com"
+          git add exam/answers.jsonl exam/report.txt
+          git commit -m "Aphrodite exam results [skip ci]" && git push
