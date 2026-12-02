@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { PLACES } from "@/lib/data";
 import { PageHead, Sources } from "@/components/Bits";
@@ -7,7 +8,8 @@ import { UnescoBadge, UNESCO_NAMES } from "@/components/Guide";
 import { placeRow } from "@/lib/views";
 import type { UnescoId } from "@/lib/types";
 
-export const metadata: Metadata = { title: "UNESCO World Heritage sites in Cyprus", description: "The three World Heritage properties in the Republic of Cyprus: Paphos, Choirokoitia and the ten painted churches of the Troodos." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/unesco"), title: "UNESCO World Heritage sites in Cyprus", description: "The three World Heritage properties in the Republic of Cyprus: Paphos, Choirokoitia and the ten painted churches of the Troodos." };
 
 const PROPS: [UnescoId, string, string][] = [
   ["paphos", "Roman villa mosaics by the harbour, the rock-cut Tombs of the Kings and the Sanctuary of Aphrodite at Kouklia. Each has its own entrance.", "https://whc.unesco.org/en/list/79/"],

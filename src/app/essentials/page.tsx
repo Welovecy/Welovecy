@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { DESTINATIONS, POIS } from "@/lib/data";
 import { PageHead } from "@/components/Bits";
 import { ESS_KINDS } from "./kinds";
 
-export const metadata: Metadata = { title: "Pharmacies, hospitals and supermarkets in Cyprus", description: "Pharmacies, hospitals, clinics and supermarkets across the Republic of Cyprus, area by area." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/essentials"), title: "Pharmacies, hospitals and supermarkets in Cyprus", description: "Pharmacies, hospitals, clinics and supermarkets across the Republic of Cyprus, area by area." };
 
 export default function Essentials() {
   return (

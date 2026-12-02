@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { fit } from "@/lib/fit";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ month: st
   const m = monthIndex((await params).month);
   if (m < 0) return {};
   const c = monthCopy(m);
-  return { title: fit(`Cyprus in ${c.M}: weather and sea temperature`), description: `Cyprus in ${c.M}: ${c.lead}`, alternates: { canonical: `/weather/${MONTH_SLUGS[m]}` } };
+  return { title: fit(`Cyprus in ${c.M}: weather and sea temperature`), description: `Cyprus in ${c.M}: ${c.lead}`, alternates: { canonical: `/weather/${MONTH_SLUGS[m]}` }, openGraph: ogMeta(`/weather/${MONTH_SLUGS[m]}`) };
 }
 
 const DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];

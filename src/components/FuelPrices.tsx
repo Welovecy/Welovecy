@@ -1,4 +1,5 @@
 "use client";
+import { shareUrl } from "@/lib/share";
 import { useState } from "react";
 import { track } from "@vercel/analytics";
 import { SlidePill } from "./SlidePill";
@@ -24,7 +25,7 @@ export function FuelPrices({ week, dayLabel }: { week: FuelWeek; dayLabel: strin
   const share = async () => {
     const u95 = week.fuels.u95;
     const text = `Fuel in Cyprus, week of ${short(week.date)}: unleaded 95 averaged ${euro(u95.avg, 3)} a litre, but pumps ranged from ${euro(u95.min, 3)} to ${euro(u95.max, 3)}. That's up to ${euro(saving(u95, 50))} on a 50 litre tank.`;
-    const url = `${location.origin}/petrol`;
+    const url = shareUrl(`${location.origin}/petrol`, "petrol");
     try {
       t("Fuel share", { how: "share" in navigator ? "share" : "copy" });
       if (navigator.share) { await navigator.share({ title: "Fuel prices in Cyprus", text, url }); return; }

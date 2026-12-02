@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { DESTINATIONS } from "@/lib/data";
 import { Crumbs } from "@/components/Bits";
 import { WeatherNow } from "@/components/Weather";
@@ -6,6 +7,7 @@ import { MonthPicker } from "@/components/MonthPicker";
 import { CLIMATE_SOURCE } from "@/lib/weather";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/weather"),
   title: "Weather in Cyprus, now and by month",
   description: "Live weather for every area of Cyprus, plus what to expect each month: day and night temperatures, sea temperature, rain and sunshine.",
 };

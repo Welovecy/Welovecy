@@ -1,4 +1,5 @@
 import { KindIcon } from "@/components/KindIcon";
+import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DESTINATIONS, DEST_CENTRE, photoFor } from "@/lib/data";
@@ -7,7 +8,8 @@ import { WhereSearch } from "@/components/WhereSearch";
 import { IslandMap } from "@/components/IslandMap";
 import { staysIn } from "@/lib/views";
 
-export const metadata: Metadata = { title: "Where to stay in Cyprus: hotels and apartments", description: "Every licensed hotel and apartment in the Republic of Cyprus, with what's around each one." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/stay"), title: "Where to stay in Cyprus: hotels and apartments", description: "Every licensed hotel and apartment in the Republic of Cyprus, with what's around each one." };
 
 const thumb = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/330px-") : u);
 

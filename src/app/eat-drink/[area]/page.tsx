@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DESTINATIONS } from "@/lib/data";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: `Where to eat and drink in ${n}`,
     description: `Restaurants, tavernas, cafés, bars and clubs in ${n}, by cuisine and type. Every licensed place, sorted by distance from where you're staying.`,
-    alternates: { canonical: goingHref(area) },
+    openGraph: ogMeta(goingHref(area)), alternates: { canonical: goingHref(area) },
   };
 }
 

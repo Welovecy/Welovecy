@@ -5,7 +5,14 @@ import { getUpdate } from "./updates";
 import { CATEGORY_LABEL, STATUS_LABEL } from "./updatesMeta";
 import type { LL } from "./types";
 import { fuelWeek, saving } from "./fuel";
-import { getContributor, coverOf, badge } from "./contributors";
+import { getContributor, coverOf, badge, CONTRIBUTORS, spotsLeft, SPOTS } from "./contributors";
+import { getBeachHotels } from "./hotelsNear";
+import { getGoing } from "./going";
+import { DISTRICTS } from "./duty";
+import { BUS } from "./data";
+import { monthIndex } from "./months";
+import { MONTHS } from "./weather";
+import { thisWeekend } from "./weekend";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
@@ -24,6 +31,21 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/living-in-cyprus": { title: "Living in Cyprus", eyebrow: "Residence, health, driving, bills and schools", chips: [] },
   "/cyprus-history": { title: "11,000 years of Cyprus", eyebrow: "A short history", img: photoFor("place-choirokoitia")?.u, chips: [] },
   "/events": { title: "What's on in Cyprus", eyebrow: "Events and festivals", chips: [] },
+  "/saved": { title: "Your Cyprus, saved", eyebrow: "Beaches, places and food to come back to", chips: [] },
+  "/hotels-near": { title: "Hotels near the beach", eyebrow: "Licensed hotels by walk to the sand", img: photoFor("place-fig-tree-bay")?.u, chips: [] },
+  "/eat-drink": { title: "Eat and drink in Cyprus", eyebrow: "Tavernas, bars and cafés by area", chips: [] },
+  "/stay": { title: "Where to stay in Cyprus", eyebrow: "Every licensed hotel and apartment", chips: [] },
+  "/buses": { title: "Buses in Cyprus", eyebrow: "Routes, stops and the next bus", tint: "#2D5F3F", chips: [] },
+  "/weather": { title: "Cyprus weather", eyebrow: "Today, the week ahead and month by month", chips: [] },
+  "/explore": { title: "Explore Cyprus", eyebrow: "Places, events and festivals", chips: [] },
+  "/guides": { title: "Cyprus guides", eyebrow: "Checked, sourced and written for visitors", chips: [] },
+  "/things": { title: "Things to do in Cyprus", eyebrow: "Family days, nature and activities", chips: [] },
+  "/unesco": { title: "UNESCO World Heritage in Cyprus", eyebrow: "Paphos, Choirokoitia and the painted churches", img: photoFor("place-choirokoitia")?.u, chips: [] },
+  "/wine": { title: "Cyprus wine routes", eyebrow: "Villages, wineries and Commandaria", chips: [] },
+  "/quiz": { title: "How well do you know Cyprus?", eyebrow: "The We Love Cyprus quiz", chips: [] },
+  "/essentials": { title: "Cyprus essentials", eyebrow: "Pharmacies, clinics, supermarkets and petrol", chips: [] },
+  "/distances": { title: "How far is it?", eyebrow: "Airport to resort, by road", chips: [] },
+  "/practical": { title: "Help numbers and taxi fares", eyebrow: "112 and 199 are free from any phone", chips: [] },
 };
 
 const big = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/1280px-") : u);
@@ -45,10 +67,45 @@ export function ogFor(path: string): OgCard {
     };
   }
   if (SECTIONS[p]) return { tint: "#2E6E8E", ...SECTIONS[p], img: big(SECTIONS[p].img) };
+  if (p === "/this-weekend") {
+    const w = thisWeekend();
+    const f = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+    return { title: "This weekend in Cyprus", eyebrow: w.days.length ? `${f(w.days[0])} to ${f(w.days[w.days.length - 1])}` : "What's on", tint: "#2F4A3A", chips: [`${w.items.length} dated`, `${w.runs.length} open all weekend`] };
+  }
+  if (p === "/contributors") {
+    const c = CONTRIBUTORS[0];
+    return { title: "Founding Contributors", eyebrow: "Cyprus through our community's eyes", img: c ? coverOf(c)?.f : undefined, tint: "#9A6B12", chips: [`${spotsLeft()} of ${SPOTS} spots left`] };
+  }
   const [a, b] = seg;
   if (a === "contributors" && b) {
     const c = getContributor(b);
     if (c) return { title: `${c.name}'s Cyprus`, eyebrow: `${badge(c)} · ${c.area}`, img: coverOf(c)?.f, tint: "#2E6E8E", chips: [`${c.photos.length} photo${c.photos.length === 1 ? "" : "s"}`] };
+  }
+  if (a === "hotels-near" && b) {
+    const h = getBeachHotels(b);
+    if (h) return { title: `Hotels near ${h.name}`, eyebrow: `${h.hotels.length} licensed places within 1.5 km`, img: big(photoFor(`beach-${h.poi.i}`)?.u), ll: h.poi.ll, tint: "#2E6E8E", chips: [] };
+  }
+  if (a === "eat-drink" && b) {
+    const g = seg[2] ? getGoing(b, seg[2]) : undefined;
+    if (g) return { title: g.title, eyebrow: `${g.list.length} licensed places`, img: big(photoFor(`dest-${b}`)?.u), tint: "#8A4B3C", chips: [] };
+    const d = getDest(b);
+    if (d) return { title: `Eat and drink in ${d.name.split(" &")[0]}`, eyebrow: "Tavernas, bars and cafés, from the official register", img: big(photoFor(`dest-${b}`)?.u), tint: "#8A4B3C", chips: [] };
+  }
+  if (a === "stay" && b) {
+    const d = getDest(b);
+    if (d) return { title: `Where to stay in ${d.name.split(" &")[0]}`, eyebrow: "Licensed hotels and apartments", img: big(photoFor(`dest-${b}`)?.u), tint: "#3F5E7A", chips: [] };
+  }
+  if (a === "pharmacies-on-duty" && b) {
+    const d = DISTRICTS.find((x) => x.id === b);
+    if (d) return { title: "Pharmacies on duty tonight", eyebrow: d.name, tint: "#2D6B4F", chips: ["From the official rota", "Updated every 10 minutes"] };
+  }
+  if (a === "buses" && b === "stop" && seg[2]) {
+    const st = BUS.stops.find((x) => x.i === decodeURIComponent(seg[2]));
+    if (st) return { title: st.n, eyebrow: "Bus stop · next buses and routes", ll: st.ll, tint: "#2D5F3F", chips: [...new Set(st.rk.map((r) => r.split("|").pop()!))].slice(0, 4).map((r) => `Bus ${r}`) };
+  }
+  if (a === "weather" && b) {
+    const m = monthIndex(b);
+    if (m >= 0) return { title: `Cyprus in ${MONTHS[m]}`, eyebrow: "Weather, sea temperature and what to expect", tint: "#2E6E8E", chips: [] };
   }
   if (a === "places" && b) {
     const x = getPlace(b);

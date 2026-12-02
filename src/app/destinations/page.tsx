@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { DESTINATIONS } from "@/lib/data";
 import { DestCard } from "@/components/Cards";
 import { PageHead } from "@/components/Bits";
 
-export const metadata: Metadata = { title: "Where to go in Cyprus: resorts, towns, mountains", description: "Ayia Napa, Protaras, Paphos, Limassol, Larnaca, Nicosia and the Troodos mountains." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/destinations"), title: "Where to go in Cyprus: resorts, towns, mountains", description: "Ayia Napa, Protaras, Paphos, Limassol, Larnaca, Nicosia and the Troodos mountains." };
 
 export default function Destinations() {
   return (

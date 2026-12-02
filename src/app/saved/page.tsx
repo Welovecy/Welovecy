@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { BUSINESSES, PLACES, POIS, listingHref, photoFor, placeHref, placeKind } from "@/lib/data";
 import { SavedList, type SavedMeta } from "@/components/SavedList";
 
-export const metadata: Metadata = { title: "Saved", robots: { index: false } };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/saved"), title: "Saved", robots: { index: false } };
 
 const thumb = (u?: string) => (u && /\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, "/330px-") : u);
 

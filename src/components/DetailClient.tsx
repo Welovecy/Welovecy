@@ -1,4 +1,5 @@
 "use client";
+import { shareUrl, pageKind } from "@/lib/share";
 import { SlidePill } from "./SlidePill";
 import { DOTS } from "./SaveButton";
 import Link from "next/link";
@@ -43,7 +44,7 @@ export function ActionBar({ dir, around, tel, web, save, ask }: { dir?: string; 
     if (now) setTimeout(() => setBurst(false), 700);
   };
   const share = async () => {
-    const url = window.location.href;
+    const url = shareUrl(window.location.href, pageKind(location.pathname));
     try {
       if (navigator.share) { await navigator.share({ title: save.n, url }); try { track("Share", { page: save.href, how: "share" }); } catch {} return; }
       await navigator.clipboard.writeText(url); setShared("Copied"); try { track("Share", { page: save.href, how: "copy" }); } catch {}

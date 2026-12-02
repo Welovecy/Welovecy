@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PROFILES, getDest, getLocality, getProfile, spots } from "@/lib/data";
@@ -20,7 +21,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { slug, locality } = await params;
   const l = getLocality(slug, locality), d = getDest(slug);
-  return l && d ? { title: `${l.title}, ${d.name}`, description: l.bio, alternates: { canonical: `/destinations/${slug}/${locality}` } } : {};
+  return l && d ? { title: `${l.title}, ${d.name}`, description: l.bio, alternates: { canonical: `/destinations/${slug}/${locality}` }, openGraph: ogMeta(`/destinations/${slug}`) } : {};
 }
 
 export default async function LocalityPage({ params }: P) {

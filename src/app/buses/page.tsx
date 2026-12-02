@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { BusesNearMe } from "@/components/BusesNearMe";
 import { BUS } from "@/lib/data";
 import { AppHead } from "@/components/Bits";
 import { RouteRow } from "@/components/Buses";
 import { BusFinder, type LiteRoute } from "@/components/BusFinder";
 
-export const metadata: Metadata = { title: "Buses in Cyprus: routes, stops, next buses", description: "Every scheduled bus route in the Republic of Cyprus, plus buses and shuttles to Larnaca and Paphos airports." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/buses"), title: "Buses in Cyprus: routes, stops, next buses", description: "Every scheduled bus route in the Republic of Cyprus, plus buses and shuttles to Larnaca and Paphos airports." };
 
 const AREAS = ["Ayia Napa, Protaras and Paralimni", "Paphos", "Limassol", "Larnaca", "Nicosia", "Intercity"];
 const byNum = (a: { r: string }, b: { r: string }) => a.r.localeCompare(b.r, "en", { numeric: true });

@@ -1870,3 +1870,8 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .today-tiles a:active,.hs-by:active{transform:scale(.97)}
 .hs-arrow:active{transform:translateY(-50%) scale(.94)}
 @media (prefers-reduced-motion:reduce){.today-tiles a,.hs-arrow,.hs-by{transition:none}.today-tiles a:active,.hs-by:active{transform:none}.hs-arrow:active{transform:translateY(-50%)}}
+/* ---- Batch 2 Dec: deep links, trip, pharmacies ---- */
+/* a deep-linked item gets a brief glow so the eye lands on it */
+@keyframes wlc-flash{0%{box-shadow:0 0 0 0 rgba(240,162,59,0)}20%{box-shadow:0 0 0 4px rgba(240,162,59,.55)}100%{box-shadow:0 0 0 0 rgba(240,162,59,0)}}
+.is-flash{animation:wlc-flash calc(var(--duration-slow) * 4) var(--ease-smooth-out);border-radius:14px}
+@media (prefers-reduced-motion:reduce){.is-flash{animation:none;outline:3px solid rgba(240,162,59,.7);outline-offset:2px}}

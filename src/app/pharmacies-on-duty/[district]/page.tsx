@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DISTRICTS, cyToday, dutyHref, dutyOn, fmtDay, getDistrict } from "@/lib/duty";
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     // dated, like the searches people make ("duty pharmacy Paphos tonight"); rebuilt every 10 minutes
     title: { absolute: dutyTitle(d.name, fmtDay(cyToday(), { day: "numeric", month: "short" })) },
     description: `Which pharmacies are open tonight in ${d.name}, from the official Ministry of Health rota. Addresses, phone numbers, directions and today's opening hours.`,
-    alternates: { canonical: dutyHref(d.id) },
+    openGraph: ogMeta(dutyHref(d.id)), alternates: { canonical: dutyHref(d.id) },
   };
 }
 

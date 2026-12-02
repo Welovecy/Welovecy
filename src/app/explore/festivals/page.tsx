@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { EventCard, EventsBrowser, ExploreTabs } from "@/components/Explore";
 import { FESTIVAL_TYPES, datesTbc, upcoming, weekend } from "@/lib/events";
 import { addDays, cyToday } from "@/lib/duty";
@@ -6,7 +7,7 @@ import { addDays, cyToday } from "@/lib/duty";
 export const metadata: Metadata = {
   title: "Festivals in Cyprus",
   description: "Cypriot festivals, carnival, Easter, Kataklysmos, wine festivals and Christmas markets, with dates from official sources.",
-  alternates: { canonical: "/explore/festivals" },
+  openGraph: ogMeta("/explore/festivals"), alternates: { canonical: "/explore/festivals" },
 };
 export const revalidate = 3600;
 

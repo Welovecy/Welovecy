@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { Crumbs } from "@/components/Bits";
 import { Quiz } from "@/components/Quiz";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/quiz"),
   title: "How well do you know Cyprus? Take the quiz",
   description: "Ten quick questions about Cyprus: beaches, food, history and the things every visitor should know. Share your score and see if your friends can beat it.",
 };

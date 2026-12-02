@@ -1,4 +1,5 @@
 "use client";
+import { shareUrl } from "@/lib/share";
 import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -61,7 +62,7 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
   const shown = g === "all" ? rows : rows.filter((r) => groupOf(r.k) === g);
 
   const share = async () => {
-    const text = list.map((x) => `${x.n}: ${location.origin}${x.href}`).join("\n");
+    const text = list.map((x) => `${x.n}: ${shareUrl(location.origin + x.href, "saved")}`).join("\n");
     try { track("Share", { page: "/saved", how: "share" in navigator ? "share" : "copy", items: list.length }); } catch {}
     try {
       if (navigator.share) { await navigator.share({ title: "My Cyprus list", text }); return; }

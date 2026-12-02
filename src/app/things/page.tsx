@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { INTERESTS } from "@/lib/data";
 import { PageHead } from "@/components/Bits";
 
-export const metadata: Metadata = { title: "Things to do in Cyprus", description: "Beaches, nature, culture, food and wine, villages and family days out." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/things"), title: "Things to do in Cyprus", description: "Beaches, nature, culture, food and wine, villages and family days out." };
 
 export default function Things() {
   return (

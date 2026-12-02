@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GOING, areaName, getGoing, goingHref, goingPages, origins, rowsFor } from "@/lib/going";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: g.title,
     description: `${g.list.length} licensed ${g.short.toLowerCase()} places in ${areaName(g.area)}, from the official register. Sorted by distance from the centre or your neighbourhood, with walking times and directions.`,
-    alternates: { canonical: goingHref(g.area, g.slug) },
+    openGraph: ogMeta(goingHref(g.area, g.slug)), alternates: { canonical: goingHref(g.area, g.slug) },
   };
 }
 

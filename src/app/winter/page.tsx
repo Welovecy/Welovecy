@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { POIS, listingHref, poiSub } from "@/lib/data";
 import { cyToday, EVENTS, DISTRICT_OF, DISTRICT_LABEL, whenText, type District } from "@/lib/events";
@@ -8,6 +9,7 @@ import { AppHead } from "@/components/Bits";
 import { ComingUp, RainyDay, WinterAsk } from "@/components/WinterClient";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/winter"),
   title: "This winter in Cyprus",
   description: "Christmas villages and markets, snow on Troodos, what to do when it rains, and the holidays that close things, December to March.",
 };

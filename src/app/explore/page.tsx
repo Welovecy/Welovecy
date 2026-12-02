@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { DESTINATIONS, photoFor } from "@/lib/data";
 import { Photo } from "@/components/Photo";
@@ -11,7 +12,7 @@ import { addDays, cyToday } from "@/lib/duty";
 export const metadata: Metadata = {
   title: "Explore Cyprus",
   description: "Beaches, villages, family days and must-see places across the Republic of Cyprus, plus events and festivals coming up.",
-  alternates: { canonical: "/explore" },
+  openGraph: ogMeta("/explore"), alternates: { canonical: "/explore" },
 };
 /** Rebuilt hourly so "This weekend" always means this weekend. */
 export const revalidate = 3600;

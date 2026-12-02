@@ -7,6 +7,7 @@ import { driveMinutes, walkMinutes, WALK_MAX_KM, directionsTo } from "@/lib/geo"
 import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { formatDate } from "@/lib/text";
 import { HeroSlides, type Slide } from "./HeroSlides";
+import { PhotoParam } from "./PhotoParam";
 import { KindIcon } from "./KindIcon";
 import { byOf } from "@/lib/contributors";
 import { NearbyTabs, type NearItem } from "./DetailClient";
@@ -27,6 +28,7 @@ export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips 
     const slides = [...(first ? [first] : []), ...extra];
     return (
       <header className={`dh dh-photo${slides.length > 1 ? " dh-slides" : ""}`}>
+        {slides.length > 1 ? <PhotoParam /> : null}
         {slides.length > 1 ? <HeroSlides slides={slides} place={title} /> : (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={slides[0].u} alt={slides[0].t} fetchPriority="high" decoding="async" />

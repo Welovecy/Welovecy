@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { DESTINATIONS } from "@/lib/data";
 import { areaName, goingHref, goingPages, venuesIn } from "@/lib/going";
@@ -7,7 +8,7 @@ import { PageHead } from "@/components/Bits";
 export const metadata: Metadata = {
   title: "Where to eat and drink in Cyprus",
   description: "Restaurants, tavernas, cafés, bars and clubs across Cyprus, by area, cuisine and type. Every licensed place, sorted by distance.",
-  alternates: { canonical: "/eat-drink" },
+  openGraph: ogMeta("/eat-drink"), alternates: { canonical: "/eat-drink" },
 };
 
 export default function GoingIndex() {

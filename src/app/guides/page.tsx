@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { PageHead } from "@/components/Bits";
 import { Photo } from "@/components/Photo";
@@ -8,6 +9,7 @@ import { MONTHS } from "@/lib/weather";
 import { formatDate } from "@/lib/text";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/guides"),
   title: "Cyprus travel guides",
   description: "Straight answers for your trip: airports and buses, the best beaches, what to do in each area and what the weather is like each month.",
 };

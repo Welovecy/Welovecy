@@ -1,4 +1,5 @@
 "use client";
+import { shareUrl } from "@/lib/share";
 import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -51,7 +52,7 @@ export function Quiz() {
   if (done) {
     const [, title, line] = levelFor(score);
     const text = `I scored ${score}/${qs.length} on "How well do you know Cyprus?" I'm ${title.toLowerCase().startsWith("honorary") ? "an" : "a"} ${title}. Can you beat it?`;
-    const url = `${SITE}/quiz`;
+    const url = shareUrl(`${SITE}/quiz`, "quiz");
     const share = async () => {
       try { track("Share", { page: "/quiz", how: "share" in navigator ? "share" : "copy", score }); } catch {}
       if (navigator.share) { try { await navigator.share({ title: "How well do you know Cyprus?", text, url }); return; } catch { /* closed */ } }

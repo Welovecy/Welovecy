@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { notFound } from "next/navigation";
 import { INTERESTS, PLACES, POIS, getInterest, photoFor, placeForPoi } from "@/lib/data";
 import { ListRow } from "@/components/ListRow";
@@ -11,7 +12,7 @@ export const dynamicParams = false;
 export function generateStaticParams() { return INTERESTS.map((i) => ({ id: i.id })); }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const i = getInterest((await params).id);
-  return i ? { title: `${i.name} in Cyprus`, description: i.line } : {};
+  return i ? { title: `${i.name} in Cyprus`, description: i.line, openGraph: ogMeta("/things") } : {};
 }
 
 export default async function Interest({ params }: P) {

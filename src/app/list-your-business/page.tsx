@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { PageHead } from "@/components/Bits";
 import { EMAIL_BUSINESS, EMAIL_HELLO } from "@/lib/site";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/list-your-business"),
   title: "List your business",
   description: "Get your hotel, restaurant or bar featured on We Love Cyprus. Send us your photo, a correction or a new listing.",
 };

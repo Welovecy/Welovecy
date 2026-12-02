@@ -1,4 +1,5 @@
 import { KindIcon } from "@/components/KindIcon";
+import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DESTINATIONS } from "@/lib/data";
@@ -8,7 +9,7 @@ import { PageHead } from "@/components/Bits";
 export const metadata: Metadata = {
   title: "Hotels near the beach in Cyprus",
   description: "Find licensed hotels and apartments close to Cyprus's best-known beaches, from Nissi and Fig Tree Bay to Coral Bay and Finikoudes. Closest first, with walking times.",
-  alternates: { canonical: "/hotels-near" },
+  openGraph: ogMeta("/hotels-near"), alternates: { canonical: "/hotels-near" },
 };
 
 export default function HotelsNearIndex() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { busRoutesAt, getBusStop } from "@/lib/data";
@@ -17,7 +18,7 @@ export function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = getBusStop((await params).id);
-  return s ? { title: `${s.n} bus stop`, description: `Next buses and routes from ${s.n}${towards(s.i) ? ` (${towards(s.i).toLowerCase()})` : ""}, with directions and what's nearby.`, robots: { index: false } } : {};
+  return s ? { title: `${s.n} bus stop`, description: `Next buses and routes from ${s.n}${towards(s.i) ? ` (${towards(s.i).toLowerCase()})` : ""}, with directions and what's nearby.`, robots: { index: false }, openGraph: ogMeta(`/buses/stop/${s.i}`) } : {};
 }
 
 export default async function BusStopPage({ params }: P) {

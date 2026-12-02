@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bizDirections, bizSub, getDest, listingHref, photoFor, poiSub } from "@/lib/data";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: `Hotels near ${b.name}`,
     description: `${b.hotels.length} licensed hotels and apartments within ${NEAR_KM} km of ${b.name}${where(b) ? `, ${where(b)}` : ""}${close ? `, ${close} of them a short walk from the sand` : ""}. Closest first, with walking times.`,
-    alternates: { canonical: hotelsNearHref(b.slug) },
+    openGraph: ogMeta(hotelsNearHref(b.slug)), alternates: { canonical: hotelsNearHref(b.slug) },
   };
 }
 

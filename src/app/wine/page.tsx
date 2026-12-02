@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { WINE_ROUTES, getDest, getPlace } from "@/lib/data";
 import { PageHead, Sources } from "@/components/Bits";
 import { ListRow } from "@/components/ListRow";
 import { placeRow } from "@/lib/views";
 import { searchMaps } from "@/lib/geo";
 
-export const metadata: Metadata = { title: "Cyprus wine routes and wineries", description: "All seven official Cyprus wine routes, with selected wineries and how to reach them." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/wine"), title: "Cyprus wine routes and wineries", description: "All seven official Cyprus wine routes, with selected wineries and how to reach them." };
 
 export default function Wine() {
   return (

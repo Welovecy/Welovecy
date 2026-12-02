@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { PageHead } from "@/components/Bits";
 import { AIRPORTS, DIST_SOURCE, DPLACES, POPULAR, between, fmtMin, nearestAirport, placeName, slugOf } from "@/lib/distances";
 
 export const metadata: Metadata = {
+  openGraph: ogMeta("/distances"),
   title: "Cyprus distances: airports, resorts and towns",
   description: "How far is everything in Cyprus? Driving distances and times from Larnaca and Paphos airports to every resort, and between all the main towns.",
 };

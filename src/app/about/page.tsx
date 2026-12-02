@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { ogMeta } from "@/lib/og";
 import { PageHead } from "@/components/Bits";
 import { EMAIL_BUSINESS, EMAIL_HELLO } from "@/lib/site";
 
-export const metadata: Metadata = { title: "About We Love Cyprus", description: "We Love Cyprus started as the island's largest Facebook community." };
+export const metadata: Metadata = {
+  openGraph: ogMeta("/about"), title: "About We Love Cyprus", description: "We Love Cyprus started as the island's largest Facebook community." };
 
 export default function About() {
   return (
