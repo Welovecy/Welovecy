@@ -10,6 +10,7 @@ import busJson from "@data/bus.json";
 import guideJson from "@data/guide.json";
 import profilesJson from "@data/profiles.json";
 import researchJson from "@data/research.json";
+import placeFactsJson from "@data/place_facts.json";
 import type {
   BusData, BusRoute, Business, Destination, DestId, Experience, Interest, LL, Maker, Photo, Place, Poi, Profile, Spot, WineRoute,
 } from "./types";
@@ -33,13 +34,29 @@ const guide = guideJson as unknown as {
   places: GuidePlace[]; enrich: Record<string, Partial<Place>>; wineRoutes: WineRoute[]; source: { t: string; date: string };
 };
 /** Hand-written places, enriched with the visitor guide, then the guide's own new places. */
-export const PLACES: Place[] = [
+const PLACES_BASE: Place[] = [
   ...Object.entries(raw.PLACES).map(([slug, p]) => ({ ...p, slug, ll: raw.PLL[slug], ...(guide.enrich[slug] ?? {}) } as Place)),
   ...guide.places.map((g) => ({
     ...g, why: "", features: [],
     practical: [["Location", g.loc ?? "", false], ["Opening hours", "Check before you go.", true]] as Place["practical"],
   } as Place)),
 ];
+/**
+ * Checked facts for place pages (data/place_facts.json): hours, fees, access and how long to allow,
+ * each from its official source. Rows replace the same label; once a place has checked facts,
+ * any row still marked "not yet verified" is dropped rather than shown.
+ */
+type PlaceFacts = { why?: string; features?: string[]; practical?: Place["practical"]; sources?: Place["sources"] };
+const FACTS = (placeFactsJson as unknown as { places: Record<string, PlaceFacts> }).places;
+export const PLACES: Place[] = PLACES_BASE.map((p) => {
+  const f = FACTS[p.slug];
+  if (!f) return p;
+  const rows = new Map(p.practical.filter(([, , unverified]) => !unverified).map((r) => [r[0], r] as const));
+  for (const r of f.practical ?? []) rows.set(r[0], r);
+  const sources = [...p.sources];
+  for (const x of f.sources ?? []) if (!sources.some((y) => y.u === x.u)) sources.push(x);
+  return { ...p, why: f.why ?? p.why, features: f.features ?? p.features, practical: [...rows.values()], sources };
+});
 export const WINE_ROUTES = guide.wineRoutes;
 export const GUIDE_SOURCE = guide.source;
 export const PROFILES = (profilesJson as unknown as { profiles: Record<string, Profile> }).profiles;

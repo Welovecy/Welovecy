@@ -1,0 +1,317 @@
+{
+ "note": "Checked facts for place pages, each from its source. Merged in src/lib/data.ts.",
+ "places": {
+  "cape-greco": {
+   "why": "Sea cliffs, caves and some of the clearest water on the island, with marked trails across the headland. It's best early or near sunset.",
+   "features": [
+    "A protected Natura 2000 area of about 385 hectares, with around 400 plant species, 14 of them found only in Cyprus.",
+    "The Aphrodite Nature Trail, about 2 km, plus cycling paths across the headland.",
+    "The chapel of Agioi Anargyroi, with steps down to a sea cave below it."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open area.",
+     false
+    ],
+    [
+     "Sea caves",
+     "Enter only when the sea is calm.",
+     false
+    ],
+    [
+     "Time to allow",
+     "2 to 3 hours for a walk and a swim (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cape Gkreko National Forest Park",
+     "u": "https://www.visitcyprus.com/?p=469481"
+    },
+    {
+     "t": "Visit Famagusta: Cape Greko",
+     "u": "https://visitfamagusta.com.cy/cape-greko-national-forest-park/"
+    }
+   ]
+  },
+  "nissi": {
+   "why": "Fine golden sand and shallow, calm water, a short walk from the centre of Ayia Napa.",
+   "features": [
+    "About 600 metres of fine golden sand.",
+    "Shallow, calm water, with a small islet you can reach over the sandbar in calm seas.",
+    "Full beach facilities and a diving school."
+   ],
+   "practical": [
+    [
+     "Facilities",
+     "Sunbeds, umbrellas, toilets, showers, changing rooms, food and drinks, water sports.",
+     false
+    ],
+    [
+     "Lifeguards",
+     "April to October.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Access for people with disabilities.",
+     false
+    ],
+    [
+     "Parking",
+     "Yes.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Nissi Beach (Blue Flag)",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/"
+    }
+   ]
+  },
+  "makronissos": {
+   "why": "Three small sandy bays west of Ayia Napa, calmer than Nissi, with ancient tombs a few minutes' walk away.",
+   "features": [
+    "About 350 metres of fine golden sand in three small bays.",
+    "Calm, clear water most days.",
+    "The Makronissos rock-cut tombs on the headland next to the beach."
+   ],
+   "practical": [
+    [
+     "Facilities",
+     "Sunbeds, umbrellas, toilets, changing rooms, water sports. A shop nearby.",
+     false
+    ],
+    [
+     "Lifeguards",
+     "April to October.",
+     false
+    ],
+    [
+     "Parking",
+     "Yes.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Makronisos Beach (Blue Flag)",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/makronisos-beach-blue-flag/"
+    }
+   ]
+  },
+  "napa-monastery": {
+   "why": "Shade, stone and quiet in the middle of town. Inside the walls it feels a world away from the bars outside.",
+   "features": [
+    "Built around 1500 and walled like a medieval castle.",
+    "The church is partly underground, cut into the rock.",
+    "A sycamore tree in front said to be over 600 years old."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "November to April 09:30 to 14:30, May to October 09:30 to 19:00, daily. Closed on public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Free. Donations welcome.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Agia Napa Monastery",
+     "u": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/"
+    }
+   ]
+  },
+  "fig-tree-bay": {
+   "why": "Soft golden sand and calm, clear water. It's the beach most people picture when they think of Protaras.",
+   "features": [
+    "Fine golden sand.",
+    "Named after a fig tree that has stood here since the 17th century.",
+    "A small islet a short swim from the shore."
+   ],
+   "practical": [
+    [
+     "Facilities",
+     "Sunbeds, umbrellas, toilets, showers, changing rooms, food and drinks, water sports, a playground.",
+     false
+    ],
+    [
+     "Lifeguards",
+     "April to October.",
+     false
+    ],
+    [
+     "Accessibility",
+     "A sea-access wheelchair at the lifeguard tower.",
+     false
+    ],
+    [
+     "Parking",
+     "Yes.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Protaras Beach, Fig Tree Bay (Blue Flag)",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/"
+    }
+   ]
+  },
+  "konnos": {
+   "why": "Turquoise water in a small, sheltered bay below the pines. Go early in summer, it fills up.",
+   "features": [
+    "About 200 metres of sand in a sheltered cove.",
+    "A path down to the beach through the pine trees.",
+    "About 4 km east of the centre of Ayia Napa, at the edge of Cape Greco."
+   ],
+   "practical": [
+    [
+     "Facilities",
+     "Sunbeds, umbrellas, toilets, showers, changing rooms, a beach bar, water sports.",
+     false
+    ],
+    [
+     "Lifeguards",
+     "April to October.",
+     false
+    ],
+    [
+     "Parking",
+     "Yes.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Konnos Bay (Blue Flag)",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/"
+    }
+   ]
+  },
+  "profitis-ilias": {
+   "why": "Climb the 156 steps at sunset for one of the widest views on the east coast.",
+   "features": [
+    "156 steps up to the chapel on a steep rock.",
+    "Built in 1984 on the site of a smaller Byzantine chapel.",
+    "A big feast day on 20 July, when thousands come up."
+   ],
+   "practical": [
+    [
+     "Time to allow",
+     "About 30 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Cyprus Alive: Church of Profitis Elias, Protaras",
+     "u": "https://www.cyprusalive.com/location/church-of-profitis-elias-protaras"
+    }
+   ]
+  },
+  "deryneia": {
+   "why": "The island's main strawberry grower, with two small museums of old trades and village life.",
+   "features": [
+    "The Strawberry Festival, every two years, with free fresh strawberries, jam, juice and ice cream.",
+    "The Folkloric Museum and the Open Air Museum for Traditional Professions: blacksmith, barber, shoemaker, tailor and more.",
+    "Agia Marina, a 15th-century church, and the Byzantine church of Panagia with 17th-century icons."
+   ],
+   "practical": [
+    [
+     "Museums",
+     "Monday to Saturday 09:00 to 13:00 and 15:00 to 17:00 (18:00 in summer). Closed Sundays and public holidays. €2 for both.",
+     false
+    ],
+    [
+     "Accessibility",
+     "The museums are wheelchair accessible.",
+     false
+    ],
+    [
+     "Feast day",
+     "Agios Modestos, 16 December, with stalls and local food.",
+     false
+    ],
+    [
+     "Time to allow",
+     "1 to 2 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Deryneia village",
+     "u": "https://www.visitcyprus.com/places-to-go/villages/deryneia-village-3/"
+    },
+    {
+     "t": "Visit Cyprus: Deryneia Folkloric Museum",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/deryneia-folkloric-museum-open-air-museum-for-traditional-professions/"
+    }
+   ]
+  },
+  "makronissos-tombs": {
+   "why": "An ancient cemetery cut into the rock, right next to the beach. Easy to add to a swim.",
+   "features": [
+    "19 rock-cut tombs from the Hellenistic and Roman periods.",
+    "On the headland beside Makronissos Beach.",
+    "Free to walk round, open every day."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Daily 09:00 to 17:00. Closed on public holidays.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 30 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Makronissos Tombs",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/"
+    }
+   ]
+  }
+ }
+}
