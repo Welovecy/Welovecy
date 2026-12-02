@@ -16,6 +16,7 @@ export default function Privacy() {
         <p>Places you save and the hotel you mark as &ldquo;I&apos;m staying here&rdquo; are kept in your own browser. If you use Ask, the hotel you marked goes with your question so the answer can be about where you are.</p>
         <h2>Ask</h2>
         <p>Questions you type into Ask are answered by an AI model from Anthropic, using our guide. They aren&apos;t used to train it. We keep a record of the questions people ask, with numbers and email addresses removed, to see what visitors need and improve the guide. Please don&apos;t type personal details.</p>
+        <p>When Aphrodite can&apos;t answer, we note the topic and, only if it holds nothing personal, the first few words of the question, so each week we can add what was missing.</p>
         <p>Your last conversation with Aphrodite is kept in your own browser for up to a week, so you can reopen it from &ldquo;Previous chat&rdquo;. It isn&apos;t sent to us, and you can delete it with the cross next to it.</p>
         <h2 id="contributors">If you send us photos</h2>
         <p>Founding Contributors send their name, the area they love, a line about themselves, an email address, an optional Instagram name and their photos. The photos are made smaller and saved again in your browser before they&apos;re sent, which leaves out the camera&apos;s location data. Everything waits in private storage until we&apos;ve looked at it, and nothing is public until we email you.</p>

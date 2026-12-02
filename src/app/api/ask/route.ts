@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { track } from "@vercel/analytics/server";
+import { NO_ANSWER, PERSONAL, topicOf, emptyOut } from "@/lib/ask/miss";
 import { TOOLS, runTool, AREA_LINES, cardsFrom, fixLinks, nearOurData, pageContext, type Card, type Ctx } from "@/lib/ask/tools";
 import { cyToday, fmtDay } from "@/lib/duty";
 import type { LL } from "@/lib/types";
@@ -100,6 +101,8 @@ async function claude(body: unknown, key: string) {
 
 /** Questions for the research log: no numbers or emails, so no phone numbers or room numbers. */
 const scrub = (s: string) => s.replace(/\S+@\S+/g, "[email]").replace(/\+?\d[\d\s-]{3,}/g, "[n]").slice(0, 250);
+
+
 
 /** The ">> a | b" line becomes tappable follow-up questions. */
 function splitFollow(raw: string) {
@@ -211,6 +214,7 @@ export async function POST(req: Request) {
   const question = history[history.length - 1].content;
   const used: string[] = [];
   const found: Card[] = [];
+  let empties = 0;
   try {
     for (let turn = 0; turn < MAX_TURNS; turn++) {
       const res = await claude({
@@ -229,6 +233,11 @@ export async function POST(req: Request) {
         // Our own checks say who they are, so they never count as visitors.
         const test = req.headers.get("x-wlc-test") === "1" || /welovecy-livecheck/i.test(req.headers.get("user-agent") ?? "");
         if (!test) try { await track("Ask", { q: scrub(q), tools: used.join(",").slice(0, 100) || "none", page: (input.page || "").slice(0, 100), cut: res.stop_reason === "max_tokens" }, { request: req }); } catch {}
+        const why = NO_ANSWER.test(answer) ? "said" : used.length && empties >= used.length ? "empty" : "";
+        if (!test && why) {
+          const sq = scrub(q);
+          try { await track("Ask miss", { topic: topicOf(q), why, ...(PERSONAL.test(sq) ? {} : { q: sq.slice(0, 80) }) }, { request: req }); } catch {}
+        }
         console.log(JSON.stringify({ test, ask: scrub(q), tools: used, stop: res.stop_reason, usage: res.usage }));
         const cards = pickCards(found, answer);
         if (!test) for (const c of cards) if (c.k === "partner") { try { await track("Partner shown", { partner: c.pid ?? c.n, page: (input.page || "").slice(0, 100) }, { request: req }); } catch {} }
@@ -241,10 +250,12 @@ export async function POST(req: Request) {
         used.push(c.name as string);
         let out: unknown;
         try { out = await runTool(c.name as string, (c.input ?? {}) as Record<string, unknown>, ctx); found.push(...cardsFrom(c.name as string, out)); } catch { out = { error: "tool failed" }; }
+        if (emptyOut(out)) empties++;
         results.push({ type: "tool_result", tool_use_id: c.id, content: fit(out) });
       }
       msgs.push({ role: "user", content: results });
     }
+    if (req.headers.get("x-wlc-test") !== "1") { const sq = scrub(question); try { await track("Ask miss", { topic: topicOf(question), why: "turns", ...(PERSONAL.test(sq) ? {} : { q: sq.slice(0, 80) }) }, { request: req }); } catch {} }
     return NextResponse.json({ answer: "That one needs a bit more digging than I can do here. Try the search, or ask in our Facebook group." });
   } catch (e) {
     console.error("ask failed", e);
