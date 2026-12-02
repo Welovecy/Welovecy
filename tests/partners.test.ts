@@ -67,11 +67,12 @@ describe("links in Aphrodite's answers", () => {
 });
 
 describe("airport answers and the sitemap", () => {
-  it("the airport guide search hands Aphrodite the Intercity bus and fixed fares", async () => {
+  it("the airport guide search hands Aphrodite the Intercity bus and 2026 taxi estimates", async () => {
     const r = (await runTool("guides", { query: "Larnaca airport Protaras" }, { base: null })) as { results: { title: string; text?: string }[] };
     expect(r.results[0].title).toMatch(/Larnaca Airport to Ayia Napa/);
     expect(r.results[0].text).toMatch(/Intercity/);
-    expect(r.results[0].text).toMatch(/€50/);
+    expect(r.results[0].text).toMatch(/€65–75/);
+    expect(r.results[0].text).not.toMatch(/2021/);
   });
   it("lists attractions and venues, never partner or bus stop pages", async () => {
     const { default: sitemap } = await import("@/app/sitemap");
