@@ -13,6 +13,7 @@ import { BUS } from "./data";
 import { monthIndex } from "./months";
 import { MONTHS } from "./weather";
 import { thisWeekend } from "./weekend";
+import { tripStops } from "./trip";
 
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
@@ -54,6 +55,12 @@ export function ogFor(path: string): OgCard {
   const p = path.split(/[?#]/)[0].replace(/\/$/, "") || "/";
   const seg = p.split("/").filter(Boolean);
   if (p === "/") return BRAND;
+  if (p === "/trip") {
+    // only places we hold, looked up by token: nothing from the link is shown as text
+    const q = path.includes("?") ? new URLSearchParams(path.slice(path.indexOf("?") + 1)).get("p") : "";
+    const st = tripStops(q);
+    return { title: "A trip in Cyprus", eyebrow: `${st.length} ${st.length === 1 ? "place" : "places"} · shared from We Love Cyprus`, img: big(st.find((x) => x.img)?.img), tint: "#2E6E8E", chips: st.slice(0, 3).map((x) => x.n.length > 26 ? x.n.slice(0, 25) + "…" : x.n) };
+  }
   if (p === "/petrol") {
     // fuel prices: the week's figures from data/fuel.json
     const w = fuelWeek();

@@ -1,5 +1,6 @@
 "use client";
 import { shareUrl } from "@/lib/share";
+import { tripHref, tripToken } from "@/lib/tripLink";
 import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -69,6 +70,17 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
       await navigator.clipboard.writeText(text); setShared("Copied");
     } catch { /* closed the share sheet */ }
     setTimeout(() => setShared(""), 1600);
+  };
+
+  const [tripMsg, setTripMsg] = useState("");
+  const sendTrip = async () => {
+    const url = shareUrl(location.origin + tripHref(list.map((x) => x.href)), "trip");
+    try { track("Trip share", { places: list.length, how: "share" in navigator ? "share" : "copy" }); } catch {}
+    try {
+      if (navigator.share) { await navigator.share({ title: "Our trip in Cyprus", text: `Our trip in Cyprus: ${list.length} places`, url }); return; }
+      await navigator.clipboard.writeText(url); setTripMsg("Link copied");
+    } catch { /* closed */ }
+    setTimeout(() => setTripMsg(""), 1800);
   };
 
   const head = (
@@ -142,7 +154,10 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
             </li>
           ))}
         </ul>
-        <button type="button" className="btn btn-primary wide" onClick={() => openAphrodite(`Plan a day with my saved places: ${list.slice(0, 8).map((x) => x.n).join(", ")}`)}>Plan a day with these</button>
+        {list.some((x) => tripToken(x.href)) ? (
+          <button type="button" className="btn btn-primary wide" onClick={sendTrip}>{tripMsg || "Send as a trip"}</button>
+        ) : null}
+        <button type="button" className="btn btn-ghost wide" onClick={() => openAphrodite(`Plan a day with my saved places: ${list.slice(0, 8).map((x) => x.n).join(", ")}`)}>Plan a day with these</button>
         <div className="actions" style={{ justifyContent: "center" }}>
           {confirm ? (
             <>
