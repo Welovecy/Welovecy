@@ -126,11 +126,10 @@
   "t": "Fig Tree Bay"
  },
  "place-konnos": {
-  "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/6",
-  "a": "Pearl A., Founding Contributor",
-  "l": "With the contributor's permission",
-  "p": "/contributors/pearl",
-  "t": "Konnos Bay from the path down"
+  "u": "/img/own/konnos-aerial.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "Konnos Bay from the air"
  },
  "place-profitis-ilias": {
   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg/1280px-Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg",
@@ -707,11 +706,10 @@
   "t": "Agia Moni Monastery"
  },
  "poi-p34": {
-  "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Agioi_Anargyroi_Church%2C_Agia_Napa%2C_Kypr_01.jpg/1280px-Agioi_Anargyroi_Church%2C_Agia_Napa%2C_Kypr_01.jpg",
-  "a": "Fry72, Karel Frydrýšek",
-  "l": "CC BY-SA 4.0",
-  "p": "https://commons.wikimedia.org/wiki/File:Agioi_Anargyroi_Church,_Agia_Napa,_Kypr_01.jpg",
-  "t": "Agioi Anargyroi Chapel"
+  "u": "/img/own/chapel-white.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "Agioi Anargyroi chapel at Cape Greco"
  },
  "poi-p38": {
   "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ayia_Napa_harbour%2C_Cyprus_-_panoramio.jpg/1280px-Ayia_Napa_harbour%2C_Cyprus_-_panoramio.jpg",
@@ -1076,5 +1074,35 @@
   "l": "With the contributor's permission",
   "p": "/contributors/pearl",
   "t": "Tochni village"
+ },
+ "place-love-bridge": {
+  "u": "/img/own/love-bridge.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "The Love Bridge rock arch at dusk"
+ },
+ "poi-p32": {
+  "u": "/img/own/love-bridge.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "The Love Bridge rock arch at dusk"
+ },
+ "poi-p37": {
+  "u": "/img/own/sculpture-park.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "The entrance sign of the Ayia Napa International Sculpture Park"
+ },
+ "beach-bea-01015": {
+  "u": "/img/own/marina-beach.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "Louma Beach by Ayia Napa Marina from the air"
+ },
+ "beach-bea-01039": {
+  "u": "/img/own/kaliva-beach.jpg",
+  "a": "The One Experience",
+  "l": "Our own photography",
+  "t": "Pantachou Beach from the air"
  }
 }

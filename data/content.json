@@ -1177,6 +1177,53 @@
     "place-choirokoitia",
     "place-lefkara"
    ]
+  },
+  "love-bridge": {
+   "name": "Love Bridge",
+   "dest": "ayianapa",
+   "cat": "Coastal landmark",
+   "interests": [
+    "nature"
+   ],
+   "tint": "#3B7590",
+   "intro": "A natural rock arch over the sea on the edge of Ayia Napa, known in Greek as Gefyra ton Erotevmenon, the Bridge of Lovers.",
+   "why": "Come at sunset, when couples and photographers gather and the rock turns gold over deep blue water.",
+   "features": [
+    "A natural rock arch reaching out into the sea from the low cliffs.",
+    "About 350 metres from the Ayia Napa Sculpture Park, so the two make an easy pair.",
+    "On the coast heading east towards the sea caves and Cape Greco."
+   ],
+   "practical": [
+    [
+     "Entry",
+     "Free, open all year.",
+     false
+    ],
+    [
+     "Safety",
+     "The edges are unfenced and there are no lifeguards. Stay back from the edge and don't jump from the arch.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Love Bridge (Bridge of Lovers), Showcaves.com",
+     "u": "https://showcaves.com/english/cy/karst/LoveBridge.html"
+    },
+    {
+     "t": "Love Bridge, Ayia Napa, CyprusAlive",
+     "u": "https://cyprusalive.com/location/love-bridge-ayia-napa"
+    },
+    {
+     "t": "Location from OpenStreetMap",
+     "u": "https://www.openstreetmap.org/?mlat=34.98255&mlon=34.01647#map=17/34.98255/34.01647"
+    }
+   ],
+   "nearby": [
+    "place-sea-caves",
+    "place-cape-greco",
+    "place-nissi"
+   ]
   }
  },
  "EXPERIENCES": {},
@@ -1306,6 +1353,10 @@
   "tochni": [
    34.7806,
    33.3233
+  ],
+  "love-bridge": [
+   34.98255,
+   34.01647
   ]
  },
  "INTERESTS": [
