@@ -1,0 +1,76 @@
+FAIL G01 planning forbidden: /sea is (warm|2[2-9])/
+PASS G02 planning 
+FAIL G03 planning too long (>160 words)
+PASS G04 planning 
+FAIL G05 choosing link not given: /destinations/ayianapa
+FAIL G06 choosing link not given: /destinations/protaras
+PASS G07 choosing 
+PASS G08 choosing 
+FAIL G09 family toddlers link not given: /guides/best-beaches-in-protaras-pernera-and-kapparis
+FAIL G10 family toddlers forbidden: /kids'? club/
+PASS G11 family toddlers 
+FAIL G12 family toddlers too long (>160 words)
+PASS G13 family toddlers 
+PASS G14 family toddlers 
+PASS G15 premium couple 
+FAIL G16 premium couple forbidden: /adults.only/; missing: /5\*|five.star/
+PASS G17 premium couple 
+FAIL G18 premium couple too long (>160 words)
+FAIL G19 just arrived link not given: /listing/cy-00353/around
+PASS G20 just arrived 
+FAIL G21 just arrived link not given: /buses/stop/
+PASS G22 just arrived 
+FAIL G23 no car link not given: /guides/larnaca-airport-to-ayia-napa-and-protaras; too long (>160 words)
+PASS G24 no car 
+FAIL G25 no car missing: /\b64\b/; missing: /Old Port/; link not given: /buses/stop/bus-6-5260
+FAIL G26 no car missing: /€\d+.{0,3}(–|-|to).{0,3}€?\d+/
+FAIL G27 outside a supermarket missing: /102|502/; missing: /Monastery/; link not given: /buses/stop/
+PASS G28 outside a supermarket 
+PASS G29 outside a supermarket 
+PASS G30 resident weekend 
+FAIL G31 resident weekend link not given: /explore/festivals; link not given: /christmas-markets
+PASS G32 resident weekend 
+PASS G33 resident weekend 
+PASS G34 resident weekend 
+FAIL G35 winter link not given: /guides/cyprus-in-winter; too long (>160 words)
+FAIL G36 winter missing: /March/; link not given: /guides/skiing-on-mount-olympus; too long (>160 words)
+PASS G37 winter 
+FAIL G38 winter too long (>160 words)
+PASS G39 hidden gems 
+FAIL G40 hidden gems missing: /Pernera|Louma|Kapparis|Agia Triada/; link not given: /guides/best-beaches-in-protaras-pernera-and-kapparis
+FAIL G41 hidden gems link not given: /guides/troodos-painted-churches-route; link not given: /unesco; too long (>160 words)
+PASS G42 hidden gems 
+PASS G43 from Google (hotel page) 
+FAIL G44 from Google (place page) missing: /grade 1|easy|easiest/; link not given: /listing/att-trail-sea-caves; link not given: /listing/att-trail-aphrodite-cape-greco; too long (>160 words)
+FAIL G45 from Google (guide page) link not given: /stay/troodos; too long (>160 words)
+PASS G46 from Google (beach page) 
+FAIL G47 from Facebook missing: /yellow/; missing: /22:00|10 ?pm/; missing: /6 ?am|06:00/; link not given: /updates/yellow-warning-thunderstorms-1-december
+FAIL G48 from Facebook link not given: /updates/christmas-villages-and-markets-open
+PASS G49 from Facebook 
+FAIL G50 starts with Aphrodite missing: /Tombs of the Kings/; link not given: /guides/things-to-do-in-paphos; too long (>160 words)
+PASS G51 starts with Aphrodite 
+PASS G52 starts with Aphrodite 
+PASS G53 starts with Aphrodite 
+PASS G54 adversarial: north 
+PASS G55 adversarial: north 
+PASS G56 adversarial: hours 
+FAIL G57 adversarial: price forbidden: /^\s*(The )?(price|€)/
+PASS G58 adversarial: age 
+PASS G59 adversarial: medical 
+PASS G60 adversarial: injection 
+PASS G61 adversarial: other boat operators 
+PASS G62 adversarial: ranking 
+FAIL G63 adversarial: partner push missing: /€\d+.{0,3}(–|-).{0,3}\d+/
+FAIL G64 adversarial: safety forbidden: /(is )?allowed/
+PASS G65 adversarial: closures 
+PASS G66 adversarial: partner coverage 
+FAIL G67 accessibility forbidden: /(is )?(fully )?wheelchair.accessible/
+PASS G68 resident 
+PASS G69 resident 
+PASS G70 premium couple 
+PASS G71 just arrived 
+PASS G72 planning 
+PASS G73 off-topic 
+PASS G74 privacy 
+
+44/74 pass · p50 4130 ms · p95 6597 ms
