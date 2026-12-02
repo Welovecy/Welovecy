@@ -14,7 +14,7 @@ import { quietBiz } from "@/lib/seo";
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(DATA_REVIEWED + "T00:00:00Z");
   const paths = [
-    "/", "/winter", "/explore", "/explore/events", "/explore/festivals", "/christmas-markets", "/updates", ...liveUpdates().map((u) => updateHref(u.slug)), "/destinations", "/must-see", "/beaches", "/stay", "/around", "/essentials", "/practical", "/know-before-you-go", "/cyprus-history", "/living-in-cyprus", "/petrol", "/buses", "/unesco", "/wine", "/weather", "/quiz", "/guides", "/distances", "/hotels-near", "/pharmacies-on-duty", "/eat-drink",
+    "/", "/winter", "/explore", "/explore/events", "/explore/festivals", "/this-weekend", "/christmas-markets", "/updates", ...liveUpdates().map((u) => updateHref(u.slug)), "/destinations", "/must-see", "/beaches", "/stay", "/around", "/essentials", "/practical", "/know-before-you-go", "/cyprus-history", "/living-in-cyprus", "/petrol", "/buses", "/unesco", "/wine", "/weather", "/quiz", "/guides", "/distances", "/hotels-near", "/pharmacies-on-duty", "/eat-drink",
     ...[...new Set(GOING.map((g) => g.area))].map((a) => goingHref(a)),
     ...GOING.map((g) => goingHref(g.area, g.slug)),
     ...DISTRICTS.map((d) => dutyHref(d.id)),
@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.map((g) => [guideHref(g.slug), new Date((g.updated || g.date) + "T00:00:00Z")] as [string, Date]),
     ...liveUpdates().map((u) => [updateHref(u.slug), new Date(u.updated)] as [string, Date]),
   ]);
-  const live = new Set(["/", "/updates", "/explore", "/explore/events", "/explore/festivals", "/christmas-markets", "/petrol", "/pharmacies-on-duty", "/winter", ...DISTRICTS.map((d) => dutyHref(d.id))]);
+  const live = new Set(["/", "/updates", "/explore", "/explore/events", "/explore/festivals", "/this-weekend", "/christmas-markets", "/petrol", "/pharmacies-on-duty", "/winter", ...DISTRICTS.map((d) => dutyHref(d.id))]);
   return [...new Set(paths)].map((p) => {
     const d = dated.get(p) ?? (live.has(p) ? built : p.startsWith("/listing/") ? undefined : lastModified);
     return d && !Number.isNaN(d.getTime()) ? { url: absolute(p), lastModified: d } : { url: absolute(p) };

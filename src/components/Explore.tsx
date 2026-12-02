@@ -69,7 +69,7 @@ export function ThisWeekend({ events, days }: { events: CyEvent[]; days: string[
   const d = ((base?.area as DestId) || "ayianapa");
   return (
     <section className="ex-sec" aria-labelledby="h-wk">
-      <div className="ex-sec-head"><h2 id="h-wk">This weekend</h2><Link prefetch={false} href="/explore/events?when=weekend">View events <Arrow /></Link></div>
+      <div className="ex-sec-head"><h2 id="h-wk">This weekend</h2><Link prefetch={false} href="/this-weekend">All this weekend <Arrow /></Link></div>
       <div className="ex-wk">
         <WeekendWeather d={d} days={days} />
         {events.length ? (
