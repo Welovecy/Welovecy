@@ -649,6 +649,351 @@
      "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/foinikoudes-beach-blue-flag/"
     }
    ]
+  },
+  "kourion": {
+   "why": "A Greco-Roman theatre high above the sea, with some of the island's finest mosaics a short walk away.",
+   "features": [
+    "The theatre, built in the 2nd century BC and extended in the 2nd century AD, still used for summer performances.",
+    "The House of Eustolios, with four 5th-century mosaic panels and a bath complex under a roof.",
+    "More mosaics in the Houses of Achilles and of the Gladiators, and a 5th-century basilica."
+   ],
+   "practical": [
+    [
+     "Entry fee",
+     "€4.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Partly accessible.",
+     false
+    ],
+    [
+     "Time to allow",
+     "2 to 3 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kourion Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/"
+    }
+   ]
+  },
+  "apollo-hylates": {
+   "why": "A quieter sanctuary of the woodland god, 3 km on from Kourion and easy to add to the same morning.",
+   "features": [
+    "Apollo Hylates, protector of Kourion, was worshipped here from the 8th century BC to the 4th century AD.",
+    "His temple, partly restored, with pilgrim halls and a holy precinct.",
+    "A palaistra where athletes trained, and a bath complex."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "16 Sep to 15 Apr daily 08:30 to 17:00, 16 Apr to 15 Sep daily 08:30 to 19:30. Closed Christmas Day, New Year's Day and Orthodox Easter Sunday.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Sanctuary of Apollon Hylates",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/sanctuary-of-apollon-hylates/"
+    }
+   ]
+  },
+  "kolossi-castle": {
+   "why": "A crusader tower in the vineyards, where the knights first made the sweet wine now called Commandaria.",
+   "features": [
+    "Built in the 13th century and rebuilt as it stands today in the 15th.",
+    "HQ of the Knights of St John after 1291, and for a time of the Knights Templar.",
+    "Ruins of a 14th-century sugar mill beside the castle. An audio guide is available."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "16 Sep to 15 Apr daily 08:30 to 17:00, 16 Apr to 15 Sep daily 08:30 to 19:30. Closed Christmas Day, New Year's Day and Orthodox Easter Sunday.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Getting there",
+     "Kolossi, 14 km west of Limassol on the Paphos road.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kolossi Medieval Castle",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/"
+    }
+   ]
+  },
+  "kourion-museum": {
+   "why": "Small and free, with the finds from Kourion that bring the site to life. Go before or after the ruins.",
+   "features": [
+    "In the former home of George McFadden, who led the digs at Kourion from 1934 to 1953.",
+    "Bronze Age pottery, Mycenaean gold jewellery and offerings from the Sanctuary of Apollo.",
+    "Remains of people killed in the 4th-century earthquakes, found where they fell in a Roman house."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Monday to Friday 08:00 to 15:30. Closed at weekends.",
+     false
+    ],
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Local Archaeological Kourion Museum, Episkopi",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/museums-galleries-rural/local-archaeological-kourion-museum-episkopi-2/"
+    }
+   ]
+  },
+  "palaipafos": {
+   "why": "The most famous sanctuary of Aphrodite, with a small museum in a Lusignan manor house.",
+   "features": [
+    "The Sanctuary of Aphrodite, a place of worship from the 12th century BC to the 3rd or 4th century AD.",
+    "The museum in the Lusignan manor, showing how the fertility cult became the cult of Aphrodite.",
+    "The House of Leda, the city wall, Panagia Katholiki church and a Lusignan sugar refinery."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Tuesday to Sunday 08:30 to 17:00. Closed Mondays, Christmas Day, New Year's Day and Orthodox Easter Sunday.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€4.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Time to allow",
+     "1.5 to 2 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Palaipafos, Kouklia Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/palaipafos-kouklia-archaeological-site-2/"
+    }
+   ]
+  },
+  "amathous": {
+   "why": "Ruins of an ancient royal city on the edge of Limassol, from the sea up to Aphrodite's temple on the hill.",
+   "features": [
+    "The Agora, the heart of the lower town, with a Hellenistic public bath.",
+    "The Temple of Aphrodite on the acropolis.",
+    "Early Christian basilicas and tombs. One giant stone vessel from here is now in the Louvre, with a replica on site."
+   ],
+   "practical": [
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Partly wheelchair accessible. Accessible toilets.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 to 1.5 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Amathous Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/"
+    }
+   ]
+  },
+  "kition": {
+   "why": "The ancient city under modern Larnaca, with a Phoenician temple and ships scratched into its walls.",
+   "features": [
+    "Cyclopean limestone walls from the end of the 13th century BC.",
+    "The Temple of Aphrodite-Astarte, built by Phoenicians in the 9th century BC.",
+    "Ships etched into walls by the ancient harbour."
+   ],
+   "practical": [
+    [
+     "Entry fee",
+     "€2.50, pensioners €1.25. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Wheelchair accessible, with disabled parking.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kition Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kition-archaeological-site/"
+    }
+   ]
+  },
+  "cyprus-museum": {
+   "why": "The island's main archaeology museum, and free. The best place to see Cyprus from the Stone Age to Roman times in one go.",
+   "features": [
+    "A cross-shaped idol from the Chalcolithic period.",
+    "Late Bronze Age gold jewellery from Egkomi.",
+    "The 1st-century BC statue of Aphrodite from Soloi."
+   ],
+   "practical": [
+    [
+     "Entry",
+     "Free.",
+     false
+    ],
+    [
+     "Accessibility",
+     "Entrance ramp, chair lifts and accessible toilets.",
+     false
+    ],
+    [
+     "Time to allow",
+     "1.5 to 2 hours (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Museum",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/"
+    }
+   ]
+  },
+  "kalavasos-tenta": {
+   "why": "A Neolithic village from around 7000 BC, under a striking modern cone-shaped roof.",
+   "features": [
+    "A Neolithic settlement dated to around 7000 BC.",
+    "Covered by a modern cone-shaped roof, built as a landmark in its own right.",
+    "Pensioners pay half price."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "16 Sep to 15 Apr Monday to Friday 08:30 to 16:00. 16 Apr to 15 Sep 09:30 to 17:00. Closed public holidays. Weekend opening isn't clear, so check first.",
+     false
+    ],
+    [
+     "Entry fee",
+     "€2.50, pensioners €1.25. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 45 minutes (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kalavasos-Tenta Archaeological Site",
+     "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/kalavasos-tenta-archaeological-site-2/"
+    }
+   ]
+  },
+  "maa-palaiokastro": {
+   "why": "Where Mycenaean Greeks first settled around 1200 BC, on a headland above Coral Bay.",
+   "features": [
+    "Founded around 1200 BC by Mycenaean Greeks, where the Hellenisation of Cyprus began.",
+    "Two Cyclopean walls, one facing the land and one the sea.",
+    "A small museum on the Mycenaean settlers, designed by the Italian architect Andrea Bruno."
+   ],
+   "practical": [
+    [
+     "Entry fee",
+     "€2.50. Groups of more than 10 get 20% off.",
+     false
+    ],
+    [
+     "Department of Antiquities pass",
+     "One day €8.50, three days €17, seven days €25, for all its museums and sites.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About 1 hour (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Maa-Palaeokastro Archaeological Site and Museum",
+     "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/maa-palaeokastro-archaeological-site-and-museum/"
+    }
+   ]
   }
  }
 }
