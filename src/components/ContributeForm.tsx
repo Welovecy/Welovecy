@@ -110,8 +110,8 @@ export function ContributeForm({ places, spots }: { places: PlaceOpt[]; spots: n
 
       <fieldset className="cf-set">
         <legend>About you</legend>
-        <label className="cf-l"><span>Name on your profile</span>
-          <input className="field" name="name" required maxLength={LIMITS.name} autoComplete="given-name" placeholder="First name or a nickname" value={name} onChange={(e) => setName(e.target.value)} />
+        <label className="cf-l"><span>Your name <span className="muted">(we show your first name and the first letter of your surname)</span></span>
+          <input className="field" name="name" required maxLength={LIMITS.name} autoComplete="name" placeholder="e.g. Maria Georgiou" value={name} onChange={(e) => setName(e.target.value)} />
         </label>
         <label className="cf-l"><span>Where in Cyprus you are, or love most</span>
           <input className="field" name="area" required maxLength={LIMITS.area} placeholder="e.g. Paralimni" />

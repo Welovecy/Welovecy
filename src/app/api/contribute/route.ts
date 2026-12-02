@@ -1,6 +1,6 @@
 import { put } from "@vercel/blob";
 import { track } from "@vercel/analytics/server";
-import { LIMITS } from "@/lib/contributorLimits";
+import { LIMITS, displayName } from "@/lib/contributorLimits";
 
 /** The details from the contributor form, saved next to the photos in the private store. */
 export const runtime = "nodejs";
@@ -39,7 +39,7 @@ export async function POST(req: Request) {
     return Response.json({ error: "Please fill in your name, area, email and at least one photo, and tick the box." }, { status: 400 });
   }
   const at = new Date().toISOString();
-  const doc = { sid, at, name, area, bio, email, ig, avatar, photos, consent: { text: "own-photos-permission-v1", at } };
+  const doc = { sid, at, name, display: displayName(name), area, bio, email, ig, avatar, photos, consent: { text: "own-photos-permission-v1", at } };
   try {
     await put(`submissions/${sid}/submission.json`, JSON.stringify(doc, null, 1), { access: "private", contentType: "application/json", addRandomSuffix: false, allowOverwrite: true });
   } catch {

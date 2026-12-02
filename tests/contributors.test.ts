@@ -29,3 +29,15 @@ describe("Founding Contributors data", () => {
     expect(badge({ no: 7 } as never)).toBe("Founding Contributor · No. 07 of 20");
   });
 });
+
+import { displayName } from "@/lib/contributorLimits";
+describe("names on the site", () => {
+  it("first name and last initial", () => {
+    expect(displayName("Pearl Antoniou")).toBe("Pearl A.");
+    expect(displayName("  maria  van der berg ")).toBe("maria B.");
+    expect(displayName("Pearl")).toBe("Pearl");
+  });
+  it("no full surnames in the public data", () => {
+    for (const c of CONTRIBUTORS) expect(c.name.split(" ").length <= 2 && (c.name.split(" ").length === 1 || /^[A-Z]\.$/.test(c.name.split(" ")[1]))).toBe(true);
+  });
+});
