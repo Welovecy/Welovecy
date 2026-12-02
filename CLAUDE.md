@@ -38,7 +38,7 @@ Next.js 15 App Router, React 19, TypeScript, Vitest. Static pages (about 3,000) 
 - Rebuild data: `npm run data`. Pins come from OpenStreetMap via GitHub Actions (`osm-refresh.yml`), because this workspace can't reach Overpass or Nominatim. `coast.yml` extracts coastline and roads for map graphics into the `coastline` branch.
 
 ## Key code
-- `src/lib/geo.ts`: distances, walk/drive minutes, `taxiRange` (+25% margin), `howFar`.
+- `src/lib/geo.ts`: distances, walk/drive minutes, `taxiRange` (night tariff rounded to €5, min €15, high = +€10 or +15% over €100; agreed with Dami 2 Dec 2026), `howFar`.
 - `src/lib/views.ts`: `aroundData` ("what's around"), `insideOf` (venues in a hotel).
 - `src/lib/duty.ts`: duty pharmacies; `dirFor` searches Google Maps for "Φαρμακείο + street + town" (rota pins are approximate).
 - `src/lib/going.ts`: eat and drink pages by area and cuisine. `src/lib/hotelsNear.ts`: hotels near beaches.

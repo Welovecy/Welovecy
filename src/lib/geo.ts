@@ -16,20 +16,29 @@ export function fmtD(d: number): string {
 /** Road distance is roughly 1.25 to 1.3 times the straight line. */
 export const WALK_FACTOR = 1.25;
 export const ROAD_FACTOR = 1.3;
-/** Urban taxi, day tariff (Visit Cyprus, reviewed 18 Nov 2026). */
+/** Urban taxi tariffs (Visit Cyprus, reviewed 18 Nov 2026). Estimates use the night tariff, the highest official rate. */
 export const TAXI = { start: 3.8, perKm: 0.95 };
+export const TAXI_NIGHT = { start: 4.8, perKm: 1.1 };
 
 export function walkMinutes(d: number): number {
   return Math.max(1, Math.round(((d * WALK_FACTOR) / 5) * 60));
 }
+/** The night-tariff fare for a straight-line distance, before rounding. */
 export function taxiEstimate(d: number): number {
-  return Math.round(TAXI.start + TAXI.perKm * d * ROAD_FACTOR);
+  return TAXI_NIGHT.start + TAXI_NIGHT.perKm * d * ROAD_FACTOR;
 }
-/** Night tariffs, waiting and detours push fares up, so we show our day figure up to 25% more. */
-export const TAXI_MARGIN = 1.25;
+const round5 = (n: number) => Math.round(n / 5) * 5;
+/** Smallest fare we show: short hops cost at least this in practice. */
+export const TAXI_MIN = 15;
+/**
+ * A taxi range in round euros (agreed with Dami, 2 Dec 2026, against real 2026 fares):
+ * from the night tariff rounded to the nearest €5 (never under €15), up to €10 more,
+ * or 15% more (rounded to €5) once the fare passes €100. Always shown as an estimate.
+ */
 export function taxiRange(d: number): [number, number] {
-  const lo = taxiEstimate(d);
-  return [lo, Math.max(lo + 1, Math.ceil(lo * TAXI_MARGIN))];
+  const lo = Math.max(TAXI_MIN, round5(taxiEstimate(d)));
+  const hi = lo < 100 ? lo + 10 : Math.max(lo + 10, round5(lo * 1.15));
+  return [lo, hi];
 }
 
 /** Beyond this a walk stops being the answer and we give the drive. About 15 minutes on foot. */

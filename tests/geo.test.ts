@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { driveMinutes, fmtD, howFar, km, taxiEstimate, walkMinutes } from "@/lib/geo";
+import { driveMinutes, fmtD, howFar, km, taxiEstimate, taxiRange, walkMinutes } from "@/lib/geo";
 
 describe("geo", () => {
   it("measures Larnaca to Ayia Napa at about 36 km in a straight line", () => {
@@ -20,13 +20,20 @@ describe("geo", () => {
   it("walks short trips and gives the drive for longer ones", () => {
     expect(walkMinutes(1)).toBe(15);
     expect(howFar(1)).toBe("1.0 km · 15 min walk");
-    expect(taxiEstimate(10)).toBe(16);
+    expect(Math.round(taxiEstimate(10))).toBe(19);
     expect(driveMinutes(1.5)).toBe(5);
     expect(driveMinutes(14.3)).toBe(24);
     // long runs use the motorway: Paphos to Ayia Napa is about 140 km in a straight line and a bit over 2 hours by car
     expect(driveMinutes(140)).toBeGreaterThan(115);
     expect(driveMinutes(140)).toBeLessThan(140);
     for (let d = 1.3; d < 160; d += 0.1) expect(driveMinutes(d + 0.1)).toBeGreaterThanOrEqual(driveMinutes(d));
-    expect(howFar(10)).toBe(`10 km · ${driveMinutes(10)} min drive · €16–20 by taxi (estimate)`);
+    expect(howFar(10)).toBe(`10 km · ${driveMinutes(10)} min drive · €20–30 by taxi (estimate)`);
   });
+});
+
+describe("taxi ranges (rounded, from the night tariff)", () => {
+  it("short hops start at €15", () => expect(taxiRange(1)).toEqual([15, 25]));
+  it("Larnaca airport to Ayia Napa, about 55.9 km by road", () => expect(taxiRange(55.9 / 1.3)).toEqual([65, 75]));
+  it("Larnaca airport to Protaras, about 65.1 km by road", () => expect(taxiRange(65.1 / 1.3)).toEqual([75, 85]));
+  it("long runs add 15%", () => expect(taxiRange(169 / 1.3)).toEqual([190, 220]));
 });

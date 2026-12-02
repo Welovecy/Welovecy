@@ -24,8 +24,10 @@ sources:
     u: https://www.pafosbuses.com/tickets
   - t: "Pafos Buses: Tombs of the Kings bus station"
     u: https://pafosbuses.com/main-bus-stations-1/tombs-of-the-kings-bus-station
-  - t: "Cyprus Mail: Ministry of Transport fixed airport taxi fares (January 2021)"
-    u: https://cyprus-mail.com/2021/01/22/transport-ministry-issues-fixed-price-list-for-airport-taxi-fares
+  - t: "Visit Cyprus: urban taxi tariffs (night tariff used for our 2026 estimates)"
+    u: https://www.visitcyprus.com/
+  - t: "Visit Cyprus: taxi service guide (passenger surcharges)"
+    u: https://www.visitcyprus.com/wp-content/uploads/files/PracticalInfo/transportation/guide_taxi_service_cyprus_6120115_EN.pdf
 related:
   - larnaca-airport-to-ayia-napa-and-protaras
 ---
@@ -64,7 +66,7 @@ Pay the driver. A one-way ticket on Paphos district buses is **€2**, or **€3
 
 ## By taxi
 
-The taxi rank is outside arrivals. In 2021 the Ministry of Transport set fixed airport fares and listed "Paphos/Peyia" (Peyia covers Coral Bay) at €20 by day and €25 at night for up to four people. More recent guides quote higher prices, so **ask the driver for the fixed fare before you set off**. It's the sensible choice after midnight, with small children or with lots of bags.
+The taxi rank is outside arrivals. For up to four people, expect about **€20–30 to Paphos town** and **€35–45 to Coral Bay** (2026 estimates, from the official night tariff, rounded). **Agree the price with the driver before you set off**, and say how many you are: a fifth or sixth passenger costs more, and minivans are priced separately. It's the sensible choice after midnight, with small children or with lots of bags.
 
 ## Which one should you choose?
 

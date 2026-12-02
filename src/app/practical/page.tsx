@@ -41,10 +41,15 @@ export default function Practical() {
             <tbody>{TAXI.map(([a, b, c]) => <tr key={a}><td>{a}</td><td>{b}</td><td>{c}</td></tr>)}</tbody>
           </table>
         </div>
-        <p className="tag" style={{ marginTop: 12 }}>Taxi estimates on this site start from the day tariff with an allowance for road distance, and go up to 25% more to cover night rates, waiting and detours. Your meter decides the real fare.</p>
+        <p className="tag" style={{ marginTop: 12 }}>Taxi estimates on this site are 2026 estimates in round euros. They start from the night tariff, the highest official rate, with an allowance for road distance, and go up to €10 more (15% more on long trips) for waiting, detours and where exactly you're going. Short hops start at €15. Agree the price with the driver, or check the meter is on.</p>
+        <ul className="small" style={{ marginTop: 10, paddingLeft: 18 }}>
+          <li>More people cost more: the official tariff adds 20% for a fifth passenger and 40% for a sixth, and some drivers charge per person on longer trips, so say how many you are when you book.</li>
+          <li>Minivans, executive cars and limousines are priced separately by each company. Ask for a full quote in writing before you book.</li>
+        </ul>
         <Sources
           list={[
             { t: "Visit Cyprus: transport and taxi tariffs", u: "https://www.visitcyprus.com/" },
+            { t: "Visit Cyprus: taxi service guide (passenger surcharges)", u: "https://www.visitcyprus.com/wp-content/uploads/files/PracticalInfo/transportation/guide_taxi_service_cyprus_6120115_EN.pdf" },
             { t: "Smartraveller: Cyprus", u: "https://www.smartraveller.gov.au/destinations/europe/cyprus" },
             { t: "EU e-Justice: support for victims of crime in Cyprus", u: "https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/cy_en" },
           ]}

@@ -23,8 +23,10 @@ sources:
     u: https://intercity-buses.com/en/?p=1572
   - t: "Cyprus Public Transport: Larnaca routes and timetables"
     u: https://www.publictransport.com.cy/routes/page/routes-and-timetables?agency=10
-  - t: "Cyprus Mail: Ministry of Transport fixed airport taxi fares (January 2021)"
-    u: https://cyprus-mail.com/2021/01/22/transport-ministry-issues-fixed-price-list-for-airport-taxi-fares
+  - t: "Visit Cyprus: urban taxi tariffs (night tariff used for our 2026 estimates)"
+    u: https://www.visitcyprus.com/
+  - t: "Visit Cyprus: taxi service guide (passenger surcharges)"
+    u: https://www.visitcyprus.com/wp-content/uploads/files/PracticalInfo/transportation/guide_taxi_service_cyprus_6120115_EN.pdf
   - t: "Visit Cyprus: transportation"
     u: https://www.visitcyprus.com/useful-info/transportation/
 related:
@@ -70,7 +72,7 @@ This works best by day, with a small bag and time to spare. If your flight lands
 
 ## By taxi: the late-flight option
 
-Taxis wait at the rank outside arrivals. In 2021 the Ministry of Transport set fixed airport fares. For up to four people, it listed Ayia Napa at €50 by day and €60 at night (20:30 to 06:00), and Protaras at €55 by day and €65 at night. Fares may have changed since, so **agree the price with the driver before you set off**. You can also pre-book a private transfer, which is handy with children or lots of luggage.
+Taxis wait at the rank outside arrivals. For up to four people, expect about **€65–75 to Ayia Napa** and **€75–85 to Protaras** (2026 estimates, from the official night tariff, rounded). Where exactly you're going moves the price, so **agree the price with the driver before you set off**. A fifth or sixth passenger costs more, and minivans and executive cars are priced separately. You can also pre-book a private transfer, which is handy with children or lots of luggage.
 
 ## Which one should you choose?
 
