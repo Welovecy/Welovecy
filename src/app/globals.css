@@ -1975,3 +1975,26 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 /* grouped index lists: no big section padding between groups */
 .gd-list,.ess-areas{display:grid;gap:22px}
 .gd-list > .ios-sec,.ess-areas > .ios-sec{padding:0}
+
+/* Weddings guide */
+.wed-cover img{object-position:50% 55%}
+.wed-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wed-door{display:grid;gap:4px;padding:16px;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--fg);text-decoration:none;transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.wed-door strong{font-size:17px;line-height:1.25}
+.wed-door span{font-size:14px;color:var(--muted)}
+.wed-door:active{transform:scale(.98)}
+.wed-pic{padding:0;overflow:hidden}
+.wed-pic img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.wed-pic p{margin:0;padding:14px 16px;line-height:1.55}
+.wed-cap{margin-bottom:2px;align-self:flex-start;width:fit-content}
+.wed-wx{overflow-x:auto;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line);margin-bottom:12px}
+.wed-wx table{border-collapse:collapse;font-size:13px;min-width:720px;width:100%}
+.wed-wx th,.wed-wx td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line)}
+.wed-wx th[scope=row]{text-align:left;position:sticky;left:0;background:var(--card);font-weight:600;min-width:110px}
+.wed-wx td b{display:block;font-size:14px}
+.wed-wx td span{display:block;color:var(--muted);font-size:11px}
+.wed-wx td.good{background:var(--accent-soft)}
+.wed-wx td.hot b{color:var(--danger)}
+.wed .ios-card>p:not(.ios-big){margin:0;line-height:1.55}
+@media (prefers-reduced-motion:reduce){.wed-door{transition:none}}
+@media (min-width:900px){.wed .app-head{max-width:760px}}
