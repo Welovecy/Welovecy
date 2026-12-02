@@ -25,6 +25,37 @@ export function cyClock(now = new Date()) {
   return { date: `${p.year}-${p.month}-${p.day}`, mins: Number(p.hour) * 60 + Number(p.minute) };
 }
 
+/**
+ * A travel time in words ("tomorrow", "tomorrow 9am", "saturday 14:30", "2026-12-05 08:00", "21:15")
+ * as a Cyprus date and minutes after midnight. A day with no time starts at 05:00, so the first buses show.
+ */
+export function whenClock(when: string, now = cyClock()): { date: string; mins: number } | null {
+  const w = when.toLowerCase().trim();
+  if (!w || w === "now" || w === "today") return null;
+  const add = (iso: string, n: number) => new Date(Date.parse(iso + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+  let date = now.date, dated = false;
+  const iso = /(\d{4}-\d{2}-\d{2})/.exec(w);
+  if (iso) { date = iso[1]; dated = true; }
+  else if (/tomorrow/.test(w)) { date = add(now.date, 1); dated = true; }
+  else {
+    const days = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+    const i = days.findIndex((d) => w.includes(d) || w.includes(d.slice(0, 3) + " "));
+    if (i >= 0) { const dow = new Date(now.date + "T12:00:00Z").getUTCDay(); date = add(now.date, ((i - dow + 7) % 7) || 7); dated = true; }
+  }
+  const t = /(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?/.exec(w.replace(/\d{4}-\d{2}-\d{2}/, ""));
+  let mins: number | null = null;
+  if (t && (t[2] || t[3] || !dated)) {
+    let h = Number(t[1]) % 24;
+    if (t[3] === "pm" && h < 12) h += 12;
+    if (t[3] === "am" && h === 12) h = 0;
+    mins = h * 60 + Number(t[2] ?? 0);
+  } else if (/morning/.test(w)) mins = 8 * 60;
+  else if (/afternoon/.test(w)) mins = 13 * 60;
+  else if (/evening|tonight/.test(w)) mins = 18 * 60;
+  if (mins == null && !dated) return null;
+  return { date, mins: mins ?? 5 * 60 };
+}
+
 const dayIndex = (d0: string, date: string) => Math.round((Date.parse(date + "T00:00:00Z") - Date.parse(d0 + "T00:00:00Z")) / 864e5);
 
 /**

@@ -19,7 +19,7 @@ import { EVENTS, datesTbc, overlaps, whenText } from "../events";
 import { addDays as addD } from "../duty";
 import { isIndoor } from "../indoor";
 import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
-import { clockText, cyClock, nextDepartures, type StopTimes } from "../busTimes";
+import { clockText, cyClock, nextDepartures, whenClock, type StopTimes } from "../busTimes";
 import { directBuses, lastBack, stopsNear } from "../direct";
 import { stopTimes, towards } from "../stopDir";
 import { liveUpdates } from "../updates";
@@ -101,6 +101,7 @@ export const TOOLS = [
         place: { type: "string", description: "Where they start: a place name, or 'my base' for their hotel or starting point." },
         to: { type: "string", description: "Optional destination, for direct buses from place to there." },
         airport: { type: "boolean", description: "True for airport bus services." },
+        when: { type: "string", description: "Optional time they want to travel, in words: 'tomorrow', 'tomorrow 9am', 'saturday 14:30', '21:15'. Leave out for now." },
       },
     },
   },
@@ -277,7 +278,7 @@ function findPlaces(a: Args) {
   for (const r of POIS) {
     if (!want(r.k) || (area && r.d !== area) || (indoor && !isIndoor(r.cat))) continue;
     const s = Math.max(score(r.n, q), ...(r.alt ? r.alt.split(";").map((x) => score(x, q)) : [0])) || (q && r.cat && norm(r.cat).includes(q) ? 20 : 0) || (q && r.tw && norm(r.tw).includes(q) ? 15 : 0);
-    if (s) out.push({ n: r.n, kind: r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
+    if (s) out.push({ n: r.n, kind: r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.k === "beach" && r.bf ? "Blue Flag 2026" : "", r.k === "beach" && r.sf ? `${r.sf}` : "", r.k === "beach" && r.fac?.length ? `facilities: ${r.fac.join(", ")}` : "", r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
   }
   for (const b of indoor ? [] : BUSINESSES) {
     const k = isStay(b) ? "stay" : b.g === "night" ? "night" : "eat";
@@ -290,7 +291,7 @@ function findPlaces(a: Args) {
   }
   out.sort((x, y) => y.s - x.s || x.n.localeCompare(y.n));
   const total = out.length;
-  return { total, results: out.slice(0, 8).map(({ s: _s, ...r }) => r), note: total > 8 ? "More on the site's area pages." : undefined };
+  return { total, order: "best name match first, then A to Z: not a ranking, so never call the first one the best", results: out.slice(0, 8).map(({ s: _s, ...r }) => r), note: total > 8 ? "More on the site's area pages." : undefined };
 }
 
 /** Venue details worth knowing when choosing: type, cuisines, where in a hotel, opening hours. */
@@ -365,7 +366,9 @@ function buses(a: Args, ctx: Ctx) {
   }
   const at = resolve(S(a.place), ctx);
   if (!at) return { error: northNote(S(a.place)) ?? "Which hotel, beach or town?", link: url("/buses") };
-  const c = cyClock();
+  const later = whenClock(S(a.when));
+  const c = later ?? cyClock();
+  const dayWord = later && later.date !== cyClock().date ? ` on ${new Date(later.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" })}` : "";
   if (a.to) {
     const dest = resolve(S(a.to), { ...ctx, base: null });
     if (!dest) return { error: northNote(S(a.to)) ?? "Where do they want to go?", link: url("/buses") };
@@ -381,11 +384,11 @@ function buses(a: Args, ctx: Ctx) {
     const tooLate = all.length > 0 && list.length === 0;
     const [tlo, thi] = taxiRange(km(at.ll, dest.ll));
     return {
-      from: at.n, to: dest.n, now: clockText(c.mins),
+      from: at.n, to: dest.n, [later ? "from_time" : "now"]: clockText(c.mins) + dayWord,
       ...(km(at.ll, dest.ll) <= 0.8 ? { note: `It's about ${fmtD(km(at.ll, dest.ll))}, a short walk.` } : {}),
       direct: list.map((x) => ({
         route: x.route, final_stop: x.to, operator: x.op, board_at: x.from.n, walk_to_stop: near(x.from.ll, x.from.d).getting_there,
-        leaves: clockText(x.at) + (x.at >= 1440 ? " tomorrow" : ""), ride: x.ride ? `about ${x.ride} min (timetable)` : "to the end of the line",
+        leaves: clockText(x.at) + (x.at >= 1440 ? (later ? " the next day" : " tomorrow") : ""), ride: x.ride ? `about ${x.ride} min (timetable)` : "to the end of the line",
         get_off: x.off.n, then_walk: fmtD(x.off.d), stop_link: url(`/buses/stop/${x.from.id}`),
       })),
       last_bus_back: back.last ? `${clockText(back.last.at)} (${back.last.route}) from ${back.last.from.n}` : "none today: no direct bus back, so they would need to change buses or take a taxi",
@@ -398,11 +401,11 @@ function buses(a: Args, ctx: Ctx) {
   const stops = nearestOf(at.ll, spots(), "bus", 3, at.key);
   const keys = [...new Set(stops.flatMap(({ s }) => BUS.stops.find((x) => x.i === s.key)?.rk ?? []))];
   return {
-    from: at.n, now: clockText(c.mins),
+    from: at.n, [later ? "from_time" : "now"]: clockText(c.mins) + dayWord,
     stops: stops.map(({ s, d }) => {
       const st = stopTimes(s.key);
       const next = st ? nextDepartures({ [s.key]: st }, c.date, c.mins, 4, 18 * 60) : [];
-      return { n: s.n, direction: towards(s.key) || "Buses end here", ...near(s.ll, d), routes: s.rt, next: next.map((x) => `${x.route} to ${x.to} at ${clockText(x.at)}${x.at >= 1440 ? " tomorrow" : ""}`), link: url(s.href) };
+      return { n: s.n, direction: towards(s.key) || "Buses end here", ...near(s.ll, d), routes: s.rt, next: next.map((x) => `${x.route} to ${x.to} at ${clockText(x.at)}${x.at >= 1440 ? (later ? " the next day" : " tomorrow") : ""}`), link: url(s.href) };
     }),
     routes: busRoutesAt(keys).slice(0, 8).map((r) => ({ route: r.r, name: r.l, operator: r.op, timetable: r.web })),
     note: "Next times are the official timetable at that stop. The stop page shows live delays where buses report them.",
@@ -576,7 +579,7 @@ function boatTrips(a: Args, ctx: Ctx) {
       "Pick the two to four cruises that fit what they want (family and kids: Black Pearl Pirate Cruise; relaxing and swimming: Santa Napa or Blue Lagoon; small group or sunset: Harmony; party: Fantasy Boat Party (18+) or Greatest Hits; fishing; turtles: Turtle Safari). For each: name, one line on why it fits, length, what's included. Offer the rest of the range in a few words.",
       intro ? `You already introduced ${p.name} as our advertising partner; don't repeat the label, just keep helping with their cruises.` : `Say once, naturally, that ${p.name} is our advertising partner, and link their page [${p.name}](${url(partnerHref(p.id))}), where every cruise is listed.`,
       "Prices go at the end of a cruise's line, never first, and say prices can change so confirm when booking. Never invent times or dates: say dates and times are on each cruise's booking page.",
-      "There is also a Blue Lagoon near Latchi in Akamas; if they mean that one, say these cruises go to the Blue Lagoon at Cape Greco instead. Describe them by what they offer (they sail from Ayia Napa harbour, where the Black Pearl is moored). Don't call them the best, the biggest or the leading operator, and don't say they're the only one. If the visitor asks for other companies, use find_places with kind activity.",
+      "There is also a Blue Lagoon near Latchi in Akamas; if they mean that one, say these cruises go to the Blue Lagoon at Cape Greco instead. Describe them by what they offer (they sail from Ayia Napa harbour, where the Black Pearl is moored). Don't call them the best, the biggest or the leading operator, and don't say they're the only one. If the visitor asks for other companies, say plainly that other boats also sail from the harbour and they can compare there; we list our partner, and don't name or search for other boat operators.",
     ].join(" "),
   };
 }
