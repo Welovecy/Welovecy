@@ -1975,3 +1975,50 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 /* grouped index lists: no big section padding between groups */
 .gd-list,.ess-areas{display:grid;gap:22px}
 .gd-list > .ios-sec,.ess-areas > .ios-sec{padding:0}
+
+/* Weddings guide */
+.wed .ios{gap:32px}
+.wed .ios-sec{padding:0;scroll-margin-top:72px}
+.wed-cover img{object-position:50% 55%}
+.wed-intro{display:grid;gap:10px;padding:4px 4px 0}
+.wed-intro .ios-lead{margin:0;font-size:17px;line-height:1.5;color:var(--muted)}
+.wed-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wed-door{display:grid;align-content:start;gap:4px;padding:16px;border-radius:18px;background:var(--accent-soft);color:var(--fg);text-decoration:none;transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.wed-door.guest{background:var(--surface)}
+.wed-door-ico{font-size:26px;line-height:1;margin-bottom:8px}
+.wed-door strong{font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.wed-door span:last-child{font-size:14px;line-height:1.35;color:var(--muted)}
+.wed-door:active{transform:scale(.97)}
+.wed-pic{padding:0;overflow:hidden}
+.wed-pic img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.wed-pic p{margin:0;padding:14px 16px;line-height:1.55}
+.wed-cap{margin-bottom:2px;align-self:flex-start;width:fit-content}
+.wed-wx{overflow-x:auto;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line);-webkit-overflow-scrolling:touch}
+.wed-wx table{border-collapse:collapse;font-size:13px;min-width:700px;width:100%;font-variant-numeric:tabular-nums}
+.wed-wx th,.wed-wx td{padding:10px 6px;text-align:center;border-bottom:1px solid var(--line)}
+.wed-wx tr:last-child th,.wed-wx tr:last-child td{border-bottom:0}
+.wed-wx thead th{font-size:12px;font-weight:600;color:var(--muted)}
+.wed-wx th[scope=row]{text-align:left;position:sticky;left:0;background:var(--card);font-weight:600;min-width:118px;padding-left:14px;box-shadow:1px 0 0 var(--line)}
+.wed-wx td b{display:block;font-size:15px;font-weight:600}
+.wed-wx td span{display:block;color:var(--muted);font-size:11px}
+.wed-wx td.good b{color:var(--accent)}
+.wed-wx td.hot b{color:var(--danger)}
+.wed-key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0 16px;font-size:13px;color:var(--muted)}
+.wed-key b.good{color:var(--accent)}.wed-key b.hot{color:var(--danger)}
+
+.wed-towns{display:grid;gap:10px}
+.wed-town{border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.wed-town>summary{list-style:none;cursor:pointer}
+.wed-town>summary::-webkit-details-marker{display:none}
+.wed-town>summary .ios-chev{transition:transform var(--duration-fast) var(--ease-smooth-out)}
+.wed-town[open]>summary .ios-chev{transform:rotate(90deg)}
+.wed-town-in{padding:0 12px 14px;display:grid;gap:10px}
+.wed-sub{margin:6px 4px 0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.wed-office{display:grid;gap:4px;background:var(--surface);box-shadow:none}
+.wed-office p{margin:0}
+.wed .sel{user-select:all;word-break:break-all}
+@media (prefers-reduced-motion:reduce){.wed-door,.wed-town>summary .ios-chev{transition:none}}
+@media (min-width:900px){.wed .app-head{max-width:760px}}
+.wed .cats-step h3{font-size:17px}
+.wed .cats-step p{font-size:15px;color:var(--muted)}
+.wed-intro{margin-top:4px}
