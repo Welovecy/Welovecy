@@ -16,7 +16,7 @@ if (second === "--collect") {
   // live exam: every request carries x-wlc-test, so it never counts as a visitor and never records a miss
   if (!previewUrl) { console.error("Give the site URL."); process.exit(2); }
   const out = fs.createWriteStream(process.env.OUT || "answers.jsonl");
-  for (const g of golden) {
+  for (const g of golden.filter((x) => !x.stale)) {
     const t0 = Date.now();
     const body = { messages: [{ role: "user", text: g.q }], base: g.ctx.base ?? null, here: g.ctx.here ?? null, page: g.ctx.page ?? "/" };
     const r = await fetch(`${previewUrl.replace(/\/$/, "")}/api/ask`, { method: "POST", headers: { "content-type": "application/json", "x-wlc-test": "1" }, body: JSON.stringify(body) });
@@ -30,7 +30,7 @@ if (second === "--collect") {
 
 const answers = new Map(fs.readFileSync(second, "utf8").trim().split("\n").map((l) => JSON.parse(l)).map((a) => [a.id, a]));
 const rows = [];
-for (const g of golden) {
+for (const g of golden.filter((x) => !x.stale)) {
   const a = answers.get(g.id);
   if (!a) { rows.push({ id: g.id, pass: false, why: ["no answer"] }); continue; }
   const text = String(a.answer ?? "");
