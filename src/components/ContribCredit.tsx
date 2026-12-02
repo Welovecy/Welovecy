@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { contributionsFor, contributorHref } from "@/lib/contributors";
+import { photoFor } from "@/lib/data";
 
 /** Photos of this place from Founding Contributors, each with their name and face, linking to their profile. */
 export function ContribPhotos({ keys, name }: { keys: string[]; name: string }) {
-  const list = contributionsFor(...keys).slice(0, 6);
+  // the page's main photo already shows (with its credit) at the top, so don't repeat it here
+  const lead = new Set(keys.map((k) => (k ? photoFor(k)?.u : undefined)).filter(Boolean));
+  const list = contributionsFor(...keys).filter(({ p }) => !lead.has(p.f)).slice(0, 6);
   if (!list.length) return null;
   return (
     <section className="cc" aria-labelledby="h-cc">

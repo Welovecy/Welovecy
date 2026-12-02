@@ -92,7 +92,7 @@
  },
  "place-sea-caves": {
   "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/3",
-  "a": "Pearl, Founding Contributor",
+  "a": "Pearl A., Founding Contributor",
   "l": "With the contributor's permission",
   "p": "/contributors/pearl",
   "t": "The sea caves near Cape Greco"
@@ -127,7 +127,7 @@
  },
  "place-konnos": {
   "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/6",
-  "a": "Pearl, Founding Contributor",
+  "a": "Pearl A., Founding Contributor",
   "l": "With the contributor's permission",
   "p": "/contributors/pearl",
   "t": "Konnos Bay from the path down"
@@ -1069,5 +1069,12 @@
   "l": "CC BY 3.0",
   "p": "https://commons.wikimedia.org/wiki/File:Пляж_в_Протарасе_-_panoramio.jpg",
   "t": "Louma Beach, Protaras"
+ },
+ "place-tochni": {
+  "u": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/1",
+  "a": "Pearl A., Founding Contributor",
+  "l": "With the contributor's permission",
+  "p": "/contributors/pearl",
+  "t": "Tochni village"
  }
 }

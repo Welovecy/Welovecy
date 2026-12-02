@@ -1133,6 +1133,50 @@
     "place-trooditissa"
    ],
    "checked": "1 December 2026, from Visit Cyprus, the Department of Forests and the official bus timetables."
+  },
+  "tochni": {
+   "name": "Tochni",
+   "dest": "larnaca",
+   "cat": "Village",
+   "interests": [
+    "villages",
+    "nature"
+   ],
+   "tint": "#8A6E45",
+   "intro": "One of the oldest villages on the island, built from its own golden limestone.",
+   "why": "Wander the stone lanes, look in on the church at the centre, and stay for the quiet country around it, made for cycling and riding.",
+   "features": [
+    "Village houses built from locally quarried limestone known as Tochni stone.",
+    "The Orthodox church of Saints Constantine and Helen. Tradition says the first church here was founded by St Helena on her way back from the Holy Land, with a piece of the Holy Cross.",
+    "A small Byzantine museum.",
+    "Country lanes for cycling, with bike centres and horse riding in the village."
+   ],
+   "practical": [
+    [
+     "Getting there",
+     "About 36 km south-west of Larnaca town, by the A5, A1 and F116 roads.",
+     false
+    ],
+    [
+     "Opening hours",
+     "Open village. Church and museum hours not yet verified.",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Tochni village",
+     "u": "https://www.visitcyprus.com/?p=489655"
+    },
+    {
+     "t": "Tochni (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Tochni"
+    }
+   ],
+   "nearby": [
+    "place-choirokoitia",
+    "place-lefkara"
+   ]
   }
  },
  "EXPERIENCES": {},
@@ -1258,6 +1302,10 @@
   "troodos-square": [
    34.9237,
    32.8812
+  ],
+  "tochni": [
+   34.7806,
+   33.3233
   ]
  },
  "INTERESTS": [
