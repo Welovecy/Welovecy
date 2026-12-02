@@ -19,7 +19,7 @@ function Row({ x, multi }: { x: WkItem; multi?: boolean }) {
       <span className="ios-chev" aria-hidden="true">{x.external ? "↗" : "›"}</span>
     </>
   );
-  return <li>{x.external ? <a className="ios-row" href={x.href} target="_blank" rel="noopener noreferrer">{inner}</a> : <Link prefetch={false} className="ios-row" href={x.href}>{inner}</Link>}</li>;
+  return <li id={x.key}>{x.external ? <a className="ios-row" href={x.href} target="_blank" rel="noopener noreferrer">{inner}</a> : <Link prefetch={false} className="ios-row" href={x.href}>{inner}</Link>}</li>;
 }
 
 /** This weekend, like a day picker in an app: one day at a time, an area filter, and a share sheet. */
