@@ -48,7 +48,7 @@ echo "--- airport answers and sitemap"
 n=$(curl -s $B/sitemap.xml | grep -o '<loc>' | wc -l); [ "$n" -gt 4000 ] && ok "sitemap has $n pages" || no "sitemap has only $n pages"
 s=$(curl -s $B/sitemap.xml); [[ "$s" == *"/listing/att-trail-artemis"* ]] && ok "trail pages in sitemap" || no "trail pages missing from sitemap"
 [[ "$s" != *"/partners/"* && "$s" != *"/buses/stop/"* ]] && ok "partners and bus stops still out of sitemap" || no "partner or bus stop pages in sitemap"
-ask "How much is a taxi from Larnaca airport to Ayia Napa?" "50"
+ask "How much is a taxi from Larnaca airport to Ayia Napa?" "65"
 ask "Cheapest way from Larnaca airport to Paralimni?" "Intercity"
 
 echo "--- long answers"
