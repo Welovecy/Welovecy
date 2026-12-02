@@ -47,6 +47,14 @@ export function BeachExplorer({ beaches, areas, month }: { beaches: Beach[]; are
   }, [beaches, area, moods, origin]);
 
   const pics = shown.filter((x) => x.b.img).slice(0, 10);
+  // With nothing picked, the full list folds into one row per area, so the page stays short.
+  const grouped = !area && !origin && moods.size === 0;
+  const groups = useMemo(() => {
+    const ids = new Set(areas.map((a) => a.id));
+    const out = areas.map((a) => ({ id: a.id, name: a.name, list: shown.filter((x) => x.b.area === a.id) }));
+    out.push({ id: "other", name: "Kato Pyrgos and Tylliria", list: shown.filter((x) => !ids.has(x.b.area)) });
+    return out.filter((g) => g.list.length);
+  }, [areas, shown]);
   const areaName = areas.find((a) => a.id === area)?.name;
 
   const pickArea = (id: string) => { setArea(id); setAll(false); try { track("Beaches area", { area: id || "all" }); } catch {} };
@@ -126,34 +134,24 @@ export function BeachExplorer({ beaches, areas, month }: { beaches: Beach[]; are
       <section aria-labelledby="h-all" className="bx-sec" ref={listTop}>
         <h2 id="h-all" className="bx-h">{areaName ?? "Every beach"} <span className="bx-count" aria-live="polite">{shown.length}</span></h2>
         {shown.length ? (
+          grouped ? (
+            <div className="bx-groups">
+              {groups.map((g) => (
+                <details key={g.id} className="bx-group">
+                  <summary className="bx-group-sum"><span>{g.name}</span><span className="bx-group-n">{g.list.length}</span><span className="bx-group-chev" aria-hidden="true">›</span></summary>
+                  <ul className="bx-list">{g.list.map(({ b, d }) => <BeachRow key={b.href} b={b} d={d} />)}</ul>
+                </details>
+              ))}
+            </div>
+          ) : (
           <ul className="bx-list">
-            {(all ? shown : shown.slice(0, SHOW)).map(({ b, d }) => (
-              <li key={b.href}>
-                <Link href={b.href} className="bx-row">
-                  <span className="bx-thumb" aria-hidden="true">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    {b.img ? <img src={b.img} alt="" loading="lazy" decoding="async" /> : <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5" /><circle cx="16" cy="7" r="3" /></svg>}
-                  </span>
-                  <span className="bx-row-txt">
-                    <b>{b.n}</b>
-                    <small>{[b.town, b.sand ? "Sand" : b.pebble ? "Pebbles" : null].filter(Boolean).join(" · ")}</small>
-                    <span className="bx-tags">
-                      {b.bf ? <i className="t-bf">Blue Flag</i> : null}
-                      {b.lg ? <i>Lifeguards</i> : null}
-                      {b.play ? <i>Playground</i> : null}
-                      {b.food ? <i>Food</i> : null}
-                    </span>
-                  </span>
-                  {d !== null ? <span className="bx-dist" title={howFar(d)}>{short(d)}<small>estimate</small></span> : null}
-                </Link>
-                <SaveButton compact item={{ key: b.href, n: b.n, href: b.href, sub: b.town }} />
-              </li>
-            ))}
+            {(all ? shown : shown.slice(0, SHOW)).map(({ b, d }) => <BeachRow key={b.href} b={b} d={d} />)}
           </ul>
+          )
         ) : (
           <div className="empty"><p>No beaches match all of those. Try fewer filters.</p></div>
         )}
-        {!all && shown.length > SHOW ? <button type="button" className="btn btn-ghost bx-more" onClick={() => setAll(true)}>Show all {shown.length}</button> : null}
+        {!grouped && !all && shown.length > SHOW ? <button type="button" className="btn btn-ghost bx-more" onClick={() => setAll(true)}>Show all {shown.length}</button> : null}
       </section>
     </>
   );
@@ -244,5 +242,31 @@ function IslandMap({ beaches, all, area, areas, origin, onArea }: { beaches: Bea
       {all.map((b) => { const [x, y] = toMap(b.ll); const on = shownSet.has(b.href); return <circle key={b.href} cx={x} cy={y} r={(on ? 1.5 : 1) / Math.sqrt(zoom)} className={on ? (b.bf ? "bx-dot bf" : "bx-dot") : "bx-dot off"} />; })}
       {me ? <g className="bx-me"><circle cx={me[0]} cy={me[1]} r={3.2 / Math.sqrt(zoom)} /><circle cx={me[0]} cy={me[1]} r={1.6 / Math.sqrt(zoom)} /></g> : null}
     </svg>
+  );
+}
+
+/** One beach in the list: photo or wave, name, town, what it has, and how far (when we know where you are). */
+function BeachRow({ b, d }: { b: Beach; d: number | null }) {
+  return (
+    <li>
+                <Link href={b.href} className="bx-row">
+                  <span className="bx-thumb" aria-hidden="true">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    {b.img ? <img src={b.img} alt="" loading="lazy" decoding="async" /> : <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5" /><circle cx="16" cy="7" r="3" /></svg>}
+                  </span>
+                  <span className="bx-row-txt">
+                    <b>{b.n}</b>
+                    <small>{[b.town, b.sand ? "Sand" : b.pebble ? "Pebbles" : null].filter(Boolean).join(" · ")}</small>
+                    <span className="bx-tags">
+                      {b.bf ? <i className="t-bf">Blue Flag</i> : null}
+                      {b.lg ? <i>Lifeguards</i> : null}
+                      {b.play ? <i>Playground</i> : null}
+                      {b.food ? <i>Food</i> : null}
+                    </span>
+                  </span>
+                  {d !== null ? <span className="bx-dist" title={howFar(d)}>{short(d)}<small>estimate</small></span> : null}
+                </Link>
+                <SaveButton compact item={{ key: b.href, n: b.n, href: b.href, sub: b.town }} />
+    </li>
   );
 }

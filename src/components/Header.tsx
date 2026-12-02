@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Mark, PinIcon, SearchIcon } from "./Icons";
 import { useSaved } from "@/lib/store";
 import { ThemeToggle } from "./ThemeToggle";
@@ -20,9 +20,30 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const saved = useSaved();
   useEffect(() => setOpen(false), [path]);
+  // On phones the bar slips away while reading down the page and comes back the moment you scroll up.
+  // It moves with a transform only, so nothing below it shifts.
+  const [hide, setHide] = useState(false);
+  const last = useRef(0);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 900px)");
+    let raf = 0;
+    const on = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const y = window.scrollY, d = y - last.current;
+        if (!mq.matches || y < 120) setHide(false);
+        else if (d > 8) setHide(true);
+        else if (d < -8) setHide(false);
+        if (Math.abs(d) > 8 || y < 120) last.current = y;
+      });
+    };
+    window.addEventListener("scroll", on, { passive: true });
+    return () => { window.removeEventListener("scroll", on); cancelAnimationFrame(raf); };
+  }, []);
+  useEffect(() => setHide(false), [path]);
   const cur = (h: string) => (path === h || path.startsWith(h + "/") ? "page" : undefined);
   return (
-    <header className="top">
+    <header className="top" data-hide={hide && !open ? "1" : undefined} onFocusCapture={() => setHide(false)}>
       <div className="wrap">
         <Link className="brand" href="/" aria-label="We Love Cyprus, home">
           <Mark />
