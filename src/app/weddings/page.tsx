@@ -94,14 +94,14 @@ export default function Weddings() {
       </div>
       <AppHead title={TITLE} sub="On the island of Aphrodite" crumbs={[["Home", "/"], ["Know before you go", "/know-before-you-go"], ["Weddings", "/weddings"]]} action={<ShareButton title={TITLE} />} />
       <div className="wrap ios ios-col">
-        <div className="ios-card">
+        <div className="wed-intro">
           <p className="ios-big">Say yes by the sea.</p>
           <p className="ios-lead">A civil wedding in Cyprus is quick, legal worldwide and done in a day. The trick is the paperwork and the timing. Here&apos;s all of it, from official sources, plus everything your guests need.</p>
         </div>
 
         <nav className="wed-doors" aria-label="Who is this for">
-          <a className="wed-door press" href="#couple"><strong>We&apos;re getting married</strong><span>Paperwork, venues, weather</span></a>
-          <a className="wed-door press" href="#guests"><strong>I&apos;m a guest</strong><span>Flights in, rooms, things to do</span></a>
+          <a className="wed-door press" href="#couple"><span className="wed-door-ico" aria-hidden="true">💍</span><strong>We&apos;re getting married</strong><span>Paperwork, venues, weather</span></a>
+          <a className="wed-door press guest" href="#guests"><span className="wed-door-ico" aria-hidden="true">🥂</span><strong>I&apos;m a guest</strong><span>Flights in, rooms, things to do</span></a>
         </nav>
 
         <section className="ios-sec" id="couple" aria-labelledby="h-steps">
@@ -201,6 +201,7 @@ export default function Weddings() {
               </tbody>
             </table>
           </div>
+          <p className="wed-key"><span><b className="good">Blue</b> warm and mostly dry</span><span><b className="hot">Red</b> 30°C or more</span></p>
           <ul className="ios-group">
             <li><div className="ios-row"><span className="ios-row-t"><strong>Outdoor sweet spots</strong><span>May and June, then September and October: warm days and little rain on the coast.</span></span></div></li>
             <li><div className="ios-row"><span className="ios-row-t"><strong>July and August</strong><span>Coastal highs of 30 to 33°C. Hold the ceremony late in the afternoon, give guests water and shade, and plan photos for golden hour.</span></span></div></li>
