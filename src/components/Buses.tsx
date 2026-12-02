@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { KindIcon } from "./KindIcon";
 import type { BusRoute, LL } from "@/lib/types";
 import { BUS, busRoutesAt, getBusStop, spots } from "@/lib/data";
 import { nearestOf } from "@/lib/around";
@@ -82,7 +83,7 @@ export function BusesNear({ ll, here = "", title = "Buses from here" }: { ll: LL
             return (
               <div key={g.ids[0]} className="stop">
                 <div className="stop-head">
-                  <span className="mono k k-bus" aria-hidden="true" style={{ background: "var(--k-bus)" }}>BUS</span>
+                  <KindIcon k="bus" size={44} />
                   <div style={{ minWidth: 0 }}>
                     <p className="stop-name">{g.name}</p>
                     <p className="stop-dir">{g.to}</p>

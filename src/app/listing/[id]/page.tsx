@@ -1,6 +1,7 @@
 import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
+import { BusesNear } from "@/components/Buses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
 import { bizLead, bizSummary, bizTitle, poiSummary, poiTitle, quietBiz, quietPoi, QUIET, where } from "@/lib/seo";
@@ -91,6 +92,7 @@ export default async function ListingPage({ params }: P) {
           <Link className="dcard" href={dutyHref(districtsFor(b.d)[0].id)}><b>Need a pharmacy tonight?</b><span>See the duty pharmacies near here</span><i aria-hidden="true">›</i></Link>
         ) : null}
       </div>
+      {stay && b.ll && !b.pr ? <BusesNear ll={b.ll} here={b.n} title="Nearest buses" /> : null}
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
       <div className="wrap dwrap"><AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} /></div>
       {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
