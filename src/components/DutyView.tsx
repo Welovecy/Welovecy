@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getDest, listingHref } from "@/lib/data";
 import { fmtD } from "@/lib/geo";
 import { DutyCards, type DutyCard } from "./DutyCards";
+import { DutyMap } from "./DutyMap";
 import { DUTY_SOURCE, DUTY_TO, addDays, cyToday, daysLeft, dirFor, distancesFor, dutyHours, dutyOn, fmtDay, getDistrict } from "@/lib/duty";
 
 export function dutyCards(district: string, iso: string): DutyCard[] {
@@ -26,6 +27,8 @@ export function DutyView({ district }: { district: string }) {
         <p className="eyebrow">{fmtDay(today)}</p>
         <h2 id="h-tonight" style={{ fontSize: 28, marginTop: 4 }}>On duty today in {D.name}</h2>
         <div className="duty-hours"><strong>{h.text}</strong><span className="muted">{h.why}</span></div>
+        <p className="tag duty-fresh">From the official rota. This page refreshes every 10 minutes.</p>
+        {cards.length > 1 ? <DutyMap items={cards} name={D.name} /> : null}
         <p className="tag" style={{ marginBottom: 18 }}>After 22:00, call the duty pharmacy for an urgent prescription. In an emergency call 112 or 199.</p>
         {cards.length ? <DutyCards items={cards} /> : (
           <div className="empty"><p>The official rota for this date hasn&apos;t been published yet. Any pharmacy window shows the duty list, or check the <a href={DUTY_SOURCE} target="_blank" rel="noopener noreferrer">Ministry of Health rota</a>.</p></div>
@@ -54,7 +57,7 @@ export function DutyView({ district }: { district: string }) {
           <h2 id="h-know" style={{ fontSize: 24 }}>Good to know</h2>
           <ul style={{ paddingLeft: 20, display: "grid", gap: 8 }}>
             <li>The rota covers the whole district, so tonight&apos;s pharmacy may be in the next town. Check the drive before you set off.</li>
-            <li>Addresses are shown in Greek, as they appear on the street. Show them to a taxi driver, or tap Find on map: the pharmacy whose phone number matches is the one on duty. If in doubt, call.</li>
+            <li>Addresses are shown in Greek, as they appear on the street. Show them to a taxi driver, or tap Map and directions: the pharmacy whose phone number matches is the one on duty. If in doubt, call.</li>
             <li>Every pharmacy, open or closed, shows the duty list in a lit window by the door.</li>
             <li>Bring your prescription or the generic name of your medicine. <Link href="/guides/pharmacies-on-duty-in-cyprus">More about pharmacies in Cyprus</Link>.</li>
           </ul>

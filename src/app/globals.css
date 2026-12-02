@@ -1888,3 +1888,16 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .trip-save{justify-self:stretch}
 .trip-foot{text-align:center}
 @media (min-width:900px){.trip-body,.trip .app-head{max-width:760px}}
+/* Duty pharmacies: tonight on the map, bigger actions */
+.duty-fresh{margin:6px 0 0}
+.duty-map{margin:14px 0 6px;max-width:760px}
+.duty-map svg{display:block;width:100%;aspect-ratio:2/1;background:var(--sea,#DCEBF3);border-radius:16px}
+.dm-land{fill:var(--card);stroke:var(--line);stroke-width:.25}
+.dm-pin{fill:#2D6B4F;stroke:#fff}
+.dm-ring{fill:rgba(45,107,79,.18);stroke:#2D6B4F}
+.dm-label{fill:var(--fg);font-family:var(--body,Inter),system-ui,sans-serif;font-weight:600;paint-order:stroke;stroke:var(--card);stroke-width:.35}
+.duty-actions .btn{min-height:48px}
+.duty-actions .btn-primary{flex:1 1 100%;font-size:17px}
+@media (min-width:600px){.duty-actions .btn-primary{flex:0 0 auto}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .duty-map svg{background:#16303D}}
+:root[data-theme="dark"] .duty-map svg{background:#16303D}
