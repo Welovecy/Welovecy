@@ -1,37 +1,48 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ogMeta } from "@/lib/og";
-import { WINE_ROUTES, getDest, getPlace } from "@/lib/data";
-import { PageHead, Sources } from "@/components/Bits";
-import { ListRow } from "@/components/ListRow";
-import { placeRow } from "@/lib/views";
+import { WINE_ROUTES, getDest, getPlace, placeHref } from "@/lib/data";
+import { AppHead } from "@/components/Bits";
+import { KindIcon } from "@/components/KindIcon";
 import { searchMaps } from "@/lib/geo";
 
 export const metadata: Metadata = {
-  openGraph: ogMeta("/wine"), title: "Cyprus wine routes and wineries", description: "All seven official Cyprus wine routes, with selected wineries and how to reach them." };
+  openGraph: ogMeta("/wine"), title: "Cyprus wine routes and wineries", description: "The seven official Cyprus wine routes and the wineries on them: tastings, tours, opening hours and how to book.",
+  alternates: { canonical: "/wine" },
+};
 
 export default function Wine() {
+  const count = new Set(WINE_ROUTES.flatMap((r) => r.wineries)).size;
   return (
     <>
-      <PageHead title="Wine routes" lead="All seven official wine routes, with wineries worth the drive. Book tastings ahead, and pick a designated driver." crumbs={[["Home", "/"], ["Things to do", "/things"], ["Wine routes"]]} />
-      <section className="wrap pad-top">
-        <div className="routes-grid">
-          {WINE_ROUTES.map((r) => {
-            const stops = [...r.wineries, ...(r.places ?? [])].map((s) => getPlace(s)).filter(Boolean);
-            return (
-              <article key={r.n} className="panel route" aria-labelledby={`w-${r.n}`}>
-                <p className="eyebrow">{getDest(r.dest)?.name}</p>
-                <h2 id={`w-${r.n}`} style={{ fontSize: 24 }}>{r.n}</h2>
-                <p className="muted small" style={{ margin: 0 }}>{r.loc}</p>
-                <p style={{ margin: 0 }}>{r.how}</p>
-                <div className="before"><span className="label">Before you go</span><p>{r.before}</p></div>
-                {stops.length ? <ul className="rows">{stops.map((p) => <ListRow key={p!.slug} {...placeRow(p!)} save />)}</ul> : null}
-                <a className="small" href={r.ll ? `https://www.google.com/maps/search/?api=1&query=${r.ll[0]},${r.ll[1]}` : searchMaps(`${r.loc}, Cyprus`)} target="_blank" rel="noopener noreferrer">Open the area in Maps</a>
-              </article>
-            );
-          })}
-        </div>
-        <Sources list={[{ t: "Visit Cyprus: the seven wine routes", u: "https://www.visitcyprus.com/" }]} reviewed="visitor guide, 22 November 2026" />
-      </section>
+      <AppHead title="Wine routes" sub={`${count} wineries on the seven official routes`} crumbs={[["Home", "/"], ["Things to do", "/things"], ["Wine routes", "/wine"]]} />
+      <div className="wrap ios ios-col winep">
+        <p className="ios-lead">Mountain villages, family cellars and grapes you won&apos;t find anywhere else. Book tastings ahead, and pick a driver.</p>
+        {WINE_ROUTES.map((r, i) => {
+          const wineries = r.wineries.map((s) => getPlace(s)).filter((p): p is NonNullable<typeof p> => !!p);
+          const places = (r.places ?? []).map((s) => getPlace(s)).filter((p): p is NonNullable<typeof p> => !!p);
+          return (
+            <section key={r.n} className="ios-sec" aria-labelledby={`w-${i}`}>
+              <h2 id={`w-${i}`} className="ios-h">{i + 1}. {r.n} · {getDest(r.dest)?.name}</h2>
+              {wineries.length || places.length ? (
+                <ul className="ios-group has-icons">
+                  {[...wineries, ...places].map((p) => (
+                    <li key={p.slug}>
+                      <Link prefetch={false} className="ios-row" href={placeHref(p.slug)}>
+                        <KindIcon k={p.cat === "Winery" ? "eat" : "sight"} size={40} wine={p.cat === "Winery"} />
+                        <span className="ios-row-t"><strong>{p.name}</strong><span>{[(p.loc ?? "").split(",")[0], p.offers?.length ? `${p.offers.length} ${p.offers.length === 1 ? "way" : "ways"} to visit` : p.cat !== "Winery" ? p.cat : ""].filter(Boolean).join(" · ")}</span></span>
+                        <span className="ios-chev" aria-hidden="true">›</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <p className="ios-foot">{r.loc}. {r.how} <a href={r.ll ? `https://www.google.com/maps/search/?api=1&query=${r.ll[0]},${r.ll[1]}` : searchMaps(`${r.loc}, Cyprus`)} target="_blank" rel="noopener noreferrer">Open in Maps</a></p>
+            </section>
+          );
+        })}
+        <p className="ios-foot">Routes from Visit Cyprus&apos;s official wine routes guide; wineries&apos; hours and tastings from their own pages, checked 3 December 2026.</p>
+      </div>
     </>
   );
 }

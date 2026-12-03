@@ -1455,6 +1455,174 @@
      "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
     }
    ]
+  },
+  {
+   "slug": "vlassides-winery",
+   "name": "Vlassides Winery",
+   "dest": "limassol",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.829182,
+    32.85098
+   ],
+   "loc": "Koilani, Limassol wine villages",
+   "intro": "A winery among the vines at Koilani, known for tastings of old vintages and experimental wines.",
+   "how": "Drive inland from Limassol to Koilani, on the Krasochoria wine route.",
+   "before": "Tours and tastings are by appointment, Monday to Saturday.",
+   "sources": [
+    {
+     "t": "Vlassides Winery: visits",
+     "u": "https://vlassideswinery.com/visits/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "zambartas-winery",
+   "name": "Zambartas Wineries",
+   "dest": "limassol",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.776703,
+    32.824201
+   ],
+   "loc": "Agios Amvrosios, Limassol wine villages",
+   "intro": "A family winery at Agios Amvrosios with tastings of Cypriot grapes and its Commandaria.",
+   "how": "Drive inland from Limassol to Agios Amvrosios, 39 Grigori Afxentiou Street, on the Krasochoria wine route.",
+   "before": "Book ahead; walk-ins are welcome but a tour can't be guaranteed.",
+   "sources": [
+    {
+     "t": "Zambartas Wineries: visit us",
+     "u": "https://zambartaswineries.com/visit-us/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "lionspirit-winery",
+   "name": "LionSpirit",
+   "dest": "troodos",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.875838,
+    32.837675
+   ],
+   "loc": "Kato Platres, Troodos",
+   "intro": "A family winery and working distillery at 1,100 metres, with a rooftop bistro.",
+   "how": "Drive up to Kato Platres, on the Krasochoria wine route in the Troodos foothills.",
+   "before": "Book a tasting or a distillery tour ahead.",
+   "sources": [
+    {
+     "t": "LionSpirit",
+     "u": "https://lionspirit.eu/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "ekfraseis-winery",
+   "name": "Ekfraseis Winery",
+   "dest": "troodos",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.94374,
+    32.994206
+   ],
+   "loc": "Chandria, below Madari, Pitsilia",
+   "intro": "A mountain winery at Chandria, 1,300 metres up below Madari, on the Pitsilia wine route.",
+   "how": "Drive into Pitsilia to Chandria; the winery is on the E909. Saturdays and Sundays make a good mountain day out.",
+   "before": "Booking is required for every visit.",
+   "sources": [
+    {
+     "t": "Ekfraseis Winery: visits",
+     "u": "https://www.ekfraseis.com/en/visits"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "tsangarides-winery",
+   "name": "Tsangarides Winery",
+   "dest": "paphos",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.861072,
+    32.558071
+   ],
+   "loc": "Lemona, Paphos hills",
+   "intro": "A family winery at Lemona with organic vineyards in the foothills of the Troodos.",
+   "how": "Drive inland from Paphos to Lemona, on the Vouni Panagias-Ambelitis wine route.",
+   "before": "Book a tasting or tour on their website.",
+   "sources": [
+    {
+     "t": "Tsangarides Winery",
+     "u": "https://tsangarideswinery.com/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "makarounas-winery",
+   "name": "Makarounas Vineyards",
+   "dest": "paphos",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "ll": [
+    34.856466,
+    32.516113
+   ],
+   "loc": "Letymbou, Paphos hills",
+   "intro": "A family estate at Letymbou among almond and olive trees, with a Saturday lunch at the winery.",
+   "how": "Drive inland from Paphos to Letymbou, on the Vouni Panagias-Ambelitis wine route.",
+   "before": "Reservations recommended for Saturday lunch.",
+   "sources": [
+    {
+     "t": "Makarounas Vineyards: visit",
+     "u": "https://www.makarounaswinery.com/visit-2/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
   }
  ],
  "enrich": {
@@ -1599,7 +1767,9 @@
    "how": "Drive inland from Paphos using Pano Panagia as your main waypoint. Chrysorrogiatissa Monastery has its own pin.",
    "before": "Check winery tastings and monastery access separately.",
    "wineries": [
-    "vouni-panayia-winery"
+    "vouni-panayia-winery",
+    "tsangarides-winery",
+    "makarounas-winery"
    ],
    "places": [
     "chrysorrogiatissa"
@@ -1630,7 +1800,10 @@
    "how": "From Limassol, drive inland to one cluster of villages. Omodos makes a good first stop.",
    "before": "Pair one confirmed tasting with a walk or lunch in a nearby village.",
    "wineries": [
-    "oenou-yi-winery"
+    "oenou-yi-winery",
+    "vlassides-winery",
+    "zambartas-winery",
+    "lionspirit-winery"
    ],
    "places": [
     "timios-stavros-omodos"
@@ -1657,7 +1830,8 @@
    "before": "Pair it with Timios Stavros in Pelendri if the church is open.",
    "wineries": [
     "tsiakkas-winery",
-    "kyperounda-winery"
+    "kyperounda-winery",
+    "ekfraseis-winery"
    ],
    "places": [
     "timios-stavros-pelendri"
@@ -1670,7 +1844,11 @@
    "dest": "larnaca",
    "how": "Start from the city closest to your booked winery and add a village stop after checking journey times.",
    "before": "Contact each producer for tasting information.",
-   "wineries": []
+   "wineries": [],
+   "places": [
+    "kato-drys",
+    "vavla"
+   ]
   }
  ],
  "source": {

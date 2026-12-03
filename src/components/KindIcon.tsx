@@ -26,13 +26,19 @@ export const MONO_KIND: Record<string, AroundKind> = { B: "beach", H: "stay", E:
 /** A clay pot, for village makers and hands-on crafts. */
 const MAKER = "M9 3h6M10 3v3C7 7 5 9.5 5 13a7 7 0 0 0 14 0c0-3.5-2-6-5-7V3M6.5 15h11";
 const MAKER_C = "#B4652E";
+/** A flag on a green, for golf. */
+const GOLF = "M8 21V3l9 4-9 4M4 21c2-1.5 6-2 8-2s6 .5 8 2";
+const GOLF_C = "#3F7D4E";
+/** A wine glass, for wineries. */
+const WINE = "M8 3h8l-.5 5a3.5 3.5 0 0 1-7 0ZM12 11.5V20M8.5 20h7";
+const WINE_C = "#8A3B52";
 
-export function KindIcon({ k, size = 40, maker = false }: { k: AroundKind; size?: number; maker?: boolean }) {
+export function KindIcon({ k, size = 40, maker = false, golf = false, wine = false }: { k: AroundKind; size?: number; maker?: boolean; golf?: boolean; wine?: boolean }) {
   const K = KINDS[k];
   return (
-    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: maker ? MAKER_C : K.c, width: size, height: size }}>
+    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: maker ? MAKER_C : golf ? GOLF_C : wine ? WINE_C : K.c, width: size, height: size }}>
       <svg viewBox="0 0 24 24" width={size * 0.5} height={size * 0.5} fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-        <path d={maker ? MAKER : D[k] ?? D.info!} />
+        <path d={maker ? MAKER : golf ? GOLF : wine ? WINE : D[k] ?? D.info!} />
       </svg>
     </span>
   );

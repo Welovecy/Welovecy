@@ -42,7 +42,7 @@ const KINDS = ["beach", "sight", "family", "activity", "nature", "info", "eat", 
 export const TOOLS = [
   {
     name: "find_places",
-    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, village makers (halloumi, pottery, lace, honey, icons, olive oil, sweets: query 'makers' or the craft), tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
+    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, village makers (halloumi, pottery, lace, honey, icons, olive oil, sweets: query 'makers' or the craft), golf courses and driving ranges (query 'golf'), wineries with their tastings (query 'winery' or the name), tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
     input_schema: {
       type: "object",
       properties: {
@@ -287,7 +287,7 @@ function findPlaces(a: Args) {
     const k = p.cat.toLowerCase().includes("beach") ? "beach" : "sight";
     if (!want(k) || (area && p.dest !== area)) continue;
     const s = score(p.name, q) || (q && norm(p.intro).includes(q) ? 20 : 0);
-    if (s) out.push({ n: p.name, kind: p.cat, area: areaName(p.dest), facts: (p.notice ? `NOTICE: ${p.notice.t} ` : "") + (isClosed(seasonFor(`place-${p.slug}`)) ? `NOTICE: ${seasonLine(seasonFor(`place-${p.slug}`)!)} ` : "") + p.intro.slice(0, 200), link: url(`/places/${p.slug}`), s: s + 5 });
+    if (s) out.push({ n: p.name, kind: p.cat, area: areaName(p.dest), facts: (p.notice ? `NOTICE: ${p.notice.t} ` : "") + (isClosed(seasonFor(`place-${p.slug}`)) ? `NOTICE: ${seasonLine(seasonFor(`place-${p.slug}`)!)} ` : "") + p.intro.slice(0, 200) + (p.offers?.length ? ` · things to do: ${p.offers.map((o) => [o.n, o.len].filter(Boolean).join(" ")).join("; ")}` : "") + (p.practical.find(([l]) => l === "Opening hours" || l === "Phone") ? ` · ${p.practical.filter(([l, , u]) => (l === "Opening hours" || l === "Phone") && !u).map(([l, v]) => `${l}: ${v}`).join(" · ")}` : ""), link: url(`/places/${p.slug}`), s: s + 5 });
   }
   for (const r of POIS) {
     if (!want(r.k) || (area && r.d !== area) || (indoor && !isIndoor(r.cat))) continue;

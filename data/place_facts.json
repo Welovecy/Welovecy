@@ -1928,12 +1928,35 @@
      "Time to allow",
      "About an hour for a tasting (estimate).",
      false
+    ],
+    [
+     "Phone",
+     "+357 26 633999",
+     false
     ]
    ],
    "sources": [
     {
      "t": "Visit Cyprus: Cyprus Wine Routes guide",
      "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    },
+    {
+     "t": "Vasilikon Winery",
+     "u": "https://vasilikon.com/winery/"
+    }
+   ],
+   "offers": [
+    {
+     "n": "Terrace tasting",
+     "line": "Wine with local cheese platters, over the Akamas-Laona hills"
+    },
+    {
+     "n": "Wine museum",
+     "line": "The history of winemaking"
+    },
+    {
+     "n": "Winery restaurant",
+     "line": "Food made on site every day"
     }
    ]
   },
@@ -1991,7 +2014,8 @@
    "features": [
     "Near Praitori on the Diarizos valley wine route, just off the Paphos to Troodos road.",
     "One of the few wineries using Moschato; its Mavro and Moschato red is sweet and served chilled.",
-    "A tour and tasting of wines from its own vineyards."
+    "A tour and tasting of wines from its own vineyards.",
+    "Organic, and making wine since 1996 on the limestone slopes near Pretori."
    ],
    "practical": [
     [
@@ -2008,6 +2032,16 @@
     {
      "t": "Wine.com.cy: Diarizos valley wineries",
      "u": "https://wine.com.cy/category/wine-routes/diarizos-valley/"
+    },
+    {
+     "t": "Nelion Winery",
+     "u": "https://www.nelionwinery.com/"
+    }
+   ],
+   "offers": [
+    {
+     "n": "Wine tasting",
+     "line": "Organic wines from Xynisteri, Ofthalmo and Maratheftiko"
     }
    ]
   },
@@ -2024,12 +2058,32 @@
      "Visits",
      "Contact the winery before you go to book a tasting.",
      false
+    ],
+    [
+     "Opening hours",
+     "Daily 10:00 to 18:00; reservations required.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 25 446000",
+     false
     ]
    ],
    "sources": [
     {
      "t": "Cyprus Mail: Oenou Yi, stone, roses and vines (May 2024)",
      "u": "https://cyprus-mail.com/2024/05/20/stone-roses-and-vines"
+    },
+    {
+     "t": "Oenou Yi Winery: contact",
+     "u": "https://oenouyiwine.com/contact/"
+    }
+   ],
+   "offers": [
+    {
+     "n": "Tours and tastings",
+     "line": "Group and individual, by reservation"
     }
    ]
   },
@@ -2046,12 +2100,41 @@
      "Visits",
      "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
      false
+    ],
+    [
+     "Opening hours",
+     "May to October 11:00 to 17:00, November to April 10:00 to 16:00, Saturdays 11:00 to 17:00. Closed Sundays, public holidays and the first week of January.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 96 844111",
+     false
     ]
    ],
    "sources": [
     {
      "t": "Visit Cyprus: Cyprus Wine Routes guide",
      "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    },
+    {
+     "t": "Tsiakkas Winery: experiences",
+     "u": "https://tsiakkaswinery.com/experiences/"
+    }
+   ],
+   "offers": [
+    {
+     "n": "Guided tour and tasting",
+     "line": "Vines, cellar and three to five wines; at least four guests",
+     "len": "2 hours"
+    },
+    {
+     "n": "Build your own",
+     "line": "18 labels by the glass or bottle with Cypriot and European bites"
+    },
+    {
+     "n": "High-altitude experience",
+     "line": "A private tour, including the 12-metre stone tower"
     }
    ]
   },
@@ -2302,6 +2385,271 @@
     {
      "t": "Larnaka Tourism Board: traditional local experiences",
      "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
+  },
+  "vlassides-winery": {
+   "why": "Taste old vintages and experimental wines, or see how much a glass changes a wine.",
+   "features": [
+    "On the Krasochoria of Lemesos wine route, in Koilani.",
+    "Its own vineyard grows both its known varieties and experimental ones.",
+    "Tastings include a comparison of the same wines in four different Riedel glasses, and a blind tasting."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Tours and tastings Monday to Saturday 11:00 to 16:00, by appointment; closed Sundays and holidays.",
+     false
+    ],
+    [
+     "Booking",
+     "Book online; some tastings need a day's notice.",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Guided tour",
+     "line": "The vineyard and winery"
+    },
+    {
+     "n": "Wine tastings",
+     "line": "Old vintages and experimental wines"
+    },
+    {
+     "n": "Our wines in Riedel glasses",
+     "line": "Four wines in four glasses, with a sommelier, after a vineyard walk and tour",
+     "len": "About 2 hours"
+    },
+    {
+     "n": "Blind tasting",
+     "line": "Four wines, no labels"
+    },
+    {
+     "n": "Wine by the glass with food",
+     "line": "Cheeses and cured meats"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Vlassides Winery: visits",
+     "u": "https://vlassideswinery.com/visits/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "zambartas-winery": {
+   "why": "Indigenous grapes, a barrel sample of Commandaria and a platter from their own farm.",
+   "features": [
+    "On the Krasochoria of Lemesos wine route, at Agios Amvrosios.",
+    "Every tasting comes with halloumi, lountza, fruit and bread with their own organic olive oil.",
+    "A behind-the-scenes tour of the production area and cellar with each tasting."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Tuesday to Friday 10:00 to 17:00, Saturday and Sunday 10:00 to 18:00. Tastings by appointment.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 25 942424",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Winemaker's selection",
+     "line": "Four wines from indigenous grapes and a barrel sample of Commandaria",
+     "len": "60 to 90 minutes"
+    },
+    {
+     "n": "Seasonal selection",
+     "line": "Four wines from the Zambartas range",
+     "len": "60 to 90 minutes"
+    },
+    {
+     "n": "Taste the difference",
+     "line": "Three pairs of wines compared side by side",
+     "len": "60 to 90 minutes"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Zambartas Wineries: visit us",
+     "u": "https://zambartaswineries.com/visit-us/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "lionspirit-winery": {
+   "why": "Wine, Commandaria and Cyprus's first gin and whisky, then lunch on the roof above the vines.",
+   "features": [
+    "The family has made wine in Kato Platres for more than 350 years; the winery was once Lambouri.",
+    "A distillery since 2018; it says it made Cyprus's first gin in 2019 and first whisky in 2022.",
+    "Indigenous wines like Xynisteri, Vasilissa, Promara and Maratheftiko, and Commandaria.",
+    "A rooftop bistro looking out over the vineyards to the Troodos ridge."
+   ],
+   "practical": [
+    [
+     "Booking",
+     "Book a tasting or tour on their website.",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Wine tasting",
+     "line": "Three or six wines"
+    },
+    {
+     "n": "Deluxe tasting",
+     "line": "Five premium wines"
+    },
+    {
+     "n": "Distillery and cellar tour",
+     "line": "The working distillery and barrel cellars"
+    },
+    {
+     "n": "Rooftop bistro",
+     "line": "Burgers, salads and vegan plates over the vines"
+    }
+   ],
+   "sources": [
+    {
+     "t": "LionSpirit",
+     "u": "https://lionspirit.eu/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "ekfraseis-winery": {
+   "why": "High-altitude wine with the Madari ridge above you, and four ways to taste it.",
+   "features": [
+    "At 1,300 metres in Chandria, below Madari, on the Pitsilia wine route.",
+    "Open 11:00 to 17:00; some visits run at weekends."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "11:00 to 17:00. Days vary by visit; booking required.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 25 211604",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "First contact",
+     "line": "A first taste of the winery and its wines, any day",
+     "len": "1 hour"
+    },
+    {
+     "n": "Fundamental",
+     "line": "Philosophy, production and tasting, Monday to Friday",
+     "len": "2 hours"
+    },
+    {
+     "n": "Flavours pairing",
+     "line": "A guided tasting with food, any day",
+     "len": "2 hours"
+    },
+    {
+     "n": "Closer look",
+     "line": "Vineyards, winemaking and an extended tasting, Monday to Saturday",
+     "len": "3 hours"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Ekfraseis Winery: visits",
+     "u": "https://www.ekfraseis.com/en/visits"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "tsangarides-winery": {
+   "why": "Organic wines from a family estate in the Paphos hills, tasted where they grow.",
+   "features": [
+    "On the Vouni Panagias-Ambelitis wine route, at Lemona.",
+    "Founded in 2005, with 100% organic vineyards.",
+    "Tastings, tours and a place to stay on the estate."
+   ],
+   "practical": [
+    [
+     "Phone",
+     "+357 26 722777",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Wine tasting and tour",
+     "line": "Book on their website"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Tsangarides Winery",
+     "u": "https://tsangarideswinery.com/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "makarounas-winery": {
+   "why": "Saturday is the day: tasting and a sharing lunch of Mum's home cooking.",
+   "features": [
+    "On the Vouni Panagias-Ambelitis wine route, at Letymbou.",
+    "Vineyards over the rolling hills of the valley, among almond and olive trees."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Tuesday to Friday 10:00 to 15:00; Saturday 11:00 to 17:00. Wine shop Monday to Saturday.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 99 791915",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Saturday at the winery",
+     "line": "Tasting and a seasonal sharing lunch, reservation recommended"
+    },
+    {
+     "n": "Weekday tastings",
+     "line": "Wines by the glass or bottle with seasonal bites"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Makarounas Vineyards: visit",
+     "u": "https://www.makarounaswinery.com/visit-2/"
+    },
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
     }
    ]
   }

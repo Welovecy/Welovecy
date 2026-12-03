@@ -47,6 +47,8 @@ export interface Place {
   locality?: string;
   /** our own page: when and from what it was last checked */
   checked?: string;
+  /** what you can do there (place_facts.json), from a page we read, never prices */
+  offers?: Offer[];
 }
 
 export type UnescoId = "paphos" | "choirokoitia" | "troodos";
@@ -112,6 +114,8 @@ export interface Poi {
   brand?: string; fuels?: string[]; h24?: boolean; self?: boolean; airport?: boolean;
   /** village makers (data/makers.json): a maker or hands-on experience, and what you can do there */
   maker?: boolean; offers?: Offer[];
+  /** golf courses and ranges (data/golf.json), with short facts for the hero */
+  golf?: boolean; chips?: string[];
 }
 /** One thing you can do at a place: from a page we read, never a price. */
 export interface Offer { n: string; line: string; len?: string; age?: string }
