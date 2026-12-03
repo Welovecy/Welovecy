@@ -16,6 +16,11 @@ export default function Things() {
           {INTERESTS.map((i) => <Link key={i.id} className="card panel" style={{ gap: 6 }} href={`/things/${i.id}`}><h3>{i.name}</h3><p>{i.line}</p></Link>)}
           <Link className="card panel" style={{ gap: 6 }} href="/unesco"><h3>UNESCO World Heritage</h3><p>Paphos, Choirokoitia and the ten painted churches of Troodos</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/wine"><h3>Wine routes</h3><p>All seven official routes, with wineries worth the drive</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/makers"><h3>Made in the village</h3><p>Halloumi, clay, lace and honey, from the people who make them</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/adventure"><h3>Adventure parks</h3><p>Rope parks, ziplines and climbing in the pines</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/horse-riding"><h3>Horse riding</h3><p>Lessons, trail rides and ponies for the little ones</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/spa-days"><h3>Spa days</h3><p>A hammam, mountain springs and hotel day passes</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/golf"><h3>Golf</h3><p>Five championship courses and ranges for beginners</p></Link>
         </div>
       </section>
     </>

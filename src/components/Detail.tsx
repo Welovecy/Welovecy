@@ -8,7 +8,7 @@ import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { formatDate } from "@/lib/text";
 import { HeroSlides, type Slide } from "./HeroSlides";
 import { PhotoParam } from "./PhotoParam";
-import { KindIcon } from "./KindIcon";
+import { KindIcon, type IconV } from "./KindIcon";
 import { byOf } from "@/lib/contributors";
 import { NearbyTabs, type NearItem } from "./DetailClient";
 
@@ -16,8 +16,10 @@ import { NearbyTabs, type NearItem } from "./DetailClient";
 export const shortFar = (d: number) => (d <= WALK_MAX_KM ? `${walkMinutes(d)} min walk` : `${driveMinutes(d)} min drive`);
 
 /* ---------- Hero: a full-bleed photo, or a small map of where it is ---------- */
-export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips = [], kind, more = [] }: {
+export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips = [], kind, v, more = [] }: {
   photo?: Photo; ll?: LL; tint?: string; eyebrow: string; title: string; chips?: string[]; kind?: AroundKind;
+  /** themed glyph (golf flag, horseshoe…) in place of the kind glyph */
+  v?: IconV;
   /** more photos of the place (contributors'), swiped inside the hero */
   more?: Slide[];
 }) {
@@ -65,7 +67,7 @@ export function DetailHero({ photo, ll, tint = "#2E6E8E", eyebrow, title, chips 
         </svg>
       ) : null}
       <div className="dh-body wrap">
-        <p className="dh-eye">{kind ? <KindIcon k={kind} size={26} /> : null}{eyebrow}</p>
+        <p className="dh-eye">{kind ? <KindIcon k={kind} size={26} v={v} /> : null}{eyebrow}</p>
         <h1>{title}</h1>
         {chipRow}
       </div>

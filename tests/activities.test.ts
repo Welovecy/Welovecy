@@ -1,0 +1,55 @@
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+import acts from "../data/activities.json";
+import biz from "../data/businesses.json";
+
+type A = { i: string; th: string; n: string; desc: string; srcs: { u: string }[]; ll: number[]; biz?: string; offers: { n: string; line: string }[]; hrs?: string; hrsNote?: string };
+const items = (acts as { items: A[] }).items;
+
+describe("adventure, riding and spa records", () => {
+  const ids = new Set((biz as { i: string }[]).map((b) => b.i));
+  it("every record has a source, a pin on the island and a theme", () => {
+    for (const r of items) {
+      expect(r.srcs[0].u, r.n).toMatch(/^https:\/\//);
+      expect(["adventure", "riding", "wellness"]).toContain(r.th);
+      expect(r.ll[0]).toBeGreaterThan(34.5); expect(r.ll[0]).toBeLessThan(35.2);
+    }
+  });
+  it("never shows prices or em dashes", () => {
+    const s = JSON.stringify(items);
+    expect(s).not.toMatch(/€|EUR|euro|—/i);
+  });
+  it("hotel links exist in our register", () => {
+    for (const r of items) if (r.biz) expect(ids.has(r.biz), r.n).toBe(true);
+  });
+  it("every record says either its hours or how to book", () => {
+    for (const r of items) expect(r.hrs || r.hrsNote, r.n).toBeTruthy();
+  });
+});
+
+describe("listing facts", () => {
+  it("golf shows a booking line, not unconfirmed hours", async () => {
+    const { getPoi } = await import("../src/lib/data");
+    const { poiFacts } = await import("../src/lib/listing");
+    const f = poiFacts(getPoi("golf-elea")!);
+    expect(f.find(([l]) => l === "Booking")?.[2]).toBe(false);
+    expect(f.find(([l]) => l === "Opening hours")).toBeUndefined();
+  });
+});
+
+describe("Aphrodite finds the new themes", () => {
+  it("riding near Paphos", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("find_places", { query: "horse riding", area: "paphos" }, {})) as { results?: { n: string }[] } | { n: string }[];
+    const names = JSON.stringify(r);
+    expect(names).toMatch(/George's Ranch|Eagle Mountain/);
+  });
+  it("spa day pass", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    expect(JSON.stringify(await runTool("find_places", { query: "day pass", area: "limassol" }, {}))).toMatch(/Parklane/);
+  });
+  it("spanish food does not match spas", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    expect(JSON.stringify(await runTool("find_places", { query: "spanish" }, {}))).not.toMatch(/Hamam Omerye/);
+  });
+});

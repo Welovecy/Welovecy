@@ -6,6 +6,7 @@ import attractionsJson from "@data/attractions.json";
 import motoringJson from "@data/motoring.json";
 import makersJson from "@data/makers.json";
 import golfJson from "@data/golf.json";
+import activitiesJson from "@data/activities.json";
 import { DEST_CENTRE as CENTRES } from "./centres";
 import imagesJson from "@data/images.json";
 import busJson from "@data/bus.json";
@@ -80,6 +81,7 @@ export const POIS = [
   ...(poisJson as unknown as Poi[]),
   ...ATTRACTIONS.map((a) => ({ ...a, d: a.d ?? nearestArea(a.ll!), sd: (attractionsJson as { checked: string }).checked })),
   ...((golfJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (golfJson as { checked: string }).checked }))),
+  ...((activitiesJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (activitiesJson as { checked: string }).checked }))),
   ...((makersJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (makersJson as { checked: string }).checked }))),
   ...((motoringJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: nearestArea(m.ll!), sd: (motoringJson as { checked: string }).checked }))),
 ] as Poi[];
@@ -134,6 +136,12 @@ for (const r of POIS) {
 export const linkedToPlace = (slug: string) => POIS.filter((r) => r.place === slug);
 export const MAKERS_LIST = POIS.filter((r) => r.maker);
 export const GOLF_LIST = POIS.filter((r) => r.golf);
+export const ADVENTURE_LIST = POIS.filter((r) => r.th === "adventure");
+export const RIDING_LIST = POIS.filter((r) => r.th === "riding");
+export const WELLNESS_LIST = POIS.filter((r) => r.th === "wellness");
+/** Hub page for a themed record (makers, golf, adventure, riding, spa days). */
+export const hubFor = (r: { maker?: boolean; golf?: boolean; th?: string }): [string, string] | undefined =>
+  r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : r.th === "adventure" ? ["Adventure parks", "/adventure"] : r.th === "riding" ? ["Horse riding", "/horse-riding"] : r.th === "wellness" ? ["Spa days", "/spa-days"] : undefined;
 /** The place page that stands in for this record, if any. */
 export const placeForPoi = (id: string) => POI_PLACE.get(id);
 

@@ -1,0 +1,1070 @@
+{
+ "note": "Built by scripts/data/build_activities.py from the operators' own pages.",
+ "checked": "2026-12-03",
+ "items": [
+  {
+   "i": "ac-copperfox",
+   "k": "activity",
+   "th": "adventure",
+   "cat": "Rope park and ziplines",
+   "n": "CopperFox",
+   "tw": "Chloraka",
+   "ll": [
+    34.789789,
+    32.399717
+   ],
+   "pr": "source",
+   "desc": "A forest rope park on Chlorakas Avenue above Paphos, with five levels of treetop courses, four ziplines and a giant swing, and a café under the pines.",
+   "offers": [
+    {
+     "n": "Mini course",
+     "line": "For children from 4"
+    },
+    {
+     "n": "Rope park",
+     "line": "Five levels of treetop courses, from age 8"
+    },
+    {
+     "n": "Ziplines",
+     "line": "Four lines, from age 10"
+    },
+    {
+     "n": "Giant swing",
+     "line": "Ask when you book"
+    },
+    {
+     "n": "Café Eliva",
+     "line": "Coffee, brunch, lunch and a kids' menu all day, open to everyone"
+    }
+   ],
+   "chips": [
+    "Ages 4+",
+    "Open daily",
+    "Café"
+   ],
+   "web": "https://copperfox.cy/",
+   "srcs": [
+    {
+     "t": "CopperFox",
+     "u": "https://copperfox.cy/"
+    }
+   ],
+   "pinNote": "Near the King Evelthon Hotel: CopperFox is just up Chlorakas Avenue from it. Use their directions.",
+   "hrs": "Open daily",
+   "hrsNote": "Walk-ins are possible, but weekends fill up days ahead, so book. They run in light rain."
+  },
+  {
+   "i": "ac-zipline-cyprus",
+   "k": "activity",
+   "th": "adventure",
+   "cat": "Zipline",
+   "n": "Zipline Cyprus",
+   "tw": "Gerasa",
+   "ll": [
+    34.802722,
+    32.998373
+   ],
+   "pr": "approx",
+   "desc": "Two ziplines over a forest valley above Gerasa in the Limassol hills, about 30 minutes from the coast: 230 and 310 metres, up to 40 metres up, joined by a short forest walk.",
+   "offers": [
+    {
+     "n": "Forest zipline",
+     "line": "Both lines with two instructors, from the safety talk to the landing"
+    },
+    {
+     "n": "Solo",
+     "line": "From age 6, at least 25 kg"
+    },
+    {
+     "n": "Tandem",
+     "line": "Children from 3 ride with a parent"
+    }
+   ],
+   "chips": [
+    "2 lines",
+    "540 m",
+    "Ages 3+"
+   ],
+   "web": "https://www.zipline.cy/",
+   "srcs": [
+    {
+     "t": "Zipline Cyprus",
+     "u": "https://www.zipline.cy/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/893276436"
+    }
+   ],
+   "pinNote": "The pin is the centre of Gerasa. The ziplines are in the hills above the village, so use their directions.",
+   "ph": "94595594",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-sparti",
+   "k": "activity",
+   "th": "adventure",
+   "cat": "Rope park",
+   "n": "Sparti Rope Park",
+   "tw": "Pano Platres",
+   "ll": [
+    34.882997,
+    32.863066
+   ],
+   "pr": "osm",
+   "desc": "A big rope park in the pines at Pano Platres, opposite the hospital: 25 lines and about 250 games, for ages 3 to 80. No booking needed unless you're a group of more than 10.",
+   "offers": [
+    {
+     "n": "Children's lines",
+     "line": "15 lines for children"
+    },
+    {
+     "n": "Adult lines",
+     "line": "8 lines, including a long zipline for adults only"
+    },
+    {
+     "n": "What to wear",
+     "line": "Long trousers, long sleeves, trainers and gloves; bring a layer for rain"
+    },
+    {
+     "n": "By bus",
+     "line": "Route 64 from Limassol to Troodos stops at Sparti in Pano Platres"
+    }
+   ],
+   "chips": [
+    "25 lines",
+    "Ages 3 to 80",
+    "Weekends"
+   ],
+   "web": "https://spartipark.com/en/",
+   "srcs": [
+    {
+     "t": "Sparti Rope Park",
+     "u": "https://spartipark.com/en/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/4242446089"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "ph": "99100040",
+   "hrs": "Closed January and February. March: Sundays 10:00 to 16:00. April to November: mostly weekends, 09:30 or 10:00 to 17:00. December: Sundays 11:00 to 16:00",
+   "place": "platres"
+  },
+  {
+   "i": "ac-adventure-mountain-park",
+   "k": "activity",
+   "th": "adventure",
+   "cat": "Adventure park",
+   "n": "Adventure Mountain Park",
+   "tw": "Kyperounta",
+   "ll": [
+    34.953976,
+    32.963276
+   ],
+   "pr": "osm",
+   "desc": "A family-run outdoor park near Kyperounta in the Troodos, since 2008: climbing, e-mountain biking, paintball and archery, with a restaurant and campsite. Everything is by booking, mostly for groups.",
+   "offers": [
+    {
+     "n": "Rock climbing",
+     "line": "With the park's team and equipment"
+    },
+    {
+     "n": "E-mountain bikes",
+     "line": "Guided tours, rentals and multi-day tours"
+    },
+    {
+     "n": "Paintball",
+     "line": "For groups"
+    },
+    {
+     "n": "Archery",
+     "line": "For groups"
+    },
+    {
+     "n": "Orienteering",
+     "line": "In the forest around the park"
+    },
+    {
+     "n": "Mountain restaurant",
+     "line": "Traditional and modern Cypriot food"
+    }
+   ],
+   "chips": [
+    "Troodos",
+    "Groups",
+    "Campsite"
+   ],
+   "web": "https://www.adventuremountainpark.com/",
+   "srcs": [
+    {
+     "t": "Adventure Mountain Park",
+     "u": "https://www.adventuremountainpark.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/2765689901"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrsNote": "All activities are by advance booking only."
+  },
+  {
+   "i": "ac-city-of-dreams-park",
+   "k": "activity",
+   "th": "adventure",
+   "cat": "Adventure park",
+   "n": "City of Dreams Adventure Park",
+   "tw": "Limassol",
+   "ll": [
+    34.647306,
+    32.993711
+   ],
+   "pr": "source",
+   "desc": "An outdoor adventure park at City of Dreams Mediterranean in Limassol, open to the public as well as resort guests. Allow about three hours.",
+   "offers": [
+    {
+     "n": "High ropes",
+     "line": "Two levels, from age 10 and 140 cm"
+    },
+    {
+     "n": "Family ropes",
+     "line": "From age 6 and 120 cm"
+    },
+    {
+     "n": "Zipline coaster",
+     "line": "Ask about the height limit when you book"
+    },
+    {
+     "n": "Climbing walls",
+     "line": "In the park"
+    },
+    {
+     "n": "Mini golf",
+     "line": "18 holes"
+    },
+    {
+     "n": "Shipwreck play area",
+     "line": "For younger children"
+    }
+   ],
+   "chips": [
+    "Ropes",
+    "Zipline coaster",
+    "Mini golf"
+   ],
+   "web": "https://www.cityofdreamsmed.com.cy/",
+   "srcs": [
+    {
+     "t": "City of Dreams Mediterranean: Adventure Park questions and answers",
+     "u": "https://www.cityofdreamsmed.com.cy/assets/public/2025-12/FAQ_AdventurePark_0_0.pdf"
+    }
+   ],
+   "pinNote": "The resort's position. The park is inside City of Dreams Mediterranean.",
+   "hrs": "Wednesday to Sunday 10:00 to 17:00; closed Monday and Tuesday, and when it rains",
+   "biz": "cy-01279",
+   "hrsNote": "Book online on the City of Dreams website; walk-ins aren't guaranteed."
+  },
+  {
+   "i": "ac-aphrodite-hills-riding",
+   "k": "activity",
+   "th": "riding",
+   "cat": "Riding stables",
+   "n": "Aphrodite Hills Riding Club",
+   "tw": "Kouklia",
+   "ll": [
+    34.693523,
+    32.64903
+   ],
+   "pr": "osm",
+   "desc": "Riding at Aphrodite Hills, run by an outside provider: private lessons for beginners and experienced riders, trail rides off-road through the countryside, and pony rides.",
+   "offers": [
+    {
+     "n": "Pony ride",
+     "line": "Height and age limits apply",
+     "len": "15 minutes"
+    },
+    {
+     "n": "Private lesson",
+     "line": "Beginners and experienced riders, in a large outdoor arena",
+     "len": "30 or 45 minutes"
+    },
+    {
+     "n": "Trail ride",
+     "line": "Off-road through the countryside",
+     "len": "1 or 1.5 hours"
+    }
+   ],
+   "chips": [
+    "Lessons",
+    "Trail rides",
+    "Pony rides"
+   ],
+   "web": "https://www.aphroditehills.com/riding-club/",
+   "srcs": [
+    {
+     "t": "Aphrodite Hills: riding club",
+     "u": "https://www.aphroditehills.com/riding-club/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1180184200"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "ph": "99998989",
+   "hrsNote": "Book ahead, direct with the stables."
+  },
+  {
+   "i": "ac-eagle-mountain-ranch",
+   "k": "activity",
+   "th": "riding",
+   "cat": "Riding stables",
+   "n": "Eagle Mountain Ranch",
+   "tw": "Mesogi",
+   "ll": [
+    34.822592,
+    32.461811
+   ],
+   "pr": "osm",
+   "desc": "A ranch in the quiet countryside at Mesogi, about 10 minutes from Paphos, with treks in the hills around it and lessons in an arena for every level and age.",
+   "offers": [
+    {
+     "n": "Hill trek",
+     "line": "Views over the hills by the ranch",
+     "len": "1.5 or 2 hours"
+    },
+    {
+     "n": "Arena lesson",
+     "line": "Beginners and experienced riders",
+     "len": "30 or 45 minutes"
+    },
+    {
+     "n": "Pony ride",
+     "line": "For children, in the countryside",
+     "len": "30 minutes or 1 hour"
+    }
+   ],
+   "chips": [
+    "Hill treks",
+    "Lessons",
+    "Pony rides"
+   ],
+   "web": "https://www.horseridingpaphos.com/",
+   "srcs": [
+    {
+     "t": "Eagle Mountain Ranch",
+     "u": "https://www.horseridingpaphos.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1501339484"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "a": "34 Evagora Pallikaride, Mesogi 8280",
+   "ph": "96589824",
+   "hrsNote": "When you book, send each rider's height, weight and riding experience."
+  },
+  {
+   "i": "ac-georges-ranch",
+   "k": "activity",
+   "th": "riding",
+   "cat": "Equestrian centre",
+   "n": "George's Ranch",
+   "tw": "Peyia",
+   "ll": [
+    34.888483,
+    32.338496
+   ],
+   "pr": "osm",
+   "desc": "An equestrian centre at Agios Georgios, Peyia, with one-to-one lessons from internationally qualified instructors and trail rides for every level, including family rides to the Sea Caves.",
+   "offers": [
+    {
+     "n": "Riding lessons",
+     "line": "One-to-one, from age 6. New riders start on a lunge rope",
+     "len": "30 or 45 minutes"
+    },
+    {
+     "n": "Trail rides",
+     "line": "Beginners to experienced: the Sea Caves, banana plantations and along the sea"
+    },
+    {
+     "n": "Dressage and show jumping",
+     "line": "For experienced riders",
+     "len": "40 minutes"
+    },
+    {
+     "n": "Pony club",
+     "line": "Three-day holiday events: horse care, stable skills, daily lessons and lunch"
+    },
+    {
+     "n": "Trotting Toddlers",
+     "line": "The little ones meet the ponies, help feed and saddle. Bring a carrot",
+     "len": "30 minutes"
+    },
+    {
+     "n": "Therapy riding",
+     "line": "Sessions with qualified staff; call to arrange"
+    }
+   ],
+   "chips": [
+    "Sea Caves rides",
+    "Ages 6+",
+    "Pony club"
+   ],
+   "web": "https://georgesranchcyprus.com/",
+   "srcs": [
+    {
+     "t": "George's Ranch",
+     "u": "https://georgesranchcyprus.com/"
+    },
+    {
+     "t": "George's Ranch: riding lessons",
+     "u": "https://georgesranchcyprus.com/riding_lessons"
+    },
+    {
+     "t": "George's Ranch: pony club",
+     "u": "https://georgesranchcyprus.com/ponyclub"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/11510688600"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "ph": "99647790",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-pittakouris",
+   "k": "activity",
+   "th": "riding",
+   "cat": "Riding club and laser tag",
+   "n": "Pittakouris Riding Club",
+   "tw": "Lythrodontas",
+   "ll": [
+    34.938621,
+    33.308318
+   ],
+   "pr": "osm",
+   "desc": "A riding club on a farm on the slopes at Lythrodontas, 30 to 40 minutes' drive from Nicosia, Larnaca or Limassol, with outdoor laser tag in the pine forest.",
+   "offers": [
+    {
+     "n": "Riding lessons",
+     "line": "Individual lessons for any age and level"
+    },
+    {
+     "n": "Horse walks",
+     "line": "Along their nature trail"
+    },
+    {
+     "n": "For little ones",
+     "line": "Riding activities for young children"
+    },
+    {
+     "n": "Laser tag",
+     "line": "Outdoors in a real pine forest",
+     "len": "Up to 2 hours"
+    },
+    {
+     "n": "Playground",
+     "line": "A multi-level playground for children"
+    },
+    {
+     "n": "Photo session",
+     "line": "With the horses"
+    }
+   ],
+   "chips": [
+    "Lessons",
+    "Laser tag",
+    "Playground"
+   ],
+   "web": "https://pittakourisridingclub.com/",
+   "srcs": [
+    {
+     "t": "Pittakouris Riding Club",
+     "u": "https://pittakourisridingclub.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1157139383"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrsNote": "Ask through the form on their website and they call you back."
+  },
+  {
+   "i": "ac-hamam-omerye",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hammam",
+   "n": "Hamam Omerye",
+   "tw": "Nicosia",
+   "ll": [
+    35.172562,
+    33.365316
+   ],
+   "pr": "osm",
+   "desc": "A traditional hammam in a historic building in the old town of Nicosia: steam bath, scrubs and Ottoman foam massage, and yoga.",
+   "offers": [
+    {
+     "n": "Merhaba",
+     "line": "Bath, body scrub and massage",
+     "len": "1 hour 25 minutes"
+    },
+    {
+     "n": "Kesse Genis",
+     "line": "Bath and the traditional foam massage",
+     "len": "1 hour 25 minutes"
+    },
+    {
+     "n": "Kahve",
+     "line": "Bath, coffee body peel and massage, then Cyprus coffee",
+     "len": "2.5 hours"
+    },
+    {
+     "n": "Yavas Yavas",
+     "line": "Bath, facial and massage",
+     "len": "2.5 hours"
+    },
+    {
+     "n": "Kafayak",
+     "line": "Head and legs",
+     "len": "25 minutes"
+    },
+    {
+     "n": "Yoga",
+     "line": "Classes in the hammam"
+    }
+   ],
+   "chips": [
+    "Old Nicosia",
+    "Steam bath",
+    "Yoga"
+   ],
+   "web": "https://hamamomerye.com/",
+   "srcs": [
+    {
+     "t": "Hamam Omerye: packages",
+     "u": "https://hamamomerye.com/packages/"
+    },
+    {
+     "t": "Hamam Omerye",
+     "u": "https://hamamomerye.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/116919987"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-myrianthousa-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Spa",
+   "n": "Myrianthousa Spa, Casale Panayiotis",
+   "tw": "Kalopanayiotis",
+   "ll": [
+    34.993256,
+    32.829354
+   ],
+   "pr": "osm",
+   "desc": "The spa of Casale Panayiotis in Kalopanayiotis, a village that has drawn visitors to its sulphur springs for centuries.",
+   "offers": [
+    {
+     "n": "Thermal journey",
+     "line": "Sauna, mint ice mist, herbal steam room, snow cabin, tropical rain and foot baths"
+    },
+    {
+     "n": "Rasul mud cabin",
+     "line": "A mud body treatment"
+    },
+    {
+     "n": "Hydrotherapy pool",
+     "line": "With private whirlpools"
+    },
+    {
+     "n": "Bath rituals",
+     "line": "In a hydro bath with natural sulphur spring water"
+    },
+    {
+     "n": "Treatments",
+     "line": "Seven treatment rooms"
+    }
+   ],
+   "chips": [
+    "Thermal suite",
+    "Mud cabin",
+    "Mountain village"
+   ],
+   "web": "https://www.casalepanayiotis.com/m/spa",
+   "srcs": [
+    {
+     "t": "Casale Panayiotis: Myrianthousa Spa",
+     "u": "https://www.casalepanayiotis.com/m/spa"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/3209243697"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "place": "kalopanagiotis",
+   "hrsNote": "Book treatments in their spa webshop. The snow cabin closes a few days each month for maintenance."
+  },
+  {
+   "i": "ac-secret-forest-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Spa and retreat",
+   "n": "Secret Forest spa",
+   "tw": "Miliou",
+   "ll": [
+    34.939907,
+    32.461729
+   ],
+   "pr": "approx",
+   "desc": "A wellness retreat in the hills at Miliou, with three mineral pools fed by the sulphur-rich spring of Agia Anastasia. Adults only.",
+   "offers": [
+    {
+     "n": "Mineral pools",
+     "line": "Three pools in the Wellness House, from spring water 100 metres down"
+    },
+    {
+     "n": "Treatments",
+     "line": "Massage, sulphur jet and underwater massage, mud and body wraps"
+    },
+    {
+     "n": "Retreat days",
+     "line": "Forest hikes, yoga and meditation, mindfulness workshops"
+    }
+   ],
+   "chips": [
+    "Mineral pools",
+    "Adults only",
+    "Retreat"
+   ],
+   "web": "https://secretfo.rest/en/",
+   "srcs": [
+    {
+     "t": "Secret Forest: the spa",
+     "u": "https://secretfo.rest/en/the-spa/"
+    },
+    {
+     "t": "Secret Forest",
+     "u": "https://secretfo.rest/en/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/5617698408"
+    }
+   ],
+   "pinNote": "The pin is Miliou. Use their directions to the retreat.",
+   "biz": "cy-03546",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-earth-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Day spa",
+   "n": "Earth Spa",
+   "tw": "Larnaca",
+   "ll": [
+    34.893189,
+    33.636954
+   ],
+   "pr": "approx",
+   "desc": "A day spa in Mackenzie, Larnaca, with half-day packages for one or two, and Pilates.",
+   "offers": [
+    {
+     "n": "Total Rejuvenation",
+     "line": "Foot soak, body scrub, full massage and express facial",
+     "len": "2.5 hours"
+    },
+    {
+     "n": "Ultimate Escape",
+     "line": "Aroma bath, salt scrub, aromatherapy massage, facial and pedicure",
+     "len": "4 hours"
+    },
+    {
+     "n": "Korean Serenity Ritual",
+     "line": "Back massage, foot scrub, Korean head spa and facial",
+     "len": "2 hours"
+    },
+    {
+     "n": "Pilates and Gyrotonic",
+     "line": "Ask for sessions"
+    }
+   ],
+   "chips": [
+    "Mackenzie",
+    "Day packages",
+    "Pilates"
+   ],
+   "web": "https://earthspa.com.cy/",
+   "srcs": [
+    {
+     "t": "Earth Spa: day packages",
+     "u": "https://earthspa.com.cy/packages/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/4264568900"
+    }
+   ],
+   "pinNote": "Mapped in Mackenzie on OpenStreetMap. Check the address before you go.",
+   "a": "Costa Markidi 10, Panorama Court, Mackenzie",
+   "ph": "24658808",
+   "hrs": "Monday and Wednesday to Saturday 09:00 to 18:00; closed Tuesday and Sunday"
+  },
+  {
+   "i": "ac-althaea-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "Althaea Spa, Anemi Hotel",
+   "tw": "Paphos",
+   "ll": [
+    34.755672,
+    32.420076
+   ],
+   "pr": "source",
+   "desc": "The spa at the Anemi Hotel in Paphos, open to visitors, with a thermal circuit and spa days.",
+   "offers": [
+    {
+     "n": "Spa access",
+     "line": "Sauna, steam bath, sensory shower and pool",
+     "len": "2 hours"
+    },
+    {
+     "n": "Spa days",
+     "line": "Thermal access with a massage or facial"
+    },
+    {
+     "n": "For two",
+     "line": "A couples spa day"
+    }
+   ],
+   "chips": [
+    "Thermal circuit",
+    "Spa days",
+    "Couples"
+   ],
+   "web": "https://althaea.paphosspa.com/",
+   "srcs": [
+    {
+     "t": "Althaea Spa",
+     "u": "https://althaea.paphosspa.com/"
+    }
+   ],
+   "pinNote": "The Anemi Hotel's position.",
+   "biz": "cy-02967",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-elysium-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "O'Spa at Elysium",
+   "tw": "Paphos",
+   "ll": [
+    34.771631,
+    32.406561
+   ],
+   "pr": "source",
+   "desc": "The spa of the Elysium in Paphos, with spa days for visitors that end with afternoon tea.",
+   "offers": [
+    {
+     "n": "One Day Retreat",
+     "line": "Sundays only: vinyasa yoga at 10:00, a 60-minute ESPA treatment, the spa and afternoon tea"
+    },
+    {
+     "n": "Afternoon Tea Spa Day",
+     "line": "Any day: a 60-minute ESPA treatment, the spa from 07:00 to 15:00, then afternoon tea"
+    }
+   ],
+   "chips": [
+    "Spa days",
+    "Afternoon tea",
+    "Sunday yoga"
+   ],
+   "web": "https://www.elysium-hotel.com/",
+   "srcs": [
+    {
+     "t": "Elysium: O'Spa One Day Retreat",
+     "u": "https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/"
+    },
+    {
+     "t": "Elysium: Afternoon Tea Spa Day",
+     "u": "https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "biz": "cy-02979",
+   "hrsNote": "Book and pay ahead; there's a 48-hour cancellation policy on the Sunday retreat."
+  },
+  {
+   "i": "ac-thalassa-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "Anagenisis Spa, Thalassa",
+   "tw": "Coral Bay",
+   "ll": [
+    34.85501,
+    32.36401
+   ],
+   "pr": "source",
+   "desc": "The spa of the Thalassa hotel on the cliff at Coral Bay. A spa day pass covers the spa, gym and pools.",
+   "offers": [
+    {
+     "n": "Spa day pass",
+     "line": "Spa, gym, and indoor and outdoor pools, towel included. No outdoor area in July and August"
+    },
+    {
+     "n": "Tennis",
+     "line": "Courts to rent by the hour"
+    }
+   ],
+   "chips": [
+    "Day pass",
+    "Coral Bay",
+    "Indoor pool"
+   ],
+   "web": "https://thalassa.com.cy/",
+   "srcs": [
+    {
+     "t": "Thalassa: Anagenisis Spa membership and day pass",
+     "u": "https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "ph": "26881618",
+   "biz": "cy-03350",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-crowne-plaza-limassol",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel day pass",
+   "n": "Crowne Plaza Limassol day pass",
+   "tw": "Limassol",
+   "ll": [
+    34.688974,
+    33.07115
+   ],
+   "pr": "source",
+   "desc": "Spend the day at the Crowne Plaza by the sea in Limassol: pools, sauna, gym and seafront gardens, with Quick Spa by the Sea for treatments.",
+   "offers": [
+    {
+     "n": "Day pass",
+     "line": "Swim, relax and dine, with unlimited use of the facilities"
+    },
+    {
+     "n": "Indoor pool",
+     "line": "Heated to 29 to 30°C from November to April, 06:30 to 21:00. Over 16s only from 18:00"
+    },
+    {
+     "n": "Sauna and steam room",
+     "line": "08:00 to 20:00"
+    },
+    {
+     "n": "Quick Spa by the Sea",
+     "line": "Massage, face and body treatments, nails, hair"
+    }
+   ],
+   "chips": [
+    "Day pass",
+    "Heated indoor pool",
+    "Seafront"
+   ],
+   "web": "https://limassol.crowneplaza.com/experience/spa-wellness/",
+   "srcs": [
+    {
+     "t": "Crowne Plaza Limassol: spa and wellness",
+     "u": "https://limassol.crowneplaza.com/experience/spa-wellness/"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "ph": "25851515",
+   "biz": "cy-01143",
+   "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-parklane-day-pass",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel day pass",
+   "n": "Parklane resort day pass",
+   "tw": "Limassol",
+   "ll": [
+    34.711725,
+    33.173746
+   ],
+   "pr": "source",
+   "desc": "A day at Parklane, a Luxury Collection resort in Limassol: all the pools, the beach and the health club. Children's passes include a kids' club session.",
+   "offers": [
+    {
+     "n": "Adult day pass",
+     "line": "All pools, the resort's beach and the health club (gym, indoor pool, sauna)"
+    },
+    {
+     "n": "Child day pass",
+     "line": "Up to age 11: pools, beach and a 4-hour kids' club session for children over 3. Book the session a day ahead"
+    }
+   ],
+   "chips": [
+    "Day pass",
+    "Beach",
+    "Kids' club"
+   ],
+   "web": "https://parklanecyprus.skchase.com/",
+   "srcs": [
+    {
+     "t": "Parklane: resort day pass, adult",
+     "u": "https://parklanecyprus.skchase.com/vouchers/a42a93d3-0c54-04e2-6b04-330a60512ebe/resort-day-pass-adult"
+    },
+    {
+     "t": "Parklane: resort day pass, child",
+     "u": "https://parklanecyprus.skchase.com/vouchers/0b613d62-2ef5-7177-f1ef-4506c681ab79/resort-day-pass-child"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "ph": "25862000",
+   "biz": "cy-01758",
+   "hrsNote": "Book at least 7 days ahead. No day passes on summer weekends (June to August)."
+  },
+  {
+   "i": "ac-st-raphael-day-pass",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel day pass",
+   "n": "St Raphael Resort day pass",
+   "tw": "Limassol",
+   "ll": [
+    34.713018,
+    33.167177
+   ],
+   "pr": "source",
+   "desc": "A day at St Raphael Resort east of Limassol, with the pools, gym, sauna and steam bath, or a longer day with lunch, the beach and the kids' club.",
+   "offers": [
+    {
+     "n": "Day pass",
+     "line": "All pools, gym, sunbeds and umbrellas, sauna and steam bath"
+    },
+    {
+     "n": "Day pass with lunch",
+     "line": "Adds the beach, jacuzzi, towels, kids' club and playgrounds, and lunch at the Octagon from 12:30 to 15:00"
+    }
+   ],
+   "chips": [
+    "Day pass",
+    "With lunch",
+    "Kids' club"
+   ],
+   "web": "https://shop.straphael.com/",
+   "srcs": [
+    {
+     "t": "St Raphael Resort: day pass",
+     "u": "https://shop.straphael.com/hotel-services/p/day-pass"
+    },
+    {
+     "t": "St Raphael Resort: day pass with lunch",
+     "u": "https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "biz": "cy-01759",
+   "hrsNote": "Children must be with an adult."
+  },
+  {
+   "i": "ac-medbeach-spa-day",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "Aquum Spa day, Mediterranean Beach",
+   "tw": "Limassol",
+   "ll": [
+    34.709806,
+    33.129835
+   ],
+   "pr": "source",
+   "desc": "A full spa day at the Mediterranean Beach Hotel in Limassol, from breakfast to a glass of sparkling wine.",
+   "offers": [
+    {
+     "n": "Mediterranean Spa Day",
+     "line": "Breakfast, a foot ritual, 55-minute aromatic massage and mini facial"
+    },
+    {
+     "n": "All day",
+     "line": "Gym, sauna, steam bath, jacuzzi, indoor and outdoor pools, and Pilates and fitness classes"
+    }
+   ],
+   "chips": [
+    "Spa day",
+    "Breakfast",
+    "Classes"
+   ],
+   "web": "https://www.medbeach.com/offers/mediterranean-spa/",
+   "srcs": [
+    {
+     "t": "Mediterranean Beach Hotel: Mediterranean Spa Day",
+     "u": "https://www.medbeach.com/offers/mediterranean-spa/"
+    }
+   ],
+   "pinNote": "The hotel's position.",
+   "ph": "25559999",
+   "biz": "cy-01167",
+   "hrsNote": "Every day during the spa's opening hours. Book on extension 7."
+  },
+  {
+   "i": "ac-tochni-yoga",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Yoga retreat",
+   "n": "Tochni yoga retreat",
+   "tw": "Tochni",
+   "ll": [
+    34.779922,
+    33.322671
+   ],
+   "pr": "approx",
+   "desc": "A week of daily yoga in restored stone houses in Tochni, with time by the pool and optional guided trips to beaches and villages. Run by Cyprus Villages, with 2027 dates.",
+   "offers": [
+    {
+     "n": "Yoga week",
+     "line": "Daily yoga, free time and optional guided trips",
+     "len": "A week"
+    }
+   ],
+   "chips": [
+    "A week",
+    "Stone houses",
+    "2027"
+   ],
+   "web": "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/",
+   "srcs": [
+    {
+     "t": "Cyprus Villages: yoga holidays (French)",
+     "u": "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/394758126"
+    }
+   ],
+   "pinNote": "The pin is the centre of Tochni. The houses are in the village.",
+   "place": "tochni",
+   "hrsNote": "Book ahead on their website."
+  }
+ ]
+}

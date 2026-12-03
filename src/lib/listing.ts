@@ -62,7 +62,12 @@ export function poiFacts(r: Poi): Fact[] {
   if (r.web) f.push(["Website", r.web.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), false]);
   if (r.k === "nature" && !r.hrs) f.push(["Access", "Open area. Check trail conditions and closures before you go.", true]);
   // Hours with a source (attraction sources or a research source) are shown as known, with a reminder they can change.
-  else f.push(r.hrs ? ["Opening hours", r.hrs + (r.srcs || r.hsrc ? ". Hours can change, so check before you go." : ""), !(r.srcs || r.hsrc)] : ["Opening hours", r.hrsNote ?? "Not yet verified.", true]);
+  else if (r.hrs) {
+    f.push(["Opening hours", r.hrs + (r.srcs || r.hsrc ? ". Hours can change, so check before you go." : ""), !(r.srcs || r.hsrc)]);
+    if (r.hrsNote) f.push(["Booking", r.hrsNote, false]);
+  }
+  // Courses, parks and spas that only run by booking: say how to book, not that hours are missing.
+  else f.push(r.hrsNote ? ["Booking", r.hrsNote, false] : ["Opening hours", "Not yet verified.", true]);
   if (r.reg) f.push(["Register number", String(r.reg), false]);
   f.push([
     "Map position",
@@ -79,7 +84,7 @@ export function poiSources(r: Poi): { list: Source[]; reviewed: string } {
 }
 
 function poiSourcesBase(r: Poi): { list: Source[]; reviewed: string } {
-  if (r.srcs) return { list: r.srcs, reviewed: `checked by We Love Cyprus on ${formatDate(r.sd)}. ${r.hrs ? "Hours are from the sources above and can change" : r.k === "nature" ? "Trail conditions change, so check before you go" : "Opening hours are not verified yet, so check with the venue"}` };
+  if (r.srcs) return { list: r.srcs, reviewed: `checked by We Love Cyprus on ${formatDate(r.sd)}. ${r.hrs ? "Hours are from the sources above and can change" : r.hrsNote ? "Times are set when you book, so check with them" : r.k === "nature" ? "Trail conditions change, so check before you go" : "Opening hours are not verified yet, so check with the venue"}` };
   if (r.src === "osm" && r.ll) {
     return {
       list: [{ t: "OpenStreetMap contributors", u: `https://www.openstreetmap.org/?mlat=${r.ll[0]}&mlon=${r.ll[1]}#map=18/${r.ll[0]}/${r.ll[1]}` }],
