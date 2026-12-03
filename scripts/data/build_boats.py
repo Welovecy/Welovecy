@@ -150,13 +150,23 @@ B = [
                 {"n": "Private charter", "line": "Lady Popi I for your own group"}],
      "web": "https://protarascruises.com/", "srcs": [S("Protaras Cruises: Lady Popi I party sunset cruise", "https://protarascruises.com/tours/lady-popi-i-party-sunset-cruise/"), S("Protaras Cruises: tours from Protaras", "https://protarascruises.com/tour-destination/protaras/")]},
     {"i": "bt-sunset-yacht-party", "n": "Sunset Yacht Party", "cat": "Sunset boat party", "h": "Protaras",
-     "desc": "A Saturday sunset party at sea on the yacht Lady Popi I, leaving from Protaras Pier. Closed for winter; back for summer from the end of April 2027.",
-     "chips": ["Saturdays", "Sunset", "Lady Popi I"],
-     "offers": [{"n": "Sunset party cruise", "line": "Saturdays in summer on Lady Popi I, from Protaras Pier"},
-                {"n": "Meeting point", "line": "Luna Park Parking, opposite the Pierre Anne Hotel in Protaras"}],
+     "desc": "A Saturday sunset party on the yacht Lady Popi I from Protaras Pier: free shots, an Afro-Caribbean meal and a live DJ from golden hour into the night. Closed for winter; back from the end of April 2027.",
+     "chips": ["Saturdays", "Live DJ", "4 to 6 hours"],
+     "offers": [{"n": "Sunset party", "line": "Free shots, an Afro-Caribbean meal and a live DJ on Lady Popi I", "len": "4 to 6 hours"},
+                {"n": "VIP tables", "line": "Floor, back-deck and front-deck tables with bottles, for 2 to 10 guests"},
+                {"n": "Meeting point", "line": "Luna Park Parking, opposite the Pierre Anne Hotel in Ayia Napa, with a coach to Protaras Pier"}],
      "notice": "Closed for winter. Back from the end of April 2027.",
-     "note": "Book on their website.",
+     "note": "Book on their website. They answer questions on WhatsApp.",
      "web": "https://theonecy.com/experience/sunset-yacht-party", "srcs": [S("Sunset Yacht Party", "https://theonecy.com/experience/sunset-yacht-party")]},
+    {"i": "bt-crystal-sea", "n": "Crystal Sea", "cat": "Daily cruises and private boats", "h": "Latchi",
+     "desc": "Daily cruises from Latchi Harbour past the Baths of Aphrodite, Agios Georgios Island and the sea caves to the Blue Lagoon, plus private trips to Fontana Amorosa.",
+     "chips": ["Blue Lagoon", "Sunset cruise", "Private"],
+     "offers": [{"n": "Morning cruise", "line": "With orange squash, local wine and fruit", "len": "10:30 to 13:15"},
+                {"n": "Afternoon cruise", "line": "The same route in the afternoon", "len": "14:00 to 17:00"},
+                {"n": "Sunset cruise", "line": "Out to the Blue Lagoon as the sun goes down", "len": "17:00 to 20:00"},
+                {"n": "Private boat", "line": "Your own boat and route, with a cooler box and ice", "len": "3 to 6 hours"}],
+     "note": "Book on WhatsApp; times depend on the weather and the captain confirms.",
+     "ph": "97941901", "web": "https://crystalsealatchi.com/", "srcs": [S("Crystal Sea", "https://crystalsealatchi.com/")]},
 ]
 
 out = []
@@ -171,7 +181,9 @@ for b in B:
     r["hrsNote"] = b.get("note") or "Book ahead with them; times and what's on change with the season."
     blob = json.dumps(r, ensure_ascii=False)
     assert "—" not in blob and "€" not in blob, b["i"]
-    assert not re.search(r"ayia napa|agia napa", blob, re.I), b["i"]  # Ayia Napa is CY Cruises only
+    # Ayia Napa is CY Cruises only: no boat here sails from there. A coach pickup point is the one allowed mention.
+    sails = json.dumps({k: v for k, v in r.items() if k != "offers"}, ensure_ascii=False) + json.dumps([o for o in r["offers"] if o["n"] != "Meeting point"], ensure_ascii=False)
+    assert not re.search(r"ayia napa|agia napa", sails, re.I), b["i"]
     out.append(r)
 assert len({r["i"] for r in out}) == len(out)
 json.dump({"note": "Built by scripts/data/build_boats.py from operators' own pages. Ayia Napa: our partner only (see data/partners.json).", "checked": "2026-12-03", "items": out},

@@ -1130,5 +1130,47 @@
   "a": "The One Experience",
   "l": "Our own photography",
   "t": "Lady Popi I at anchor on a sunny afternoon, with guests on deck and swimmers in the water"
+ },
+ "poi-ac-rock-n-bowl": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rock%27n%27Bowl_Bowling_-_panoramio.jpg/1280px-Rock%27n%27Bowl_Bowling_-_panoramio.jpg",
+  "a": "ant0ni0c",
+  "l": "CC BY-SA 3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Rock%27n%27Bowl_Bowling_-_panoramio.jpg",
+  "t": "Rock'n'Bowl on Dhekelia Road"
+ },
+ "poi-mk-lefkara-handicraft-centre": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Lefkara_-_embroideries%2C_2006.JPG/1280px-Lefkara_-_embroideries%2C_2006.JPG",
+  "a": "Lapost",
+  "l": "CC BY-SA 3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Lefkara_-_embroideries,_2006.JPG",
+  "t": "Embroidering outside a lace shop in Lefkara"
+ },
+ "place-tsiakkas-winery": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg/1280px-Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg",
+  "a": "GOC53",
+  "l": "CC BY 2.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg",
+  "t": "Terraced vineyards at Pelendri"
+ },
+ "poi-bt-koursaros": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Beautiful_Larnaca_Marina_-_panoramio.jpg/1280px-Beautiful_Larnaca_Marina_-_panoramio.jpg",
+  "a": "Georgy Papantoniou",
+  "l": "CC BY 3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Beautiful_Larnaca_Marina_-_panoramio.jpg",
+  "t": "Yachts at Larnaca Marina"
+ },
+ "poi-bt-wave-dancer": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paphos_Marine%2C_Cyprus_-_panoramio_%283%29.jpg/1280px-Paphos_Marine%2C_Cyprus_-_panoramio_%283%29.jpg",
+  "a": "Dmitry Panov",
+  "l": "CC BY 3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Paphos_Marine,_Cyprus_-_panoramio_(3).jpg",
+  "t": "Boats off Paphos harbour"
+ },
+ "poi-bt-protaras-cruises": {
+  "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fig_Tree_Bay%2C_2023.jpg/1280px-Fig_Tree_Bay%2C_2023.jpg",
+  "a": "Ssu",
+  "l": "CC BY-SA 4.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Fig_Tree_Bay,_2023.jpg",
+  "t": "Fig Tree Bay, on the coast the Protaras cruises follow"
  }
 }

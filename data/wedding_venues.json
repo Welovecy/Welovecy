@@ -831,5 +831,52 @@
     }
    ]
   }
+ ],
+ "planners": [
+  {
+   "id": "veniz-events",
+   "n": "Veniz Events",
+   "base": "Larnaca",
+   "what": "Planning, decoration, flowers, lighting, equipment, fireworks and singers",
+   "web": "https://weddingincyprusveniz.com/"
+  },
+  {
+   "id": "paphos-weddings-made-easy",
+   "n": "Paphos Weddings Made Easy",
+   "base": "Paphos",
+   "what": "Planning with photography, video, DJ, decorations, cake and flowers, all in house",
+   "web": "https://paphosweddingsmadeeasy.com/services/"
+  },
+  {
+   "id": "marry-me-cyprus",
+   "n": "Marry Me Cyprus",
+   "base": "Paphos",
+   "what": "Full planning, help with the legal side, on-the-day management, vow renewals, elopements and symbolic weddings",
+   "ph": "+357 26 323209",
+   "web": "https://www.marrymecyprus.co.uk/"
+  },
+  {
+   "id": "book-my-wedding-in-cyprus",
+   "n": "Book My Wedding In Cyprus",
+   "base": "Protaras",
+   "what": "Weddings, proposals and vow renewals in Protaras and Ayia Napa",
+   "ph": "+357 99 104241",
+   "web": "https://www.bookmyweddingincyprus.com/"
+  },
+  {
+   "id": "cyprus-weddings-ltd",
+   "n": "Cyprus Weddings Ltd",
+   "base": "Paralimni",
+   "what": "Weddings and blessings, from elopements to 100 guests and more: venue, suppliers and the day itself",
+   "web": "https://www.cyprusweddingsltd.com/"
+  },
+  {
+   "id": "best-of-cyprus-weddings",
+   "n": "Best of Cyprus Weddings",
+   "base": "Peyia",
+   "what": "Planning and design, with photography, flowers, cakes, entertainment and transport; Paphos, Limassol, Larnaca and Ayia Napa",
+   "ph": "+357 97 806550",
+   "web": "https://www.bestofcyprusweddings.com/"
+  }
  ]
 }

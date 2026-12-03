@@ -774,21 +774,26 @@
     34.051706
    ],
    "pr": "approx",
-   "desc": "A Saturday sunset party at sea on the yacht Lady Popi I, leaving from Protaras Pier. Closed for winter; back for summer from the end of April 2027.",
+   "desc": "A Saturday sunset party on the yacht Lady Popi I from Protaras Pier: free shots, an Afro-Caribbean meal and a live DJ from golden hour into the night. Closed for winter; back from the end of April 2027.",
    "offers": [
     {
-     "n": "Sunset party cruise",
-     "line": "Saturdays in summer on Lady Popi I, from Protaras Pier"
+     "n": "Sunset party",
+     "line": "Free shots, an Afro-Caribbean meal and a live DJ on Lady Popi I",
+     "len": "4 to 6 hours"
+    },
+    {
+     "n": "VIP tables",
+     "line": "Floor, back-deck and front-deck tables with bottles, for 2 to 10 guests"
     },
     {
      "n": "Meeting point",
-     "line": "Luna Park Parking, opposite the Pierre Anne Hotel in Protaras"
+     "line": "Luna Park Parking, opposite the Pierre Anne Hotel in Ayia Napa, with a coach to Protaras Pier"
     }
    ],
    "chips": [
     "Saturdays",
-    "Sunset",
-    "Lady Popi I"
+    "Live DJ",
+    "4 to 6 hours"
    ],
    "web": "https://theonecy.com/experience/sunset-yacht-party",
    "srcs": [
@@ -803,7 +808,59 @@
    ],
    "pinNote": "The pin is Protaras Pier, where the boat leaves from.",
    "notice": "Closed for winter. Back from the end of April 2027.",
-   "hrsNote": "Book on their website."
+   "hrsNote": "Book on their website. They answer questions on WhatsApp."
+  },
+  {
+   "i": "bt-crystal-sea",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Latchi",
+   "cat": "Daily cruises and private boats",
+   "n": "Crystal Sea",
+   "tw": "Latchi",
+   "ll": [
+    35.04147,
+    32.39328
+   ],
+   "pr": "approx",
+   "desc": "Daily cruises from Latchi Harbour past the Baths of Aphrodite, Agios Georgios Island and the sea caves to the Blue Lagoon, plus private trips to Fontana Amorosa.",
+   "offers": [
+    {
+     "n": "Morning cruise",
+     "line": "With orange squash, local wine and fruit",
+     "len": "10:30 to 13:15"
+    },
+    {
+     "n": "Afternoon cruise",
+     "line": "The same route in the afternoon",
+     "len": "14:00 to 17:00"
+    },
+    {
+     "n": "Sunset cruise",
+     "line": "Out to the Blue Lagoon as the sun goes down",
+     "len": "17:00 to 20:00"
+    },
+    {
+     "n": "Private boat",
+     "line": "Your own boat and route, with a cooler box and ice",
+     "len": "3 to 6 hours"
+    }
+   ],
+   "chips": [
+    "Blue Lagoon",
+    "Sunset cruise",
+    "Private"
+   ],
+   "web": "https://crystalsealatchi.com/",
+   "srcs": [
+    {
+     "t": "Crystal Sea",
+     "u": "https://crystalsealatchi.com/"
+    }
+   ],
+   "pinNote": "The pin is Latchi Harbour, where the boat leaves from.",
+   "ph": "97941901",
+   "hrsNote": "Book on WhatsApp; times depend on the weather and the captain confirms."
   }
  ]
 }

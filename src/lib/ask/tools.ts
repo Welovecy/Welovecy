@@ -585,7 +585,9 @@ const FAR = new Set(["paphos", "akamas", "limassol", "troodos", "nicosia"]);
 type WedTown = { id: string; name: string; tel: string; email: string; hours?: string | null; also?: string | null; src: string };
 type WedVenue = { n: string; town: string; kind: string; io?: string; cap?: number; note?: string; biz?: string };
 type WedRec = { id: string; n: string; area: string; src: string; spaces: { n?: string; io?: string; cap?: string; civil?: boolean }[]; biz?: string };
-const WED = wedJson as unknown as { checked: string; towns: WedTown[]; venues: WedVenue[]; receptions: WedRec[] };
+type WedPlanner = { id: string; n: string; base: string; what: string; ph?: string; web: string };
+const WED = wedJson as unknown as { checked: string; towns: WedTown[]; venues: WedVenue[]; receptions: WedRec[]; planners?: WedPlanner[] };
+const planners = () => (WED.planners ?? []).map((p) => ({ n: p.n, based: p.base, does: p.what, phone: p.ph, website: p.web }));
 // Words visitors use for each town's area.
 const WED_WORDS: Record<string, string[]> = { "ayia-napa": ["ayia napa", "agia napa", "napa", "nissi", "makronissos"], paralimni: ["protaras", "paralimni", "pernera", "fig tree", "kapparis", "ayia triada", "cape greco"], larnaca: ["larnaca", "larnaka"], limassol: ["limassol", "lemesos"], paphos: ["paphos", "pafos", "kato paphos", "lemba", "geroskipou"], peyia: ["peyia", "pegeia", "coral bay", "sea caves"], polis: ["polis", "latchi", "latsi", "baths of aphrodite"], nicosia: ["nicosia", "lefkosia"], athienou: ["athienou"] };
 function weddings(a: Args) {
@@ -603,7 +605,8 @@ function weddings(a: Args) {
     return {
       guide, rules, checked: WED.checked,
       towns: WED.towns.map((x) => `${x.name}: ${WED.venues.filter((v) => v.town === x.id && v.kind !== "Hotel").length} ceremony spots`),
-      how_to_answer: "Give the steps that matter for their question in plain words, then ask which town they're thinking of, or name a few towns with their kind of spots. Link the guide. Say fees change and the town's Marriage Officer confirms them; never quote a fee.",
+      planners: planners(),
+      how_to_answer: "Give the steps that matter for their question in plain words, then ask which town they're thinking of, or name a few towns with their kind of spots. Link the guide. Say fees change and the town's Marriage Officer confirms them; never quote a fee. If they want someone to organise it, name two or three planners (base and what they do, from their own websites) and link the guide's planners section; never rank them or quote prices.",
     };
   }
   const list = WED.venues.filter((v) => v.town === t.id);
@@ -617,7 +620,10 @@ function weddings(a: Args) {
     also: t.also ?? undefined,
     wedding_office: { phone: t.tel, email: t.email, hours: t.hours ?? undefined, official_page: t.src },
     reception_venues_nearby: recs.length ? recs : undefined,
+    planners: planners(),
+    planners_link: `${guide}#planners`,
     how_to_answer: [
+      "If they want a planner, name two or three, preferring ones based near this town, with what they do and their website, and link the planners section. Never rank them or quote prices.",
       "Answer what they asked first. For where to marry: name the official spots that fit (beach, garden, indoor), then a few licensed hotels, linking hotel pages when there's a link.",
       "Give the wedding office phone and email so they can book a date, and link the guide section.",
       "Reception venues come from the venues' own websites: say so, and say to ask each venue whether the ceremony itself can be held there.",

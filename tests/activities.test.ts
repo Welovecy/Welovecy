@@ -77,9 +77,12 @@ describe("release 4: indoor fun and stargazing", () => {
 
 describe("boat trips", () => {
   it("no listed boat sails from Ayia Napa, and no prices", async () => {
-    const boats = (await import("../data/boats.json")).default as { items: { n: string; tw: string }[] };
+    const boats = (await import("../data/boats.json")).default as { items: { n: string; tw: string; harbour: string; offers: { n: string }[] }[] };
     const s = JSON.stringify(boats.items);
-    expect(s).not.toMatch(/ayia napa|agia napa/i);
+    // Only a coach pickup point may name Ayia Napa; nothing sails from there.
+    const sails = JSON.stringify(boats.items.map((b) => ({ ...b, offers: b.offers.filter((o) => o.n !== "Meeting point") })));
+    expect(sails).not.toMatch(/ayia napa|agia napa/i);
+    expect(boats.items.every((b) => b.harbour !== "Ayia Napa")).toBe(true);
     expect(s).not.toMatch(/€|euro/i);
   });
   it("Ayia Napa gets the partner only", async () => {

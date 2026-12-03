@@ -43,3 +43,11 @@ describe("Aphrodite weddings tool", () => {
     expect(r.reception_venues_nearby?.map((x) => x.n)).toContain("Anassa");
   });
 });
+
+describe("wedding planners", () => {
+  it("each planner has a website and no prices", () => {
+    const p = (wed as unknown as { planners: { web: string; what: string }[] }).planners;
+    expect(p.length).toBeGreaterThanOrEqual(6);
+    for (const x of p) { expect(x.web).toMatch(/^https:\/\//); expect(x.what).not.toMatch(/€|£/); }
+  });
+});

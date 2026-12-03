@@ -2039,3 +2039,19 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .mk-row-cat{font-size:13px;color:var(--muted)}
 /* Wine and golf hubs */
 .winep .ios-sec,.golfp .ios-sec,.themep .ios-sec{padding:0}
+
+/* Things to do row (Explore and homepage): swipe on phones, a grid on wide screens */
+.th-sec{margin-top:26px}
+.th-head{margin-bottom:10px}
+.th-tile .kicon{color:var(--kc)}
+.home-below>.th-sec{margin-top:10px}
+.th-row{list-style:none;margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:2px max(16px,env(safe-area-inset-left,0px)) 6px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.th-row::-webkit-scrollbar{display:none}
+.th-row li{flex:0 0 112px;scroll-snap-align:start}
+.th-tile{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;padding:14px 8px 12px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center;text-decoration:none;color:var(--fg);box-shadow:0 8px 20px -18px rgba(0,0,0,.5);transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.th-tile:active{transform:scale(.96)}
+.th-tile b{font:600 13.5px/1.2 var(--body);margin-top:4px}
+.th-tile .th-line{font:400 12px/1.25 var(--body);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.th-tile{transition:none}.th-tile:active{transform:none}}
+@media (min-width:900px){.home-below>.th-sec{grid-column:1/-1}.th-row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));overflow:visible;margin:0;padding:0}.th-row li{flex:none}}
+.wed-plan-links{padding:0 16px 14px;margin-top:-4px}

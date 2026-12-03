@@ -18,6 +18,8 @@ const VENUES = wed.venues as WVenue[];
 type WSpace = { n?: string; io?: string; cap?: string; civil?: boolean };
 type WRec = { id: string; n: string; area: string; src: string; spaces: WSpace[]; biz?: string };
 const RECEPTIONS = wed.receptions as WRec[];
+type Planner = { id: string; n: string; base: string; what: string; ph?: string; web: string };
+const PLANNERS = (wed as unknown as { planners: Planner[] }).planners ?? [];
 // East to west, so it reads like the towns above.
 const REGION: [string, RegExp][] = [["Ayia Napa and the east", /Ayia Napa|Ayia Thekla|Dasaki/], ["Larnaca and Nicosia", /Larnaca|Nicosia/], ["Limassol and Pissouri", /Limassol|Pissouri/], ["Paphos, Peyia and Latchi", /./]];
 // The place page each wedding town opens on in the guest link.
@@ -238,6 +240,26 @@ export default function Weddings() {
             );
           })}
         </section>
+
+        {PLANNERS.length ? (
+          <section className="ios-sec" id="planners" aria-labelledby="h-plan">
+            <h2 id="h-plan" className="ios-h">Wedding planners</h2>
+            <p className="ios-foot wed-note">Planning from abroad? These local planners handle the paperwork, the venue and the suppliers. What each does is from their own website; ask them for prices.</p>
+            <ul className="ios-group">
+              {PLANNERS.map((p) => (
+                <li key={p.id} id={`planner-${p.id}`}>
+                  <div className="ios-row wed-plan">
+                    <span className="ios-row-t"><strong>{p.n}</strong><span>{p.base} · {p.what}</span></span>
+                  </div>
+                  <div className="wed-links wed-plan-links">
+                    {p.ph ? <a className="pill-btn press ghost" href={`tel:${p.ph.replace(/\s/g, "")}`}>Call {p.ph}</a> : null}
+                    <a className="pill-btn press ghost" href={p.web} target="_blank" rel="noopener noreferrer">Website ↗</a>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         <section className="ios-sec" aria-labelledby="h-wx">
           <h2 id="h-wx" className="ios-h">Pick your month</h2>

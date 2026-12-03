@@ -13,6 +13,7 @@ def osm(oid): return {"t": OSM, "u": f"https://www.openstreetmap.org/{ {'n': 'no
 BIZ = {b["i"]: b for b in json.load(open("data/businesses.json"))}
 
 def S(t, u): return {"t": t, "u": u}
+MINTHIS = json.load(open("data/work/golf_pins.json"))["golf-minthis"]["ll"]
 VCF = {"t": "Visit Cyprus: activities for families", "u": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/"}
 
 # pin: ("osm", id, lat, lng) | ("own", lat, lng, note) | ("biz", id, note) | ("approx", lat, lng, note, osm id)
@@ -190,6 +191,16 @@ A = [
      "note": "Every day during the spa's opening hours. Book on extension 7.",
      "ph": "25559999", "web": "https://www.medbeach.com/offers/mediterranean-spa/", "srcs": [S("Mediterranean Beach Hotel: Mediterranean Spa Day", "https://www.medbeach.com/offers/mediterranean-spa/")],
      "pin": ("biz", "cy-01167", "The hotel's position.")},
+    {"i": "ac-minthis-spa", "th": "wellness", "n": "Minthis Spa", "cat": "Hotel spa", "tw": "Tsada",
+     "desc": "The spa at Minthis in the hills at Tsada above Paphos, with thermal suites, a 25-metre heated indoor pool looking out to the Troodos, and treatments made with local herbs. For guests 16 and over.",
+     "chips": ["Thermal suites", "Indoor pool", "16+"],
+     "offers": [{"n": "Thermal suites", "line": "Wet and dry heat, with sensory courtyards scented with mint"},
+                {"n": "Indoor pool", "line": "25 metres, heated, with views to the Troodos"},
+                {"n": "Treatments", "line": "Massage and rituals with oregano, sage, chamomile and mint"},
+                {"n": "Yoga and Pilates", "line": "Group classes and private sessions"}],
+     "note": "Open to guests aged 16 and over. Book on their website or call the spa.",
+     "ph": "26842299", "web": "https://www.minthisresort.com/wellness/", "srcs": [S("Minthis: wellness and spa", "https://www.minthisresort.com/wellness/")],
+     "pin": ("approx", MINTHIS[0], MINTHIS[1], "The pin is Minthis Golf Club; the spa is at the resort.", None)},
     {"i": "ac-tochni-yoga", "th": "wellness", "n": "Tochni yoga retreat", "cat": "Yoga retreat", "tw": "Tochni", "place": "tochni",
      "desc": "A week of daily yoga in restored stone houses in Tochni, with time by the pool and optional guided trips to beaches and villages. Run by Cyprus Villages, with 2027 dates.",
      "chips": ["A week", "Stone houses", "2027"],

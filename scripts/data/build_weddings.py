@@ -75,6 +75,16 @@ INDOOR = {"town hall"}
 HOTEL_WORDS = {"hotel", "resort", "spa", "suites", "village", "beach", "and", "the", "club"}
 
 
+# Wedding planners (Dami agreed 3 Dec 2026). Facts from each planner's own website, read 3 Dec 2026; no ratings, prices or deposits.
+PLANNERS = [
+    {"id": "veniz-events", "n": "Veniz Events", "base": "Larnaca", "what": "Planning, decoration, flowers, lighting, equipment, fireworks and singers", "web": "https://weddingincyprusveniz.com/"},
+    {"id": "paphos-weddings-made-easy", "n": "Paphos Weddings Made Easy", "base": "Paphos", "what": "Planning with photography, video, DJ, decorations, cake and flowers, all in house", "web": "https://paphosweddingsmadeeasy.com/services/"},
+    {"id": "marry-me-cyprus", "n": "Marry Me Cyprus", "base": "Paphos", "what": "Full planning, help with the legal side, on-the-day management, vow renewals, elopements and symbolic weddings", "ph": "+357 26 323209", "web": "https://www.marrymecyprus.co.uk/"},
+    {"id": "book-my-wedding-in-cyprus", "n": "Book My Wedding In Cyprus", "base": "Protaras", "what": "Weddings, proposals and vow renewals in Protaras and Ayia Napa", "ph": "+357 99 104241", "web": "https://www.bookmyweddingincyprus.com/"},
+    {"id": "cyprus-weddings-ltd", "n": "Cyprus Weddings Ltd", "base": "Paralimni", "what": "Weddings and blessings, from elopements to 100 guests and more: venue, suppliers and the day itself", "web": "https://www.cyprusweddingsltd.com/"},
+    {"id": "best-of-cyprus-weddings", "n": "Best of Cyprus Weddings", "base": "Peyia", "what": "Planning and design, with photography, flowers, cakes, entertainment and transport; Paphos, Limassol, Larnaca and Ayia Napa", "ph": "+357 97 806550", "web": "https://www.bestofcyprusweddings.com/"},
+]
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9 ]", " ", s.replace("&", " and "))
@@ -156,7 +166,7 @@ def main():
                 raise SystemExit(f"unknown biz {m['biz']} for {brand}")
             rec["biz"] = m["biz"]
         receptions.append(rec)
-    data = {"checked": CHECKED, "note": "Official municipal ceremony venues; built by scripts/data/build_weddings.py", "towns": towns, "venues": out, "receptions": receptions}
+    data = {"checked": CHECKED, "note": "Official municipal ceremony venues; built by scripts/data/build_weddings.py", "towns": towns, "venues": out, "receptions": receptions, "planners": PLANNERS}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     REVIEW.write_text("\n".join(review) + "\n")
     print(f"{len(out)} venues in {len(towns)} towns, {sum('biz' in v for v in out)} hotels linked, {len(receptions)} reception venues, {len(review)} rows for review")

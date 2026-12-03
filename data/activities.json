@@ -1027,6 +1027,53 @@
    "hrsNote": "Every day during the spa's opening hours. Book on extension 7."
   },
   {
+   "i": "ac-minthis-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "Minthis Spa",
+   "tw": "Tsada",
+   "ll": [
+    34.824324,
+    32.498703
+   ],
+   "pr": "approx",
+   "desc": "The spa at Minthis in the hills at Tsada above Paphos, with thermal suites, a 25-metre heated indoor pool looking out to the Troodos, and treatments made with local herbs. For guests 16 and over.",
+   "offers": [
+    {
+     "n": "Thermal suites",
+     "line": "Wet and dry heat, with sensory courtyards scented with mint"
+    },
+    {
+     "n": "Indoor pool",
+     "line": "25 metres, heated, with views to the Troodos"
+    },
+    {
+     "n": "Treatments",
+     "line": "Massage and rituals with oregano, sage, chamomile and mint"
+    },
+    {
+     "n": "Yoga and Pilates",
+     "line": "Group classes and private sessions"
+    }
+   ],
+   "chips": [
+    "Thermal suites",
+    "Indoor pool",
+    "16+"
+   ],
+   "web": "https://www.minthisresort.com/wellness/",
+   "srcs": [
+    {
+     "t": "Minthis: wellness and spa",
+     "u": "https://www.minthisresort.com/wellness/"
+    }
+   ],
+   "pinNote": "The pin is Minthis Golf Club; the spa is at the resort.",
+   "ph": "26842299",
+   "hrsNote": "Open to guests aged 16 and over. Book on their website or call the spa."
+  },
+  {
    "i": "ac-tochni-yoga",
    "k": "activity",
    "th": "wellness",
