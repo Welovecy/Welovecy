@@ -6,6 +6,7 @@ import { Photo } from "@/components/Photo";
 import { ExploreTabs, ThisWeekend, Tiles } from "@/components/Explore";
 import { featuresOn } from "@/lib/explore";
 import { FeatureSlides } from "@/components/FeatureSlides";
+import { ThingsRow } from "@/components/ThingsRow";
 import { overlaps, upcoming, weekend } from "@/lib/events";
 import { addDays, cyToday } from "@/lib/duty";
 
@@ -30,6 +31,7 @@ export default function Explore() {
       <FeatureSlides slides={featuresOn(today)} />
 
       <Tiles />
+      <ThingsRow where="Explore" />
       <ThisWeekend events={thisWeekend} days={days} />
 
       <section className="ex-sec" aria-labelledby="h-dest">
