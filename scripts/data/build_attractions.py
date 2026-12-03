@@ -369,6 +369,14 @@ B4 = [
 ]
 SPEC += [(i, oid, k, cat, n, al, [], web, d, src, x) for i, oid, k, cat, n, al, web, d, src, x in B4]
 
+# Batch 5 (3 Dec 2026): the Agioi Saranta cave chapel, with our own photo.
+B5 = [
+    ("att-agioi-saranta", "n2099869035", "sight", "Cave chapel", "Agioi Saranta cave chapel", ["Ayioi Saranta", "Agioi Saranta chapel", "Forty Martyrs cave church"], "",
+     "A chapel inside an untouched cave, built into the rock of the hill above Protaras and named after the Forty Martyrs of Sebaste.",
+     ("Visit Famagusta: Protaras", "https://visitfamagusta.com.cy/protaras/"), {}),
+]
+SPEC += [(i, oid, k, cat, n, al, [], web, d, src, x) for i, oid, k, cat, n, al, web, d, src, x in B5]
+
 EXTRA += [
     {"i": "att-trail-araka-agiasmati", "k": "nature", "cat": "Nature trail", "n": "Panagia tou Araka to Stavros tou Agiasmati Nature Trail", "alt": "Araka Agiasmati trail; painted churches walk",
      "ll": [34.96544, 33.0072], "pr": "osm", "place": "panagia-tou-araka", "len": "7 km", "grade": 3, "time": "3 hours",
@@ -395,7 +403,7 @@ for row in SPEC:
     x = row[10] if len(row) > 10 else {}
     o = OSM[oid]
     ent = o["ent"][0]["ll"] if o["ent"] else None
-    site = web or o["web"] or None
+    site = None if web == "" else (web or o["web"] or None)
     srcs = []
     if site: srcs.append({"t": "Official website", "u": site})
     if extra: srcs.append({"t": extra[0], "u": extra[1]})

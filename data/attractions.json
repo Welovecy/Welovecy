@@ -3891,6 +3891,35 @@
    "hrs": "Mon–Thu 10:00–21:00, Fri–Sun 09:30–22:00 (Visit Cyprus)"
   },
   {
+   "i": "att-agioi-saranta",
+   "k": "sight",
+   "cat": "Cave chapel",
+   "n": "Agioi Saranta cave chapel",
+   "alt": "Ayioi Saranta; Agioi Saranta chapel; Forty Martyrs cave church",
+   "ll": [
+    35.00506,
+    34.036184
+   ],
+   "pr": "osm",
+   "ent": false,
+   "web": null,
+   "a": null,
+   "ph": null,
+   "osm": "n2099869035",
+   "inside": [],
+   "desc": "A chapel inside an untouched cave, built into the rock of the hill above Protaras and named after the Forty Martyrs of Sebaste.",
+   "srcs": [
+    {
+     "t": "Visit Famagusta: Protaras",
+     "u": "https://visitfamagusta.com.cy/protaras/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/2099869035"
+    }
+   ]
+  },
+  {
    "inside": [
     "cy-01501",
     "cy-01558",

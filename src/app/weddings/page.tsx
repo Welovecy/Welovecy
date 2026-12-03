@@ -6,13 +6,31 @@ import { ShareButton } from "@/components/ShareButton";
 import { ogMeta } from "@/lib/og";
 import { absolute } from "@/lib/site";
 import { CLIMATE, CLIMATE_SOURCE, MON } from "@/lib/weather";
-import { BUSINESSES, listingHref } from "@/lib/data";
+import { BUSINESSES, PLACES, listingHref } from "@/lib/data";
+import { WeddingLink, type WlTown } from "@/components/WeddingLink";
+import { tripHref, MAX_TRIP } from "@/lib/tripLink";
 import wed from "@data/wedding_venues.json";
 
 type WTown = { id: string; name: string; area: string; tel: string; email: string; hours?: string | null; also?: string | null; src: string };
 type WVenue = { id: string; n: string; town: string; kind: string; src: string; io?: string; cap?: number; note?: string; biz?: string };
 const TOWNS = wed.towns as WTown[];
 const VENUES = wed.venues as WVenue[];
+type WSpace = { n?: string; io?: string; cap?: string; civil?: boolean };
+type WRec = { id: string; n: string; area: string; src: string; spaces: WSpace[]; biz?: string };
+const RECEPTIONS = wed.receptions as WRec[];
+// East to west, so it reads like the towns above.
+const REGION: [string, RegExp][] = [["Ayia Napa and the east", /Ayia Napa|Ayia Thekla|Dasaki/], ["Larnaca and Nicosia", /Larnaca|Nicosia/], ["Limassol and Pissouri", /Limassol|Pissouri/], ["Paphos, Peyia and Latchi", /./]];
+// The place page each wedding town opens on in the guest link.
+const TOWN_PLACE: Record<string, string[]> = { "ayia-napa": ["Ayia Napa"], paralimni: ["Protaras", "Paralimni"], larnaca: ["Larnaca"], limassol: ["Limassol"], paphos: ["Paphos"], peyia: ["Coral Bay", "Peyia"], polis: ["Polis", "Latchi"], nicosia: ["Nicosia"], athienou: ["Athienou"] };
+function guestTowns(): WlTown[] {
+  return TOWNS.flatMap((t) => {
+    const place = PLACES.find((p) => (TOWN_PLACE[t.id] ?? []).includes(p.name));
+    const hotels = VENUES.filter((v) => v.town === t.id && v.biz).map((v) => listingHref(v.biz!));
+    const hrefs = [...(place ? [`/places/${place.slug}`] : []), ...hotels].slice(0, MAX_TRIP);
+    if (!hrefs.length) return [];
+    return [{ id: t.id, name: t.name, href: tripHref(hrefs), n: hrefs.length }];
+  });
+}
 const BIZ = new Map(BUSINESSES.map((b) => [b.i, b]));
 const telHref = (t: string) => `tel:${t.replace(/[^+\d]/g, "")}`;
 
@@ -71,7 +89,7 @@ export default function Weddings() {
   const all = Object.values(SRC);
   const TOWN_NAMES: Record<string, string> = { "https://en.politis.com.cy/news/cy-news/1012988/civil-weddings-surge-in-protaras-as-bookings-reach-2028": "Politis: Civil weddings surge in Protaras (17 June 2026)" };
   const seen = new Set(all.map((x) => x.u));
-  const extra = [...TOWNS.map((t) => ({ t: `${t.name}: the municipality's civil wedding page`, u: t.src })), ...VENUES.map((v) => ({ t: TOWN_NAMES[v.src] ?? "", u: v.src }))].filter((x) => x.t && !seen.has(x.u) && (seen.add(x.u), true));
+  const extra = [...TOWNS.map((t) => ({ t: `${t.name}: the municipality's civil wedding page`, u: t.src })), ...VENUES.map((v) => ({ t: TOWN_NAMES[v.src] ?? "", u: v.src })), ...RECEPTIONS.map((r) => ({ t: `${r.n}: weddings (the venue's own page)`, u: r.src }))].filter((x) => x.t && !seen.has(x.u) && (seen.add(x.u), true));
   const srcs = [...all, ...extra, CLIMATE_SOURCE];
   const ld = {
     "@context": "https://schema.org",
@@ -183,6 +201,44 @@ export default function Weddings() {
           <p className="ios-foot">{VENUES.length} official ceremony spots from {TOWNS.length} towns&apos; own pages, checked {new Date(wed.checked + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}. Other towns marry couples too; ask their Marriage Officer for the list.</p>
         </section>
 
+        <section className="ios-sec" id="receptions" aria-labelledby="h-rec">
+          <h2 id="h-rec" className="ios-h">Receptions and private venues</h2>
+          <p className="ios-foot wed-note">These venues say on their own websites that they host weddings. It&apos;s their information, not a town hall list, so ask each one whether the ceremony itself can be held there.</p>
+          {REGION.map(([label, re], ri) => {
+            const list = RECEPTIONS.filter((r) => REGION.findIndex(([, x]) => x.test(r.area)) === ri);
+            if (!list.length) return null;
+            return (
+              <div key={label} className="wed-region">
+                <p className="wed-sub">{label}</p>
+                <div className="wed-towns">
+                  {list.map((r) => {
+                    const b = r.biz ? BIZ.get(r.biz) : undefined;
+                    const civil = r.spaces.some((x) => x.civil);
+                    return (
+                      <details key={r.id} className="wed-town" id={`venue-${r.id}`}>
+                        <summary className="ios-row press"><span className="ios-row-t"><strong>{r.n}</strong><span>{r.area}{r.spaces.length > 1 ? ` · ${r.spaces.length} spaces` : ""}{civil ? " · civil ceremonies on site" : ""}</span></span><span className="ios-chev" aria-hidden="true">›</span></summary>
+                        <div className="wed-town-in">
+                          {r.spaces.length ? (
+                            <ul className="ios-group">
+                              {r.spaces.map((x, i) => (
+                                <li key={i}><div className="ios-row"><span className="ios-row-t">{x.io ? <span className="capsule wed-cap">{x.io}{x.civil ? " · civil ceremony" : ""}</span> : null}<strong>{x.n ?? r.n}</strong>{x.cap ? <span>{/^\d+$/.test(x.cap) ? `Up to ${x.cap} guests` : x.cap}</span> : null}</span></div></li>
+                              ))}
+                            </ul>
+                          ) : null}
+                          <div className="wed-links">
+                            {b ? <Link prefetch={false} className="pill-btn press ghost" href={listingHref(b.i)}>On We Love Cyprus</Link> : null}
+                            <a className="pill-btn press ghost" href={r.src} target="_blank" rel="noopener noreferrer">Their wedding page ↗</a>
+                          </div>
+                        </div>
+                      </details>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+        </section>
+
         <section className="ios-sec" aria-labelledby="h-wx">
           <h2 id="h-wx" className="ios-h">Pick your month</h2>
           <div className="wed-wx" role="region" aria-label="Average daytime highs and rain days by month" tabIndex={0}>
@@ -212,12 +268,7 @@ export default function Weddings() {
 
         <section className="ios-sec" id="guests" aria-labelledby="h-guests">
           <h2 id="h-guests" className="ios-h">For your guests</h2>
-          <div className="ios-card ios-spots">
-            <span className="capsule gold">One link for everyone</span>
-            <h2>Send your guests one link</h2>
-            <p>Tap the heart on your venue, the hotels you&apos;d recommend and a few things to do. Then open Saved and tap Send as a trip. Your guests get it all grouped by area, nearest first, with drive estimates.</p>
-            <Link className="pill-btn press" href="/saved">Open Saved</Link>
-          </div>
+          <WeddingLink towns={guestTowns()} />
           <ul className="ios-group">
             {GUEST.map((g) => <li key={g.href}><Link prefetch={false} className="ios-row" href={g.href}><span className="ios-row-t"><strong>{g.t}</strong><span>{g.s}</span></span><span className="ios-chev" aria-hidden="true">›</span></Link></li>)}
           </ul>

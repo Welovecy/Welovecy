@@ -14,6 +14,7 @@ import { norm } from "../text";
 import { cuisineLabel } from "../going";
 import sitemap from "../../app/sitemap";
 import aliasJson from "@data/aliases.json";
+import wedJson from "@data/wedding_venues.json";
 const ALIAS = (aliasJson as { aliases: Record<string, string[]> }).aliases;
 import { EVENTS, datesTbc, overlaps, whenText } from "../events";
 import { addDays as addD } from "../duty";
@@ -154,6 +155,17 @@ export const TOOLS = [
       properties: {
         where: { type: "string", description: "Where the visitor is staying or wants to sail from, as they said it. 'my base' if they set their hotel on the site. Empty if they didn't say." },
         want: { type: "string", description: "What they're after, in a few words: family, kids, relaxing, swimming, sunset, couples, party, adults, fishing, turtles, private group, a birthday." },
+      },
+    },
+  },
+  {
+    name: "weddings",
+    description: "Call for ANY question about getting married, eloping, a civil wedding or civil partnership, a wedding blessing or vow renewal in Cyprus, wedding paperwork and documents, where you can marry (beaches, town halls, gardens, hotels), reception venues, or guests coming to a wedding. Returns the official steps and timing, each town's official ceremony spots and wedding office contact, hotels licensed for ceremonies, reception venues, and the wedding guide link.",
+    input_schema: {
+      type: "object",
+      properties: {
+        town: { type: "string", description: "The town or area they want to marry in, as they said it (Ayia Napa, Protaras, Limassol, Paphos, Coral Bay, Latchi...). Empty if not said." },
+        want: { type: "string", description: "What they're after in a few words: paperwork, beach, outdoor, indoor, hotel, reception, guests, partnership, church." },
       },
     },
   },
@@ -502,6 +514,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "buses": return buses(args, ctx);
     case "guides": return guides(args, ctx);
     case "know": return know(args);
+    case "weddings": return weddings(args);
     case "site_pages": return sitePages(args);
     case "island_updates": return islandUpdates(args);
     case "events": return events(args);
@@ -557,6 +570,50 @@ function transferPartner(a: Args, ctx: Ctx) {
 
 /** Boat trips: our cruise partner's range when the visitor is on the east coast (or hasn't said where). */
 const FAR = new Set(["paphos", "akamas", "limassol", "troodos", "nicosia"]);
+type WedTown = { id: string; name: string; tel: string; email: string; hours?: string | null; also?: string | null; src: string };
+type WedVenue = { n: string; town: string; kind: string; io?: string; cap?: number; note?: string; biz?: string };
+type WedRec = { id: string; n: string; area: string; src: string; spaces: { n?: string; io?: string; cap?: string; civil?: boolean }[]; biz?: string };
+const WED = wedJson as unknown as { checked: string; towns: WedTown[]; venues: WedVenue[]; receptions: WedRec[] };
+// Words visitors use for each town's area.
+const WED_WORDS: Record<string, string[]> = { "ayia-napa": ["ayia napa", "agia napa", "napa", "nissi", "makronissos"], paralimni: ["protaras", "paralimni", "pernera", "fig tree", "kapparis", "ayia triada", "cape greco"], larnaca: ["larnaca", "larnaka"], limassol: ["limassol", "lemesos"], paphos: ["paphos", "pafos", "kato paphos", "lemba", "geroskipou"], peyia: ["peyia", "pegeia", "coral bay", "sea caves"], polis: ["polis", "latchi", "latsi", "baths of aphrodite"], nicosia: ["nicosia", "lefkosia"], athienou: ["athienou"] };
+function weddings(a: Args) {
+  const where = norm(S(a.town));
+  const t = where ? WED.towns.find((x) => (WED_WORDS[x.id] ?? []).some((w) => where.includes(w) || w.includes(where))) : undefined;
+  const rules = [
+    "Both partners give notice together, in person, to the town's Marriage Officer once in Cyprus, with their documents.",
+    "Standard: the ceremony is at least 15 clear days after notice (no later than three months), so about 20 days on the island. Special procedure: within 2 to 3 working days, for a higher fee.",
+    "Documents: passports, birth certificates, proof of single status (Decree Absolute if divorced, death certificate if widowed), two witnesses aged 18+. Non Greek or English documents need an authorised translation; foreign documents an apostille.",
+    "A civil ceremony takes about 10 to 15 minutes and the certificate is given on the day.",
+    "Church weddings: town hall paperwork first, then a minister registered with the Ministry of Interior. Civil partnerships are open to any two people, registered at a District Administration.",
+  ];
+  const guide = url("/weddings");
+  if (!t) {
+    return {
+      guide, rules, checked: WED.checked,
+      towns: WED.towns.map((x) => `${x.name}: ${WED.venues.filter((v) => v.town === x.id && v.kind !== "Hotel").length} ceremony spots`),
+      how_to_answer: "Give the steps that matter for their question in plain words, then ask which town they're thinking of, or name a few towns with their kind of spots. Link the guide. Say fees change and the town's Marriage Officer confirms them; never quote a fee.",
+    };
+  }
+  const list = WED.venues.filter((v) => v.town === t.id);
+  const spots = list.filter((v) => v.kind !== "Hotel").map((v) => [v.n, v.kind, v.io === "out" ? "outdoor" : v.io === "in" ? "indoor" : "", v.cap ? `up to ${v.cap} guests` : "", v.note ?? ""].filter(Boolean).join(", "));
+  const hotels = list.filter((v) => v.kind === "Hotel").map((v) => ({ n: v.n, link: v.biz ? url(listingHref(v.biz)) : undefined }));
+  const recs = WED.receptions.filter((r) => (WED_WORDS[t.id] ?? []).some((w) => norm(r.area).includes(w))).map((r) => ({ n: r.n, area: r.area, spaces: r.spaces.map((x) => [x.n, x.io, x.cap, x.civil ? "civil ceremonies on site" : ""].filter(Boolean).join(", ")), their_page: r.src, link: r.biz ? url(listingHref(r.biz)) : undefined }));
+  return {
+    guide: `${guide}#town-${t.id}`, town: t.name, rules, checked: WED.checked,
+    ceremony_spots: spots,
+    hotels_licensed_for_ceremonies: hotels,
+    also: t.also ?? undefined,
+    wedding_office: { phone: t.tel, email: t.email, hours: t.hours ?? undefined, official_page: t.src },
+    reception_venues_nearby: recs.length ? recs : undefined,
+    how_to_answer: [
+      "Answer what they asked first. For where to marry: name the official spots that fit (beach, garden, indoor), then a few licensed hotels, linking hotel pages when there's a link.",
+      "Give the wedding office phone and email so they can book a date, and link the guide section.",
+      "Reception venues come from the venues' own websites: say so, and say to ask each venue whether the ceremony itself can be held there.",
+      "Never quote fees. Never invent a venue that isn't in this list; say other spots may exist and the Marriage Officer has the full list.",
+    ],
+  };
+}
+
 function boatTrips(a: Args, ctx: Ctx) {
   const p = ACTIVE_PARTNERS.find((x) => x.services.includes("boat_trip"));
   const o = p ? offersFor(p.id) : undefined;

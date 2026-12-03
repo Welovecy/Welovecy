@@ -1,43 +1,4 @@
 HELD             Grecian Park Hotel | Paralimni-Deryneia | not on Paralimni's English venue page on 2 Dec 2026
-commercial       Almyra – Kyma Roof Terrace | Paphos | unknown civil | 25 | https://www.almyra.com/weddings-honeymoons
-commercial       Almyra – Almyraspa Roof Terrace | Paphos | yes civil | 80 | https://www.almyra.com/weddings-honeymoons
-commercial       Almyra – Notios Restaurant | Paphos | unknown civil | 150 | https://www.almyra.com/weddings-honeymoons
-commercial       Almyra – Eauzone Spa Restaurant | Paphos | unknown civil | 80 | https://www.almyra.com/weddings-honeymoons
-commercial       Almyra – West Mosaics | Paphos | unknown civil | 40 | https://www.almyra.com/weddings-honeymoons
-commercial       Elysium – Orpheus Amphitheatre | Paphos | yes civil | 90 | https://www.elysium-hotel.com/weddings/venues/
-commercial       Elysium – Life Giving Source Chapel | Paphos | unknown civil | 30 indoors; 150 outside | https://www.elysium-hotel.com/weddings/venues/
-commercial       Elysium – Sunset Pier | Paphos | yes civil | 20 | https://www.elysium-hotel.com/weddings/venues/
-commercial       Elysium – Ristorante Bacco | Paphos | unknown civil | 40 indoors; 100 outdoors | https://www.elysium-hotel.com/weddings/venues/
-commercial       Elysium – Library Terrace | Paphos | unknown civil | 350 | https://www.elysium-hotel.com/weddings/venues/
-commercial       Anassa – Village Square | unknown | unknown civil | 300 banquet | https://www.anassa.com/weddings-honeymoons
-commercial       Anassa – Sunset Terrace | unknown | unknown civil | 20 ceremony; 40 cocktail; 16 dinner | https://www.anassa.com/weddings-honeymoons
-commercial       Anassa – Basiliko Restaurant | unknown | unknown civil | 40 banquet | https://www.anassa.com/weddings-honeymoons
-commercial       Anassa – Zephyros Ballroom | unknown | unknown civil | 280 banquet | https://www.anassa.com/weddings-honeymoons
-commercial       Anassa – Helios Restaurant | unknown | unknown civil | 120 indoors; 140 outdoors | https://www.anassa.com/weddings-honeymoons
-commercial       Anassa – Galaxias | unknown | unknown civil | unknown | https://www.anassa.com/weddings-honeymoons
-commercial       Columbia Beach Resort – Apollo Tavern Pergola | unknown | unknown civil | 25 | https://columbiaresort.com/wedding-events/venues/
-commercial       Columbia Beach Resort – Bacchus Restaurant | unknown | unknown civil | 60 | https://columbiaresort.com/wedding-events/venues/
-commercial       Columbia Beach Resort – Cape Aspro Pergola | unknown | unknown civil | 130 | https://columbiaresort.com/wedding-events/venues/
-commercial       Ktima Alassos | Akamas / Lemba | unknown civil | unknown | https://alassos.com/
-commercial       Vasilias Nikoklis Inn | Nikoklia | unknown civil | unknown | https://vasilias.nikoklis.com/
-commercial       Paliomonastiro | Akamas / Peyia | yes civil | unknown | https://www.palio-monastiro.com/
-commercial       L’Château | Tala | unknown civil | 150 | https://www.lchateau.com/
-commercial       OZEA | Akamas / Peyia | unknown civil | 20–250 | https://ozea.events/
-commercial       Santa Irini | Dromolaxia–Meneou / Pervolia | unknown civil | 300 indoors; additional 100 terrace | https://santairinipervolia.com/
-commercial       Ktima Christoudia | unknown | unknown civil | 150 indoors; 250 outdoors | https://www.christoudia.com/events/weddings/
-commercial       Lemon Park | Latsia–Geri | unknown civil | unknown | https://www.lemonpark.com.cy/en/
-commercial       AMARA | Amathus | unknown civil | unknown | https://www.amarahotel.com/weddings/
-commercial       Ayia Napa Marina – Event Center | Ayia Napa | yes civil | 500 reception; 220 banquet | https://marinaayianapa.com/events/weddings/
-commercial       Ayia Napa Marina – Event Plaza | Ayia Napa | unknown civil | 1500 reception; 550 banquet | https://marinaayianapa.com/events/weddings/
-commercial       Thalassines Villas | Ayia Napa / Ayia Thekla | unknown civil | 60 | https://www.thalassines.com/weddings/
-commercial       Arkastis | Dasaki Achnas | unknown civil | unknown | https://www.arkastis.com/
-commercial       Zappeion Palace (Ζάππειον Παλάς) | Paralimni–Deryneia | unknown civil | unknown | https://www.zappeion-palace.com/
-commercial       Atlantida Beach | Paphos district | unknown civil | unknown | https://www.atlantidabeachweddingscyprus.com/
-commercial       Mountain City – Grand Ballroom | Korfi | unknown civil | 500 seated; 1200 cocktail | https://www.mountaincity.com.cy/events/weddings
-commercial       Mountain City – Courtyard | Korfi | unknown civil | 800 seated; 1600 cocktail | https://www.mountaincity.com.cy/events/weddings
-commercial       Mountain City – Patio | Korfi | unknown civil | 100 seated; 200 cocktail | https://www.mountaincity.com.cy/events/weddings
-commercial       Mountain City – Stone Yard | Korfi | unknown civil | 600 seated; 1200 cocktail | https://www.mountaincity.com.cy/events/weddings
-commercial       Mountain City – Tree Yard | Korfi | unknown civil | 200 seated; 400 cocktail | https://www.mountaincity.com.cy/events/weddings
-commercial       Mountain City – Waterfall Pool | Korfi | unknown civil | 200 seated; 400 cocktail | https://www.mountaincity.com.cy/events/weddings
+HELD commercial  Zappeion Palace (Ζάππειον Παλάς) | venue website returned 404 on 2 Dec 2026
 NO HOTEL MATCH   Bella Napa Bay Hotel | Ayia Napa (0 candidates)
 NO HOTEL MATCH   Pierre Anne Beach Hotel | Ayia Napa (0 candidates)

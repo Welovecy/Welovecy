@@ -515,5 +515,321 @@
    "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/",
    "note": "Ceremony in the indoor yard or inside"
   }
+ ],
+ "receptions": [
+  {
+   "id": "almyra",
+   "n": "Almyra",
+   "area": "Paphos",
+   "src": "https://www.almyra.com/weddings-honeymoons",
+   "spaces": [
+    {
+     "n": "Kyma Roof Terrace",
+     "io": "Outdoor",
+     "cap": "25"
+    },
+    {
+     "n": "Almyraspa Roof Terrace",
+     "io": "Outdoor",
+     "cap": "80",
+     "civil": true
+    },
+    {
+     "n": "Notios Restaurant",
+     "io": "Outdoor",
+     "cap": "150"
+    },
+    {
+     "n": "Eauzone Spa Restaurant",
+     "io": "Outdoor",
+     "cap": "80"
+    },
+    {
+     "n": "West Mosaics",
+     "io": "Indoor and outdoor",
+     "cap": "40"
+    }
+   ],
+   "biz": "cy-02966"
+  },
+  {
+   "id": "elysium",
+   "n": "Elysium Beach Resort",
+   "area": "Paphos",
+   "src": "https://www.elysium-hotel.com/weddings/venues/",
+   "spaces": [
+    {
+     "n": "Orpheus Amphitheatre",
+     "io": "Outdoor",
+     "cap": "90",
+     "civil": true
+    },
+    {
+     "n": "Life Giving Source Chapel",
+     "io": "Indoor and outdoor",
+     "cap": "30 indoors; 150 outside"
+    },
+    {
+     "n": "Sunset Pier",
+     "io": "Outdoor",
+     "cap": "20",
+     "civil": true
+    },
+    {
+     "n": "Ristorante Bacco",
+     "io": "Indoor and outdoor",
+     "cap": "40 indoors; 100 outdoors"
+    },
+    {
+     "n": "Library Terrace",
+     "io": "Outdoor",
+     "cap": "350"
+    }
+   ],
+   "biz": "cy-02979"
+  },
+  {
+   "id": "anassa",
+   "n": "Anassa",
+   "area": "Latchi (Neo Chorio)",
+   "src": "https://www.anassa.com/weddings-honeymoons",
+   "spaces": [
+    {
+     "n": "Village Square",
+     "io": "Outdoor",
+     "cap": "300 banquet"
+    },
+    {
+     "n": "Sunset Terrace",
+     "io": "Outdoor",
+     "cap": "20 ceremony; 40 cocktail; 16 dinner"
+    },
+    {
+     "n": "Basiliko Restaurant",
+     "cap": "40 banquet"
+    },
+    {
+     "n": "Zephyros Ballroom",
+     "io": "Indoor",
+     "cap": "280 banquet"
+    },
+    {
+     "n": "Helios Restaurant",
+     "io": "Indoor and outdoor",
+     "cap": "120 indoors; 140 outdoors"
+    },
+    {
+     "n": "Galaxias"
+    }
+   ],
+   "biz": "cy-03548"
+  },
+  {
+   "id": "columbia-beach-resort",
+   "n": "Columbia Beach Resort",
+   "area": "Pissouri",
+   "src": "https://columbiaresort.com/wedding-events/venues/",
+   "spaces": [
+    {
+     "n": "Apollo Tavern Pergola",
+     "io": "Outdoor",
+     "cap": "25"
+    },
+    {
+     "n": "Bacchus Restaurant",
+     "io": "Indoor",
+     "cap": "60"
+    },
+    {
+     "n": "Cape Aspro Pergola",
+     "io": "Outdoor",
+     "cap": "130"
+    }
+   ],
+   "biz": "cy-01716"
+  },
+  {
+   "id": "ktima-alassos",
+   "n": "Ktima Alassos",
+   "area": "Lemba, Paphos",
+   "src": "https://alassos.com/",
+   "spaces": [
+    {
+     "io": "Outdoor"
+    }
+   ],
+   "biz": "cy-03481"
+  },
+  {
+   "id": "vasilias-nikoklis-inn",
+   "n": "Vasilias Nikoklis Inn",
+   "area": "Nikoklia, Paphos",
+   "src": "https://vasilias.nikoklis.com/",
+   "spaces": [],
+   "biz": "cy-02996"
+  },
+  {
+   "id": "paliomonastiro",
+   "n": "Paliomonastiro",
+   "area": "Peyia",
+   "src": "https://www.palio-monastiro.com/",
+   "spaces": [
+    {
+     "io": "Outdoor",
+     "civil": true
+    }
+   ],
+   "biz": "cy-03399"
+  },
+  {
+   "id": "lchateau",
+   "n": "L'Château",
+   "area": "Tala, Paphos",
+   "src": "https://www.lchateau.com/",
+   "spaces": [
+    {
+     "io": "Outdoor",
+     "cap": "150"
+    }
+   ]
+  },
+  {
+   "id": "ozea",
+   "n": "OZEA",
+   "area": "Sea caves, Peyia",
+   "src": "https://ozea.events/",
+   "spaces": [
+    {
+     "cap": "20 to 250"
+    }
+   ]
+  },
+  {
+   "id": "santa-irini",
+   "n": "Santa Irini",
+   "area": "Pervolia, Larnaca",
+   "src": "https://santairinipervolia.com/",
+   "spaces": [
+    {
+     "io": "Indoor and outdoor",
+     "cap": "300 indoors; additional 100 terrace"
+    }
+   ]
+  },
+  {
+   "id": "ktima-christoudia",
+   "n": "Ktima Christoudia",
+   "area": "Kato Drys, Larnaca",
+   "src": "https://www.christoudia.com/events/weddings/",
+   "spaces": [
+    {
+     "io": "Indoor and outdoor",
+     "cap": "150 indoors; 250 outdoors"
+    }
+   ]
+  },
+  {
+   "id": "lemon-park",
+   "n": "Lemon Park",
+   "area": "Latsia, Nicosia",
+   "src": "https://www.lemonpark.com.cy/en/",
+   "spaces": [],
+   "biz": "cy-02227"
+  },
+  {
+   "id": "amara",
+   "n": "Amara",
+   "area": "Limassol",
+   "src": "https://www.amarahotel.com/weddings/",
+   "spaces": []
+  },
+  {
+   "id": "ayia-napa-marina",
+   "n": "Ayia Napa Marina",
+   "area": "Ayia Napa",
+   "src": "https://marinaayianapa.com/events/weddings/",
+   "spaces": [
+    {
+     "n": "Event Center",
+     "io": "Indoor",
+     "cap": "500 reception; 220 banquet",
+     "civil": true
+    },
+    {
+     "n": "Event Plaza",
+     "io": "Outdoor",
+     "cap": "1500 reception; 550 banquet"
+    }
+   ]
+  },
+  {
+   "id": "thalassines-villas",
+   "n": "Thalassines Villas",
+   "area": "Ayia Thekla, Ayia Napa",
+   "src": "https://www.thalassines.com/weddings/",
+   "spaces": [
+    {
+     "io": "Outdoor",
+     "cap": "60"
+    }
+   ]
+  },
+  {
+   "id": "arkastis",
+   "n": "Arkastis",
+   "area": "Dasaki Achnas",
+   "src": "https://www.arkastis.com/",
+   "spaces": []
+  },
+  {
+   "id": "atlantida-beach",
+   "n": "Atlantida Beach",
+   "area": "Geroskipou, Paphos",
+   "src": "https://www.atlantidabeachweddingscyprus.com/",
+   "spaces": [
+    {
+     "io": "Outdoor"
+    }
+   ],
+   "biz": "cy-02869"
+  },
+  {
+   "id": "mountain-city",
+   "n": "Mountain City",
+   "area": "Korfi, Limassol hills",
+   "src": "https://www.mountaincity.com.cy/events/weddings",
+   "spaces": [
+    {
+     "n": "Grand Ballroom",
+     "io": "Indoor",
+     "cap": "500 seated; 1200 cocktail"
+    },
+    {
+     "n": "Courtyard",
+     "io": "Outdoor",
+     "cap": "800 seated; 1600 cocktail"
+    },
+    {
+     "n": "Patio",
+     "io": "Covered outdoor",
+     "cap": "100 seated; 200 cocktail"
+    },
+    {
+     "n": "Stone Yard",
+     "io": "Outdoor",
+     "cap": "600 seated; 1200 cocktail"
+    },
+    {
+     "n": "Tree Yard",
+     "io": "Outdoor",
+     "cap": "200 seated; 400 cocktail"
+    },
+    {
+     "n": "Waterfall Pool",
+     "io": "Outdoor",
+     "cap": "200 seated; 400 cocktail"
+    }
+   ]
+  }
  ]
 }

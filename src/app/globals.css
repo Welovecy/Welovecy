@@ -2022,3 +2022,13 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .wed .cats-step h3{font-size:17px}
 .wed .cats-step p{font-size:15px;color:var(--muted)}
 .wed-intro{margin-top:4px}
+.wed-note{padding:0 4px 4px}
+.wed-region{display:grid;gap:8px}
+.wed-region+.wed-region{margin-top:8px}
+.wed-links{display:flex;flex-wrap:wrap;gap:8px}
+.wl{display:grid;gap:10px}
+.wl h2,.wl p{margin:0}
+.wl-chips{display:flex;flex-wrap:wrap;gap:6px}
+.wl-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.wl-peek{font-size:14px;font-weight:600}
+.wl-foot{font-size:13px;color:var(--muted)}
