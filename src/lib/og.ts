@@ -37,6 +37,7 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/spa-days": { title: "Spa days in Cyprus", eyebrow: "Spas, springs and day passes", tint: "#3E8582", chips: ["Hammam", "Springs", "Day passes"] },
   "/indoor-fun": { title: "Indoor fun", eyebrow: "For rainy days and hot afternoons", tint: "#C77A2E", chips: ["Soft play", "Bowling", "Trampolines"] },
   "/stargazing": { title: "Stargazing in Cyprus", eyebrow: "Planetariums and observatories", tint: "#3B4A8C", chips: ["Dome shows", "Telescopes", "Troodos"] },
+  "/boat-trips": { title: "Boat trips in Cyprus", eyebrow: "Cruises from every harbour", tint: "#1F6FA8", chips: ["Blue Lagoon", "Sunset", "Glass bottom"] },
   "/makers": { title: "Made in the village", eyebrow: "Makers of rural Larnaka", tint: "#7A4B2E", chips: ["Halloumi", "Clay", "Lace", "Honey"] },
   "/weddings": { title: "Getting married in Cyprus", eyebrow: "The full guide", img: "/img/own/love-bridge.jpg", tint: "#8E4A5E", chips: ["Paperwork", "Venues", "Guests"] },
   "/cats-of-cyprus": { title: "Cats of Cyprus", eyebrow: "9,500 years together", img: "/img/own/cat-ginger.jpg", tint: "#2E6E8E", chips: ["History", "The monastery of the cats"] },

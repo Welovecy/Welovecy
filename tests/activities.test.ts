@@ -11,7 +11,7 @@ describe("adventure, riding and spa records", () => {
   it("every record has a source, a pin on the island and a theme", () => {
     for (const r of items) {
       expect(r.srcs[0].u, r.n).toMatch(/^https:\/\//);
-      expect(["adventure", "riding", "wellness", "family", "stars"]).toContain(r.th);
+      expect(["adventure", "riding", "wellness", "family", "stars", "boats"]).toContain(r.th);
       expect(r.ll[0]).toBeGreaterThan(34.5); expect(r.ll[0]).toBeLessThan(35.2);
     }
   });
@@ -72,5 +72,32 @@ describe("release 4: indoor fun and stargazing", () => {
   it("Aphrodite finds stargazing", async () => {
     const { runTool } = await import("../src/lib/ask/tools");
     expect(JSON.stringify(await runTool("find_places", { query: "stargazing" }, {}))).toMatch(/Troodos Observatory/);
+  });
+});
+
+describe("boat trips", () => {
+  it("no listed boat sails from Ayia Napa, and no prices", async () => {
+    const boats = (await import("../data/boats.json")).default as { items: { n: string; tw: string }[] };
+    const s = JSON.stringify(boats.items);
+    expect(s).not.toMatch(/ayia napa|agia napa/i);
+    expect(s).not.toMatch(/€|euro/i);
+  });
+  it("Ayia Napa gets the partner only", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("boat_trips", { where: "Ayia Napa" }, {})) as { partner: { name: string } | null; operators: unknown[] };
+    expect(r.partner?.name).toBe("CY Cruises");
+    expect(r.operators.length).toBe(0);
+  });
+  it("Paphos gets Paphos and Latchi boats, no partner", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("boat_trips", { where: "Paphos" }, {})) as { partner: unknown; operators: { n: string }[] };
+    expect(r.partner).toBeNull();
+    expect(r.operators.map((x) => x.n)).toContain("Wave Dancer");
+  });
+  it("Protaras gets Lady Popi and the partner", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("boat_trips", { where: "Protaras" }, {})) as { partner: { name: string } | null; operators: { n: string }[] };
+    expect(r.operators.map((x) => x.n).join(" ")).toMatch(/Lady Popi/);
+    expect(r.partner?.name).toBe("CY Cruises");
   });
 });
