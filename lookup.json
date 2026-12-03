@@ -1,0 +1,1586 @@
+{
+ "pattern": "(?i)\\b(paphos harbou?r|pafos harbou?r|larnaca marina|larnaka marina|raphael marina|protaras|pier|fishing shelter|λιμάνι)\\b",
+ "hits": [
+  {
+   "id": "n21422489",
+   "names": "Πρωταράς | Protaras | Πρωταράς",
+   "ll": [
+    35.014946,
+    34.053128
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Πρωταράς",
+    "name:ar": "بروتاراس",
+    "name:de": "Protaras",
+    "name:el": "Πρωταράς",
+    "name:en": "Protaras",
+    "name:fr": "Protarás",
+    "name:hu": "Protarász",
+    "name:ru": "Протарас",
+    "name:tr": "Protaras",
+    "name:uk": "Протарас",
+    "name:zh": "普罗塔拉斯",
+    "place": "town",
+    "wikidata": "Q2113430",
+    "wikipedia": "en:Protaras"
+   }
+  },
+  {
+   "id": "n219565877",
+   "names": "St Raphael Marina | Saint Raphael Marina",
+   "ll": [
+    34.709784,
+    33.166406
+   ],
+   "ent": [],
+   "tags": {
+    "alt_name": "Saint Raphael Marina",
+    "capacity": "237",
+    "fee": "yes",
+    "leisure": "marina",
+    "name": "St Raphael Marina",
+    "power_supply": "yes",
+    "seamark:harbour:category": "marina",
+    "seamark:type": "harbour"
+   }
+  },
+  {
+   "id": "n948919504",
+   "names": "The Mall of Protaras",
+   "ll": [
+    35.013905,
+    34.054396
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-03",
+    "name": "The Mall of Protaras",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "n952766610",
+   "names": "Protaras Gift Shop",
+   "ll": [
+    35.016925,
+    34.049639
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-03",
+    "check_date:opening_hours": "2024-05-07",
+    "name": "Protaras Gift Shop",
+    "opening_hours:signed": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "gift",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "id": "n1770203442",
+   "names": "Pier Beach Hotel",
+   "ll": [
+    34.679664,
+    33.052145
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Pier Beach Hotel",
+    "tourism": "hotel",
+    "url": "http://www.pier-beach.com/"
+   }
+  },
+  {
+   "id": "n2511669087",
+   "names": "Capitan Pier",
+   "ll": [
+    35.031962,
+    34.040345
+   ],
+   "ent": [],
+   "tags": {
+    "addr:housenumber": "11",
+    "addr:street": "Ifaistou",
+    "email": "info@captainpier.com.cy",
+    "name": "Capitan Pier",
+    "phone": "+357 23 831433",
+    "tourism": "hotel",
+    "website": "https://captainpier.com.cy/"
+   }
+  },
+  {
+   "id": "n4467737493",
+   "names": "Larnaca marina CafeBar",
+   "ll": [
+    34.918328,
+    33.63938
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "Larnaca marina CafeBar"
+   }
+  },
+  {
+   "id": "n5047317023",
+   "names": "Protaras Cavo Greco Avenue 3 | Protaras Cavo Greco Avenue 3",
+   "ll": [
+    34.976679,
+    34.056074
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "bus_stop",
+    "name": "Protaras Cavo Greco Avenue 3",
+    "name:en": "Protaras Cavo Greco Avenue 3"
+   }
+  },
+  {
+   "id": "n5047317024",
+   "names": "Protaras Cavo Greco Avenue 4 | Protaras Cavo Greco Avenue 4",
+   "ll": [
+    34.986522,
+    34.062331
+   ],
+   "ent": [],
+   "tags": {
+    "bench": "no",
+    "bin": "no",
+    "highway": "bus_stop",
+    "name": "Protaras Cavo Greco Avenue 4",
+    "name:en": "Protaras Cavo Greco Avenue 4",
+    "shelter": "no"
+   }
+  },
+  {
+   "id": "n5055588121",
+   "names": "Protaras Cavo Greco Avenue 1",
+   "ll": [
+    34.976227,
+    34.039628
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "bus_stop",
+    "name": "Protaras Cavo Greco Avenue 1",
+    "route_ref": "101;711"
+   }
+  },
+  {
+   "id": "n5076352423",
+   "names": "Larnaca Marina | Larnaca Marina",
+   "ll": [
+    34.916333,
+    33.640731
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Larnaca Marina",
+    "name:en": "Larnaca Marina",
+    "name:ru": "Морской порт Ларнаки",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "n5167539686",
+   "names": "Νέο Λιμάνι | New Port - Passenger Building",
+   "ll": [
+    34.654683,
+    33.022641
+   ],
+   "ent": [],
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Νέο Λιμάνι",
+    "name:en": "New Port - Passenger Building",
+    "operator": "Ε.Μ.Ε.Λ.",
+    "public_transport": "platform"
+   }
+  },
+  {
+   "id": "n5202476381",
+   "names": "Christian Pier",
+   "ll": [
+    35.16293,
+    33.364942
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street": "Kritis",
+    "name": "Christian Pier",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "n5327616642",
+   "names": "Foinikoudes - Larnaka Marina | Foinikoudes - Larnaka Marina | Φοινικούδες - Μαρίνα Λάρνακας",
+   "ll": [
+    34.91539,
+    33.638131
+   ],
+   "ent": [],
+   "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "gtfs_id": "6104",
+    "gtfs_stop_code": "20275",
+    "gtfs_stop_desc": "Fo-LaMa",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Foinikoudes - Larnaka Marina",
+    "name:el": "Φοινικούδες - Μαρίνα Λάρνακας",
+    "name:en": "Foinikoudes - Larnaka Marina",
+    "network": "INTERCITY;LPT",
+    "passenger_information_display": "yes",
+    "public_transport": "platform",
+    "ref": "20275",
+    "route_ref": "36;42;43;45;46;424;425;427;429;443;445",
+    "shelter": "yes",
+    "transport:zone": "6104"
+   }
+  },
+  {
+   "id": "n5753234021",
+   "names": "Protaras Sea View | Protaras Sea View",
+   "ll": [
+    35.044895,
+    34.029824
+   ],
+   "ent": [],
+   "tags": {
+    "internet_access": "wlan",
+    "name": "Protaras Sea View",
+    "name:en": "Protaras Sea View",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "n6185344486",
+   "names": "New Port - Passenger Building | Limassol Bus Station;New Port - Passenger Building | Νέο Λιμάνι - Αίθουσα",
+   "ll": [
+    34.655475,
+    33.022291
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "gtfs:stop_id": "3906",
+    "gtfs_id": "3906",
+    "gtfs_stop_code": "10004",
+    "gtfs_stop_desc": "NePo-PaBu",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "New Port - Passenger Building",
+    "name:el": "Νέο Λιμάνι - Αίθουσα",
+    "name:en": "Limassol Bus Station;New Port - Passenger Building",
+    "network": "INTERCITY;ΕΜΕΛ",
+    "public_transport": "platform",
+    "ref": "10004",
+    "route_ref": "25;45;46;56;30;30A",
+    "shelter": "yes",
+    "transport:zone": "3906",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "id": "n6557486088",
+   "names": "Pier one",
+   "ll": [
+    34.670797,
+    33.043616
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Pier one"
+   }
+  },
+  {
+   "id": "n7860519585",
+   "names": "Limni Pier | Limni Pier",
+   "ll": [
+    35.057523,
+    32.45439
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Limni Pier",
+    "name:en": "Limni Pier",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "n9451291547",
+   "names": "Λεμεσός Παλιό Λιμάνι | Limassol Old Port | Λεμεσός Παλιό Λιμάνι",
+   "ll": [
+    34.669741,
+    33.043062
+   ],
+   "ent": [],
+   "tags": {
+    "description": "Fishing shelter",
+    "leisure": "marina",
+    "name": "Λεμεσός Παλιό Λιμάνι",
+    "name:de": "Alter Hafen Limassol",
+    "name:el": "Λεμεσός Παλιό Λιμάνι",
+    "name:en": "Limassol Old Port",
+    "outdoor_seating": "no",
+    "seamark:harbour:category": "marina_no_facilities",
+    "seamark:type": "harbour"
+   }
+  },
+  {
+   "id": "n9787352879",
+   "names": "Protaras Holiday Villa (Imagine Villa Rentals)",
+   "ll": [
+    34.989331,
+    33.982116
+   ],
+   "ent": [],
+   "tags": {
+    "addr:postcode": "5330",
+    "name": "Protaras Holiday Villa (Imagine Villa Rentals)",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "n9993285817",
+   "names": "Agias Theklis - Old Port | Agias Theklis - Old Port | Αγίας Θέκλης - Παλιό Λιμάνι",
+   "ll": [
+    34.671799,
+    33.041504
+   ],
+   "ent": [],
+   "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "gtfs:stop_id": "3914",
+    "gtfs_id": "3914",
+    "gtfs_stop_code": "10012",
+    "gtfs_stop_desc": "AgTh-OlPo",
+    "highway": "bus_stop",
+    "name": "Agias Theklis - Old Port",
+    "name:el": "Αγίας Θέκλης - Παλιό Λιμάνι",
+    "name:en": "Agias Theklis - Old Port",
+    "network": "ΕΜΕΛ",
+    "public_transport": "platform",
+    "ref": "10012",
+    "route_ref": "30;32;64;30N",
+    "shelter": "no",
+    "transport:zone": "3914"
+   }
+  },
+  {
+   "id": "n10078319012",
+   "names": "Old Port | Old Port | Παλαιό Λιμάνι",
+   "ll": [
+    34.671176,
+    33.040844
+   ],
+   "ent": [],
+   "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "gtfs:stop_id": "5260",
+    "gtfs_id": "5260",
+    "gtfs_stop_code": "10903",
+    "gtfs_stop_desc": "OldPort",
+    "highway": "bus_stop",
+    "name": "Old Port",
+    "name:el": "Παλαιό Λιμάνι",
+    "name:en": "Old Port",
+    "network": "ΕΜΕΛ",
+    "public_transport": "platform",
+    "ref": "10903",
+    "route_ref": "64;30A;30N",
+    "shelter": "no",
+    "transport:zone": "5260"
+   }
+  },
+  {
+   "id": "n10278969262",
+   "names": "Protaras CTO Office Parking Area",
+   "ll": [
+    35.016806,
+    34.049173
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "check_date": "2025-09-05",
+    "name": "Protaras CTO Office Parking Area",
+    "opening_hours": "24/7",
+    "operator": "EAC",
+    "operator:wikidata": "Q5357793",
+    "ref": "CY:EAC:LAR-0004"
+   }
+  },
+  {
+   "id": "n10554290198",
+   "names": "New Port | New Port | Νέο Λιμάνι",
+   "ll": [
+    34.653745,
+    33.023223
+   ],
+   "ent": [],
+   "tags": {
+    "bus": "yes",
+    "gtfs:stop_id": "3905",
+    "gtfs_id": "3905",
+    "gtfs_stop_code": "10003",
+    "gtfs_stop_desc": "NewPort",
+    "highway": "bus_stop",
+    "name": "New Port",
+    "name:el": "Νέο Λιμάνι",
+    "name:en": "New Port",
+    "network": "ΕΜΕΛ",
+    "public_transport": "platform",
+    "ref": "10003",
+    "route_ref": "30;30A",
+    "transport:zone": "3905"
+   }
+  },
+  {
+   "id": "n10686655719",
+   "names": "Captain Pier Souvenir",
+   "ll": [
+    35.03177,
+    34.04026
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Captain Pier Souvenir",
+    "operator": "Captain Pier Hotel",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "n10705272675",
+   "names": "Pahit Ice Protaras",
+   "ll": [
+    35.016617,
+    34.050523
+   ],
+   "ent": [],
+   "tags": {
+    "addr:housenumber": "20",
+    "addr:street": "Leoforos Protara",
+    "amenity": "ice_cream",
+    "check_date": "2025-09-05",
+    "email": "marisaak_24@hotmail.com",
+    "indoor_seating": "yes",
+    "name": "Pahit Ice Protaras",
+    "opening_hours": "Tu,Sa 09:30-01:30, We-Fr,Su,Mo 09:30-01:00",
+    "outdoor_seating": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+357 23 744724",
+    "website": "https://www.facebook.com/profile.php?id=100057204471267",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "id": "n10705843001",
+   "names": "Pharmacy Pernera-Protaras",
+   "ll": [
+    35.028801,
+    34.043548
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street:en": "Pernera",
+    "addr:streetnumber": "38",
+    "amenity": "pharmacy",
+    "check_date": "2025-09-04",
+    "description": "Medicines and cosmetics.\nLanguages spoken: English, Russian, Greek.",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Pharmacy Pernera-Protaras",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+357 23 828800;+357 99 688181",
+    "website": "https://pharmacy-charis-pieri.business.site/"
+   }
+  },
+  {
+   "id": "n10717386656",
+   "names": "P & E Protaras DIY",
+   "ll": [
+    35.02398,
+    34.037793
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-14",
+    "email": "pediyprotaras@gmail.com",
+    "name": "P & E Protaras DIY",
+    "opening_hours": "Mo-Fr 06:30-17:00; Sa 07:00-14:00",
+    "phone": "+357 23 832110",
+    "shop": "doityourself",
+    "website": "https://www.facebook.com/pediyprotaras/"
+   }
+  },
+  {
+   "id": "n10731060878",
+   "names": "7777 Taxi (Protaras)",
+   "ll": [
+    35.022565,
+    34.039386
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street:en": "Protaras - Cape Greco Avenue",
+    "addr:streetnumber": "298",
+    "amenity": "taxi",
+    "branch": "Protaras",
+    "email": "order@7777taxi.com",
+    "name": "7777 Taxi (Protaras)",
+    "phone": "+357 96 377733",
+    "website": "https://7777taxi.com/"
+   }
+  },
+  {
+   "id": "n10731060879",
+   "names": "7777 Rent A Car (Protaras)",
+   "ll": [
+    35.0226,
+    34.039371
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street:en": "Protaras - Cape Greco Avenue",
+    "addr:streetnumber": "298",
+    "amenity": "car_rental",
+    "branch": "Protaras",
+    "email": "protaras@7777rentacar.com",
+    "name": "7777 Rent A Car (Protaras)",
+    "phone": "+357 96 503003",
+    "website": "https://7777rentacar.com/"
+   }
+  },
+  {
+   "id": "n10746405132",
+   "names": "Foinikoudes - Larnaka Marina",
+   "ll": [
+    34.915398,
+    33.638059
+   ],
+   "ent": [],
+   "tags": {
+    "bus": "yes",
+    "name": "Foinikoudes - Larnaka Marina",
+    "public_transport": "stop_position"
+   }
+  },
+  {
+   "id": "n12184758221",
+   "names": "Protaras Plaza",
+   "ll": [
+    35.011471,
+    34.057022
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-09",
+    "name": "Protaras Plaza",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "n12184758223",
+   "names": "Protaras Plaza Hotel Suites",
+   "ll": [
+    35.01142,
+    34.057665
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2024-09-18",
+    "name": "Protaras Plaza Hotel Suites",
+    "phone": "+357 23 813300",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "n13786921290",
+   "names": "I Love Protaras",
+   "ll": [
+    35.013826,
+    34.057531
+   ],
+   "ent": [],
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "I Love Protaras",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "w4742151",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.048144,
+    34.016351
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "oneway": "yes",
+    "ref": "E306",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w4742152",
+   "names": "Leoforos Protara - Cavo Greco | Protaras - Cavo Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.048188,
+    34.016479
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "name": "Leoforos Protara - Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cavo Greco Avenue",
+    "oneway": "yes",
+    "ref": "E306",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w26526604",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.028187,
+    34.03079
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w79766418",
+   "names": "Watersports Pier",
+   "ll": [
+    35.015962,
+    34.055272
+   ],
+   "ent": [],
+   "tags": {
+    "bicycle": "no",
+    "floating": "yes",
+    "horse": "no",
+    "man_made": "pier",
+    "motor_vehicle": "no",
+    "name": "Watersports Pier"
+   }
+  },
+  {
+   "id": "w81179320",
+   "names": "Tsokkos Protaras Hotel",
+   "ll": [
+    35.018399,
+    34.0489
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street:en": "Lefkolas Street",
+    "addr:streetnumber": "8",
+    "building": "hotel",
+    "building:levels": "5",
+    "layer": "1",
+    "name": "Tsokkos Protaras Hotel",
+    "operator": "Tsokkos",
+    "website": "https://www.tsokkos.com/hotel/Tsokkos-Protaras-Hotel/"
+   }
+  },
+  {
+   "id": "w81179365",
+   "names": "Tsokkos Protaras Hotel",
+   "ll": [
+    35.018964,
+    34.049369
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street:en": "Lefkolas Street",
+    "addr:streetnumber": "8",
+    "building": "hotel",
+    "building:levels": "5",
+    "layer": "1",
+    "name": "Tsokkos Protaras Hotel",
+    "operator": "Tsokkos",
+    "website": "https://www.tsokkos.com/hotel/Tsokkos-Protaras-Hotel/"
+   }
+  },
+  {
+   "id": "w81256973",
+   "names": "Protaras Ocean Zoom",
+   "ll": [
+    35.047783,
+    34.018967
+   ],
+   "ent": [],
+   "tags": {
+    "addr:city": "Protaras",
+    "addr:housenumber": "19",
+    "addr:postcode": "5318",
+    "addr:street": "Leoforos Protara - Cavo Greco",
+    "charge": "15 EUR",
+    "contact:facebook": "https://protarasaquarium.com/contact-us/",
+    "contact:instagram": "https://protarasaquarium.com/contact-us/#",
+    "email": "ocean@cytanet.com.cy",
+    "fax": "+357 23 741 112",
+    "fee": "yes",
+    "name": "Protaras Ocean Zoom",
+    "opening_hours": "Apr-Oct Mo-Su 10:00-17:30; Nov-Mar Mo-Su 09:00-16:00; PH off",
+    "phone": "+357 23 741 111",
+    "tourism": "zoo",
+    "website": "https://www.protarasaquarium.com/"
+   }
+  },
+  {
+   "id": "w81256976",
+   "names": "Protaras Ocean Aquarium",
+   "ll": [
+    35.047679,
+    34.018407
+   ],
+   "ent": [],
+   "tags": {
+    "addr:city": "Protaras",
+    "addr:housenumber": "19",
+    "addr:postcode": "5318",
+    "addr:street": "Leoforos Protara-Cavo Greco",
+    "building": "yes",
+    "name": "Protaras Ocean Aquarium",
+    "opening_hours": "Mo-Su 09:00-16:00",
+    "phone": "+35723741111",
+    "tourism": "aquarium",
+    "website": "https://www.protarasaquarium.com/",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "id": "w82305376",
+   "names": "Coastline - Protaras",
+   "ll": [
+    34.999634,
+    34.066714
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82305385",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.001327,
+    34.065517
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82305413",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.000408,
+    34.067692
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82322239",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.024609,
+    34.049944
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82322258",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.017662,
+    34.053544
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82463325",
+   "names": "Santa Marina Protaras Medical Center",
+   "ll": [
+    35.030321,
+    34.037633
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "check_date": "2025-09-09",
+    "description": "Closed during winter months.",
+    "healthcare": "clinic",
+    "name": "Santa Marina Protaras Medical Center",
+    "operator": "Santa Marina Polyclinic",
+    "phone": "+357 23 811 999",
+    "website": "https://www.santa-marina.com.cy/en/"
+   }
+  },
+  {
+   "id": "w82619512",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.031852,
+    34.042297
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82619530",
+   "names": "Coastline - Protaras Marina",
+   "ll": [
+    35.037823,
+    34.038387
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82623266",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.030608,
+    34.044245
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82623273",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.028801,
+    34.04526
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w82629631",
+   "names": "Papouis Protaras Hotel | Paschalia Hotel",
+   "ll": [
+    35.025523,
+    34.040778
+   ],
+   "ent": [],
+   "tags": {
+    "brand": "Papouis Hotels",
+    "building": "hotel",
+    "check_date": "2025-09-29",
+    "email": "info@papouishotels.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "layer": "1",
+    "name": "Papouis Protaras Hotel",
+    "old_name": "Paschalia Hotel",
+    "phone": "+357 24 657100",
+    "tourism": "hotel",
+    "website": "https://papouishotels.com/hotels/smartline-protaras-hotel/"
+   }
+  },
+  {
+   "id": "w82681587",
+   "names": "Protaras Waterpark (closed forever)",
+   "ll": [
+    35.024469,
+    34.041426
+   ],
+   "ent": [],
+   "tags": {
+    "abandoned:leisure": "water_park",
+    "name": "Protaras Waterpark (closed forever)"
+   }
+  },
+  {
+   "id": "w149175754",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.039059,
+    34.022992
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w150256879",
+   "names": "Leoforos Protara | Protaras Avenue | Λεωφόρος Πρωταρά",
+   "ll": [
+    35.017513,
+    34.046603
+   ],
+   "ent": [],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Leoforos Protara",
+    "name:el": "Λεωφόρος Πρωταρά",
+    "name:en": "Protaras Avenue",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "paving_stones",
+    "traffic_calming": "table"
+   }
+  },
+  {
+   "id": "w150256886",
+   "names": "Leoforos Protara | Protaras Avenue | Λεωφόρος Πρωταρά",
+   "ll": [
+    35.015396,
+    34.051742
+   ],
+   "ent": [],
+   "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Leoforos Protara",
+    "name:el": "Λεωφόρος Πρωταρά",
+    "name:en": "Protaras Avenue",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "paving_stones",
+    "traffic_calming": "table"
+   }
+  },
+  {
+   "id": "w183551622",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.91623,
+    33.639323
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551623",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.917777,
+    33.639763
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551630",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.916584,
+    33.641323
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551631",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.916458,
+    33.640455
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551632",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.916561,
+    33.641641
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551633",
+   "names": "Port Entry - Larnaka Marina",
+   "ll": [
+    34.918667,
+    33.642595
+   ],
+   "ent": [],
+   "tags": {
+    "boundary": "administrative",
+    "maritime": "yes",
+    "name": "Port Entry - Larnaka Marina"
+   }
+  },
+  {
+   "id": "w183551641",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.919349,
+    33.641398
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w183551642",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.919423,
+    33.641441
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w192994924",
+   "names": "Leoforos Protara | Protaras Avenue | Λεωφόρος Πρωταρά",
+   "ll": [
+    35.011226,
+    34.056886
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Leoforos Protara",
+    "name:el": "Λεωφόρος Πρωταρά",
+    "name:en": "Protaras Avenue",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "paving_stones"
+   }
+  },
+  {
+   "id": "w199710258",
+   "names": "Coastline - Protaras",
+   "ll": [
+    34.995578,
+    34.070457
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w199710259",
+   "names": "Coastline - Protaras",
+   "ll": [
+    34.984006,
+    34.07023
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w241899506",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.001575,
+    34.065915
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w241899509",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.009769,
+    34.061884
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w241899525",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.918772,
+    33.640644
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w241899551",
+   "names": "Coastline - Larnaka Marina",
+   "ll": [
+    34.917904,
+    33.641473
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Larnaka Marina",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w322649617",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.020837,
+    34.04186
+   ],
+   "ent": [],
+   "tags": {
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w479655141",
+   "names": "Old Port | Παλιό Λιμάνι",
+   "ll": [
+    34.669687,
+    33.043032
+   ],
+   "ent": [],
+   "tags": {
+    "area": "yes",
+    "man_made": "pier",
+    "name": "Old Port",
+    "name:el": "Παλιό Λιμάνι"
+   }
+  },
+  {
+   "id": "w541298103",
+   "names": "Anastasia Aquamania Protaras Waterpark",
+   "ll": [
+    35.027435,
+    34.042928
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-04",
+    "fixme": "looks closed",
+    "leisure": "water_park",
+    "name": "Anastasia Aquamania Protaras Waterpark",
+    "operator": "Tsokkos Hotels",
+    "phone": "+357 23 832633",
+    "website": "https://www.facebook.com/AnastasiaAquamania/"
+   }
+  },
+  {
+   "id": "w629865281",
+   "names": "Old Port | Old Port | Παλιό Λιμάνι",
+   "ll": [
+    34.669482,
+    33.042324
+   ],
+   "ent": [],
+   "tags": {
+    "area": "yes",
+    "man_made": "pier",
+    "name": "Old Port",
+    "name:el": "Παλιό Λιμάνι",
+    "name:en": "Old Port"
+   }
+  },
+  {
+   "id": "w631336802",
+   "names": "Pier Beach Hotel",
+   "ll": [
+    34.679902,
+    33.051933
+   ],
+   "ent": [],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "building": "yes",
+    "name": "Pier Beach Hotel",
+    "operator": "Pier Beach Hotel",
+    "parking": "multi-storey"
+   }
+  },
+  {
+   "id": "w848764648",
+   "names": "Columbia Pier",
+   "ll": [
+    34.684314,
+    33.060658
+   ],
+   "ent": [],
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Columbia Pier",
+    "opening_hours": "Mo-Th 08:00-24:00, Fr-Su 08:00-02:00",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "id": "w973354156",
+   "names": "Coastline - Protaras",
+   "ll": [
+    34.985872,
+    34.076173
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w984808995",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.028402,
+    34.030573
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w984808996",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.028308,
+    34.03067
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w1020897865",
+   "names": "Coastline - Protaras",
+   "ll": [
+    35.045291,
+    34.031697
+   ],
+   "ent": [],
+   "tags": {
+    "name": "Coastline - Protaras",
+    "natural": "coastline"
+   }
+  },
+  {
+   "id": "w1071510305",
+   "names": "Protaras Pier",
+   "ll": [
+    35.021622,
+    34.051706
+   ],
+   "ent": [],
+   "tags": {
+    "bicycle": "no",
+    "covered": "no",
+    "floating": "no",
+    "foot": "yes",
+    "horse": "no",
+    "lit": "no",
+    "man_made": "pier",
+    "motor_vehicle": "no",
+    "name": "Protaras Pier",
+    "surface": "wood"
+   }
+  },
+  {
+   "id": "w1102569192",
+   "names": "Sunprime Protaras Beach",
+   "ll": [
+    35.018764,
+    34.051106
+   ],
+   "ent": [],
+   "tags": {
+    "addr:city": "Protaras",
+    "addr:housenumber": "9",
+    "addr:postcode": "5296",
+    "addr:street": "Amphitritis",
+    "building": "hotel",
+    "check_date": "2025-09-05",
+    "description": "Adults Only hotel with a restaurant, fitness center, bar, terrace and garden, outdoor swimming pool, indoor pool, evening entertainment and a 24-hour front desk.\nAll rooms have flat-screen TV with satellite channels, private bathroom and balcony.",
+    "name": "Sunprime Protaras Beach",
+    "tourism": "hotel",
+    "website": "https://sunprimeprotarasbeach.com-hotel.com/en/"
+   }
+  },
+  {
+   "id": "w1144871931",
+   "names": "By The Bay Protaras",
+   "ll": [
+    35.023011,
+    34.042293
+   ],
+   "ent": [],
+   "tags": {
+    "landuse": "residential",
+    "name": "By The Bay Protaras",
+    "residential": "detached",
+    "website": "https://www.bythebayprotaras.com/"
+   }
+  },
+  {
+   "id": "w1150799924",
+   "names": "Askott Pottery Protaras",
+   "ll": [
+    35.017058,
+    34.049727
+   ],
+   "ent": [],
+   "tags": {
+    "building": "yes",
+    "check_date": "2025-09-03",
+    "craft": "pottery",
+    "email": "askott.pottery@gmail.com",
+    "name": "Askott Pottery Protaras",
+    "opening_hours": "Mo-Sa 09:00-14:00,16:00-19:00",
+    "phone": "+357 23 822428; +357 99 627075",
+    "website": "https://www.facebook.com/askottpottery/"
+   }
+  },
+  {
+   "id": "w1154091038",
+   "names": "To Limani | Το Λιμάνι",
+   "ll": [
+    35.036762,
+    34.03509
+   ],
+   "ent": [],
+   "tags": {
+    "addr:street": "Pinias",
+    "addr:streetnumber": "59",
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2025-09-09",
+    "cuisine": "greek",
+    "name": "To Limani",
+    "name:el": "Το Λιμάνι",
+    "phone": "+357 23 100103",
+    "website": "https://restaurantguru.com/To-limani-ths-Pinias-Paralimni"
+   }
+  },
+  {
+   "id": "w1177261416",
+   "names": "Tsokkos Protaras Hotel",
+   "ll": [
+    35.018535,
+    34.049066
+   ],
+   "ent": [],
+   "tags": {
+    "check_date": "2025-09-02",
+    "name": "Tsokkos Protaras Hotel",
+    "tourism": "hotel",
+    "website": "https://www.tsokkos.com/hotel/Tsokkos-Protaras-Hotel/"
+   }
+  },
+  {
+   "id": "w1278783691",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.030961,
+    34.028855
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w1278783692",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.028517,
+    34.03045
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w1314336117",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.025909,
+    34.034672
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "w1314336118",
+   "names": "Leoforos Protara-Cavo Greco | Protaras - Cape Greco Avenue | Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+   "ll": [
+    35.028006,
+    34.030984
+   ],
+   "ent": [],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Leoforos Protara-Cavo Greco",
+    "name:el": "Λεωφόρος Πρωταρά - Κάβο Γκρέκο",
+    "name:en": "Protaras - Cape Greco Avenue",
+    "ref": "E306",
+    "surface": "asphalt"
+   }
+  }
+ ]
+}
