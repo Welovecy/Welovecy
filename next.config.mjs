@@ -26,6 +26,13 @@ const nextConfig = {
       { source: "/index", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/where-to-stay", destination: "/stay", permanent: true },
+      // Short links you can say out loud, for videos and posts. Temporary redirects, so a target can change; any ?utm tags carry over.
+      { source: "/pharmacy", destination: "/pharmacies-on-duty", permanent: false },
+      { source: "/bus", destination: "/buses", permanent: false },
+      { source: "/taxi", destination: "/practical#taxi", permanent: false },
+      { source: "/beach", destination: "/beaches", permanent: false },
+      // Opens Aphrodite; /ask?q=... types the question in for the visitor
+      { source: "/ask", destination: "/?ask=1", permanent: false },
     ];
   },
 };

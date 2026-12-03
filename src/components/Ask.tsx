@@ -46,7 +46,8 @@ function when(at: number) {
   return days === 0 ? `Today ${t}` : days === 1 ? `Yesterday ${t}` : d.toLocaleDateString("en-GB", { weekday: "long" });
 }
 
-export const openAphrodite = (q?: string) => window.dispatchEvent(new CustomEvent("aphrodite:open", { detail: { q } }));
+/** Opens the sheet. With `q` she answers it straight away; with `fill` the question waits in the box for one tap on Send (links from videos and posts). */
+export const openAphrodite = (q?: string, fill = false) => window.dispatchEvent(new CustomEvent("aphrodite:open", { detail: { q, fill } }));
 
 function greeting() {
   const h = Number(new Date().toLocaleTimeString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Asia/Nicosia" }));
@@ -301,9 +302,15 @@ export function Ask() {
 
   useEffect(() => {
     const on = (e: Event) => {
-      const qq = (e as CustomEvent<{ q?: string }>).detail?.q;
+      const d = (e as CustomEvent<{ q?: string; fill?: boolean }>).detail;
+      const qq = d?.q;
       show();
-      if (qq) pending.current = qq;
+      if (qq && d?.fill) {
+        setQ(qq.slice(0, 500));
+        // the box grows to fit, as it does when typing
+        setTimeout(() => { const el = field.current; if (el) { el.style.height = "auto"; el.style.height = `${Math.min(120, el.scrollHeight)}px`; } }, 450);
+      }
+      else if (qq) pending.current = qq;
     };
     window.addEventListener("aphrodite:open", on);
     return () => window.removeEventListener("aphrodite:open", on);

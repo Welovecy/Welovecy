@@ -21,12 +21,16 @@ The We Love Cyprus guide. Republic of Cyprus only, never the north. Owner: Dami 
 - Other boat operators stay off the site while CY Cruises is our boat partner, unless Dami says otherwise.
 
 ## How we decide (agreed 30 Nov 2026)
-Every approval-lane proposal (design, new pages, partners, money, Aphrodite's behaviour, growth) goes through the panel before it reaches Dami. Claude leads and makes the call; the four voices are composite expert lenses, not real people.
+Every approval-lane proposal (design, new pages, partners, money, Aphrodite's behaviour, growth) goes through the panel before it reaches Dami. Claude leads and makes the call; the five voices are composite expert lenses, not real people.
 - Maya, travel behaviour researcher: "Who is this for, on which day of their trip?"
 - Dev, AI product engineer: "What can only we answer?" (data, cost, what scales)
 - Lena, product designer, Apple school: "What does it feel like in the first three seconds?"
 - Sam, growth and community strategist: "Where does the next thousand people come from?"
+- Theo, brand, growth and creative strategist (joined 3 Dec 2026): "Would someone who's never heard of us stop, get it, and tell a friend?" Challenges everyone, Dami included.
 How: research first (sources listed, official first; open-source on GitHub before building anything unfamiliar), each voice gives its view, the strongest disagreement is named, then one recommendation with what we'd measure. Keep it short in the proposal: a line per voice, the debate, the call. Fast-lane fixes skip the panel. The full panel write-up lives in the four-way review doc (https://claude.ai/artifact/3M8tJfBokv6g9WtarHfJ7o).
+
+## Animated videos: "Stumped" (direction agreed 3 Dec 2026, nothing in production yet)
+Direction page: https://claude.ai/artifact/PZHkZAcQv3dQaA68TRqZkQ. Short drawn stories, 20 to 40 s, one person, one moment, one real page ("drawn worry, real answer"). Look: ink line on warm paper, sun orange the only bright colour, our island outline, night scenes in the site's dark palette. Cast: a first-timer lead, an older traveller without a car, a family, a street cat hidden in every episode (names to come from Dami). Aphrodite is an orb in the drawing, never a drawn body; her real face and a real captured answer (dated, never edited) appear only at the cut to the site. Pilots: "Sunday, 22:40" (duty pharmacies), "01:07, Paphos arrivals" (Aphrodite, taxi as a range), "The island at rush hour" (scheduled buses). $0 tools: Remotion (free only while we are 3 people or fewer, contractors included), captions, no paid music or voice, no AI imagery. Videos stay out of the Facebook community group for now. Each video ends on one feature and one short link: `/pharmacy`, `/bus`, `/taxi`, `/beach`, `/ask` (redirects in `next.config.mjs`; `/ask?q=...` opens Aphrodite with the question typed in, `AskLink` + `src/lib/askLink.ts`, event Ask link). Every map scene carries "© OpenStreetMap contributors".
 
 ## Stack
 Next.js 15 App Router, React 19, TypeScript, Vitest. Static pages (about 3,000) plus ISR for the homepage and duty pharmacy pages (revalidate 600). No database. Vercel Pro, Web Analytics (custom events), Speed Insights. Installable web app (`src/app/manifest.ts`, `public/sw.js`: pages from the network, or the saved copy if the network takes over 1.5 s; iPhone start-up screens in `public/splash`, listed in `layout.tsx`).
