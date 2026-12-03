@@ -27,7 +27,7 @@ function guestTowns(): WlTown[] {
     const place = PLACES.find((p) => (TOWN_PLACE[t.id] ?? []).includes(p.name));
     const hotels = VENUES.filter((v) => v.town === t.id && v.biz).map((v) => listingHref(v.biz!));
     const hrefs = [...(place ? [`/places/${place.slug}`] : []), ...hotels].slice(0, MAX_TRIP);
-    if (hrefs.length < 2) return [];
+    if (!hrefs.length) return [];
     return [{ id: t.id, name: t.name, href: tripHref(hrefs), n: hrefs.length }];
   });
 }
