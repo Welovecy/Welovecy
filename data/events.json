@@ -255,9 +255,9 @@
    "venue": "Paphos Castle",
    "desc": "A Paphos running weekend: a 5km sunset race on Saturday, then the marathon from Aphrodite's Rock and shorter races on Sunday, finishing at Paphos Castle.",
    "price": "Registration for runners",
-   "source": "https://www.tui.co.uk/things-to-do/paphos/tui-cyprus-marathon-27-28-february-2027-520603/",
-   "sourceName": "TUI",
-   "checked": "2026-11-26"
+   "source": "https://tui-mml.com/cyprus-marathon/",
+   "sourceName": "TUI Cyprus Marathon (organiser)",
+   "checked": "2026-12-03"
   },
   {
    "id": "limassol-marathon-2027",
@@ -798,6 +798,57 @@
    "sourceName": "Deputy Ministry of Tourism: annual events 2026 (venues); Central Bank of Cyprus: bank holidays 2027 (date)",
    "guide": "/guides/christmas-new-year-and-epiphany-in-cyprus",
    "checked": "2026-12-01"
+  },
+  {
+   "id": "cyprus-wine-run-2027",
+   "name": "Cyprus Wine Run",
+   "type": "sport",
+   "status": "confirmed",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "town": "Letymbou",
+   "district": "paphos",
+   "venue": "Letymbou Cultural Centre",
+   "desc": "A 5 km run through the vineyards of Letymbou, a wine village in the Paphos hills, starting at the village's Cultural Centre. Run by the Letymbou Community Council and Running in Cyprus.",
+   "price": "Registration for runners",
+   "source": "https://letymbou.org/news/24/14052026EN.html",
+   "sourceName": "Letymbou Community Council",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "cyprus-backyard-ultra-2027",
+   "name": "Cyprus Backyard Ultra",
+   "type": "sport",
+   "status": "confirmed",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "time": "From 10:00",
+   "town": "Oroklini",
+   "district": "larnaca",
+   "venue": "Oroklini Picnic Area",
+   "desc": "The island's official Backyard Ultra, an endurance race held every year in the Larnaca area. At the Oroklini picnic area.",
+   "price": "Registration for runners",
+   "source": "https://www.visitcyprus.com/event/cyprus-backyard-ultra-13-3-2027/",
+   "sourceName": "Visit Cyprus",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "ayia-napa-youth-soccer-2027",
+   "name": "McDonald's Ayia Napa International Youth Soccer Festival",
+   "type": "sport",
+   "status": "confirmed",
+   "start": "2027-04-24",
+   "end": "2027-04-29",
+   "town": "Ayia Napa",
+   "district": "famagusta",
+   "venue": "Ayia Napa Municipality Sports Centre, Kokkines",
+   "desc": "A week of youth football at the municipal sports centre in Ayia Napa, organised by MGCM Soccerworldcyprus. Expect a busy town that week.",
+   "price": "Team entry",
+   "source": "https://www.visitcyprus.com/?p=788314",
+   "sourceName": "Visit Cyprus",
+   "organiserUrl": "https://www.ayianapasoccerfestival.com",
+   "organiser": "Organiser's site",
+   "checked": "2026-12-03"
   }
  ]
 }
