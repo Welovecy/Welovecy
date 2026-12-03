@@ -1,194 +1,915 @@
 {
- "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons": {
-  "url": "https://www.agianapa.org.cy/en/services/wedding-ceremonies-honeymoons",
-  "file": "text/d1f0db6d8529.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 9153
+ "https://blackpearlyacht.cy/": {
+  "url": "https://blackpearlyacht.cy/",
+  "file": "text/d8f5b8310077.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
  },
- "https://www.paralimni.org.cy/en/civil-weddings/": {
-  "url": "https://www.paralimni.org.cy/en/civil-weddings/",
-  "file": "text/b5dc11865e7b.txt",
-  "error": "<HTTPError 402: 'Payment Required'>"
+ "https://www.bluediamondlatchi.com/": {
+  "url": "https://www.bluediamondlatchi.com/",
+  "file": "text/e87c3b36613b.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
  },
- "https://www.larnaka.org.cy/en/service/civil-marriage/": {
-  "url": "https://www.larnaka.org.cy/en/service/civil-marriage/",
-  "file": "text/ede8cd4034d5.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 12050
- },
- "https://www.limassol.org.cy/en/civil-weddings": {
-  "url": "https://www.limassol.org.cy/en/civil-weddings",
-  "file": "text/dbb20c21e61f.txt",
+ "https://www.bluelagooncharters.com/": {
+  "url": "https://www.bluelagooncharters.com/",
+  "file": "text/abed4abd231f.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 7369
+  "chars": 7922
  },
- "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf": {
-  "url": "https://pafos.org.cy/wp-content/uploads/2026/01/Wedding-venues-guide-2026.pdf",
-  "file": "text/59e9037f39e9.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 7049
- },
- "https://akamasmunicipality.org.cy/en/civil-weddings/": {
-  "url": "https://akamasmunicipality.org.cy/en/civil-weddings/",
-  "file": "text/69b6edd0077c.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5012
- },
- "https://www.nicosia.org.cy/en-GB/municipality/civil-marriages/": {
-  "url": "https://www.nicosia.org.cy/en-GB/municipality/civil-marriages/",
-  "file": "text/938e91eb1b11.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6760
- },
- "https://www.polis.org.cy/en/ceremony-venues": {
-  "url": "https://www.polis.org.cy/en/ceremony-venues",
-  "file": "text/bafdfa927e0c.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7672
- },
- "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/": {
-  "url": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/",
-  "file": "text/255504983a02.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 17240
- },
- "https://www.almyra.com/weddings-honeymoons": {
-  "url": "https://www.almyra.com/weddings-honeymoons",
-  "file": "text/dfa0338d4409.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 4172
- },
- "https://www.elysium-hotel.com/weddings/venues/": {
-  "url": "https://www.elysium-hotel.com/weddings/venues/",
-  "file": "text/c50918510f9a.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 3236
- },
- "https://www.anassa.com/weddings-honeymoons": {
-  "url": "https://www.anassa.com/weddings-honeymoons",
-  "file": "text/903f87b9e82e.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5193
- },
- "https://columbiaresort.com/wedding-events/venues/": {
-  "url": "https://columbiaresort.com/wedding-events/venues/",
-  "file": "text/f6ec00e7f530.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5359
- },
- "https://alassos.com/": {
-  "url": "https://alassos.com/",
-  "file": "text/79c06219fc9f.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1482
- },
- "https://vasilias.nikoklis.com/": {
-  "url": "https://vasilias.nikoklis.com/",
-  "file": "text/04a73e7b77a8.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6656
- },
- "https://www.palio-monastiro.com/": {
-  "url": "https://www.palio-monastiro.com/",
-  "file": "text/9f0ae556ee8b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2874
- },
- "https://www.lchateau.com/": {
-  "url": "https://www.lchateau.com/",
-  "file": "text/acac306b8eb3.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6377
- },
- "https://ozea.events/": {
-  "url": "https://ozea.events/",
-  "file": "text/f5e3f01fabc8.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6036
- },
- "https://santairinipervolia.com/": {
-  "url": "https://santairinipervolia.com/",
-  "file": "text/fbe4b99efbd4.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5464
- },
- "https://www.christoudia.com/events/weddings/": {
-  "url": "https://www.christoudia.com/events/weddings/",
-  "file": "text/e34a9a066165.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3386
- },
- "https://www.lemonpark.com.cy/en/": {
-  "url": "https://www.lemonpark.com.cy/en/",
-  "file": "text/037b295f4418.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4209
- },
- "https://www.amarahotel.com/weddings/": {
-  "url": "https://www.amarahotel.com/weddings/",
-  "file": "text/7cf05a7a6cf8.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 4787
- },
- "https://marinaayianapa.com/events/weddings/": {
-  "url": "https://marinaayianapa.com/events/weddings/",
-  "file": "text/a27b5c0b2223.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7828
- },
- "https://www.thalassines.com/weddings/": {
-  "url": "https://www.thalassines.com/weddings/",
-  "file": "text/c80a8f9ebb3f.txt",
+ "https://crystalsealatchi.com/": {
+  "url": "https://crystalsealatchi.com/",
+  "file": "text/b2e1f510481e.txt",
   "status": 200,
   "type": "text/html",
-  "chars": 5605
+  "chars": 3
  },
- "https://www.arkastis.com/": {
-  "url": "https://www.arkastis.com/",
-  "file": "text/32f2af175894.txt",
+ "https://cyprusminicruises.com/": {
+  "url": "https://cyprusminicruises.com/",
+  "file": "text/00ff938bdc47.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 652
+  "chars": 6944
  },
- "https://www.zappeion-palace.com/": {
-  "url": "https://www.zappeion-palace.com/",
-  "file": "text/ce9322e97a78.txt",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- "https://www.atlantidabeachweddingscyprus.com/": {
-  "url": "https://www.atlantidabeachweddingscyprus.com/",
-  "file": "text/25c2ba7caa67.txt",
+ "https://www.cyprusnaturehikes.com/": {
+  "url": "https://www.cyprusnaturehikes.com/",
+  "file": "text/46e4faed0940.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 2986
+  "chars": 4394
  },
- "https://www.mountaincity.com.cy/events/weddings": {
-  "url": "https://www.mountaincity.com.cy/events/weddings",
-  "file": "text/8b35eda9fd26.txt",
+ "https://latchicharters.com/": {
+  "url": "https://latchicharters.com/",
+  "file": "text/46908661efdc.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://latchibluelagooncharters.com/": {
+  "url": "https://latchibluelagooncharters.com/",
+  "file": "text/e633c67a321a.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3446
+ },
+ "https://www.latchiwatersportscentre.com/": {
+  "url": "https://www.latchiwatersportscentre.com/",
+  "file": "text/61c2b50be605.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://divecypria.cy/faq/": {
+  "url": "https://divecypria.cy/faq/",
+  "file": "text/238210fca6ce.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3357
+ },
+ "https://birdlifecyprus.org/tours/": {
+  "url": "https://birdlifecyprus.org/tours/",
+  "file": "text/fc076ed84aa8.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 11031
+ },
+ "https://cyprustastetours.com/shared-tours?location=nicosia": {
+  "url": "https://cyprustastetours.com/shared-tours?location=nicosia",
+  "file": "text/422d6938822b.txt",
   "status": 200,
   "type": "text/html; charset=utf-8",
-  "chars": 2432
+  "chars": 6831
+ },
+ "https://www.cypruswalksetc.com/book-online": {
+  "url": "https://www.cypruswalksetc.com/book-online",
+  "file": "text/c34ea65fb90a.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 5375
+ },
+ "https://alluredreamstables.cy/": {
+  "url": "https://alluredreamstables.cy/",
+  "file": "text/fa35c243c1b7.txt",
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://www.larnakaregion.com/things-do/traditional-local-experiences": {
+  "url": "https://www.larnakaregion.com/things-do/traditional-local-experiences",
+  "file": "text/1b8acb314523.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6926
+ },
+ "https://larnakaregion.com/en/things-do/traditional-local-experiences": {
+  "url": "https://larnakaregion.com/en/things-do/traditional-local-experiences",
+  "file": "text/a20607f81de8.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6926
+ },
+ "https://larnakaregion.com/family-entertainment": {
+  "url": "https://larnakaregion.com/family-entertainment",
+  "file": "text/d4a5c88413f9.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1638
+ },
+ "https://www.bookmyculture.com/workshops": {
+  "url": "https://www.bookmyculture.com/workshops",
+  "file": "text/ac33aeccf781.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 22243
+ },
+ "https://larnacanapacruises.com/private-boat-charters/": {
+  "url": "https://larnacanapacruises.com/private-boat-charters/",
+  "file": "text/d8920a2fd64f.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://www.christoudia.com/visit-us/wine-tours-tastings/": {
+  "url": "https://www.christoudia.com/visit-us/wine-tours-tastings/",
+  "file": "text/d8257b59dd54.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3822
+ },
+ "https://costasargyroumuseum.org/": {
+  "url": "https://costasargyroumuseum.org/",
+  "file": "text/968b24c908ad.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 839
+ },
+ "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/": {
+  "url": "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/",
+  "file": "text/fceab4d892ee.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 14211
+ },
+ "https://deltacy.com/boat-trips/": {
+  "url": "https://deltacy.com/boat-trips/",
+  "file": "text/3d6270923211.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 11216
+ },
+ "https://earthspa.com.cy/packages/": {
+  "url": "https://earthspa.com.cy/packages/",
+  "file": "text/9aa0d859bdc9.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1861
+ },
+ "https://ecophysiscy.com/index.php/en/activities": {
+  "url": "https://ecophysiscy.com/index.php/en/activities",
+  "file": "text/2655a0634135.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 1475
+ },
+ "https://emirapottery.com.cy/workshop/": {
+  "url": "https://emirapottery.com.cy/workshop/",
+  "file": "text/c98268862864.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1356
+ },
+ "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/": {
+  "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/",
+  "file": "text/c1bc5ed4958c.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8348
+ },
+ "https://www.astronomycyprus.eu/": {
+  "url": "https://www.astronomycyprus.eu/",
+  "file": "text/58a0d7c024bb.txt",
+  "status": 200,
+  "type": "text/html",
+  "chars": 5144
+ },
+ "https://www.cypruscruises.online/": {
+  "url": "https://www.cypruscruises.online/",
+  "file": "text/a5a461d2db82.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 8621
+ },
+ "https://www.larnakaregion.com/food-tours-cooking-demonstrations": {
+  "url": "https://www.larnakaregion.com/food-tours-cooking-demonstrations",
+  "file": "text/ae11ac58a3c8.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 4446
+ },
+ "https://larnakaregion.com/en/art-workshops-retreats": {
+  "url": "https://larnakaregion.com/en/art-workshops-retreats",
+  "file": "text/177c4796ca8b.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2925
+ },
+ "https://www.logiccastle.com/": {
+  "url": "https://www.logiccastle.com/",
+  "file": "text/7af5723eedaa.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 5761
+ },
+ "https://www.cyprusfoodmuseum.com/en/experiences/other-museums/olive-museum": {
+  "url": "https://www.cyprusfoodmuseum.com/en/experiences/other-museums/olive-museum",
+  "file": "text/bb30f7b75c9c.txt",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ "https://www.yellowsemisubmarinelarnaca.com/": {
+  "url": "https://www.yellowsemisubmarinelarnaca.com/",
+  "file": "text/acfdfadb0314.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2024
+ },
+ "https://charter.cy/charters/catamaran": {
+  "url": "https://charter.cy/charters/catamaran",
+  "file": "text/6bd7ee81f33a.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 5030
+ },
+ "https://carnivalmuseum.org.cy/en/": {
+  "url": "https://carnivalmuseum.org.cy/en/",
+  "file": "text/35d7fc7ffeff.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2034
+ },
+ "https://charter.cy/": {
+  "url": "https://charter.cy/",
+  "file": "text/f04aaa343f6c.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 1923
+ },
+ "https://www.cityofdreamsmed.com.cy/assets/public/2025-12/FAQ_AdventurePark_0_0.pdf": {
+  "url": "https://www.cityofdreamsmed.com.cy/assets/public/2025-12/FAQ_AdventurePark_0_0.pdf",
+  "file": "text/b28e15846188.txt",
+  "status": 200,
+  "type": "application/pdf",
+  "chars": 6907
+ },
+ "https://www.cityofdreamsmed.com.cy/": {
+  "url": "https://www.cityofdreamsmed.com.cy/",
+  "file": "text/5794094d49fa.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 3714
+ },
+ "https://limassol.crowneplaza.com/experience/spa-wellness/": {
+  "url": "https://limassol.crowneplaza.com/experience/spa-wellness/",
+  "file": "text/37cd79ef7b42.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 7120
+ },
+ "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-theatre-museum/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-theatre-museum/",
+  "file": "text/fe1d0d1aee7b.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3689
+ },
+ "https://limassolgreens.com/golf": {
+  "url": "https://limassolgreens.com/golf",
+  "file": "text/b95833889a56.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6502
+ },
+ "https://lydiayachts.com/index.php/en/": {
+  "url": "https://lydiayachts.com/index.php/en/",
+  "file": "text/2dc498359b7a.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 3582
+ },
+ "https://www.matziosluxurycruises.com/en": {
+  "url": "https://www.matziosluxurycruises.com/en",
+  "file": "text/a500f3d3f7c8.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2547
+ },
+ "https://www.medbeach.com/offers/mediterranean-spa/": {
+  "url": "https://www.medbeach.com/offers/mediterranean-spa/",
+  "file": "text/4eb1010e93c6.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8643
+ },
+ "https://oenouyiwine.com/contact/": {
+  "url": "https://oenouyiwine.com/contact/",
+  "file": "text/3529bf31adf6.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1082
+ },
+ "https://paphosadventures.com/yacht/": {
+  "url": "https://paphosadventures.com/yacht/",
+  "file": "text/3bd546275d71.txt",
+  "status": 200,
+  "type": "text/html",
+  "chars": 6723
+ },
+ "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/": {
+  "url": "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/",
+  "file": "text/af8d21a7f0a0.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 9191
+ },
+ "https://parklanecyprus.skchase.com/vouchers/a42a93d3-0c54-04e2-6b04-330a60512ebe/resort-day-pass-adult": {
+  "url": "https://parklanecyprus.skchase.com/vouchers/a42a93d3-0c54-04e2-6b04-330a60512ebe/resort-day-pass-adult",
+  "file": "text/6be7d205f92f.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 2186
+ },
+ "https://parklanecyprus.skchase.com/vouchers/0b613d62-2ef5-7177-f1ef-4506c681ab79/resort-day-pass-child": {
+  "url": "https://parklanecyprus.skchase.com/vouchers/0b613d62-2ef5-7177-f1ef-4506c681ab79/resort-day-pass-child",
+  "file": "text/a0adbd554364.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 2361
+ },
+ "https://realityboat.com/": {
+  "url": "https://realityboat.com/",
+  "file": "text/3bc48e1a776b.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 9118
+ },
+ "https://www.seapassionyachting.com/": {
+  "url": "https://www.seapassionyachting.com/",
+  "file": "text/e55eddaf7fa0.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 5959
+ },
+ "https://promo.smart-yacht.com.cy/yacht-rental-limassol/": {
+  "url": "https://promo.smart-yacht.com.cy/yacht-rental-limassol/",
+  "file": "text/8ddf910e5523.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 5794
+ },
+ "https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch": {
+  "url": "https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch",
+  "file": "text/54ee5266c0d0.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 2400
+ },
+ "https://www.straphael.com/": {
+  "url": "https://www.straphael.com/",
+  "file": "text/f0387432ce89.txt",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "chars": 6724
+ },
+ "https://shop.straphael.com/hotel-services/p/day-pass": {
+  "url": "https://shop.straphael.com/hotel-services/p/day-pass",
+  "file": "text/286f3f00c18d.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 1885
+ },
+ "https://agrotourism.com.cy/experiences/wineries/vlassides-winery/": {
+  "url": "https://agrotourism.com.cy/experiences/wineries/vlassides-winery/",
+  "file": "text/69f7cecd2015.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 2
+ },
+ "https://zambartaswineries.com/visit-us/": {
+  "url": "https://zambartaswineries.com/visit-us/",
+  "file": "text/55cdbd212067.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 4975
+ },
+ "https://www.zipline.cy/": {
+  "url": "https://www.zipline.cy/",
+  "file": "text/0f564f5f75d8.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 1316
+ },
+ "https://cvar.severis.org/en/visit/": {
+  "url": "https://cvar.severis.org/en/visit/",
+  "file": "text/c63092d7bd8c.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 4171
+ },
+ "https://thecyprusplanetarium.com/": {
+  "url": "https://thecyprusplanetarium.com/",
+  "file": "text/410b766c028b.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 1621
+ },
+ "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/fairytale-museum/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/fairytale-museum/",
+  "file": "text/79f188d782f2.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3358
+ },
+ "https://hamamomerye.com/packages/": {
+  "url": "https://hamamomerye.com/packages/",
+  "file": "text/6af72be9c475.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2845
+ },
+ "https://hamamomerye.com/": {
+  "url": "https://hamamomerye.com/",
+  "file": "text/fa22fe35dc5e.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6269
+ },
+ "https://lapatsaridingschool.com/": {
+  "url": "https://lapatsaridingschool.com/",
+  "file": "text/0faab124a391.txt",
+  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+ },
+ "https://www.casalepanayiotis.com/m/spa": {
+  "url": "https://www.casalepanayiotis.com/m/spa",
+  "file": "text/6ea939a087a7.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 11126
+ },
+ "https://www.casalepanayiotis.com/": {
+  "url": "https://www.casalepanayiotis.com/",
+  "file": "text/98267a4e14ff.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6393
+ },
+ "https://pittakourisridingclub.com/": {
+  "url": "https://pittakourisridingclub.com/",
+  "file": "text/61a72b09ef16.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 4297
+ },
+ "https://althaea.paphosspa.com/": {
+  "url": "https://althaea.paphosspa.com/",
+  "file": "text/67a15191dfbd.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 6373
+ },
+ "https://www.aphroditehills.com/riding-club/": {
+  "url": "https://www.aphroditehills.com/riding-club/",
+  "file": "text/866a9f0fdb09.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6250
+ },
+ "https://www.aphroditehills.com/golf/academy/": {
+  "url": "https://www.aphroditehills.com/golf/academy/",
+  "file": "text/e4ba4f03c008.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8665
+ },
+ "https://www.aphroditehills.com/golf/academy/pga-national-academy-course/": {
+  "url": "https://www.aphroditehills.com/golf/academy/pga-national-academy-course/",
+  "file": "text/b9a04d2f625b.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 9100
+ },
+ "https://www.capstgeorges.com/spa-day-and-packages/": {
+  "url": "https://www.capstgeorges.com/spa-day-and-packages/",
+  "file": "text/b27dd24018c7.txt",
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://www.capstgeorges.com/golf/": {
+  "url": "https://www.capstgeorges.com/golf/",
+  "file": "text/da5f55aed3f6.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8944
+ },
+ "https://copperfox.cy/": {
+  "url": "https://copperfox.cy/",
+  "file": "text/48895fb1de8d.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 2646
+ },
+ "https://cosmicbowlingpaphos.com/": {
+  "url": "https://cosmicbowlingpaphos.com/",
+  "file": "text/7e25256ee1dc.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 5967
+ },
+ "https://www.cydive.com/": {
+  "url": "https://www.cydive.com/",
+  "file": "text/c71cf617b6d4.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 7004
+ },
+ "https://www.horseridingpaphos.com/": {
+  "url": "https://www.horseridingpaphos.com/",
+  "file": "text/f686757ba9e9.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2231
+ },
+ "https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/": {
+  "url": "https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/",
+  "file": "text/b2d9458f587d.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 3718
+ },
+ "https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/": {
+  "url": "https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/",
+  "file": "text/fd7aeb4ab5e8.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 3953
+ },
+ "https://eleaestate.com/": {
+  "url": "https://eleaestate.com/",
+  "file": "text/376ef5a9bc2e.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 9331
+ },
+ "https://www.fikardoswines.com.cy/bookings/": {
+  "url": "https://www.fikardoswines.com.cy/bookings/",
+  "file": "text/143a448ccba5.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://georgesranchcyprus.com/": {
+  "url": "https://georgesranchcyprus.com/",
+  "file": "text/3adb98d6435e.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2783
+ },
+ "https://georgesranchcyprus.com/ponyclub": {
+  "url": "https://georgesranchcyprus.com/ponyclub",
+  "file": "text/085d51562b8b.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1631
+ },
+ "https://georgesranchcyprus.com/riding_lessons": {
+  "url": "https://georgesranchcyprus.com/riding_lessons",
+  "file": "text/c48b699a047d.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1821
+ },
+ "https://littleden.cy/": {
+  "url": "https://littleden.cy/",
+  "file": "text/df1875e6a1d4.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 1131
+ },
+ "https://www.makarounaswinery.com/visit-2/": {
+  "url": "https://www.makarounaswinery.com/visit-2/",
+  "file": "text/1fcd14c2fcdc.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1556
+ },
+ "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/": {
+  "url": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/",
+  "file": "text/921003196d81.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 28811
+ },
+ "https://www.minthisresort.com/resort/golf-club/": {
+  "url": "https://www.minthisresort.com/resort/golf-club/",
+  "file": "text/c9348dea2400.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 16944
+ },
+ "https://www.minthisresort.com/wellness/": {
+  "url": "https://www.minthisresort.com/wellness/",
+  "file": "text/755002006d91.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 10976
+ },
+ "https://www.nelionwinery.com/": {
+  "url": "https://www.nelionwinery.com/",
+  "file": "text/3c2e690bb135.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8365
+ },
+ "https://paphosplayland.com/": {
+  "url": "https://paphosplayland.com/",
+  "file": "text/018beba0b562.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 1539
+ },
+ "https://www.paphosyachting.com/": {
+  "url": "https://www.paphosyachting.com/",
+  "file": "text/b0cd4397304a.txt",
+  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+ },
+ "https://secretfo.rest/en/the-spa/": {
+  "url": "https://secretfo.rest/en/the-spa/",
+  "file": "text/481afc78909c.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3042
+ },
+ "https://secretfo.rest/en/": {
+  "url": "https://secretfo.rest/en/",
+  "file": "text/aabffe642f98.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 12539
+ },
+ "https://csvgolf.com/the-course/": {
+  "url": "https://csvgolf.com/the-course/",
+  "file": "text/d68147d577ea.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://sterna-winery.com/": {
+  "url": "https://sterna-winery.com/",
+  "file": "text/a8ee9d3e19c7.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://paphosglassbottomboat.com/": {
+  "url": "https://paphosglassbottomboat.com/",
+  "file": "text/f7e955e4b3de.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 4284
+ },
+ "https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf": {
+  "url": "https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf",
+  "file": "text/d2c7736185c0.txt",
+  "status": 200,
+  "type": "application/pdf",
+  "chars": 2477
+ },
+ "https://thalassa.com.cy/": {
+  "url": "https://thalassa.com.cy/",
+  "file": "text/430dc58bd75a.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3217
+ },
+ "https://www.themakersspace.eu/": {
+  "url": "https://www.themakersspace.eu/",
+  "file": "text/56defd3ff611.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 7293
+ },
+ "https://toytowncyprus.com/": {
+  "url": "https://toytowncyprus.com/",
+  "file": "text/3e18d2731f1e.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2399
+ },
+ "https://tsangarideswinery.com/": {
+  "url": "https://tsangarideswinery.com/",
+  "file": "text/70fffc82f153.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 2840
+ },
+ "https://vasilikon.com/winery/": {
+  "url": "https://vasilikon.com/winery/",
+  "file": "text/ce0462df4ca3.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2767
+ },
+ "https://www.tripadvisor.com/Attraction_Review-g5508475-d4267898-Reviews-or180-Vouni_Panayia_Winery-Pano_Panayia_Paphos_District.html": {
+  "url": "https://www.tripadvisor.com/Attraction_Review-g5508475-d4267898-Reviews-or180-Vouni_Panayia_Winery-Pano_Panayia_Paphos_District.html",
+  "file": "text/c705ab2880b6.txt",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ "https://www.wavedancercyprus.com/fireworks-night-cruise/": {
+  "url": "https://www.wavedancercyprus.com/fireworks-night-cruise/",
+  "file": "text/01a56af25fd6.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2839
+ },
+ "https://www.wavedancercyprus.com/bbq-half-day-cruise/": {
+  "url": "https://www.wavedancercyprus.com/bbq-half-day-cruise/",
+  "file": "text/0343a044de79.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1901
+ },
+ "https://www.wavedancercyprus.com/sunset-fireworks-cruise/": {
+  "url": "https://www.wavedancercyprus.com/sunset-fireworks-cruise/",
+  "file": "text/f56a289a6bbc.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1508
+ },
+ "https://www.birdingtourscyprus-bitw.com/about.html": {
+  "url": "https://www.birdingtourscyprus-bitw.com/about.html",
+  "file": "text/5a8edf2f86f4.txt",
+  "error": "URLError(gaierror(-2, 'Name or service not known'))"
+ },
+ "https://www.poseidoncyprus.com/faq/": {
+  "url": "https://www.poseidoncyprus.com/faq/",
+  "file": "text/219cb782a898.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 4337
+ },
+ "https://www.adventuremountainpark.com/": {
+  "url": "https://www.adventuremountainpark.com/",
+  "file": "text/5ef1b4c00060.txt",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "chars": 6599
+ },
+ "https://www.culture.gov.cy/": {
+  "url": "https://www.culture.gov.cy/",
+  "file": "text/839172537b04.txt",
+  "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
+ },
+ "https://www.ekfraseis.com/en/visits": {
+  "url": "https://www.ekfraseis.com/en/visits",
+  "file": "text/302f1fa81a14.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 2255
+ },
+ "https://www.ekfraseis.com/": {
+  "url": "https://www.ekfraseis.com/",
+  "file": "text/68753b1b3657.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 3256
+ },
+ "https://lionspirit.eu/": {
+  "url": "https://lionspirit.eu/",
+  "file": "text/0f751a09fa5d.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 5342
+ },
+ "https://www.pendeliresort.com/": {
+  "url": "https://www.pendeliresort.com/",
+  "file": "text/72f3edc202f4.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 6087
+ },
+ "https://spartipark.com/en/": {
+  "url": "https://spartipark.com/en/",
+  "file": "text/ec2062369182.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 6224
+ },
+ "https://www.troodosobservatory.com/book-your-ticket/": {
+  "url": "https://www.troodosobservatory.com/book-your-ticket/",
+  "file": "text/980656f50335.txt",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ "https://tsiakkaswinery.com/experiences/": {
+  "url": "https://tsiakkaswinery.com/experiences/",
+  "file": "text/50151bcf594b.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 8559
+ },
+ "https://vlassideswinery.com/visits/": {
+  "url": "https://vlassideswinery.com/visits/",
+  "file": "text/00e81bb6130f.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8337
+ },
+ "https://vlassideswinery.com/": {
+  "url": "https://vlassideswinery.com/",
+  "file": "text/0982363acc71.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1830
+ },
+ "https://www.visitcyprus.com/events/month/2027-01/": {
+  "url": "https://www.visitcyprus.com/events/month/2027-01/",
+  "file": "text/4806fca32403.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8384
+ },
+ "https://www.nicosiamarathon.com/": {
+  "url": "https://www.nicosiamarathon.com/",
+  "file": "text/3c8f5df14793.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3940
+ },
+ "https://www.visitcyprus.com/": {
+  "url": "https://www.visitcyprus.com/",
+  "file": "text/1e576ffa511d.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 3708
+ },
+ "https://cyprusmarathon.com/schedule/": {
+  "url": "https://cyprusmarathon.com/schedule/",
+  "file": "text/2ae4f93bbf85.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://www.visitcyprus.com/events/": {
+  "url": "https://www.visitcyprus.com/events/",
+  "file": "text/c0fcb935fa9f.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 8267
+ },
+ "https://weddingincyprusveniz.com/": {
+  "url": "https://weddingincyprusveniz.com/",
+  "file": "text/4457216961be.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 5206
+ },
+ "https://paphosweddingsmadeeasy.com/services/": {
+  "url": "https://paphosweddingsmadeeasy.com/services/",
+  "file": "text/f470ec3fc58d.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 2730
+ },
+ "https://www.marrymecyprus.co.uk/": {
+  "url": "https://www.marrymecyprus.co.uk/",
+  "file": "text/b383c0720ecb.txt",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "chars": 5617
+ },
+ "https://www.bookmyweddingincyprus.com/": {
+  "url": "https://www.bookmyweddingincyprus.com/",
+  "file": "text/614d4da1ca2d.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "chars": 1949
+ },
+ "https://www.cyprusweddingsltd.com/": {
+  "url": "https://www.cyprusweddingsltd.com/",
+  "file": "text/114503915338.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 3235
+ },
+ "https://splendid.com.cy/": {
+  "url": "https://splendid.com.cy/",
+  "file": "text/09f3fb9c4fbd.txt",
+  "status": 202,
+  "type": "text/html",
+  "chars": 1
+ },
+ "https://www.bestofcyprusweddings.com/make-an-enquiry": {
+  "url": "https://www.bestofcyprusweddings.com/make-an-enquiry",
+  "file": "text/25bd18913e1a.txt",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "chars": 1905
  }
 }
