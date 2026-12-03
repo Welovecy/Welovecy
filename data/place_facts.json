@@ -1909,6 +1909,306 @@
      "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/agios-georgios-pegeia-archaeological-site-2/"
     }
    ]
+  },
+  "vasilikon-winery": {
+   "why": "One of western Cyprus's first wineries, in a village of vineyards above the Akamas.",
+   "features": [
+    "Founded in 1993, one of the first wineries in western Cyprus, with 14 hectares of its own vines.",
+    "A tasting room, a small wine museum and a shop.",
+    "Wines include the Xynisteri \"Vasilikon\", the red \"Ayios Onoufrios\" and the rosé \"Einalia\".",
+    "On Route 1 of the official wine routes, Laona and Akamas."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ],
+    [
+     "Time to allow",
+     "About an hour for a tasting (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "sterna-winery": {
+   "why": "A small family winery with old wine caves and a balcony view you won't forget.",
+   "features": [
+    "East of Kathikas village, on the road towards Akourdaleia.",
+    "13 hectares of vines, known for Xynisteri from Kathikas grapes.",
+    "Small natural caves on the land were once used to store wine.",
+    "Guided tastings in Greek, English, Russian and German."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "vouni-panayia-winery": {
+   "why": "Wine made only from Cypriot grapes, at 850 metres, with the whole Paphos district below you.",
+   "features": [
+    "One of the biggest regional wineries, using only local Cypriot grape varieties.",
+    "A cellar tour, a short film and a tasting of zivania with cheese.",
+    "A restaurant and a shop with grape products.",
+    "Wines include the red Plakota and the whites Promara and Alina."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ],
+    [
+     "Altitude",
+     "About 850 m, so it can be cooler than the coast.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "nelion-winery": {
+   "why": "A small valley winery that still makes wine from the rare Moschato grape.",
+   "features": [
+    "Near Praitori on the Diarizos valley wine route, just off the Paphos to Troodos road.",
+    "One of the few wineries using Moschato; its Mavro and Moschato red is sweet and served chilled.",
+    "A tour and tasting of wines from its own vineyards."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    },
+    {
+     "t": "Wine.com.cy: Diarizos valley wineries",
+     "u": "https://wine.com.cy/category/wine-routes/diarizos-valley/"
+    }
+   ]
+  },
+  "oenou-yi-winery": {
+   "why": "A family estate in Omodos with vines climbing to over 1,000 metres.",
+   "features": [
+    "Run by the Vassiliades family, with vineyards between 800 and 1,060 metres.",
+    "Dry stone walls hold the slopes and roses line the rows.",
+    "Local grapes like Xynisteri, Maratheftiko and Yiannoudi alongside international ones.",
+    "Tasting areas with food to go with the wine."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Contact the winery before you go to book a tasting.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Cyprus Mail: Oenou Yi, stone, roses and vines (May 2024)",
+     "u": "https://cyprus-mail.com/2024/05/20/stone-roses-and-vines"
+    }
+   ]
+  },
+  "tsiakkas-winery": {
+   "why": "A stone winery above an amphitheatre of vines in the Pitsilia hills.",
+   "features": [
+    "On the Pitsilia wine route: from Trimiklini take the E806 towards Pelendri; a sign on the left, about 5 km before the village, points up a short track.",
+    "The stone building looks over a vineyard shaped like an amphitheatre.",
+    "Xynisteri, a Grenache rosé, Cabernet Sauvignon and Commandaria, and work to bring back the Yiannoudi grape.",
+    "A shop and a tasting room."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "kyperounda-winery": {
+   "why": "A small, high-quality range from one of the highest wine villages on the island.",
+   "features": [
+    "In Kyperounta village, on the eastern way out towards Chandria.",
+    "A modern winery built into the hillside.",
+    "Wines include Chardonnay, Petritis (a Xynisteri), Cabernet Sauvignon and Shiraz.",
+    "On the Pitsilia wine route."
+   ],
+   "practical": [
+    [
+     "Visits",
+     "Call the winery before you go: the official wine routes guide asks every visitor to phone ahead.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Cyprus Wine Routes guide",
+     "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+    }
+   ]
+  },
+  "agia-moni": {
+   "why": "One of the places where monastic life in Cyprus began, deep in the Paphos hills.",
+   "features": [
+    "About 38 km northeast of Paphos.",
+    "By tradition founded around 300 AD by Agios Nikolaos and Agios Eftychios as a place of prayer.",
+    "A relic and a piece of the Virgin Mary's cloak were kept here until 1754."
+   ],
+   "practical": [
+    [
+     "Visiting",
+     "A working monastery: dress modestly and check it is open before you drive up.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Agia Moni Monastery",
+     "u": "https://www.visitcyprus.com/?p=469367"
+    }
+   ]
+  },
+  "trikoukkia": {
+   "why": "A quiet old monastery in the pines just outside Prodromos.",
+   "features": [
+    "About 2 km from Prodromos, on the road towards Platres.",
+    "Counted among the oldest monasteries in Cyprus, once as well known as Kykkos.",
+    "Restored in 1761; the old church sits in the middle, ringed by monks' cells.",
+    "Its icon of the Virgin, said to be painted by Luke the Evangelist, was prayed to in droughts; it no longer survives."
+   ],
+   "practical": [
+    [
+     "Visiting",
+     "A religious site: dress modestly and check it is open before you go.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "All About Limassol (Official guide of Limassol): Panayia Eleousa Trikoukkiotissa",
+     "u": "https://www.allaboutlimassol.com/en/holy-monastery-of-panayia-eleousa-trikoukkiotissa-prodromos"
+    }
+   ]
+  },
+  "latchi-harbour": {
+   "why": "Where the Akamas begins: fishing boats, seafood and the boats to the Blue Lagoon.",
+   "features": [
+    "One of the island's official fishing shelters and small harbours.",
+    "About 350 boats use it: fishing boats, pleasure craft, port police and small cruise boats.",
+    "The usual start for boat trips to the Blue Lagoon, about 30 to 45 minutes along the coast.",
+    "About 4 km from Polis, 30 to 35 km from Coral Bay and 40 to 45 km from Paphos."
+   ],
+   "practical": [
+    [
+     "Getting there",
+     "By car from Polis in 5 to 10 minutes (estimate).",
+     false
+    ],
+    [
+     "Plans",
+     "The Cyprus Ports Authority has plans to enlarge the harbour; they were put out for public consultation in early 2026.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Fishing shelters and small harbours",
+     "u": "https://www.visitcyprus.com/?p=470875"
+    },
+    {
+     "t": "Cyprus Mail: Ports Authority plan to expand Latchi port (January 2026)",
+     "u": "https://cyprus-mail.com/2026/01/27/ports-authority-unveils-e41-5m-plan-to-expand-latchi-port"
+    },
+    {
+     "t": "Cyprus Mail: Blue Lagoon, where it is and how to get there (October 2026)",
+     "u": "https://cyprus-mail.com/blue-lagoon-cyprus-where-it-is-how-to-get-there-and-what-to-expect"
+    }
+   ]
+  },
+  "akamas-blue-lagoon": {
+   "why": "Turquoise water off a wild, roadless coast. Most people arrive by boat and swim straight off it.",
+   "features": [
+    "A sheltered bay on the north coast of the Akamas, between the Baths of Aphrodite and Fontana Amorosa.",
+    "Boats from Latchi take about 30 to 45 minutes; there is no road for ordinary cars.",
+    "Nothing on shore: no beach bar, toilets, shade or sunbeds.",
+    "Part of the protected Akamas, in the Natura 2000 network.",
+    "Not the same place as the Blue Lagoon at Cape Greco, near Ayia Napa."
+   ],
+   "practical": [
+    [
+     "On foot",
+     "About 6 km each way from the Baths of Aphrodite car park on a rough, shadeless track. Start early and carry plenty of water.",
+     false
+    ],
+    [
+     "By 4x4",
+     "The coastal track is rough; many hire contracts exclude unpaved roads.",
+     false
+    ],
+    [
+     "Season",
+     "Mainly May to October. Wind can cancel boat trips.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Cyprus Mail: Blue Lagoon, where it is and how to get there (October 2026)",
+     "u": "https://cyprus-mail.com/blue-lagoon-cyprus-where-it-is-how-to-get-there-and-what-to-expect"
+    }
+   ]
+  },
+  "limassol-old-port": {
+   "why": "The old heart of the city, now walkways, cafés and fishing boats beside the castle.",
+   "features": [
+    "Pedestrian walkways and cafés along the water.",
+    "The Main Pier was built in 1881 and was where passengers came and went.",
+    "It was Limassol's main port until the New Port opened in 1973; since the 1980s it has been for small boats and fishing.",
+    "The Limassol tourist information office is here, and the Medieval Castle is a short walk away."
+   ],
+   "practical": [
+    [
+     "Opening hours",
+     "Open area.",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Limassol Tourism Development and Promotion Company: City route",
+     "u": "https://www.limassoltourism.com/city-route-limassol/"
+    }
+   ]
   }
  }
 }
