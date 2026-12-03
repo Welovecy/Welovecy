@@ -1,17 +1,20 @@
 ---
-title: "First snow of the season on Troodos"
-summary: "Snow fell on the highest peaks overnight from 30 November, and forecasters expect more sleet or snow there this week."
+title: "More snow possible on Troodos this weekend"
+summary: "Forecasters expect sleet or snow on the highest peaks on Thursday and again over the weekend, with frost at night and temperatures below normal for December."
 status: developing
 category: weather
 regions: [troodos]
 places: [troodos-square]
-who: "If you're thinking of a day in the mountains this week."
+who: "If you're planning a day in the mountains between now and Sunday."
 published: "2026-12-01T17:40:00+02:00"
-updated: "2026-12-01T17:40:00+02:00"
-expires: "2026-12-06T23:59:00+02:00"
+updated: "2026-12-03T08:00:00+02:00"
+expires: "2026-12-07T12:00:00+02:00"
 image: /img/explore/feature-snow.jpg
 alt: "Deep snow under the pine trees on Troodos, with a clear blue sky"
 sources:
+  - t: "Cyprus Mail: rainy weather, thunderstorms and snow as low pressure system still in region"
+    u: "https://cyprus-mail.com/2026/12/03/rainy-weather-thunderstorms-and-snow-as-low-pressure-system-still-in-region"
+    date: "2026-12-03"
   - t: "Sigmalive: first snow falls in Troodos"
     u: "https://en.sigmalive.com/first-snow-falls-in-troodos-as-argos-brings-rain-and-storms-across-cyprus/"
     date: "2026-12-01"
@@ -25,12 +28,12 @@ related:
     h: /places/troodos-square
   - t: "Weather across Cyprus"
     h: /weather
-caption: "First snow of the season on Troodos ❄️ It fell on the peaks overnight from 30 November, and more sleet or snow is forecast up there this week. Heading up? Here's what to know before you go."
+caption: "More snow could fall on Troodos this weekend ❄️ Sleet or snow is possible on the peaks today and again on Saturday and Sunday, with frost at night. Going up? Check the forecast that morning and take it slow on the mountain roads."
 ---
-The season's first snow arrived on the Troodos peaks overnight from Monday 30 November into Tuesday 1 December, as storm Argos brought rain and thunderstorms across the island.
+The low pressure that brought the first snow of the season is still with us. Sleet or snow is possible on the highest Troodos peaks on Thursday 3 December, and the wet spell carries on through the weekend, with more snow or sleet expected on Troodos.
 
-The Department of Meteorology expects sleet or snow on the highest peaks again on Wednesday, and possibly through Thursday and Friday. Up in the highest mountains, daytime highs sit around 8 to 9°C and nights drop to about 3 to 4°C, with frost possible early in the morning. A colder spell is expected next week, though forecasters say its scale isn't clear yet.
+It's cold up there. Daytime highs on the highest peaks sit around 6°C, and on Thursday night it drops to about 1°C, with frost. Down on the coast and inland, expect around 18°C by day and 8 to 10°C at night. Showers and isolated thunderstorms, some with hail, are likely on Thursday and Friday, and temperatures dip again on Saturday, staying below the usual for December.
 
 ## What it means for you
 
-It's a good week to see the first snow, but this is a light early fall on the peaks, not a ski season start. Bring warm layers, check the forecast on the morning you go, and drive carefully on the mountain roads. Buses to Troodos Square run only a few times a day, so check the times first.
+A weekend trip to see the snow is possible, but these are light falls on the peaks, not a ski day. Wear warm layers and good shoes, watch for ice on the roads early and late, and check the forecast on the morning you go. Buses to Troodos Square are few, so check the times first.
