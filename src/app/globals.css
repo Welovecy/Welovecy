@@ -2054,4 +2054,4 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .th-tile .th-line{font:400 12px/1.25 var(--body);color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.th-tile{transition:none}.th-tile:active{transform:none}}
 @media (min-width:900px){.home-below>.th-sec{grid-column:1/-1}.th-row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));overflow:visible;margin:0;padding:0}.th-row li{flex:none}}
-.wed-plan-links{padding:0 16px 14px;margin-top:-4px}
+.wed-links.wed-plan-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;padding:0 16px 14px;margin-top:-4px}
