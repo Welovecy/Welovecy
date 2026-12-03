@@ -42,7 +42,7 @@ const KINDS = ["beach", "sight", "family", "activity", "nature", "info", "eat", 
 export const TOOLS = [
   {
     name: "find_places",
-    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
+    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, village makers (halloumi, pottery, lace, honey, icons, olive oil, sweets: query 'makers' or the craft), tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
     input_schema: {
       type: "object",
       properties: {
@@ -273,6 +273,8 @@ function near(_ll: LL, d: number) {
   return { distance: fmtD(d), getting_there: walk };
 }
 
+/** Words that mean "show me the village makers" rather than a name. */
+const MAKER_WORDS = ["maker", "craft", "hands on", "handmade", "workshop", "artisan", "traditional", "demonstration", "authentic"];
 function findPlaces(a: Args) {
   const q = norm(S(a.query));
   const kind = S(a.kind);
@@ -289,8 +291,8 @@ function findPlaces(a: Args) {
   }
   for (const r of POIS) {
     if (!want(r.k) || (area && r.d !== area) || (indoor && !isIndoor(r.cat))) continue;
-    const s = Math.max(score(r.n, q), ...(r.alt ? r.alt.split(";").map((x) => score(x, q)) : [0])) || (q && r.cat && norm(r.cat).includes(q) ? 20 : 0) || (q && r.tw && norm(r.tw).includes(q) ? 15 : 0);
-    if (s) out.push({ n: r.n, kind: r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.k === "beach" && r.bf ? "Blue Flag 2026" : "", r.k === "beach" && r.sf ? `${r.sf}` : "", r.k === "beach" && r.fac?.length ? `facilities: ${r.fac.join(", ")}` : "", r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
+    const s = Math.max(score(r.n, q), ...(r.alt ? r.alt.split(";").map((x) => score(x, q)) : [0])) || (q && r.cat && norm(r.cat).includes(q) ? 20 : 0) || (q && r.tw && norm(r.tw).includes(q) ? 15 : 0) || (q && r.maker && (MAKER_WORDS.some((w) => q.includes(w)) || norm(`${r.desc ?? ""} ${(r.offers ?? []).map((o) => `${o.n} ${o.line}`).join(" ")}`).includes(q)) ? 18 : 0);
+    if (s) out.push({ n: r.n, kind: r.maker ? "village maker" : r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.k === "beach" && r.bf ? "Blue Flag 2026" : "", r.k === "beach" && r.sf ? `${r.sf}` : "", r.k === "beach" && r.fac?.length ? `facilities: ${r.fac.join(", ")}` : "", r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.offers?.length ? `things to do: ${r.offers.map((o) => [o.n, o.len].filter(Boolean).join(" ")).join("; ")}` : "", r.maker ? "visits mostly by request: call first" : "", r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
   }
   for (const b of indoor ? [] : BUSINESSES) {
     const k = isStay(b) ? "stay" : b.g === "night" ? "night" : "eat";

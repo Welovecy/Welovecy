@@ -23,12 +23,16 @@ const D: Partial<Record<AroundKind | "stay", string>> = {
 /** Old letter badges ("H", "E", "B") mapped to the kind glyph that replaces them. */
 export const MONO_KIND: Record<string, AroundKind> = { B: "beach", H: "stay", E: "eat", N: "night", S: "sight", "+": "pharmacy" };
 
-export function KindIcon({ k, size = 40 }: { k: AroundKind; size?: number }) {
+/** A clay pot, for village makers and hands-on crafts. */
+const MAKER = "M9 3h6M10 3v3C7 7 5 9.5 5 13a7 7 0 0 0 14 0c0-3.5-2-6-5-7V3M6.5 15h11";
+const MAKER_C = "#B4652E";
+
+export function KindIcon({ k, size = 40, maker = false }: { k: AroundKind; size?: number; maker?: boolean }) {
   const K = KINDS[k];
   return (
-    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: K.c, width: size, height: size }}>
+    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: maker ? MAKER_C : K.c, width: size, height: size }}>
       <svg viewBox="0 0 24 24" width={size * 0.5} height={size * 0.5} fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-        <path d={D[k] ?? D.info!} />
+        <path d={maker ? MAKER : D[k] ?? D.info!} />
       </svg>
     </span>
   );

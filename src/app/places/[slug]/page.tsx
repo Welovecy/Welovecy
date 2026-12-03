@@ -104,9 +104,9 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
       {linked.length ? (
         <section className="wrap dwrap" aria-labelledby="h-here">
           <div className="dsec">
-            <h2 id="h-here" className="dsec-h">{linked.every((r) => r.k === "nature") ? "Walks from here" : "Walks and more here"}</h2>
+            <h2 id="h-here" className="dsec-h">{linked.every((r) => r.k === "nature") ? "Walks from here" : linked.every((r) => r.maker) ? "Makers in the village" : linked.some((r) => r.maker) ? "Makers, walks and more" : "Walks and more here"}</h2>
             <ul className="nlist">{linked.map((r) => (
-              <li key={r.i}><Link href={`/listing/${r.i}`} className="nrow"><KindIcon k={r.k} size={40} /><span className="nrow-t"><b>{r.n}</b><small>{[r.len, r.time, r.shape, r.grade ? `grade ${r.grade} of 3` : ""].filter(Boolean).join(" · ")}</small></span></Link></li>
+              <li key={r.i}><Link href={`/listing/${r.i}`} className="nrow"><KindIcon k={r.k} size={40} maker={!!r.maker} /><span className="nrow-t"><b>{r.n}</b><small>{(r.maker ? [r.cat, r.hrs && r.hrs.length < 40 ? r.hrs : ""] : [r.len, r.time, r.shape, r.grade ? `grade ${r.grade} of 3` : ""]).filter(Boolean).join(" · ")}</small></span></Link></li>
             ))}</ul>
           </div>
         </section>

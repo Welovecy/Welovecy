@@ -2297,7 +2297,8 @@
      "u": "https://www.openstreetmap.org/node/6773607685"
     }
    ],
-   "hrs": "Wednesday to Sunday 10:00 to 15:00, closed Monday and Tuesday (Larnaka Tourism Board)"
+   "hrs": "Wednesday to Sunday 10:00 to 15:00, closed Monday and Tuesday (Larnaka Tourism Board)",
+   "place": "kato-drys"
   },
   {
    "i": "att-kato-drys-rural",
@@ -2326,7 +2327,8 @@
      "t": "Location: OpenStreetMap contributors",
      "u": "https://www.openstreetmap.org/node/9435943539"
     }
-   ]
+   ],
+   "place": "kato-drys"
   },
   {
    "i": "att-lefkara-museum",
