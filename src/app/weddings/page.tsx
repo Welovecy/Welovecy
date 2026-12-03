@@ -252,7 +252,7 @@ export default function Weddings() {
                     <span className="ios-row-t"><strong>{p.n}</strong><span>{p.base} · {p.what}</span></span>
                   </div>
                   <div className="wed-links wed-plan-links">
-                    {p.ph ? <a className="pill-btn press ghost" href={`tel:${p.ph.replace(/\s/g, "")}`}>Call {p.ph}</a> : null}
+                    {p.ph ? <a className="pill-btn press ghost" href={`tel:${p.ph.replace(/\s/g, "")}`}>Call</a> : null}
                     <a className="pill-btn press ghost" href={p.web} target="_blank" rel="noopener noreferrer">Website ↗</a>
                   </div>
                 </li>
