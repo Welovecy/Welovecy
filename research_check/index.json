@@ -184,7 +184,7 @@
   "file": "text/c1bc5ed4958c.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8344
+  "chars": 8333
  },
  "https://www.astronomycyprus.eu/": {
   "url": "https://www.astronomycyprus.eu/",
@@ -912,353 +912,180 @@
   "type": "text/html;charset=utf-8",
   "chars": 1905
  },
- "render:https://theonecy.com/experience/sunset-yacht-party": {
-  "url": "https://theonecy.com/experience/sunset-yacht-party",
-  "file": "text/42156dccb2c6.txt",
+ "render:https://weddingincyprusveniz.com/": {
+  "url": "https://weddingincyprusveniz.com/",
+  "file": "text/1b3bf9b85b48.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://theonecy.com/assets/sunset-yacht-party-BGoPPMxs.jpg",
-   "https://theonecy.com/assets/sunset-yacht-party-1-CyFxn0Vx.jpg",
-   "https://theonecy.com/assets/sunset-yacht-party-2-CWHlE7vn.jpg",
-   "https://theonecy.com/assets/sunset-yacht-party-3-BTaPCQcf.jpg",
-   "https://theonecy.com/assets/sunset-yacht-party-4-bz7wkID8.jpg"
+   "https://weddingincyprusveniz.com/wp-content/uploads/2018/03/flower-element.svg",
+   "https://weddingincyprusveniz.com/wp-content/uploads/2018/03/ornament-separator.svg",
+   "https://weddingincyprusveniz.com/wp-content/uploads/2018/03/frame-element-green.svg",
+   "https://weddingincyprusveniz.com/wp-content/uploads/2020/05/cropped-2016-07-08_15h33_14-2-1.png",
+   "https://weddingincyprusveniz.com/wp-content/uploads/2020/05/decoras-1-315x436.jpg"
   ],
   "links": [],
-  "chars": 2058
+  "chars": 4865
  },
- "render:https://blackpearlyacht.cy/": {
-  "url": "https://blackpearlyacht.cy/",
-  "file": "text/a94e5e37e7df.txt",
-  "rendered": true,
-  "status": 520,
-  "imgs": [],
-  "links": [],
-  "chars": 969
- },
- "render:https://www.bluediamondlatchi.com/": {
-  "url": "https://www.bluediamondlatchi.com/",
-  "file": "text/6926ba8150ac.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bluediamondlatchi.com/\nCall log:\n  - navigating to \"https://www.bluediamondlatchi.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://crystalsealatchi.com/": {
-  "url": "https://crystalsealatchi.com/",
-  "file": "text/286e906c4a43.txt",
+ "render:https://paphosweddingsmadeeasy.com/services/": {
+  "url": "https://paphosweddingsmadeeasy.com/services/",
+  "file": "text/f0ef36fa8190.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://horizons-cdn.hostinger.com/1e125844-4fa9-4b2e-8208-26f5a3cef994/e5b0ceb6b1088e6fa9d268c2a3e96c08.jpg",
-   "https://horizons-cdn.hostinger.com/1e125844-4fa9-4b2e-8208-26f5a3cef994/bf1e5b5deaee16fc2551af8f1952fc99.jpg",
-   "https://horizons-cdn.hostinger.com/1e125844-4fa9-4b2e-8208-26f5a3cef994/47a1cc1f6971536beeb071c2453b9694.jpg",
-   "https://horizons-cdn.hostinger.com/1e125844-4fa9-4b2e-8208-26f5a3cef994/f02f081ac2c062af1476cce15a7fae01.jpg",
-   "https://horizons-cdn.hostinger.com/1e125844-4fa9-4b2e-8208-26f5a3cef994/569b2d12218d7bc385ddd0369ba3ecda.jpg"
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/01/Paphos-Weddings-MADE-EASY-logo.png",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/wedding-services.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2020/01/6.-Services-everything-you-need-for-you-perfect-day.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/wedding-services-bride.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2020/01/same-sex.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2020/01/finishing-touches.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2022/12/wedding-celebrant.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/entertainment.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/stag-and-hen-button-1.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/photography-video.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2022/12/29.-Services-middle-2nd.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/the-wedding-stop.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/civil-wedding.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/dj-button-1.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/church-weddings.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/02/kiss-bw.jpg",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/01/facebook.png",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2018/01/instagram.png",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2023/11/whatasapp.png",
+   "https://paphosweddingsmadeeasy.com/wp-content/uploads/2024/09/Youtube_logo.png",
+   "https://paphosweddingsmadeeasy.com/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png"
+  ],
+  "links": [],
+  "chars": 1357
+ },
+ "render:https://www.marrymecyprus.co.uk/": {
+  "url": "https://www.marrymecyprus.co.uk/",
+  "file": "text/36360f95e2d7.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fmmc-logo.png&w=256&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2F938_DSC_9229.jpg&w=1920&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fozea%2FOZEA%2FAT-43.webp&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fliopetro%2Fliopetro-couple-sunset-ancient-church.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Felea-estate%2Felea-estate-couple-first-dance-lights.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2Flchateau-couple-kiss-villa-front.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvasilias-nikoklis-inn%2Fvasilias-nikoklis-inn-courtyard-couple-portrait.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2Flchateau-couple-vintage-convertible.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fminthis-hills%2Fminthis-hills-ceremony-arch-kiss.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvasilias-nikoklis-inn%2Fvasilias-nikoklis-inn-couple-field-portrait.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2F938_DSC_9229.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fliopetro%2Fliopetro-couple-sunset-ancient-church.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Felea-estate%2Felea-estate-couple-first-dance-lights.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2Flchateau-couple-kiss-villa-front.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvasilias-nikoklis-inn%2Fvasilias-nikoklis-inn-courtyard-couple-portrait.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2Flchateau-couple-vintage-convertible.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fminthis-hills%2Fminthis-hills-ceremony-arch-kiss.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvasilias-nikoklis-inn%2Fvasilias-nikoklis-inn-couple-field-portrait.jpg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fcouple-sunset-silhouette-cliff.jpeg&w=640&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Flchateau%2Flchateau-reception-villa-festoons-wide.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fozea%2FOZEA%2FAT-39.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Falassos%2Falassos-ceremony-aisle-ocean-pillars.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fdecor-collection%2Foversized-square-white-flower-frame-behind-a-head-table-dressed-in-dense-g24-0538.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fdecor-collection%2Fa-lush-colorful-flower-arch-crowns-an-aisle-edged-continuously-with-flow-g35-0090.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fdecor-weddings%2Fwhite-florals-and-silver-at-alassos%2Fg09-0496.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvenue-packages%2Fvasilias%2Fvasilias-photo-2026-08-26-08-32-16-4-1.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fvenue-packages%2Fkefalos%2Fkefalos-photo-2026-09-01-21-36-09-1.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Fcoral-beach%2Fcoral-beach-ceremony-underway-guests-drapes.webp&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8",
+   "https://www.marrymecyprus.co.uk/_next/image?url=%2Fimages%2Felea-estate%2Felea-estate-couple-sunset-portrait.jpg&w=3840&q=75&dpl=dpl_24EmPjtSpZ53avpjkS3wRJV3HYF8"
   ],
   "links": [
-   "https://wa.me/35797941901?text=Hello%20Crystal%20Sea%2C%20I%20would%20like%20to%20book%20a%20boat%20trip%20to%20Blue%20Lagoon.%20Please%20send%20me%20availability%20for%20private%20boat%20tours%20or%20daily%20cruises.",
-   "https://wa.me/35797941901?text=Hello%20Crystal%20Sea%2C%20I'm%20interested%20in%20a%20private%20boat%20experience.%20I%20would%20like%20more%20information%20about%20availability%2C%20duration%20and%20pricing.",
-   "tel:+35797941901",
-   "mailto:crystalsealatsi@gmail.com"
+   "tel:07557676250",
+   "tel:+35726323209",
+   "tel:+35799512309",
+   "mailto:sales@marrymecyprus.co.uk",
+   "mailto:orders@marrymecyprus.co.uk"
   ],
-  "chars": 4135
+  "chars": 5230
  },
- "render:https://latchicharters.com/": {
-  "url": "https://latchicharters.com/",
-  "file": "text/a6ef71505b7b.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://latchicharters.com/\nCall log:\n  - navigating to \"https://latchicharters.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://larnacanapacruises.com/private-boat-charters/": {
-  "url": "https://larnacanapacruises.com/private-boat-charters/",
-  "file": "text/b4bc6de511fd.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://larnacanapacruises.com/private-boat-charters/\nCall log:\n  - navigating to \"https://larnacanapacruises.com/private-boat-charters/\", waiting un"
- },
- "render:https://larnacanapacruises.com/": {
-  "url": "https://larnacanapacruises.com/",
-  "file": "text/83dbd8b8a4c7.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://larnacanapacruises.com/\nCall log:\n  - navigating to \"https://larnacanapacruises.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.paphosyachting.com/": {
-  "url": "https://www.paphosyachting.com/",
-  "file": "text/59471d0e6e75.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.paphosyachting.com/\nCall log:\n  - navigating to \"https://www.paphosyachting.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://alluredreamstables.cy/": {
-  "url": "https://alluredreamstables.cy/",
-  "file": "text/0fdcb61b1d1f.txt",
-  "rendered": true,
-  "status": 404,
-  "imgs": [
-   "https://tilda.ws/img/logo404.png"
-  ],
-  "links": [],
-  "chars": 105
- },
- "render:https://lapatsaridingschool.com/": {
-  "url": "https://lapatsaridingschool.com/",
-  "file": "text/02d99084c49b.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://lapatsaridingschool.com/\nCall log:\n  - navigating to \"https://lapatsaridingschool.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://littleden.cy/": {
-  "url": "https://littleden.cy/",
-  "file": "text/c6ad3396bd9e.txt",
+ "render:https://www.bookmyweddingincyprus.com/": {
+  "url": "https://www.bookmyweddingincyprus.com/",
+  "file": "text/9f8ac1092717.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689d9f0ffc9f41df429bdc20_IconOnly_Transparent_NoBuffer-p-500.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a6b_81f9ae4e27a79b502b5894e9ee455b42_Instagram-social-icon.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a6d_8f7300ff4608dd615ef824ab0add9109_Facebook-social-icon.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68921af02e2e9ebb49cbbc0b_883e3e822b440adaa33b5743888a6612_HeroiconsDevicePhoneMobile.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edad3eb2825c1043a8_3D625FEC-3DAE-47AD-A663-79F000014B57.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ed4bfe3cb9120d559b_9D9D8160-A478-4236-8E6D-11A0CA5C2206.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edda3281675193a94f_E0587458-4ECE-4C9B-9EEA-FAFB94F9BF75.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ec335faa68c394965f_E83BD6AA-0487-4941-A3E0-48A20F08E6E9.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ed30f8f1331f42b220_CAF8A82D-A765-4E7B-8631-CAA5E18F5052.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ec99215259efb41f09_F0FCF6A1-DE44-4D6B-8BF2-1DE66BBDDF45.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edf1e9894dbb0e4d92_D0DE5CB1-CBA8-465A-93A7-3E1202D242CE.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edd663ab30785e0bed_BC0680F8-2056-4EAD-B726-33F21552C159.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689223adaf739e1f3b76ade1_ca64c25532ba8f18e9bbc2059bcd4a6e.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689220486e6bc64e6d76498e_2030d464618e5752f6428cae07bed61e.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68921af02e2e9ebb49cbbc07_61b873ec5894075fd829e68cf46530cb_HeroiconsSparkles.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f7f5455d1278bd2447a9_043aea0521fe18ccf51ff15f11ec48a5_Arrow-Primary.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68922531af739e1f3b77524a_0e0877967fa10d156d1288189b44e38c-p-1600.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6892827f969bcbebf3fe3f3d_classes%20pic-p-1600.jpg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68928229051701d30eda3f82_b-day%20pic-p-1600.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6899036d8b1172255f02aab3_address-location-icon.png",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a70_5ab22513d55ac486f0b10b0483814aa0_envelope-3.svg",
-   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ab9569fa3e1bbeae76_e29fa28038526ca439f064d8086fd858_Arrow-Dark.svg"
+   "https://static.wixstatic.com/media/632bee_883241007d2b4c7099b1ffe6b055a233~mv2.jpg/v1/fill/w_980,h_1284,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/632bee_883241007d2b4c7099b1ffe6b055a233~mv2.jpg",
+   "https://static.wixstatic.com/media/632bee_4115bd5a572a4ab7ba53d13be20c73b5~mv2.jpg/v1/fill/w_378,h_481,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2025-9-18-Courtney%2BAlex-wedding-536.jpg",
+   "https://static.wixstatic.com/media/632bee_da1c440f902c4ccc9c433018129ca389~mv2.jpg/v1/fill/w_1280,h_915,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/632bee_da1c440f902c4ccc9c433018129ca389~mv2.jpg",
+   "https://static.wixstatic.com/media/632bee_fd9573afd59b4938a0184b12a424ab85~mv2.jpg/v1/fill/w_370,h_487,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_8464.jpg",
+   "https://static.wixstatic.com/media/632bee_afc965f1a3944668bf18d90bb81a56a2~mv2.png/v1/fill/w_144,h_232,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo.png"
   ],
   "links": [
-   "tel:+35796793543"
+   "mailto:beth@bookmyweddingincyprus.com",
+   "tel:0035799104241"
   ],
-  "chars": 1076
+  "chars": 1839
  },
- "render:https://www.logiccastle.com/": {
-  "url": "https://www.logiccastle.com/",
-  "file": "text/777bf8356cac.txt",
+ "render:https://www.cyprusweddingsltd.com/": {
+  "url": "https://www.cyprusweddingsltd.com/",
+  "file": "text/1f37e0178b0e.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "http://logiccastle.com/g4.png",
-   "http://logiccastle.com/soc_fb.png",
-   "http://logiccastle.com/soc_in.png",
-   "http://logiccastle.com/soc_tr.png",
-   "http://logiccastle.com/flag_en.png",
-   "http://logiccastle.com/flag_gr.png",
-   "http://logiccastle.com/menu.png",
-   "http://logiccastle.com/escape_games_logiccastle.jpg",
-   "http://logiccastle.com/g1.png",
-   "http://logiccastle.com/g2.png",
-   "http://logiccastle.com/g3.png",
-   "http://logiccastle.com/g5.png",
-   "http://logiccastle.com/cont/ora.png",
-   "http://logiccastle.com/kulcs.png",
-   "http://logiccastle.com/img/rooms-01.svg",
-   "http://logiccastle.com/img/rooms-02.svg",
-   "http://logiccastle.com/img/rooms-03.svg",
-   "http://logiccastle.com/img/rooms-04.svg",
-   "http://logiccastle.com/voucher_promo_index.jpg",
-   "http://logiccastle.com/voucher_promo.png",
-   "http://logiccastle.com/tripadvisor.png",
-   "http://logiccastle.com/google.png",
-   "https://www.tripadvisor.com/img/cdsi/img2/branding/v2/Tripadvisor_lockup_horizontal_secondary_registered-11900-2.svg",
-   "http://logiccastle.com/TC_2021_L_SAND_BG_CMYK-01_w.png",
-   "http://logiccastle.com/tc_2022.png",
-   "http://logiccastle.com/tc_2023.png",
-   "http://logiccastle.com/tc_2024.png",
-   "http://logiccastle.com/tc_2025.jpg"
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/b0921a42-2a52-4df7-916e-ad67f04a4f9b/Logo+-+Cyprus+Weddings+Ltd+-+Big.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/5928939f-014b-4ed7-97f5-1764367d4be2/Ell+%26+George-369.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/7344afbf-0b11-4fcf-a020-7e543d2974f1/Amanda+%26+Mark-715.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/0d9f6fee-6f6b-435a-be04-5543173049b5/Lindsey+%26+Shane-682.jpg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/b3d29bee-464d-40b8-8b90-6c00c773d09c/Emma+%26+Will-463.jpg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/f31927ff-48b8-4847-a8d9-417f22e053df/Shawny%26Dale-KellyPhoto-573.jpg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/69663bb19f5e3f6a1d619614/b01d30c1-fe4f-45e1-9137-ace496481448/Logo+-+Cyprus+Weddings+Ltd+-+Big.png?format=300w"
   ],
   "links": [],
-  "chars": 8402
+  "chars": 3049
  },
- "render:https://www.bricks4kidz.com.cy/": {
-  "url": "https://www.bricks4kidz.com.cy/",
-  "file": "text/38c98ecead6f.txt",
+ "render:https://splendid.com.cy/": {
+  "url": "https://splendid.com.cy/",
+  "file": "text/55936013e8db.txt",
   "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bricks4kidz.com.cy/\nCall log:\n  - navigating to \"https://www.bricks4kidz.com.cy/\", waiting until \"networkidle\"\n"
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://splendid.com.cy/\nCall log:\n  - navigating to \"https://splendid.com.cy/\", waiting until \"networkidle\"\n"
  },
- "render:https://www.troodosobservatory.com/book-your-ticket/": {
-  "url": "https://www.troodosobservatory.com/book-your-ticket/",
-  "file": "text/49fd4f8112d4.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.troodosobservatory.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 274
- },
- "render:https://www.troodosobservatory.com/": {
-  "url": "https://www.troodosobservatory.com/",
-  "file": "text/7f3da58ec7c4.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.troodosobservatory.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 274
- },
- "render:https://thecyprusplanetarium.com/visit": {
-  "url": "https://thecyprusplanetarium.com/visit",
-  "file": "text/ba2e3344ec76.txt",
+ "render:https://www.bestofcyprusweddings.com/make-an-enquiry": {
+  "url": "https://www.bestofcyprusweddings.com/make-an-enquiry",
+  "file": "text/8d3269198e86.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://thecyprusplanetarium.com/assets/tcp-logo-inverted-Bc1Nw76g.png",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/3cef6ace-8314-418e-854d-2b459019217c/dome-shows.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/0c89f0ae-a059-453c-a464-515feb6a0edb/gift-shop.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/f83917cb-58d7-44c6-9b69-b7a4fbbbcaa4/virtual-reality.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/deba30fb-a5ca-4307-8747-6a7878c02b4c/planet-cafe.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/66c1277b-4f63-4526-b877-126f1b39506d/observation.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/13891397-b196-4b4f-8ba0-2a36852f7ae5/helioscope.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/fc595d8c-099e-4a48-aed4-476af01d090b/gyroscope.jpg"
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1644930724585-01WSCOOABXANOQYUHEDG/unsplash-image-w4bp40RJZ9M.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/c1bec8ff-bc6f-4340-a58a-ef980be1076a/Award.png?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1623237853786-4NSEQC7AYVVILDDTCSA0/2021+Local+Rounds+Winner+Badge+%281%29.png?format=500w"
   ],
   "links": [
-   "tel:+35722278700",
-   "mailto:info@planetariumcyprus.com"
+   "mailto:bestofcyprusweddings@outlook.com"
   ],
-  "chars": 2204
+  "chars": 1939
  },
- "render:https://www.astronomycyprus.eu/": {
-  "url": "https://www.astronomycyprus.eu/",
-  "file": "text/c59cfa9ae77d.txt",
+ "render:https://www.bestofcyprusweddings.com/": {
+  "url": "https://www.bestofcyprusweddings.com/",
+  "file": "text/64310cb73cc1.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://www.astronomycyprus.eu/images/index-page/earthrise.jpg",
-   "https://www.astronomycyprus.eu/images/facebook_logo.jpg",
-   "https://www.astronomycyprus.eu/images/instagram_logo.jpg",
-   "https://www.astronomycyprus.eu/images/youtube_logo.jpg",
-   "https://www.astronomycyprus.eu/images/tripadvisor.JPG",
-   "https://www.astronomycyprus.eu/images/science-cafe/kition-science-cafe-images-2026/science-cafe-24-november-2026.jpg",
-   "https://www.astronomycyprus.eu/images/public-events/december-2026/science-0+-2026-poster.jpg",
-   "https://www.astronomycyprus.eu/images/CustomizedProgramCall99991111.jpg",
-   "https://www.astronomycyprus.eu/images/kition-astronomer-index.jpg",
-   "https://www.astronomycyprus.eu/images/capital-tv-cyprus.jpg",
-   "https://www.astronomycyprus.eu/images/emeis-ki-o-kosmos-mas.jpg",
-   "https://www.astronomycyprus.eu/images/wsw/wsw2025/wsw2025-podcast.JPG",
-   "https://www.astronomycyprus.eu/images/wsw/wsw2026/Save%20the%20date%20WSW%20-%202026-Cyprus.png",
-   "https://www.astronomycyprus.eu/images/wiki-expo/wiki-expo-cyprus-2026-george-troullias-the-next-frontier-of-capital.jpg",
-   "https://www.astronomycyprus.eu/images/nasa-space-apps/nasa-space-apps-poster-2026.jpg",
-   "https://www.astronomycyprus.eu/images/astronomy-courses.jpg",
-   "https://www.astronomycyprus.eu/images/AstronomylAcademySummerEn.jpg",
-   "https://www.astronomycyprus.eu/images/summer-school.jpg",
-   "https://www.astronomycyprus.eu/docs/read-the-sky/Read-The-Sky.jpg",
-   "https://www.astronomycyprus.eu/docs/the-sky-is-alive/ENGLISH/SkyIsAlivePoster_FullText.jpg",
-   "https://www.astronomycyprus.eu/images/educational-courses/my-first-telescope/my-first-telescope.jpg",
-   "https://www.astronomycyprus.eu/images/summer-school-index.jpg",
-   "https://www.astronomycyprus.eu/images/NextEventCall99991111.jpg",
-   "https://www.astronomycyprus.eu/images/perseids/report-a-fireball.jpg",
-   "https://clearoutside.com/forecast_image_large/34.86/33.58/forecast.png",
-   "https://www.astronomycyprus.eu/images/gift-shop/visit-our-gift-shop-here.jpg",
-   "https://www.astronomycyprus.eu/images/gift-shop/visit-our-kition-online-shop.jpg",
-   "https://www.astronomycyprus.eu/images/quiz.jpg",
-   "https://www.astronomycyprus.eu/images/star-chart.jpg",
-   "https://www.moonmodule.com/cs/dm/s.gif"
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/404da4ff-97e5-4b1a-a7c0-93e79d492368/Front+Page.jpeg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/34c6f08c-23e2-4984-a09e-b7abb4665fb4/girls.webp?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/769fe193-54b6-41d2-9efe-da7ad8bb218f/Naomi+Liopetro.png?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795949077605-5PR1XG5ZI5O6784V8HZW/anassa+beach.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795945772701-XINLGB5BCZ3DFWTEQF59/Liopetro%2Bweddings%2Bin%2BCyprus%2B%28584%29.webp?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859496771-FBCNTKG1HJSMCN21T7WN/cover.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859205279-DGCESEEZRIU8X1G7W3I7/Coral+Residence.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859293689-BUY1BWRR4FNLB1909ZWQ/girls.webp?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795860968171-LECKCV9KYV39ZTRL8YOU/Ellie+%26+Bill+PORT+Bike+Black+White.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795860456775-TD33A2LHJWI4BY7GSU8R/Liopetro+Black+%26+White+wedding.jpeg?format=1000w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795860493739-AO2CHVON8RPDZJZQQWIY/Esther+%26+Tom+Land+Black+%26+White.jpeg?format=1000w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859387118-BM47Y8V4I7BD5XKWQJD4/coverw.png?format=1000w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859712929-GDZE7H6ZOP4C21MUY85T/couple+balckwhite.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859229798-S4RQDXAULZ09NRH3CNUY/white+aisle+anassa.jpeg?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1795859265076-XN4EUBNC36TITAN6J5A8/Liopetro%2Bweddings%2Bin%2BCyprus%2B%28322%29.webp?format=500w",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/c1bec8ff-bc6f-4340-a58a-ef980be1076a/Award.png",
+   "https://images.squarespace-cdn.com/content/v1/5a5617d78dd0411a8df2599a/1623237853786-4NSEQC7AYVVILDDTCSA0/2021+Local+Rounds+Winner+Badge+%281%29.png"
   ],
   "links": [
-   "mailto:observatory@cytanet.com.cy"
+   "mailto:bestofcyprusweddings@outlook.com"
   ],
-  "chars": 4071
- },
- "render:https://protarascruises.com/contact/": {
-  "url": "https://protarascruises.com/contact/",
-  "file": "text/510878442bd4.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://protarascruises.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 267
- },
- "render:https://protarascruises.com/tour-destination/protaras/": {
-  "url": "https://protarascruises.com/tour-destination/protaras/",
-  "file": "text/3a2ee03a0e07.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://protarascruises.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 267
- },
- "render:https://www.minthisresort.com/wellness/": {
-  "url": "https://www.minthisresort.com/wellness/",
-  "file": "text/d0e30ad3ba38.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/stayDesktop.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/stayMobile.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/book-2-d.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/book-2-m.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Minthis-Golf-Resort-Package-1.png",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Minthis-Golf-Resort-Package-2.png",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/deskmobile.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/300x160.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Book-Amaracus-Restaurant-1.png",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Book-Amaracus-Restaurant-2.png",
-   "https://www.minthisresort.com/wp-content/uploads/2025/03/clubhouse.png",
-   "https://www.minthisresort.com/wp-content/uploads/2025/03/clubhouse-mob.png",
-   "https://www.minthisresort.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png",
-   "https://www.minthisresort.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/ru.png",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/favicons.ico",
-   "https://www.minthisresort.com/wp-content/uploads/elementor/thumbs/MINTHIS_SPA_LOW_103-qltd9l98balge0npdpmmblrazekfaqitq5q3ref05k.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2026/10/2-1-1-1-800x350.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2026/10/landcape-image-800x350.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2026/10/Golf-Porsche-IMAGE-portrait-800x350.png",
-   "https://www.minthisresort.com/wp-content/themes/minthis/assets/img/back-to-top.svg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/09/MINTHIS-PAFILIA-WHITE-1.png",
-   "https://cm.g.doubleclick.net/pixel?google_cm=true&google_hm=YTliODMwMmQtODE3Ni00Y2JlLWI2ODItOGU3M2M1N2NiYzM5&google_nid=sojern_dmp&sjrn_id=YIHgfDkB79aNq4i_tP_JXBDWxrRIv35GchKwU4F41T8cECLYVu4lUmcBYVbc8i6R&sjrn_lbid=9beea8921e774a2bbd6c16cd89e65474&sjrn_src=1&sjrn_ts=1796329069",
-   "https://ib.adnxs.com/getuid?https://pixel.sojern.com/idsync/apn?a=1&consent=1&id=$UID&sjrn_id=YIHgfDkB79aNq4i_tP_JXBDWxrRIv35GchKwU4F41T8cECLYVu4lUmcBYVbc8i6R&sjrn_lbid=9beea8921e774a2bbd6c16cd89e65474&sjrn_src=1&sjrn_ts=1796329069",
-   "https://match.adsrvr.org/track/cmf/generic?gdpr=0&ttd_passthrough=sjrn_id%3Da9b8302d-8176-4cbe-b682-8e73c57cbc39%26sjrn_lbid%3D9beea8921e774a2bbd6c16cd89e65474%26sjrn_src%3D1%26sjrn_ts%3D1796329069&ttd_pid=90g73w4&ttd_tpi=1",
-   "https://c1.adform.net/serving/cookie/match?cid=a9b8302d-8176-4cbe-b682-8e73c57cbc39&party=1296&sjrn_lbid=9beea8921e774a2bbd6c16cd89e65474&sjrn_src=1&sjrn_ts=1796329069",
-   "https://ad.doubleclick.net/ddm/activity/src=14049682;type=track0;cat=minth0;qty=1;cost=0;u1=;u16=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;npa=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ord=UNKNOWN",
-   "https://insight.adsrvr.org/track/pxl/?adv=bdy2h32&ct=0%3Aayw0eqj&fmt=3",
-   "https://ib.adnxs.com/px?consent=1&id=1747018&t=1",
-   "https://ib.adnxs.com/seg?add=35715572&consent=1&t=1"
-  ],
-  "links": [
-   "tel:+35726842000",
-   "tel:+35726842200",
-   "tel:+35726842215",
-   "tel:+35726842273",
-   "tel:+35726842244",
-   "tel:+35726842299"
-  ],
-  "chars": 9088
- },
- "render:https://www.capstgeorges.com/spa-day-and-packages/": {
-  "url": "https://www.capstgeorges.com/spa-day-and-packages/",
-  "file": "text/7d5832786d8b.txt",
-  "rendered": true,
-  "status": 404,
-  "imgs": [
-   "https://www.capstgeorges.com/wp-content/uploads/2022/09/404-1440x810.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-28.png",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/vir_logo_preferred_int_color_rgb.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-2.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/10/img-20261005-wa0004.jpg",
-   "https://match.adsrvr.org/track/cmf/generic?gdpr=0&ttd_passthrough=sjrn_id%3Da9b8302d-8176-4cbe-b682-8e73c57cbc39%26sjrn_lbid%3D982521aed6fb263db464f8b26e64986d%26sjrn_src%3D1%26sjrn_ts%3D1796329077&ttd_pid=90g73w4&ttd_tpi=1",
-   "https://ad.doubleclick.net/ddm/activity/src=12680455;type=track0;cat=capst0;qty=1;cost=0;u1=;u4=;u5=;u10=;u11=;u12=;u13=;u14=;u16=;u19=;u20=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;npa=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ord=UNKNOWN",
-   "https://insight.adsrvr.org/track/pxl/?adv=dc0argc&ct=0%3A5i3hpj0&fmt=3",
-   "https://ib.adnxs.com/px?consent=1&id=1757422&t=1",
-   "https://ib.adnxs.com/seg?add=36493525&consent=1&t=1",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=5585baf3-242c-40c7-829d-4ca7e98c9fa7&bo=1&sid=a14d2ea0ef5611f18557933b19b88597&vid=a14d37a0ef5611f1976fb76f2362e535&vids=1&msclkid=N&pi=0&lg=en-US@posix&sw=1280&sh=900&sc=24&nwd=1&tl=Page%20not%20found%20%7C%20Cap%20St%20Georges&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa-day-and-packages%2F&r=&lt=1443&evt=pageLoad&sv=2&cdb=AQAQ&rn=764099",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=5585baf3-242c-40c7-829d-4ca7e98c9fa7&bo=2&sid=a14d2ea0ef5611f18557933b19b88597&vid=a14d37a0ef5611f1976fb76f2362e535&vids=0&msclkid=N&ec=TRACKING&ea=TRACKING&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa-day-and-packages%2F&sw=1280&sh=900&sc=24&nwd=1&evt=custom&cdb=AQAQ&rn=897816"
-  ],
-  "links": [
-   "tel:+357 2600 0000",
-   "mailto:enquiries@capstgeorges.com"
-  ],
-  "chars": 785
+  "chars": 5169
  }
 }
