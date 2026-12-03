@@ -42,7 +42,7 @@ const KINDS = ["beach", "sight", "family", "activity", "nature", "info", "eat", 
 export const TOOLS = [
   {
     name: "find_places",
-    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, village makers (halloumi, pottery, lace, honey, icons, olive oil, sweets: query 'makers' or the craft), golf courses and driving ranges (query 'golf'), adventure parks, rope parks and ziplines (query 'adventure'), horse riding stables (query 'riding'), spas, hammams and hotel day passes (query 'spa' or 'day pass'), wineries with their tastings (query 'winery' or the name), tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
+    description: "Search our guide for named places: beaches, sights, museums, walks and nature trails, village makers (halloumi, pottery, lace, honey, icons, olive oil, sweets: query 'makers' or the craft), golf courses and driving ranges (query 'golf'), adventure parks, rope parks and ziplines (query 'adventure'), horse riding stables (query 'riding'), spas, hammams and hotel day passes (query 'spa' or 'day pass'), indoor play, bowling and trampolines for kids (query 'indoor'), planetariums and observatories (query 'stargazing'), wineries with their tastings (query 'winery' or the name), tourist information offices, hotels, restaurants, bars, cafes, pharmacies, supermarkets. Use for 'where is X', 'tell me about X', or lists like 'seafood in Paphos'. Returns names, short facts and the page link on welovecy.com.",
     input_schema: {
       type: "object",
       properties: {
@@ -278,9 +278,11 @@ function near(_ll: LL, d: number) {
 const THEME_WORDS: Record<string, string[]> = {
   adventure: ["adventure", "zipline", "zip line", "rope park", "ropes", "high ropes", "climbing", "paintball", "archery", "laser tag", "treetop"],
   riding: ["riding", "horse", "pony", "ponies", "stable", "equestrian", "trail ride", "hack"],
+  family: ["indoor", "soft play", "play centre", "playground", "bowling", "trampoline", "rainy"],
+  stars: ["stargazing", "stars", "planetarium", "observatory", "telescope", "astronomy", "night sky"],
   wellness: ["spa", "day pass", "hammam", "hamam", "massage", "sauna", "steam", "wellness", "thermal", "sulphur", "yoga", "pamper"],
 };
-const THEME_KIND: Record<string, string> = { adventure: "adventure park", riding: "horse riding", wellness: "spa or day pass" };
+const THEME_KIND: Record<string, string> = { adventure: "adventure park", riding: "horse riding", wellness: "spa or day pass", family: "indoor fun", stars: "stargazing" };
 const MAKER_WORDS = ["maker", "craft", "hands on", "handmade", "workshop", "artisan", "traditional", "demonstration", "authentic"];
 function findPlaces(a: Args) {
   const q = norm(S(a.query));

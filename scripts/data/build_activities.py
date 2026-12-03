@@ -13,6 +13,7 @@ def osm(oid): return {"t": OSM, "u": f"https://www.openstreetmap.org/{ {'n': 'no
 BIZ = {b["i"]: b for b in json.load(open("data/businesses.json"))}
 
 def S(t, u): return {"t": t, "u": u}
+VCF = {"t": "Visit Cyprus: activities for families", "u": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/"}
 
 # pin: ("osm", id, lat, lng) | ("own", lat, lng, note) | ("biz", id, note) | ("approx", lat, lng, note, osm id)
 A = [
@@ -195,7 +196,78 @@ A = [
      "offers": [{"n": "Yoga week", "line": "Daily yoga, free time and optional guided trips", "len": "A week"}],
      "web": "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/", "srcs": [S("Cyprus Villages: yoga holidays (French)", "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/")],
      "pin": ("approx", 34.779922, 33.322671, "The pin is the centre of Tochni. The houses are in the village.", "n394758126")},
+    # ---------- Family, indoors (release 4) ----------
+    {"i": "ac-cosmic-world", "th": "family", "n": "Cosmic World", "cat": "Bowling and indoor play", "tw": "Paphos",
+     "desc": "Bowling under UV lights on 18 lanes, with VR, arcade games, bumper cars and a multi-level playground for ages 2 to 12. On Apostolou Pavlou Avenue next to the Carob Mills, since 2002.",
+     "chips": ["18 lanes", "Ages 2 to 12", "Café"], "hrs": "Monday to Friday 15:00 to 23:00; weekends 10:00 to 23:00",
+     "offers": [{"n": "Ten-pin bowling", "line": "18 lanes that glow under UV light"}, {"n": "Playground", "line": "Multi-level play areas for ages 2 to 12"},
+                {"n": "VR and bumper cars", "line": "Plus arcade games and kiddie rides"}, {"n": "Café and bar", "line": "Coffee, snacks and drinks while the children play"},
+                {"n": "Birthday parties", "line": "A party area with food and all the games"}],
+     "ph": "99425588", "web": "https://cosmicbowlingpaphos.com/", "srcs": [VCF, S("Cosmic World Entertainment", "https://cosmicbowlingpaphos.com/")],
+     "pin": ("biz", "cy-03067", "From our register record for Cosmic World.")},
+    {"i": "ac-paphos-playland", "th": "family", "n": "Paphos Playland", "cat": "Indoor play", "tw": "Paphos", "a": "Athinon Avenue 43, Paphos",
+     "desc": "A play centre in Paphos with an indoor maze, inflatable slides, a bouncy castle and an outdoor playground, and a café with proper food for parents, within sight of the play.",
+     "chips": ["Indoor maze", "Café", "Theme days"],
+     "offers": [{"n": "Free play", "line": "Indoor maze, inflatable slides, bouncy castle, toy houses and an outdoor playground"},
+                {"n": "Theme days", "line": "Survivor games, children's dances and karaoke, plays and magic shows"},
+                {"n": "Café", "line": "Coffee, freshly cooked food and desserts"}, {"n": "Parties", "line": "Call to book"}],
+     "note": "Call ahead for opening times and party bookings.",
+     "ph": "99869111", "web": "https://paphosplayland.com/", "srcs": [S("Paphos Playland", "https://paphosplayland.com/")],
+     "pin": ("biz", "cy-03115", "From our register record for Paphos Playland.")},
+    {"i": "ac-toy-town", "th": "family", "n": "Toy Town", "cat": "Indoor play", "tw": "Geroskipou", "a": "Opposite Sklavenitis, Geroskipou",
+     "desc": "Role-play rooms where children become shopkeepers, vets, chefs or firefighters, a sensory space for babies and toddlers, and a café for grown-ups. Opposite Sklavenitis in Geroskipou.",
+     "chips": ["Role play", "Toddler space", "Café"],
+     "offers": [{"n": "Little Role Stars", "line": "Themed rooms: a café, a vet clinic, a supermarket and more"},
+                {"n": "Tiny Townies", "line": "A cosy sensory space for babies and toddlers"},
+                {"n": "Enchanted Café", "line": "Coffee and cakes while they play"}, {"n": "Private hire", "line": "The whole town for birthdays"}],
+     "note": "Book a session on their website.",
+     "ph": "26352401", "web": "https://toytowncyprus.com/", "srcs": [S("Toy Town Cyprus", "https://toytowncyprus.com/")],
+     "pin": ("approx", 34.75626, 32.4615, "The pin is Sklavenitis Geroskipou: Toy Town is opposite.", None)},
+    {"i": "ac-rock-n-bowl", "th": "family", "n": "Rock N' Bowl", "cat": "Bowling and indoor play", "tw": "Pyla", "a": "Dhekelia Road, Pyla",
+     "desc": "Bowling and a children's playground on Dhekelia Road, east of Larnaca, open every afternoon and evening.",
+     "chips": ["Bowling", "Playground", "Every day"], "hrs": "Daily 15:00 to 23:00",
+     "offers": [{"n": "Bowling", "line": "Ten-pin lanes"}, {"n": "Playground", "line": "Indoor play for children"}],
+     "ph": "24822777", "web": "http://www.rocknbowl.com.cy/", "srcs": [VCF, S("Larnaka Tourism Board: family entertainment", "https://larnakaregion.com/family-entertainment")],
+     "pin": ("biz", "cy-01071", "From our register record for Rock and Bowl.")},
+    {"i": "ac-play-for-all", "th": "family", "n": "Play For All", "cat": "Bowling and indoor play", "tw": "Paralimni", "a": "149 Griva Digeni, Paralimni",
+     "desc": "Bowling and an indoor playground in Paralimni, a few minutes from Protaras, with a restaurant.",
+     "chips": ["Bowling", "Indoor play", "Restaurant"], "hrs": "Monday to Thursday 14:00 to 23:00; Friday to Sunday and public holidays 10:00 to 23:00",
+     "offers": [{"n": "Bowling", "line": "Ten-pin lanes"}, {"n": "Indoor playground", "line": "For children"}],
+     "ph": "23740555", "web": "https://play4all.com.cy", "srcs": [VCF],
+     "pin": ("biz", "cy-00520", "From our register record for Play 4 All.")},
+    # ---------- Stars (release 4) ----------
+    {"i": "ac-troodos-observatory", "th": "stars", "n": "Troodos Observatory", "cat": "Observatory", "tw": "Agridia",
+     "desc": "An observatory near Agridia in the Troodos Geopark, open to the public, with guided sessions from the basics for beginners to observing for experienced stargazers. Opened in 2024.",
+     "chips": ["Troodos", "Guided", "Dark skies"],
+     "offers": [{"n": "Guided visits", "line": "From beginners' basics to detailed observing"}, {"n": "Special evenings", "line": "Themed nights with food and stargazing; ask what's on"}],
+     "note": "Call to check visiting times and book.",
+     "ph": "25314556", "web": None, "srcs": [S("Cyprus Mail: Cypriots are reaching for the stars", "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last"), S("Wikipedia: Troodos Observatory", "https://en.wikipedia.org/wiki/Troodos_Observatory")],
+     "pin": ("osm", "w1321477435", 34.92629, 32.998902)},
+    {"i": "ac-kition-planetarium", "th": "stars", "n": "Kition Planetarium and Observatory", "cat": "Planetarium and observatory", "tw": "Kiti",
+     "desc": "A planetarium and observatory at Kiti near Larnaca, open since 2008, with public observations, Star Parties, astronomy courses for beginners and birthday parties.",
+     "chips": ["Since 2008", "Star Parties", "Courses"],
+     "offers": [{"n": "Public observations", "line": "Open evenings with the telescopes; see their monthly programme"},
+                {"n": "Planetarium shows", "line": "In the dome theatre"}, {"n": "Courses", "line": "Read the Sky, My First Telescope and more, for beginners"},
+                {"n": "Birthday parties and private programmes", "line": "Book ahead"}],
+     "note": "Public events are on their monthly programme; call to book.",
+     "ph": "99991111", "web": "https://www.astronomycyprus.eu/", "srcs": [S("Kition Planetarium and Observatory", "https://www.astronomycyprus.eu/"), S("Cyprus Mail: Cypriots are reaching for the stars", "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last")],
+     "pin": ("osm", "w756584407", 34.844023, 33.577919)},
 ]
+
+# Facts added to records we already have (attractions), from their own pages.
+PATCH = [
+    {"i": "att-cyprus-planetarium", "th": "stars", "ph": "22278700", "a": "Stavrou Stylianidi, Episkopio, Nicosia",
+     "chips": ["Dome shows", "Stargazing", "VR hall"], "hrsNote": "Book seats for dome shows and observing evenings on their website.",
+     "offers": [{"n": "Dome shows", "line": "Space journeys in an immersive dome theatre"}, {"n": "Observatory", "line": "Guided stargazing evenings and private sessions"},
+                {"n": "Helioscope", "line": "Watch the Sun safely through a solar telescope"}, {"n": "VR and Games Hall", "line": "360° films and interactive VR"},
+                {"n": "Astronaut gyroscope", "line": "A multi-axis trainer"}, {"n": "Planet Café", "line": "Coffee, snacks and sweet treats"}],
+     "srcs": [S("The Cyprus Planetarium: visit", "https://thecyprusplanetarium.com/visit")]},
+    {"i": "att-paradox-museum", "th": "family", "ph": "97449790", "a": "Trakasol Cultural Centre, Limassol Marina",
+     "hrs": "Tuesday to Sunday 10:00 to 20:00; closed Monday. Last entry an hour before closing", "hrsNote": "Book online; tickets at the door depend on space.",
+     "chips": ["Illusions", "Indoors", "Buses 26, 46"],
+     "srcs": [S("Paradox Museum Limassol: plan your visit", "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/")]},
+]
+
 
 out = []
 for a in A:
@@ -219,7 +291,9 @@ for a in A:
     assert "—" not in blob and "€" not in blob, a["i"]
     out.append(r)
 assert len({r["i"] for r in out}) == len(out)
-json.dump({"note": "Built by scripts/data/build_activities.py from the operators' own pages.", "checked": "2026-12-03", "items": out},
+for pt in PATCH:
+    assert "—" not in json.dumps(pt, ensure_ascii=False) and "€" not in json.dumps(pt, ensure_ascii=False)
+json.dump({"note": "Built by scripts/data/build_activities.py from the operators' own pages.", "checked": "2026-12-03", "items": out, "patches": PATCH},
           open("data/activities.json", "w"), ensure_ascii=False, indent=1)
 from collections import Counter
 print(len(out), "records", dict(Counter(r["th"] for r in out)))

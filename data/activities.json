@@ -1065,6 +1065,408 @@
    "pinNote": "The pin is the centre of Tochni. The houses are in the village.",
    "place": "tochni",
    "hrsNote": "Book ahead on their website."
+  },
+  {
+   "i": "ac-cosmic-world",
+   "k": "activity",
+   "th": "family",
+   "cat": "Bowling and indoor play",
+   "n": "Cosmic World",
+   "tw": "Paphos",
+   "ll": [
+    34.76662,
+    32.41988
+   ],
+   "pr": "source",
+   "desc": "Bowling under UV lights on 18 lanes, with VR, arcade games, bumper cars and a multi-level playground for ages 2 to 12. On Apostolou Pavlou Avenue next to the Carob Mills, since 2002.",
+   "offers": [
+    {
+     "n": "Ten-pin bowling",
+     "line": "18 lanes that glow under UV light"
+    },
+    {
+     "n": "Playground",
+     "line": "Multi-level play areas for ages 2 to 12"
+    },
+    {
+     "n": "VR and bumper cars",
+     "line": "Plus arcade games and kiddie rides"
+    },
+    {
+     "n": "Café and bar",
+     "line": "Coffee, snacks and drinks while the children play"
+    },
+    {
+     "n": "Birthday parties",
+     "line": "A party area with food and all the games"
+    }
+   ],
+   "chips": [
+    "18 lanes",
+    "Ages 2 to 12",
+    "Café"
+   ],
+   "web": "https://cosmicbowlingpaphos.com/",
+   "srcs": [
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/"
+    },
+    {
+     "t": "Cosmic World Entertainment",
+     "u": "https://cosmicbowlingpaphos.com/"
+    }
+   ],
+   "pinNote": "From our register record for Cosmic World.",
+   "ph": "99425588",
+   "hrs": "Monday to Friday 15:00 to 23:00; weekends 10:00 to 23:00"
+  },
+  {
+   "i": "ac-paphos-playland",
+   "k": "activity",
+   "th": "family",
+   "cat": "Indoor play",
+   "n": "Paphos Playland",
+   "tw": "Paphos",
+   "ll": [
+    34.76533,
+    32.43828
+   ],
+   "pr": "source",
+   "desc": "A play centre in Paphos with an indoor maze, inflatable slides, a bouncy castle and an outdoor playground, and a café with proper food for parents, within sight of the play.",
+   "offers": [
+    {
+     "n": "Free play",
+     "line": "Indoor maze, inflatable slides, bouncy castle, toy houses and an outdoor playground"
+    },
+    {
+     "n": "Theme days",
+     "line": "Survivor games, children's dances and karaoke, plays and magic shows"
+    },
+    {
+     "n": "Café",
+     "line": "Coffee, freshly cooked food and desserts"
+    },
+    {
+     "n": "Parties",
+     "line": "Call to book"
+    }
+   ],
+   "chips": [
+    "Indoor maze",
+    "Café",
+    "Theme days"
+   ],
+   "web": "https://paphosplayland.com/",
+   "srcs": [
+    {
+     "t": "Paphos Playland",
+     "u": "https://paphosplayland.com/"
+    }
+   ],
+   "pinNote": "From our register record for Paphos Playland.",
+   "a": "Athinon Avenue 43, Paphos",
+   "ph": "99869111",
+   "hrsNote": "Call ahead for opening times and party bookings."
+  },
+  {
+   "i": "ac-toy-town",
+   "k": "activity",
+   "th": "family",
+   "cat": "Indoor play",
+   "n": "Toy Town",
+   "tw": "Geroskipou",
+   "ll": [
+    34.75626,
+    32.4615
+   ],
+   "pr": "approx",
+   "desc": "Role-play rooms where children become shopkeepers, vets, chefs or firefighters, a sensory space for babies and toddlers, and a café for grown-ups. Opposite Sklavenitis in Geroskipou.",
+   "offers": [
+    {
+     "n": "Little Role Stars",
+     "line": "Themed rooms: a café, a vet clinic, a supermarket and more"
+    },
+    {
+     "n": "Tiny Townies",
+     "line": "A cosy sensory space for babies and toddlers"
+    },
+    {
+     "n": "Enchanted Café",
+     "line": "Coffee and cakes while they play"
+    },
+    {
+     "n": "Private hire",
+     "line": "The whole town for birthdays"
+    }
+   ],
+   "chips": [
+    "Role play",
+    "Toddler space",
+    "Café"
+   ],
+   "web": "https://toytowncyprus.com/",
+   "srcs": [
+    {
+     "t": "Toy Town Cyprus",
+     "u": "https://toytowncyprus.com/"
+    }
+   ],
+   "pinNote": "The pin is Sklavenitis Geroskipou: Toy Town is opposite.",
+   "a": "Opposite Sklavenitis, Geroskipou",
+   "ph": "26352401",
+   "hrsNote": "Book a session on their website."
+  },
+  {
+   "i": "ac-rock-n-bowl",
+   "k": "activity",
+   "th": "family",
+   "cat": "Bowling and indoor play",
+   "n": "Rock N' Bowl",
+   "tw": "Pyla",
+   "ll": [
+    34.97762,
+    33.68605
+   ],
+   "pr": "source",
+   "desc": "Bowling and a children's playground on Dhekelia Road, east of Larnaca, open every afternoon and evening.",
+   "offers": [
+    {
+     "n": "Bowling",
+     "line": "Ten-pin lanes"
+    },
+    {
+     "n": "Playground",
+     "line": "Indoor play for children"
+    }
+   ],
+   "chips": [
+    "Bowling",
+    "Playground",
+    "Every day"
+   ],
+   "web": "http://www.rocknbowl.com.cy/",
+   "srcs": [
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/"
+    },
+    {
+     "t": "Larnaka Tourism Board: family entertainment",
+     "u": "https://larnakaregion.com/family-entertainment"
+    }
+   ],
+   "pinNote": "From our register record for Rock and Bowl.",
+   "a": "Dhekelia Road, Pyla",
+   "ph": "24822777",
+   "hrs": "Daily 15:00 to 23:00"
+  },
+  {
+   "i": "ac-play-for-all",
+   "k": "activity",
+   "th": "family",
+   "cat": "Bowling and indoor play",
+   "n": "Play For All",
+   "tw": "Paralimni",
+   "ll": [
+    35.049761,
+    33.976271
+   ],
+   "pr": "source",
+   "desc": "Bowling and an indoor playground in Paralimni, a few minutes from Protaras, with a restaurant.",
+   "offers": [
+    {
+     "n": "Bowling",
+     "line": "Ten-pin lanes"
+    },
+    {
+     "n": "Indoor playground",
+     "line": "For children"
+    }
+   ],
+   "chips": [
+    "Bowling",
+    "Indoor play",
+    "Restaurant"
+   ],
+   "web": "https://play4all.com.cy",
+   "srcs": [
+    {
+     "t": "Visit Cyprus: activities for families",
+     "u": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/"
+    }
+   ],
+   "pinNote": "From our register record for Play 4 All.",
+   "a": "149 Griva Digeni, Paralimni",
+   "ph": "23740555",
+   "hrs": "Monday to Thursday 14:00 to 23:00; Friday to Sunday and public holidays 10:00 to 23:00"
+  },
+  {
+   "i": "ac-troodos-observatory",
+   "k": "activity",
+   "th": "stars",
+   "cat": "Observatory",
+   "n": "Troodos Observatory",
+   "tw": "Agridia",
+   "ll": [
+    34.92629,
+    32.998902
+   ],
+   "pr": "osm",
+   "desc": "An observatory near Agridia in the Troodos Geopark, open to the public, with guided sessions from the basics for beginners to observing for experienced stargazers. Opened in 2024.",
+   "offers": [
+    {
+     "n": "Guided visits",
+     "line": "From beginners' basics to detailed observing"
+    },
+    {
+     "n": "Special evenings",
+     "line": "Themed nights with food and stargazing; ask what's on"
+    }
+   ],
+   "chips": [
+    "Troodos",
+    "Guided",
+    "Dark skies"
+   ],
+   "web": null,
+   "srcs": [
+    {
+     "t": "Cyprus Mail: Cypriots are reaching for the stars",
+     "u": "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last"
+    },
+    {
+     "t": "Wikipedia: Troodos Observatory",
+     "u": "https://en.wikipedia.org/wiki/Troodos_Observatory"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1321477435"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "ph": "25314556",
+   "hrsNote": "Call to check visiting times and book."
+  },
+  {
+   "i": "ac-kition-planetarium",
+   "k": "activity",
+   "th": "stars",
+   "cat": "Planetarium and observatory",
+   "n": "Kition Planetarium and Observatory",
+   "tw": "Kiti",
+   "ll": [
+    34.844023,
+    33.577919
+   ],
+   "pr": "osm",
+   "desc": "A planetarium and observatory at Kiti near Larnaca, open since 2008, with public observations, Star Parties, astronomy courses for beginners and birthday parties.",
+   "offers": [
+    {
+     "n": "Public observations",
+     "line": "Open evenings with the telescopes; see their monthly programme"
+    },
+    {
+     "n": "Planetarium shows",
+     "line": "In the dome theatre"
+    },
+    {
+     "n": "Courses",
+     "line": "Read the Sky, My First Telescope and more, for beginners"
+    },
+    {
+     "n": "Birthday parties and private programmes",
+     "line": "Book ahead"
+    }
+   ],
+   "chips": [
+    "Since 2008",
+    "Star Parties",
+    "Courses"
+   ],
+   "web": "https://www.astronomycyprus.eu/",
+   "srcs": [
+    {
+     "t": "Kition Planetarium and Observatory",
+     "u": "https://www.astronomycyprus.eu/"
+    },
+    {
+     "t": "Cyprus Mail: Cypriots are reaching for the stars",
+     "u": "https://cyprus-mail.com/2026/03/01/cypriots-are-reaching-for-the-stars-at-last"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/756584407"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "ph": "99991111",
+   "hrsNote": "Public events are on their monthly programme; call to book."
+  }
+ ],
+ "patches": [
+  {
+   "i": "att-cyprus-planetarium",
+   "th": "stars",
+   "ph": "22278700",
+   "a": "Stavrou Stylianidi, Episkopio, Nicosia",
+   "chips": [
+    "Dome shows",
+    "Stargazing",
+    "VR hall"
+   ],
+   "hrsNote": "Book seats for dome shows and observing evenings on their website.",
+   "offers": [
+    {
+     "n": "Dome shows",
+     "line": "Space journeys in an immersive dome theatre"
+    },
+    {
+     "n": "Observatory",
+     "line": "Guided stargazing evenings and private sessions"
+    },
+    {
+     "n": "Helioscope",
+     "line": "Watch the Sun safely through a solar telescope"
+    },
+    {
+     "n": "VR and Games Hall",
+     "line": "360° films and interactive VR"
+    },
+    {
+     "n": "Astronaut gyroscope",
+     "line": "A multi-axis trainer"
+    },
+    {
+     "n": "Planet Café",
+     "line": "Coffee, snacks and sweet treats"
+    }
+   ],
+   "srcs": [
+    {
+     "t": "The Cyprus Planetarium: visit",
+     "u": "https://thecyprusplanetarium.com/visit"
+    }
+   ]
+  },
+  {
+   "i": "att-paradox-museum",
+   "th": "family",
+   "ph": "97449790",
+   "a": "Trakasol Cultural Centre, Limassol Marina",
+   "hrs": "Tuesday to Sunday 10:00 to 20:00; closed Monday. Last entry an hour before closing",
+   "hrsNote": "Book online; tickets at the door depend on space.",
+   "chips": [
+    "Illusions",
+    "Indoors",
+    "Buses 26, 46"
+   ],
+   "srcs": [
+    {
+     "t": "Paradox Museum Limassol: plan your visit",
+     "u": "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/"
+    }
+   ]
   }
  ]
 }

@@ -14,7 +14,7 @@ export function ThemeGroup({ id, title, list, v, foot }: { id: string; title: st
           <li key={r.i}>
             <Link prefetch={false} className="ios-row" href={listingHref(r.i)}>
               <KindIcon k="activity" size={40} v={v} />
-              <span className="ios-row-t"><strong>{r.n}</strong><span>{[r.tw, ...(r.chips ?? []).slice(0, 2)].filter(Boolean).join(" · ")}</span></span>
+              <span className="ios-row-t"><strong>{r.n}</strong><span>{[r.tw, ...(r.chips?.length ? r.chips.slice(0, 2) : [r.cat])].filter(Boolean).join(" · ")}</span></span>
               <span className="ios-chev" aria-hidden="true">›</span>
             </Link>
           </li>

@@ -80,6 +80,8 @@ export function GET() {
     ["Adventure parks", "Rope parks, ziplines, climbing", "/adventure", "adventure zipline zip line rope park ropes climbing paintball archery laser tag kids active"],
     ["Horse riding", "Stables, lessons, trail rides", "/horse-riding", "horse riding horses pony ponies stables equestrian trail ride lessons"],
     ["Spa days", "Spas, hammam, hotel day passes", "/spa-days", "spa spas day pass hammam hamam massage wellness sauna thermal pool day"],
+    ["Indoor fun", "Play centres, bowling, trampolines", "/indoor-fun", "indoor kids children rainy day rain soft play playground bowling trampoline escape room hot"],
+    ["Stargazing", "Planetariums and observatories", "/stargazing", "stargazing stars planetarium observatory telescope astronomy night sky"],
     ["Golf", "Courses and driving ranges", "/golf", "golf course courses driving range tee time"],
     ["Made in the village", "Village makers and crafts", "/makers", "makers crafts halloumi pottery lace honey workshop handmade"],
     ["UNESCO sites", "World Heritage in Cyprus", "/unesco", "unesco world heritage painted churches mosaics"],
