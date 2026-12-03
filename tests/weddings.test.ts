@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
 import wed from "../data/wedding_venues.json";
 import biz from "../data/businesses.json";
 
@@ -19,5 +20,26 @@ describe("wedding venues", () => {
   });
   it("names contain no em dashes", () => {
     for (const v of wed.venues) expect(v.n).not.toContain("—");
+  });
+});
+
+describe("Aphrodite weddings tool", () => {
+  it("finds the town from a beach name and gives the office", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("weddings", { town: "Protaras" }, {})) as { town: string; wedding_office: { email: string }; ceremony_spots: string[] };
+    expect(r.town).toBe("Paralimni & Protaras");
+    expect(r.wedding_office.email).toBe("marriage@paralimni.org.cy");
+    expect(r.ceremony_spots.join(" ")).toMatch(/Ayia Triada/);
+  });
+  it("without a town gives the rules and the towns", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("weddings", {}, {})) as { rules: string[]; towns: string[] };
+    expect(r.rules.join(" ")).toMatch(/15 clear days/);
+    expect(r.towns.length).toBe(9);
+  });
+  it("reception venues near Latchi include Anassa", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("weddings", { town: "Latchi" }, {})) as { reception_venues_nearby?: { n: string }[] };
+    expect(r.reception_venues_nearby?.map((x) => x.n)).toContain("Anassa");
   });
 });

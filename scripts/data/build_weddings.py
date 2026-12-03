@@ -44,6 +44,31 @@ TOWNS = {
     "Athienou": {"id": "athienou", "area": "larnaca", "tel": "+357 24 811370", "email": "mail@athienou.org.cy", "src": "https://www.athienou.org.cy/en/enimerosi/politikoi-gamoi/", "towns": ["Athienou"]},
 }
 
+# Venues that say on their own website that they host weddings (category "commercial" in the sheet).
+# Checked 2 Dec 2026 by the research-check job: page loads, the space is named, weddings are offered.
+# Area is where the venue is; biz links our register record. Zappeion Palace held: its page returned 404.
+COMMERCIAL = {
+    "Almyra": {"area": "Paphos", "biz": "cy-02966"},
+    "Elysium": {"area": "Paphos", "biz": "cy-02979", "name": "Elysium Beach Resort"},
+    "Anassa": {"area": "Latchi (Neo Chorio)", "biz": "cy-03548"},
+    "Columbia Beach Resort": {"area": "Pissouri", "biz": "cy-01716"},
+    "Ktima Alassos": {"area": "Lemba, Paphos", "biz": "cy-03481"},
+    "Vasilias Nikoklis Inn": {"area": "Nikoklia, Paphos", "biz": "cy-02996"},
+    "Paliomonastiro": {"area": "Peyia", "biz": "cy-03399"},
+    "L’Château": {"area": "Tala, Paphos", "name": "L'Château"},
+    "OZEA": {"area": "Sea caves, Peyia"},
+    "Atlantida Beach": {"area": "Geroskipou, Paphos", "biz": "cy-02869"},
+    "Santa Irini": {"area": "Pervolia, Larnaca"},
+    "Ktima Christoudia": {"area": "Kato Drys, Larnaca"},
+    "Lemon Park": {"area": "Latsia, Nicosia", "biz": "cy-02227"},
+    "AMARA": {"area": "Limassol", "name": "Amara"},
+    "Mountain City": {"area": "Korfi, Limassol hills"},
+    "Ayia Napa Marina": {"area": "Ayia Napa"},
+    "Thalassines Villas": {"area": "Ayia Thekla, Ayia Napa"},
+    "Arkastis": {"area": "Dasaki Achnas"},
+}
+COMMERCIAL_HOLD = {"Zappeion Palace (Ζάππειον Παλάς)": "venue website returned 404 on 2 Dec 2026"}
+
 KIND = {"town hall": "Town hall", "beach": "Beach", "garden": "Garden", "historic site": "Historic", "hotel": "Hotel", "restaurant/events venue": "Venue", "chapel": "Chapel"}
 OUTDOOR = {"beach", "garden"}
 INDOOR = {"town hall"}
@@ -68,10 +93,30 @@ def main():
     stays = [b for b in biz if b.get("g") in ("hotel", "apart")]
     rows = list(csv.DictReader(SHEET.open()))
     cols = list(rows[0].keys())
-    venues, review = [], []
+    venues, review, com = [], [], {}
     for r in rows:
         name, cat, muni, url = r[cols[2]].strip(), r[cols[1]].strip(), r[cols[3]].strip(), r[cols[10]].strip()
         if not name:
+            continue
+        if cat == "commercial":
+            brand, _, space = [x.strip() for x in name.partition("–")]
+            if name in COMMERCIAL_HOLD or brand not in COMMERCIAL:
+                review.append(f"HELD commercial  {name} | {COMMERCIAL_HOLD.get(name, 'not in COMMERCIAL map')}")
+                continue
+            sp = {"n": space} if space else {}
+            io = r[cols[7]].strip()
+            if io in ("indoor", "outdoor", "both", "semi-outdoor"):
+                sp["io"] = {"indoor": "Indoor", "outdoor": "Outdoor", "both": "Indoor and outdoor", "semi-outdoor": "Covered outdoor"}[io]
+            cap = r[cols[8]].strip()
+            if cap and cap != "unknown":
+                sp["cap"] = cap.replace("–", " to ")
+            if r[cols[6]].strip() == "yes":
+                sp["civil"] = True
+            com.setdefault(brand, {"urls": [], "spaces": []})
+            if url not in com[brand]["urls"]:
+                com[brand]["urls"].append(url)
+            if sp:
+                com[brand]["spaces"].append(sp)
             continue
         if cat != "civil-municipal" or muni not in TOWNS:
             review.append(f"{cat:16} {name} | {muni} | {r[cols[6]]} civil | {r[cols[8]]} | {url}")
@@ -102,10 +147,19 @@ def main():
                 review.append(f"NO HOTEL MATCH   {v['n']} | {v['m']} ({len(hits)} candidates)")
         out.append(rec)
     towns = [{"id": t["id"], "name": t.get("name", k), "area": t["area"], "tel": t["tel"], "email": t["email"], "hours": t.get("hours"), "also": t.get("also"), "src": t["src"]} for k, t in TOWNS.items()]
-    data = {"checked": CHECKED, "note": "Official municipal ceremony venues; built by scripts/data/build_weddings.py", "towns": towns, "venues": out}
+    receptions = []
+    for brand, c in com.items():
+        m = COMMERCIAL[brand]
+        rec = {"id": slug(brand), "n": m.get("name", brand), "area": m["area"], "src": c["urls"][0], "spaces": c["spaces"]}
+        if m.get("biz"):
+            if not any(b["i"] == m["biz"] for b in biz):
+                raise SystemExit(f"unknown biz {m['biz']} for {brand}")
+            rec["biz"] = m["biz"]
+        receptions.append(rec)
+    data = {"checked": CHECKED, "note": "Official municipal ceremony venues; built by scripts/data/build_weddings.py", "towns": towns, "venues": out, "receptions": receptions}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     REVIEW.write_text("\n".join(review) + "\n")
-    print(f"{len(out)} venues in {len(towns)} towns, {sum('biz' in v for v in out)} hotels linked, {len(review)} rows for review")
+    print(f"{len(out)} venues in {len(towns)} towns, {sum('biz' in v for v in out)} hotels linked, {len(receptions)} reception venues, {len(review)} rows for review")
 
 
 if __name__ == "__main__":
