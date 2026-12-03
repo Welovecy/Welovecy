@@ -144,8 +144,12 @@ describe("boat trips", () => {
       expect(r.how_to_mention).not.toMatch(/long way/);
     }
   });
-  it("tells Aphrodite it's a long way from Paphos and Limassol", async () => {
-    for (const w of ["Paphos", "Limassol"]) expect((await boat(w)).how_to_mention, w).toMatch(/long way from Ayia Napa/);
+  it("gives local boats, not the partner, in Paphos and Limassol", async () => {
+    for (const w of ["Paphos", "Limassol"]) {
+      const r = (await boat(w)) as unknown as { partner: unknown; operators: unknown[] };
+      expect(r.partner, w).toBeNull();
+      expect(r.operators.length, w).toBeGreaterThan(0);
+    }
   });
   it("doesn't repeat the partner label later in a conversation", async () => {
     const r = await boat("Ayia Napa", { earlier: "CY Cruises is our advertising partner." });

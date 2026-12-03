@@ -7,6 +7,7 @@ import motoringJson from "@data/motoring.json";
 import makersJson from "@data/makers.json";
 import golfJson from "@data/golf.json";
 import activitiesJson from "@data/activities.json";
+import boatsJson from "@data/boats.json";
 import { DEST_CENTRE as CENTRES } from "./centres";
 import imagesJson from "@data/images.json";
 import busJson from "@data/bus.json";
@@ -82,6 +83,7 @@ export const POIS = [
   ...ATTRACTIONS.map((a) => ({ ...a, d: a.d ?? nearestArea(a.ll!), sd: (attractionsJson as { checked: string }).checked })),
   ...((golfJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (golfJson as { checked: string }).checked }))),
   ...((activitiesJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (activitiesJson as { checked: string }).checked }))),
+  ...((boatsJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (boatsJson as { checked: string }).checked }))),
   ...((makersJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (makersJson as { checked: string }).checked }))),
   ...((motoringJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: nearestArea(m.ll!), sd: (motoringJson as { checked: string }).checked }))),
 ] as Poi[];
@@ -150,9 +152,11 @@ export const WELLNESS_LIST = POIS.filter((r) => r.th === "wellness");
 const FAMILY_CATS = new Set(["Indoor play", "Bowling", "Trampoline park", "Escape rooms", "Indoor attraction"]);
 export const INDOOR_FUN_LIST = POIS.filter((r) => r.th === "family" || (FAMILY_CATS.has(r.cat ?? "") && r.th !== "stars"));
 export const STARS_LIST = POIS.filter((r) => r.th === "stars");
+/** Boat trips by departure harbour (data/boats.json). Ayia Napa is our partner's only, so none of these sail from there. */
+export const BOATS_LIST = POIS.filter((r) => r.th === "boats");
 /** Hub page for a themed record (makers, golf, adventure, riding, spa days). */
 export const hubFor = (r: { maker?: boolean; golf?: boolean; th?: string }): [string, string] | undefined =>
-  r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : r.th === "adventure" ? ["Adventure parks", "/adventure"] : r.th === "riding" ? ["Horse riding", "/horse-riding"] : r.th === "wellness" ? ["Spa days", "/spa-days"] : r.th === "stars" ? ["Stargazing", "/stargazing"] : r.th === "family" ? ["Indoor fun", "/indoor-fun"] : undefined;
+  r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : r.th === "adventure" ? ["Adventure parks", "/adventure"] : r.th === "riding" ? ["Horse riding", "/horse-riding"] : r.th === "wellness" ? ["Spa days", "/spa-days"] : r.th === "boats" ? ["Boat trips", "/boat-trips"] : r.th === "stars" ? ["Stargazing", "/stargazing"] : r.th === "family" ? ["Indoor fun", "/indoor-fun"] : undefined;
 /** The place page that stands in for this record, if any. */
 export const placeForPoi = (id: string) => POI_PLACE.get(id);
 

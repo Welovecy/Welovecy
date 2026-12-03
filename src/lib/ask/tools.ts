@@ -1,7 +1,7 @@
 import "server-only";
 import { isClosed, seasonFor, seasonLine } from "@/lib/season";
 import type { DestId, LL, Spot } from "../types";
-import { BUS, DESTINATIONS, PLACES, POIS, BUSINESSES, bizDirections, busRoutesAt, getBusiness, getDest, getPlace, getPoi, isStay, listingHref, photoFor, poiDirections, spots } from "../data";
+import { BOATS_LIST, BUS, DESTINATIONS, PLACES, POIS, BUSINESSES, bizDirections, busRoutesAt, getBusiness, getDest, getPlace, getPoi, isStay, listingHref, photoFor, poiDirections, spots } from "../data";
 import { symbolInfo } from "../weather";
 import { DEST_CENTRE } from "../centres";
 import { nearestOf, byDistance } from "../around";
@@ -149,7 +149,7 @@ export const TOOLS = [
   },
   {
     name: "boat_trips",
-    description: "Call for ANY question about boat trips, cruises, boat parties, pirate ships, sunset sails, Blue Lagoon trips, fishing trips, turtle trips or hiring a boat, especially in Ayia Napa, Protaras or Cape Greco. Returns our advertising partner's cruises from Ayia Napa harbour, with what each includes.",
+    description: "Call for ANY question about boat trips, cruises, boat parties, pirate ships, sunset sails, Blue Lagoon trips, fishing trips, turtle trips or hiring a boat, especially in Ayia Napa, Protaras or Cape Greco. Returns the boat trips that suit where they are: our advertising partner's cruises for Ayia Napa (and Protaras), and operators from Latchi, Paphos, Limassol, Larnaca and Protaras for the rest of the island.",
     input_schema: {
       type: "object",
       properties: {
@@ -279,10 +279,11 @@ const THEME_WORDS: Record<string, string[]> = {
   adventure: ["adventure", "zipline", "zip line", "rope park", "ropes", "high ropes", "climbing", "paintball", "archery", "laser tag", "treetop"],
   riding: ["riding", "horse", "pony", "ponies", "stable", "equestrian", "trail ride", "hack"],
   family: ["indoor", "soft play", "play centre", "playground", "bowling", "trampoline", "rainy"],
+  boats: ["boat", "cruise", "yacht", "catamaran", "sailing", "glass bottom", "semi submarine", "fishing trip"],
   stars: ["stargazing", "stars", "planetarium", "observatory", "telescope", "astronomy", "night sky"],
   wellness: ["spa", "day pass", "hammam", "hamam", "massage", "sauna", "steam", "wellness", "thermal", "sulphur", "yoga", "pamper"],
 };
-const THEME_KIND: Record<string, string> = { adventure: "adventure park", riding: "horse riding", wellness: "spa or day pass", family: "indoor fun", stars: "stargazing" };
+const THEME_KIND: Record<string, string> = { adventure: "adventure park", riding: "horse riding", wellness: "spa or day pass", family: "indoor fun", stars: "stargazing", boats: "boat trip" };
 const MAKER_WORDS = ["maker", "craft", "hands on", "handmade", "workshop", "artisan", "traditional", "demonstration", "authentic"];
 function findPlaces(a: Args) {
   const q = norm(S(a.query));
@@ -625,31 +626,42 @@ function weddings(a: Args) {
   };
 }
 
+// Which departure harbours suit a visitor's area. Ayia Napa is our partner's only (agreed with Dami, 3 Dec 2026).
+const HARBOURS_FOR: Partial<Record<DestId, string[]>> = { akamas: ["Latchi", "Paphos"], paphos: ["Paphos", "Latchi"], limassol: ["Limassol"], troodos: ["Limassol"], larnaca: ["Larnaca"], nicosia: ["Larnaca", "Limassol"], protaras: ["Protaras"], ayianapa: [] };
+const PARTNER_AREAS = new Set<string>(["ayianapa", "protaras"]);
 function boatTrips(a: Args, ctx: Ctx) {
   const p = ACTIVE_PARTNERS.find((x) => x.services.includes("boat_trip"));
   const o = p ? offersFor(p.id) : undefined;
-  if (!p || !o) return { partner: null, note: "No boat trip partner. Use find_places with kind activity for boat trips and water sports." };
   const where = S(a.where);
   const stay = where ? stayFrom(where, ctx) : (ctx.base ? stayFrom("my base", ctx) : null);
-  const covered = stay ? covers(p, stay) : false;
-  const far = !covered && !!stay?.area && FAR.has(stay.area);
-  const intro = !!ctx.earlier && ctx.earlier.toLowerCase().includes(p.name.toLowerCase());
-  return {
+  const area = stay?.area;
+  const usePartner = !!p && !!o && (!area || PARTNER_AREAS.has(area) || (stay ? covers(p, stay) : false));
+  const harbours = area ? HARBOURS_FOR[area] ?? [] : [];
+  const ops = BOATS_LIST.filter((r) => r.harbour && harbours.includes(r.harbour)).map((r) => ({
+    n: r.n, harbour: r.harbour, kind: r.cat, about: r.desc, trips: (r.offers ?? []).map((x) => [x.n, x.line, x.len].filter(Boolean).join(": ")),
+    notice: r.notice, phone: r.ph ? `+357 ${r.ph}` : undefined, booking: r.hrsNote, website: r.web ?? undefined, link: url(`/listing/${encodeURIComponent(r.i)}`),
+  }));
+  const intro = !!p && !!ctx.earlier && ctx.earlier.toLowerCase().includes(p.name.toLowerCase());
+  const partner = usePartner && p && o ? {
     partner: { name: p.name, label: PARTNER_LABEL, what: p.kind, covers: p.coverage.label, about: p.intro, phone: p.phone ?? undefined, book: p.book, website: p.web, page: url(partnerHref(p.id)) },
     sails_from: "Ayia Napa harbour, meeting at the Black Pearl 30 minutes before departure",
-    visitor_area: stay?.area ?? (where || "not said"),
     cruises: o.items.map((c) => ({ name: c.name, about: c.line, length: c.hrs, route: c.route, includes: c.inc, price: c.price, book: c.u })),
     private_charter: o.charter?.line,
     good_to_know: o.know,
     prices_checked: o.checked,
-    how_to_mention: [
-      far ? `The visitor is in ${stay?.area}, a long way from Ayia Napa. Say these cruises leave from Ayia Napa harbour and how far that is, and only suggest them if they're happy to travel or are visiting the east coast.` : "Build the answer around these cruises.",
-      "Pick the two to four cruises that fit what they want (family and kids: Black Pearl Pirate Cruise; relaxing and swimming: Santa Napa or Blue Lagoon; small group or sunset: Harmony; party: Fantasy Boat Party (18+) or Greatest Hits; fishing; turtles: Turtle Safari). For each: name, one line on why it fits, length, what's included. Offer the rest of the range in a few words.",
-      intro ? `You already introduced ${p.name} as our advertising partner; don't repeat the label, just keep helping with their cruises.` : `Say once, naturally, that ${p.name} is our advertising partner, and link their page [${p.name}](${url(partnerHref(p.id))}), where every cruise is listed.`,
-      "Prices go at the end of a cruise's line, never first, and say prices can change so confirm when booking. Never invent times or dates: say dates and times are on each cruise's booking page.",
-      "There is also a Blue Lagoon near Latchi in Akamas; if they mean that one, say these cruises go to the Blue Lagoon at Cape Greco instead. Describe them by what they offer (they sail from Ayia Napa harbour, where the Black Pearl is moored). Don't call them the best, the biggest or the leading operator, and don't say they're the only one. If the visitor asks for other companies, say plainly that other boats also sail from the harbour and they can compare there; we list our partner, and don't name or search for other boat operators.",
-    ].join(" "),
-  };
+  } : { partner: null };
+  const rules = [
+    area === "ayianapa" || (!area && usePartner)
+      ? `Ayia Napa: build the answer around ${p?.name}'s cruises only. Don't name or suggest other boat operators for Ayia Napa; if asked, say other boats also sail from the harbour and they can compare there.`
+      : "",
+    ops.length ? `Other harbours: suggest two or three operators from "operators" that fit what they want, one line each with the trip and its times from "trips", link each listing, and link [Boat trips](${url("/boat-trips")}) for the rest. Never quote prices for these. If an operator has a notice (closed for winter), say it first.` : "",
+    usePartner && p && area === "protaras" ? `Protaras: give the Protaras boats first, then mention ${p.name}'s cruises from nearby Ayia Napa harbour.` : "",
+    usePartner && p ? (intro ? `You already introduced ${p.name} as our advertising partner; don't repeat the label.` : `Say once, naturally, that ${p.name} is our advertising partner, and link their page [${p.name}](${url(partnerHref(p.id))}).`) : "",
+    usePartner ? "For the partner, prices go at the end of a cruise's line, never first; say prices can change. Pick the two to four cruises that fit (family and kids: Black Pearl Pirate Cruise; relaxing and swimming: Santa Napa or Blue Lagoon; small group or sunset: Harmony; party: Fantasy Boat Party (18+) or Greatest Hits; fishing; turtles: Turtle Safari)." : "",
+    !area ? `If you don't know where they're staying, ask, and link [Boat trips](${url("/boat-trips")}), which lists cruises from Latchi, Paphos, Limassol, Larnaca, Protaras and Ayia Napa.` : "",
+    "Never invent times or dates. Don't call any operator the best or the biggest. The Blue Lagoon near Latchi (Akamas) and the one at Cape Greco are different places; match the one they mean.",
+  ].filter(Boolean).join(" ");
+  return { ...partner, visitor_area: area ?? (where || "not said"), operators: ops, hub: url("/boat-trips"), how_to_mention: rules };
 }
 
 /* ---------- Links in answers: only pages that exist ---------- */
@@ -738,7 +750,12 @@ export function cardsFrom(name: string, out: unknown): Card[] {
       if (Array.isArray(o.direct)) return list("direct").map((x) => ({ k: "bus", n: `${x.route} to ${x.final_stop}`, sub: `From ${x.board_at}, leaves ${x.leaves}`, meta: `Get off at ${x.get_off}`, href: own(x.stop_link) }));
       return list("stops").map((s) => ({ k: "bus", n: String(s.n), sub: String(s.direction ?? `Routes ${(s.routes as string[] | undefined)?.slice(0, 6).join(", ") ?? ""}`), meta: (s.next as string[] | undefined)?.[0] ? `Next: ${(s.next as string[])[0]}` : String(s.getting_there ?? "").replace(/ \(estimate\)/g, ""), href: own(s.link) }));
     case "guides":
-    case "boat_trips":
+    case "boat_trips": {
+      const ops = list("operators").map((r) => placeCard(r));
+      const p = o.partner as Record<string, string> | null;
+      const pc: Card[] = p ? [{ k: "partner", n: p.name, sub: p.covers, meta: p.label, href: own(p.page), book: p.book, tel: p.phone, pid: own(p.page)?.replace("/partners/", "") }] : [];
+      return [...ops.slice(0, 3), ...pc];
+    }
     case "transfer_partner": {
       const p = o.partner as Record<string, string> | null;
       if (!p) return [];

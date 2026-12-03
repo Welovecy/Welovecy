@@ -1,0 +1,809 @@
+{
+ "note": "Built by scripts/data/build_boats.py from operators' own pages. Ayia Napa: our partner only (see data/partners.json).",
+ "checked": "2026-12-03",
+ "items": [
+  {
+   "i": "bt-cyprus-mini-cruises",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Latchi",
+   "cat": "Boat trips and private yachts",
+   "n": "Cyprus Mini Cruises",
+   "tw": "Latchi",
+   "ll": [
+    35.04147,
+    32.39328
+   ],
+   "pr": "approx",
+   "desc": "Daily cruises from Latchi along the Akamas coast to the Blue Lagoon, past the Baths of Aphrodite, St George's Island and the sea caves, on Nafsika II and the Koulla BBQ boat. Private yachts too.",
+   "offers": [
+    {
+     "n": "Nafsika II morning or afternoon",
+     "line": "Swim and snorkel at the Blue Lagoon, with fresh fruit, local wine and squash",
+     "len": "10:15 to 12:45, or 13:00 to 15:30"
+    },
+    {
+     "n": "Koulla BBQ boat",
+     "line": "A traditional boat with Cypriot souvla and village salad",
+     "len": "10:30 to 14:30"
+    },
+    {
+     "n": "Sunset BBQ cruise",
+     "line": "On Nafsika II from 16:00 until sunset, with a Cypriot BBQ"
+    },
+    {
+     "n": "Private yachts",
+     "line": "Latchi Pearl, Latchi Oasis, Latchi Icon, Serenity Kallia and Voyager, for families, celebrations and groups"
+    }
+   ],
+   "chips": [
+    "Blue Lagoon",
+    "BBQ boat",
+    "Private yachts"
+   ],
+   "web": "https://cyprusminicruises.com/",
+   "srcs": [
+    {
+     "t": "Cyprus Mini Cruises",
+     "u": "https://cyprusminicruises.com/"
+    },
+    {
+     "t": "Blue Lagoon Charters",
+     "u": "https://www.bluelagooncharters.com/"
+    }
+   ],
+   "pinNote": "The pin is Latchi Harbour, where the boat leaves from.",
+   "ph": "99302879",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-latchi-blue-lagoon-charters",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Latchi",
+   "cat": "Boat trips and private charters",
+   "n": "Latchi Blue Lagoon Charters",
+   "tw": "Latchi",
+   "ll": [
+    35.04147,
+    32.39328
+   ],
+   "pr": "approx",
+   "desc": "A family-owned company cruising the Akamas coast from Latchi Harbour for more than 20 years, with a BBQ boat and private charters to the Blue Lagoon.",
+   "offers": [
+    {
+     "n": "Demetris Chara BBQ boat",
+     "line": "A public cruise with a BBQ buffet"
+    },
+    {
+     "n": "Private charter",
+     "line": "Leaves at 10:20 or 15:30: Baths of Aphrodite, St George's Island, Manolis sea caves, Blaji Bay, Fontana Amorosa and the Blue Lagoon"
+    },
+    {
+     "n": "Amore Mio",
+     "line": "A private motor catamaran for up to 14 guests"
+    }
+   ],
+   "chips": [
+    "Family-owned",
+    "BBQ boat",
+    "Private"
+   ],
+   "web": "https://latchibluelagooncharters.com/",
+   "srcs": [
+    {
+     "t": "Latchi Blue Lagoon Charters",
+     "u": "https://latchibluelagooncharters.com/"
+    }
+   ],
+   "pinNote": "The pin is Latchi Harbour, where the boat leaves from.",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-super-jumbo",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Paphos",
+   "cat": "Glass-bottom boat",
+   "n": "Super Jumbo St Raphael I",
+   "tw": "Paphos",
+   "ll": [
+    34.7535,
+    32.4058
+   ],
+   "pr": "approx",
+   "desc": "A 22-metre glass-bottom boat from Paphos Harbour: watch fish, reefs and the Vera K shipwreck through the floor, look out for turtles in season, then swim at the local Blue Lagoon.",
+   "offers": [
+    {
+     "n": "Glass-bottom trip",
+     "line": "Fish, reefs, the Vera K wreck and a swim stop",
+     "len": "90 minutes, daily at 11:00 and 13:00, and Tuesday and Thursday at 15:00"
+    },
+    {
+     "n": "Sea slide trip",
+     "line": "With the giant slide and jumping platform",
+     "len": "2 hours, Monday, Wednesday, Friday, Saturday and Sunday at 15:00"
+    },
+    {
+     "n": "Sunset cruise",
+     "line": "Turtles, a swim and the sunset, with the slide",
+     "len": "2 hours, Tuesday and Thursday at 17:00, to the end of September"
+    },
+    {
+     "n": "On board",
+     "line": "Free snorkel gear, noodles and children's life jackets, a bar, toilets and a fresh-water shower"
+    }
+   ],
+   "chips": [
+    "Glass bottom",
+    "Turtles",
+    "Sea slide"
+   ],
+   "web": "https://paphosglassbottomboat.com/",
+   "srcs": [
+    {
+     "t": "Super Jumbo St Raphael I",
+     "u": "https://paphosglassbottomboat.com/"
+    }
+   ],
+   "pinNote": "The pin is Paphos Harbour, where the boat leaves from.",
+   "ph": "99404193",
+   "hrsNote": "Book by phone, WhatsApp or Viber within 24 hours."
+  },
+  {
+   "i": "bt-wave-dancer",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Paphos",
+   "cat": "Cruises and night shows",
+   "n": "Wave Dancer",
+   "tw": "Paphos",
+   "ll": [
+    34.7535,
+    32.4058
+   ],
+   "pr": "approx",
+   "desc": "Day, sunset and night cruises from Paphos Harbour, from a BBQ swim day to Coral Bay to an evening with dinner, a show and fireworks. Optional hotel transfers within the Paphos area.",
+   "offers": [
+    {
+     "n": "Half Day BBQ Cruise",
+     "line": "To Coral Bay with a swim stop, snorkelling, kayaks, a BBQ lunch, local drinks and live music",
+     "len": "Tuesday, Thursday, Friday and Sunday, 11:00 to 15:00"
+    },
+    {
+     "n": "Fireworks dinner and show",
+     "line": "A three-course buffet at your own table, a show and fireworks at anchor",
+     "len": "Tuesday, Thursday and Friday, 18:30 to 22:30"
+    },
+    {
+     "n": "Sunset and Fireworks",
+     "line": "To Atlantida Bay with a swim, BBQ, an aerial dance show and fireworks",
+     "len": "Saturday, 17:30 to 21:30"
+    },
+    {
+     "n": "More cruises",
+     "line": "A full-day cruise, a sunset BBQ cruise, an adults-only night cruise and a variety show evening"
+    }
+   ],
+   "chips": [
+    "BBQ cruise",
+    "Fireworks",
+    "Live music"
+   ],
+   "web": "https://www.wavedancercyprus.com/",
+   "srcs": [
+    {
+     "t": "Wave Dancer: half day BBQ cruise",
+     "u": "https://www.wavedancercyprus.com/bbq-half-day-cruise/"
+    },
+    {
+     "t": "Wave Dancer: fireworks night cruise",
+     "u": "https://www.wavedancercyprus.com/fireworks-night-cruise/"
+    },
+    {
+     "t": "Wave Dancer: sunset and fireworks cruise",
+     "u": "https://www.wavedancercyprus.com/sunset-fireworks-cruise/"
+    }
+   ],
+   "pinNote": "The pin is Paphos Harbour, where the boat leaves from.",
+   "ph": "96776068",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-lydia-yachts",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private catamarans and yachts",
+   "n": "Lydia Yachts",
+   "tw": "Limassol",
+   "ll": [
+    34.6698,
+    33.0394
+   ],
+   "pr": "approx",
+   "desc": "Private catamaran and yacht cruises from Limassol Marina: day, sunset, full-day and multi-day trips to sea caves, beaches and beach bars along the coast.",
+   "offers": [
+    {
+     "n": "Catamarans",
+     "line": "Lagoon 42 and Lagoon 40, private, for celebrations and family days"
+    },
+    {
+     "n": "Yachts",
+     "line": "Sun Odyssey 439, Bavaria Cruiser 51, Azimut 43 and Azimut S6"
+    },
+    {
+     "n": "Where you go",
+     "line": "Sea caves and sandy beaches to swim and snorkel, and beach bars on the Limassol coast"
+    }
+   ],
+   "chips": [
+    "Catamarans",
+    "Sunset",
+    "Multi-day"
+   ],
+   "web": "https://lydiayachts.com/index.php/en/",
+   "srcs": [
+    {
+     "t": "Lydia Yachts",
+     "u": "https://lydiayachts.com/index.php/en/"
+    }
+   ],
+   "pinNote": "The pin is Limassol Marina, where the boat leaves from.",
+   "ph": "99457268",
+   "hrs": "Rental office Monday to Saturday 08:00 to 17:30",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-smart-yacht",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private yacht and catamaran",
+   "n": "Smart Yacht Cyprus",
+   "tw": "Limassol",
+   "ll": [
+    34.709784,
+    33.166406
+   ],
+   "pr": "approx",
+   "desc": "The whole yacht with captain and crew from St Raphael Marina, a short walk from the St Raphael and Grand Resort hotels. Masks, a SUP board and drinks are included.",
+   "offers": [
+    {
+     "n": "Sunseeker 50 Dry Gin",
+     "line": "A private motor yacht for up to 12 guests"
+    },
+    {
+     "n": "Bali 4.1 Dry Martini",
+     "line": "A private catamaran"
+    },
+    {
+     "n": "Routes",
+     "line": "Governor's Beach and White Stones (3 to 4 hours), Lady's Mile (4 hours), Akrotiri in good weather (5 hours or more)"
+    }
+   ],
+   "chips": [
+    "Up to 12",
+    "SUP included",
+    "Sunset"
+   ],
+   "web": "https://promo.smart-yacht.com.cy/yacht-rental-limassol/",
+   "srcs": [
+    {
+     "t": "Smart Yacht Cyprus: private charter in Limassol",
+     "u": "https://promo.smart-yacht.com.cy/yacht-rental-limassol/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/219565877"
+    }
+   ],
+   "pinNote": "The pin is St Raphael Marina, where the boat leaves from.",
+   "ph": "99837213",
+   "hrsNote": "They reply on WhatsApp every day from 08:00 to 22:00. Meet at the marina 10 minutes before you sail."
+  },
+  {
+   "i": "bt-reality-yacht",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private yacht",
+   "n": "Reality Yacht",
+   "tw": "Limassol",
+   "ll": [
+    34.709784,
+    33.166406
+   ],
+   "pr": "approx",
+   "desc": "A 14-metre Sea Ray 455 motor yacht at St Raphael Marina for up to 15 guests: sunset cruises, birthdays, family days and fishing.",
+   "offers": [
+    {
+     "n": "Private cruise",
+     "line": "Sunset trips, celebrations and relaxed days at sea, with crew"
+    }
+   ],
+   "chips": [
+    "Up to 15",
+    "Sunset",
+    "Fishing"
+   ],
+   "web": "https://realityboat.com/",
+   "srcs": [
+    {
+     "t": "Reality Yacht",
+     "u": "https://realityboat.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/219565877"
+    }
+   ],
+   "pinNote": "The pin is St Raphael Marina, where the boat leaves from.",
+   "ph": "96900732",
+   "hrsNote": "Send a request with your date and group size; they confirm with you personally."
+  },
+  {
+   "i": "bt-matzios",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private cruises and fishing",
+   "n": "Matzios Luxury Cruises",
+   "tw": "Limassol",
+   "ll": [
+    34.669741,
+    33.043062
+   ],
+   "pr": "approx",
+   "desc": "A Limassol company with two private boats, a Sea Ray 455 Sundancer and a 40-foot SACS RIB, for sunset cruises, celebrations and fishing trips.",
+   "offers": [
+    {
+     "n": "Sunset and coastal cruise",
+     "line": "Along the coast from Limassol",
+     "len": "2 or 3 hours"
+    },
+    {
+     "n": "Half day",
+     "line": "For celebrations and proposals",
+     "len": "4 hours"
+    },
+    {
+     "n": "Full day on the RIB",
+     "line": "Secluded coves",
+     "len": "6 or 8 hours"
+    },
+    {
+     "n": "Fishing",
+     "line": "Fishing trips on request"
+    },
+    {
+     "n": "Extras",
+     "line": "Food, drinks, a DJ, decorations and a photographer, on request"
+    }
+   ],
+   "chips": [
+    "Private",
+    "Sunset",
+    "Fishing"
+   ],
+   "web": "https://www.matziosluxurycruises.com/en",
+   "srcs": [
+    {
+     "t": "Matzios Luxury Cruises",
+     "u": "https://www.matziosluxurycruises.com/en"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/9451291547"
+    }
+   ],
+   "pinNote": "The pin is Limassol Old Port. Ask where you board when you book.",
+   "ph": "97481048",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-charter-cy",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Yachts, catamarans and fishing boats",
+   "n": "Charter.cy",
+   "tw": "Limassol",
+   "ll": [
+    34.669741,
+    33.043062
+   ],
+   "pr": "approx",
+   "desc": "Private charters from Limassol: motor yachts, sailing yachts, catamarans and fishing boats, all with crew, and a 31-metre power catamaran for events of up to 150 guests.",
+   "offers": [
+    {
+     "n": "Catamarans",
+     "line": "Lagoon 40 and Lagoon 42, up to 20 guests, half day, full day or overnight"
+    },
+    {
+     "n": "Fishing",
+     "line": "Boats with guides for tuna, mahi-mahi and deep drop"
+    },
+    {
+     "n": "Salone",
+     "line": "A power catamaran for weddings and parties, up to 150 guests cruising"
+    },
+    {
+     "n": "Where you go",
+     "line": "Akrotiri, Lady's Mile, Limassol Bay, Pissouri and Aphrodite's Rock"
+    }
+   ],
+   "chips": [
+    "Catamarans",
+    "Fishing",
+    "Events"
+   ],
+   "web": "https://charter.cy/",
+   "srcs": [
+    {
+     "t": "Charter.cy",
+     "u": "https://charter.cy/"
+    },
+    {
+     "t": "Charter.cy: catamarans",
+     "u": "https://charter.cy/charters/catamaran"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/9451291547"
+    }
+   ],
+   "pinNote": "The pin is Limassol Old Port. They send the meeting point when you book.",
+   "ph": "96767445",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-sunny-day-yacht",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private yacht",
+   "n": "Sunny Day yacht (Paphos Adventures)",
+   "tw": "Limassol",
+   "ll": [
+    34.6698,
+    33.0394
+   ],
+   "pr": "approx",
+   "desc": "A private 12-metre Sealine 35 from Limassol Marina for up to 8 guests, with a crew of two, bar and fruit on board, and lunch on the longest trip. Free hotel pickup.",
+   "offers": [
+    {
+     "n": "Short trip",
+     "line": "One swim stop; sunset slot available",
+     "len": "2 hours"
+    },
+    {
+     "n": "Sunset",
+     "line": "Two swim stops, back after sunset",
+     "len": "3 hours"
+    },
+    {
+     "n": "Half day",
+     "line": "Coast, bays and snorkelling",
+     "len": "4 hours"
+    },
+    {
+     "n": "With lunch",
+     "line": "Lunch cooked on board",
+     "len": "6 hours"
+    }
+   ],
+   "chips": [
+    "Up to 8",
+    "Hotel pickup",
+    "Lunch on 6 h"
+   ],
+   "web": "https://paphosadventures.com/yacht/",
+   "srcs": [
+    {
+     "t": "Paphos Adventures: private yacht cruise from Limassol",
+     "u": "https://paphosadventures.com/yacht/"
+    }
+   ],
+   "pinNote": "The pin is Limassol Marina, where the boat leaves from.",
+   "hrsNote": "Book on WhatsApp through their website."
+  },
+  {
+   "i": "bt-sea-passion",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Limassol",
+   "cat": "Private yachts",
+   "n": "Sea Passion Yachting",
+   "tw": "Limassol",
+   "ll": [
+    34.669741,
+    33.043062
+   ],
+   "pr": "approx",
+   "desc": "Private yacht charters with professional captains since 2001, from Limassol and from Latchi for the Akamas coast and the Blue Lagoon.",
+   "offers": [
+    {
+     "n": "From Limassol",
+     "line": "Azimut S6, for up to 15 guests"
+    },
+    {
+     "n": "From Latchi",
+     "line": "Sea Ray 52, for up to 22 guests, to the Akamas and the Blue Lagoon"
+    }
+   ],
+   "chips": [
+    "Since 2001",
+    "Also Latchi",
+    "Private"
+   ],
+   "web": "https://www.seapassionyachting.com/",
+   "srcs": [
+    {
+     "t": "Sea Passion Yachting",
+     "u": "https://www.seapassionyachting.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/9451291547"
+    }
+   ],
+   "pinNote": "The pin is Limassol Old Port. They also sail from Latchi; ask where you board.",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-yellow-semi-submarine",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Larnaca",
+   "cat": "Semi-submarine",
+   "n": "Yellow Semi-Submarine",
+   "tw": "Larnaca",
+   "ll": [
+    34.916333,
+    33.640731
+   ],
+   "pr": "approx",
+   "desc": "A semi-submarine from Larnaca Marina with an underwater cabin, over the Zenobia shipwreck, the ferry that sank in 1980 with its lorries still on board. Look out for turtles.",
+   "offers": [
+    {
+     "n": "Zenobia and turtle cruise",
+     "line": "See the wreck from the underwater cabin, or snorkel"
+    },
+    {
+     "n": "Mini cruise",
+     "line": "Around Larnaca Bay with a swim stop",
+     "len": "90 minutes"
+    },
+    {
+     "n": "Sunset cruise",
+     "line": "A glass of bubbly and a swim stop"
+    }
+   ],
+   "chips": [
+    "Zenobia wreck",
+    "Turtles",
+    "Air con"
+   ],
+   "web": "https://www.yellowsemisubmarinelarnaca.com/",
+   "srcs": [
+    {
+     "t": "Yellow Semi-Submarine Larnaca",
+     "u": "https://www.yellowsemisubmarinelarnaca.com/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/5076352423"
+    }
+   ],
+   "pinNote": "The pin is Larnaca Marina, where the boat leaves from.",
+   "ph": "99634215",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-koursaros",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Larnaca",
+   "cat": "Sailing yachts",
+   "n": "Koursaros Sailing",
+   "tw": "Larnaca",
+   "ll": [
+    34.916333,
+    33.640731
+   ],
+   "pr": "approx",
+   "desc": "Sailing yachts from Larnaca Marina, including the classic wooden Panormitis for up to 45 guests. Sunset sails along the Larnaca coast and private charters.",
+   "offers": [
+    {
+     "n": "Sunset cruise",
+     "line": "Along the Larnaca coast",
+     "len": "3 hours"
+    },
+    {
+     "n": "Panormitis",
+     "line": "A classic wooden sailing yacht for up to 45 guests, from 15 May"
+    },
+    {
+     "n": "Koursaros and Ocean",
+     "line": "Sailing yachts for up to 10 and 12 guests, spring to autumn"
+    },
+    {
+     "n": "Private charter",
+     "line": "Half or full day; overnight on Ocean"
+    }
+   ],
+   "chips": [
+    "Wooden yacht",
+    "Sunset sails",
+    "Private"
+   ],
+   "web": "https://www.cypruscruises.online/",
+   "srcs": [
+    {
+     "t": "Koursaros Sailing Cyprus",
+     "u": "https://www.cypruscruises.online/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/5076352423"
+    }
+   ],
+   "pinNote": "The pin is Larnaca Marina, where the boat leaves from.",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-delta-larnaca",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Larnaca",
+   "cat": "Boat trips",
+   "n": "Fun Fishing and Odyssey cruises (Delta Wings)",
+   "tw": "Larnaca",
+   "ll": [
+    34.916333,
+    33.640731
+   ],
+   "pr": "approx",
+   "desc": "Day cruises from Larnaca Marina sold by Delta Wings Leisure: a fishing and swimming morning where your catch is cooked for lunch, and a boat safari over the Zenobia wreck to the Cape Pyla caves and beyond.",
+   "offers": [
+    {
+     "n": "Fun Fishing and Relaxing Cruise",
+     "line": "Fishing, a snorkel at the Zenobia wreck, a swim and a Cypriot buffet with BBQ; any fish you catch is cooked on board",
+     "len": "09:00 to about 13:00"
+    },
+    {
+     "n": "Odyssey Boat Safari",
+     "line": "The Zenobia wreck, a swim at Cape Pyla's caves and red cliffs, and on along the coast"
+    }
+   ],
+   "chips": [
+    "Fishing",
+    "Zenobia",
+    "BBQ lunch"
+   ],
+   "web": "https://deltacy.com/boat-trips/",
+   "srcs": [
+    {
+     "t": "Delta Wings Leisure: boat trips",
+     "u": "https://deltacy.com/boat-trips/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/5076352423"
+    }
+   ],
+   "pinNote": "The pin is Larnaca Marina, where the boat leaves from.",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-protaras-cruises",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Protaras",
+   "cat": "Boat trips and sunset cruises",
+   "n": "Protaras Cruises (Lady Popi I)",
+   "tw": "Protaras",
+   "ll": [
+    35.021622,
+    34.051706
+   ],
+   "pr": "approx",
+   "desc": "Daily cruises from Protaras Pier on Lady Popi I and the rest of their fleet, along the coast past Fig Tree Bay and Turtle Bay to the Cape Greco sea caves, Lover's Bridge and the Blue Lagoon.",
+   "offers": [
+    {
+     "n": "Lady Popi I Relax Morning Cruise",
+     "line": "A calm cruise to swim",
+     "len": "Tuesday and Saturday 10:00 to 13:30; Wednesday, Thursday, Friday and Sunday 12:00 to 15:30"
+    },
+    {
+     "n": "Lady Popi I Party Sunset Cruise",
+     "line": "The Famagusta ghost town from the sea, Fig Tree Bay, Turtle Bay, the Cape Greco caves, Lover's Bridge and the Blue Lagoon, with a buffet dinner and bar",
+     "len": "3.5 hours"
+    },
+    {
+     "n": "Sirena One",
+     "line": "Blue Lagoon and turtle cruise"
+    },
+    {
+     "n": "Aretousa",
+     "line": "Adults-only lazy day and swim cruises with paddleboards"
+    },
+    {
+     "n": "Med II",
+     "line": "Chill-out morning and sunset cruises, and adults-only VIP cruises"
+    },
+    {
+     "n": "Private charter",
+     "line": "Lady Popi I for your own group"
+    }
+   ],
+   "chips": [
+    "Lady Popi I",
+    "Sunset party",
+    "Blue Lagoon"
+   ],
+   "web": "https://protarascruises.com/",
+   "srcs": [
+    {
+     "t": "Protaras Cruises: Lady Popi I party sunset cruise",
+     "u": "https://protarascruises.com/tours/lady-popi-i-party-sunset-cruise/"
+    },
+    {
+     "t": "Protaras Cruises: tours from Protaras",
+     "u": "https://protarascruises.com/tour-destination/protaras/"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1071510305"
+    }
+   ],
+   "pinNote": "The pin is Protaras Pier, where the boat leaves from.",
+   "hrsNote": "Book ahead with them; times and what's on change with the season."
+  },
+  {
+   "i": "bt-sunset-yacht-party",
+   "k": "activity",
+   "th": "boats",
+   "harbour": "Protaras",
+   "cat": "Sunset boat party",
+   "n": "Sunset Yacht Party",
+   "tw": "Protaras",
+   "ll": [
+    35.021622,
+    34.051706
+   ],
+   "pr": "approx",
+   "desc": "A Saturday sunset party at sea on the yacht Lady Popi I, leaving from Protaras Pier. Closed for winter; back for summer from the end of April 2027.",
+   "offers": [
+    {
+     "n": "Sunset party cruise",
+     "line": "Saturdays in summer on Lady Popi I, from Protaras Pier"
+    },
+    {
+     "n": "Meeting point",
+     "line": "Luna Park Parking, opposite the Pierre Anne Hotel in Protaras"
+    }
+   ],
+   "chips": [
+    "Saturdays",
+    "Sunset",
+    "Lady Popi I"
+   ],
+   "web": "https://theonecy.com/experience/sunset-yacht-party",
+   "srcs": [
+    {
+     "t": "Sunset Yacht Party",
+     "u": "https://theonecy.com/experience/sunset-yacht-party"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1071510305"
+    }
+   ],
+   "pinNote": "The pin is Protaras Pier, where the boat leaves from.",
+   "notice": "Closed for winter. Back from the end of April 2027.",
+   "hrsNote": "Book on their website."
+  }
+ ]
+}

@@ -42,10 +42,12 @@ const SPA = "M12 20c-4 0-8-2-9-6 3 0 6 1 9 6 3-5 6-6 9-6-1 4-5 6-9 6ZM12 20c-2-3
 /** Glyph and colour for themed records; the plain kind glyph otherwise. */
 /** A star, for planetariums and observatories. */
 const STAR = "M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9Z";
-export type IconV = "maker" | "golf" | "wine" | "adventure" | "riding" | "wellness" | "stars" | "family";
+/** A sailing boat, for boat trips and cruises. */
+const BOAT = "M12 3v13M12 4.5l6 10h-6M11 7l-5 7.5h5M3 18h18l-2.5 3h-13Z";
+export type IconV = "maker" | "golf" | "wine" | "adventure" | "riding" | "wellness" | "stars" | "family" | "boats";
 const V: Record<IconV, [string, string]> = {
   maker: [MAKER, MAKER_C], golf: [GOLF, GOLF_C], wine: [WINE, WINE_C],
-  stars: [STAR, "#3B4A8C"], family: [D.family!, KINDS.family.c],
+  boats: [BOAT, "#1F6FA8"], stars: [STAR, "#3B4A8C"], family: [D.family!, KINDS.family.c],
   adventure: [ADV, "#C2562A"], riding: [RIDE, "#8A5A35"], wellness: [SPA, "#3E8582"],
 };
 /** The variant a record should show: makers, golf, or its release-3 theme. */
