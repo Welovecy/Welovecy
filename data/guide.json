@@ -1367,6 +1367,94 @@
    "alt": [
     "Pano Platres"
    ]
+  },
+  {
+   "slug": "kornos",
+   "name": "Kornos",
+   "dest": "larnaca",
+   "cat": "Village",
+   "tint": "#8A4B2E",
+   "interests": [
+    "culture",
+    "food"
+   ],
+   "ll": [
+    34.920537,
+    33.398299
+   ],
+   "loc": "Larnaka hills",
+   "intro": "The village of red clay, where pots are still made by hand.",
+   "how": "Drive west from Larnaca on the E104 and F109, about 27 km.",
+   "before": "Most potters and icon painters see visitors by request, so call ahead.",
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kornos village",
+     "u": "https://www.visitcyprus.com/?p=472682"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
+  },
+  {
+   "slug": "kato-drys",
+   "name": "Kato Drys",
+   "dest": "larnaca",
+   "cat": "Village",
+   "tint": "#6E5A3A",
+   "interests": [
+    "culture",
+    "food"
+   ],
+   "ll": [
+    34.851068,
+    33.304508
+   ],
+   "loc": "Larnaka hills",
+   "intro": "A tiny hill village of vines, bees and lace, a short drive from Lefkara.",
+   "how": "From Larnaca take the A5 and A1, then the E105 towards Lefkara; turn left for Kato Drys before Lefkara.",
+   "before": "Village museums and makers keep short hours, so check before you go.",
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kato Drys village",
+     "u": "https://www.visitcyprus.com/?p=472688"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
+  },
+  {
+   "slug": "vavla",
+   "name": "Vavla",
+   "dest": "larnaca",
+   "cat": "Village",
+   "tint": "#9A7B3A",
+   "interests": [
+    "culture",
+    "nature",
+    "food"
+   ],
+   "ll": [
+    34.841537,
+    33.268605
+   ],
+   "loc": "Larnaka hills",
+   "intro": "A preserved village of white stone houses where beekeeping is still a main living.",
+   "how": "From Larnaca take the A2 and A5, then the F112, about 38 km.",
+   "before": "Fewer than 100 people live here. Bring what you need and call the beekeepers ahead.",
+   "sources": [
+    {
+     "t": "Visit Cyprus: Vavla village",
+     "u": "https://www.visitcyprus.com/?p=472652"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
   }
  ],
  "enrich": {

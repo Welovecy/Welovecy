@@ -110,7 +110,11 @@ export interface Poi {
   time?: string; shape?: "loop" | "one way";
   /** petrol stations and car hire (data/motoring.json): brand, fuels sold, open 24 hours, self-service, at an airport */
   brand?: string; fuels?: string[]; h24?: boolean; self?: boolean; airport?: boolean;
+  /** village makers (data/makers.json): a maker or hands-on experience, and what you can do there */
+  maker?: boolean; offers?: Offer[];
 }
+/** One thing you can do at a place: from a page we read, never a price. */
+export interface Offer { n: string; line: string; len?: string; age?: string }
 
 /** Everything that can sit on the "what's around" map. */
 export type AroundKind = PoiKind | "eat" | "night" | "stay" | "bus";

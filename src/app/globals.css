@@ -2032,3 +2032,8 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .wl-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
 .wl-peek{font-size:14px;font-weight:600}
 .wl-foot{font-size:13px;color:var(--muted)}
+/* Village makers: what you can do here, the makers hub */
+.doffers{display:grid;gap:10px;margin:20px 0}
+.mk-vill{display:grid;gap:8px;padding:0}
+.mk-vill+.mk-vill{margin-top:6px}
+.mk-row-cat{font-size:13px;color:var(--muted)}

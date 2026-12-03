@@ -2209,6 +2209,101 @@
      "u": "https://www.limassoltourism.com/city-route-limassol/"
     }
    ]
+  },
+  "kornos": {
+   "why": "Watch red clay turn into pots, see Byzantine icons being painted and take home honey from the hills around.",
+   "features": [
+    "Known for handmade clay pottery, a craft still practised in the village.",
+    "Beekeeping country, known for its honey.",
+    "The church of Agios Ioannis the Baptist, built in the early 19th century, with an icon of the saint dated 1734.",
+    "Recorded as \"Corno\" as far back as the Frankish period."
+   ],
+   "practical": [
+    [
+     "Makers",
+     "Potters, icon painters and a herb garden, most by request. See the makers below.",
+     false
+    ],
+    [
+     "Time to allow",
+     "Half a day with a workshop visit (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kornos village",
+     "u": "https://www.visitcyprus.com/?p=472682"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
+  },
+  "kato-drys": {
+   "why": "Taste wine among the vines, see a village rural museum and the bee and embroidery museum, then drive on to Lefkara.",
+   "features": [
+    "The name means \"lower oak\". The village goes back to Byzantine times and is known as the birthplace of Agios Neofytos.",
+    "Lefkara lace is made here too.",
+    "Two small museums: the Rural Museum and the Bee and Embroidery Museum.",
+    "Panagia Eleousa church, from the 15th century.",
+    "The Feggaros music festival every July.",
+    "On the island's 7th wine route."
+   ],
+   "practical": [
+    [
+     "Makers",
+     "A family winery and traditional delicacies. See the makers below.",
+     false
+    ],
+    [
+     "Time to allow",
+     "2 to 3 hours with Lefkara (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Kato Drys village",
+     "u": "https://www.visitcyprus.com/?p=472688"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
+  },
+  "vavla": {
+   "why": "A quiet stone village where you can be a beekeeper for a day and taste thyme honey from the hills.",
+   "features": [
+    "A Preserved Village of white stone houses, with fewer than 100 people living here.",
+    "Beekeeping is a main living; the honey comes from thyme and wildflowers.",
+    "On old maps as \"Vala\" in 1367 and \"Vaula\" in 1423.",
+    "The 15th-century convent of Agios Minas, Byzantine and Gothic, is on the road to Kato Drys. The nuns paint icons and make traditional sweets."
+   ],
+   "practical": [
+    [
+     "Makers",
+     "A bee and nature centre with workshops. See the makers below.",
+     false
+    ],
+    [
+     "Time to allow",
+     "2 to 4 hours with a bee activity (estimate).",
+     false
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Visit Cyprus: Vavla village",
+     "u": "https://www.visitcyprus.com/?p=472652"
+    },
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    }
+   ]
   }
  }
 }

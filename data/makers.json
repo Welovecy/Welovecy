@@ -1,0 +1,746 @@
+{
+ "note": "Built by scripts/data/build_makers.py from the Larnaka Tourism Board's lists and makers' own pages.",
+ "checked": "2026-12-03",
+ "items": [
+  {
+   "i": "mk-eleni-mini-dairy",
+   "k": "activity",
+   "maker": true,
+   "cat": "Halloumi making",
+   "n": "Eleni Mini Dairy",
+   "tw": "Skarinou",
+   "ll": [
+    34.82139,
+    33.357168
+   ],
+   "pr": "approx",
+   "ph": "24322014",
+   "desc": "A small dairy in Skarinou that makes halloumi by hand the traditional way, with demonstrations and a tasting.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/291589386"
+    }
+   ],
+   "pinNote": "The pin is the centre of Skarinou. Call ahead for directions.",
+   "hrs": "Monday to Saturday; demonstrations by request"
+  },
+  {
+   "i": "mk-loulla-efthymiou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Halloumi making",
+   "n": "Loulla Efthymiou",
+   "tw": "Choirokoitia",
+   "ll": [
+    34.798232,
+    33.334616
+   ],
+   "pr": "approx",
+   "ph": "99639388",
+   "desc": "Halloumi made by hand in Choirokoitia, the traditional way, with a demonstration and a tasting.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/395251891"
+    }
+   ],
+   "pinNote": "The pin is the centre of Choirokoitia. Call ahead for directions.",
+   "hrs": "10:00 to 17:00, more hours by request"
+  },
+  {
+   "i": "mk-athienou-halloumi",
+   "k": "activity",
+   "maker": true,
+   "cat": "Halloumi making",
+   "n": "Athienou halloumi demonstrations",
+   "tw": "Athienou",
+   "ll": [
+    35.061861,
+    33.540495
+   ],
+   "pr": "approx",
+   "ph": "24524002",
+   "desc": "Halloumi demonstrations and tastings for groups, run by Athienou Municipality at the restored house of Father Kallinikos Stavrovouniotis.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/1637506794"
+    }
+   ],
+   "pinNote": "The pin is the centre of Athienou. Call ahead for directions.",
+   "hrs": "For groups all year, by request"
+  },
+  {
+   "i": "mk-petros-nicolaou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Basket weaving and halloumi",
+   "n": "Petros Nicolaou",
+   "tw": "Choirokoitia",
+   "ll": [
+    34.798232,
+    33.334616
+   ],
+   "pr": "approx",
+   "ph": "99205833",
+   "desc": "Folk basket weaving and halloumi making in a traditional house in Choirokoitia, using the baskets halloumi was once made in.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/395251891"
+    }
+   ],
+   "pinNote": "The pin is the centre of Choirokoitia. Call ahead for directions.",
+   "hrs": "By request"
+  },
+  {
+   "i": "mk-cyprus-art-retreat",
+   "k": "activity",
+   "maker": true,
+   "cat": "Art workshops",
+   "n": "Cyprus Art Retreat",
+   "tw": "Agioi Vavatsinias",
+   "ll": [
+    34.893473,
+    33.228932
+   ],
+   "pr": "approx",
+   "ph": "99893354",
+   "desc": "One-day workshops and longer retreats in Agioi Vavatsinias that mix nature, arts and crafts and food. In English, Greek and French.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/291311709"
+    }
+   ],
+   "pinNote": "The pin is the centre of Agioi Vavatsinias. Call ahead for directions.",
+   "hrs": "Monday to Friday and Sunday 09:00 to 17:00, Saturday 09:00 to 21:00"
+  },
+  {
+   "i": "mk-lumina-botanical-gardens",
+   "k": "activity",
+   "maker": true,
+   "cat": "Herb workshops",
+   "n": "Lumina Botanical Gardens",
+   "tw": "Kornos",
+   "ll": [
+    34.931137,
+    33.388868
+   ],
+   "pr": "osm",
+   "ph": "99973631",
+   "desc": "A botanical garden at Kornos with hands-on herb and plant activities.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/way/1222771628"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrs": "By request",
+   "place": "kornos",
+   "offers": [
+    {
+     "n": "Oil distillation",
+     "line": "A demonstration of distilling oils from plants"
+    },
+    {
+     "n": "Herb and plant workshops",
+     "line": "Crafts, decorations and natural cosmetics made from herbs"
+    }
+   ]
+  },
+  {
+   "i": "mk-ktima-christoudia",
+   "k": "activity",
+   "maker": true,
+   "cat": "Family winery",
+   "n": "Ktima Christoudia",
+   "tw": "Kato Drys",
+   "ll": [
+    34.843029,
+    33.29163
+   ],
+   "pr": "osm",
+   "ph": "99034828",
+   "desc": "A family winery in the hills at Kato Drys, near Lefkara, with tastings among the vines and a small museum of village products.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Ktima Christoudia: wine tours and tastings",
+     "u": "https://www.christoudia.com/visit-us/wine-tours-tastings/"
+    },
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/5022810522"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrs": "Daily 09:00 to 17:00",
+   "place": "kato-drys",
+   "offers": [
+    {
+     "n": "Wine tasting",
+     "line": "Two, four or all nine of their wines"
+    },
+    {
+     "n": "Winery tour",
+     "line": "On request, for four or more, with a short behind-the-scenes film"
+    },
+    {
+     "n": "Village brunch",
+     "line": "Local produce, wine sausages, eggs and their own honey, for two or more"
+    },
+    {
+     "n": "Grape harvest",
+     "line": "Join the harvest in autumn"
+    }
+   ]
+  },
+  {
+   "i": "mk-ktima-dafermou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Wine and spirit tasting",
+   "n": "Ktima Dafermou",
+   "tw": "Lefkara",
+   "ll": [
+    34.866552,
+    33.306852
+   ],
+   "pr": "approx",
+   "ph": "70008373",
+   "desc": "Cypriot wine and spirit tastings in Lefkara.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268651408"
+    }
+   ],
+   "pinNote": "The pin is the centre of Lefkara. Call ahead for directions.",
+   "hrs": "By request",
+   "place": "lefkara"
+  },
+  {
+   "i": "mk-ecophysis",
+   "k": "activity",
+   "maker": true,
+   "cat": "Beekeeping",
+   "n": "EcoPhysis Bee and Nature Centre",
+   "tw": "Vavla",
+   "ll": [
+    34.840338,
+    33.275851
+   ],
+   "pr": "osm",
+   "ph": "99171405",
+   "desc": "Bees, honey and wild herbs in Vavla, one of rural Larnaka's honey villages.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "EcoPhysis: activities",
+     "u": "https://ecophysiscy.com/index.php/en/activities"
+    },
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/4811373622"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "hrs": "Tuesday to Sunday 09:00 to 17:00, more hours by request",
+   "place": "vavla",
+   "offers": [
+    {
+     "n": "Beekeeper for a day",
+     "line": "Bees and beekeeping",
+     "len": "2 to 3 hours"
+    },
+    {
+     "n": "Wild plant walk",
+     "line": "A guided walk collecting wild plants and herbs",
+     "len": "2 to 3 hours"
+    },
+    {
+     "n": "Candle making",
+     "line": "Natural candles from beeswax and fresh herbs",
+     "len": "2 hours"
+    },
+    {
+     "n": "Honey tasting",
+     "line": "Honey and a farmer's picnic outdoors",
+     "len": "1 hour"
+    },
+    {
+     "n": "Kids' bee parties",
+     "line": "Games and the life of bees",
+     "len": "Up to 5 hours"
+    }
+   ]
+  },
+  {
+   "i": "mk-oros-maxaira",
+   "k": "activity",
+   "maker": true,
+   "cat": "Beekeeping",
+   "n": "Oros Maxaira",
+   "tw": "Melini",
+   "ll": [
+    34.867512,
+    33.157683
+   ],
+   "pr": "approx",
+   "ph": "25622305",
+   "desc": "Guided beekeeping and honey tours in Melini, with honey tastings.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/1082660242"
+    }
+   ],
+   "pinNote": "The pin is the centre of Melini. Call ahead for directions.",
+   "hrs": "Monday to Friday 08:00 to 16:00, weekends by reservation"
+  },
+  {
+   "i": "mk-ermi-sweets",
+   "k": "activity",
+   "maker": true,
+   "cat": "Traditional sweets",
+   "n": "Ermi Traditional Sweets",
+   "tw": "Agioi Vavatsinias",
+   "ll": [
+    34.893473,
+    33.228932
+   ],
+   "pr": "approx",
+   "ph": "99682817",
+   "desc": "Over 40 spoon sweets, jams, fig pies and soutzoukos made the traditional way in Agioi Vavatsinias. Tour the kitchen and taste.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/291311709"
+    }
+   ],
+   "pinNote": "The pin is the centre of Agioi Vavatsinias. Call ahead for directions.",
+   "hrs": "Daily 07:00 to 16:00"
+  },
+  {
+   "i": "mk-lefkara-loukoumi",
+   "k": "activity",
+   "maker": true,
+   "cat": "Loukoumi",
+   "n": "Lefkara Loukoumi Factory (Ta Oraia Lefkara)",
+   "tw": "Lefkara",
+   "ll": [
+    34.866552,
+    33.306852
+   ],
+   "pr": "approx",
+   "ph": "24342525",
+   "desc": "Loukoumi made in Lefkara, with demonstrations and tastings.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268651408"
+    }
+   ],
+   "pinNote": "The pin is the centre of Lefkara. Call ahead for directions.",
+   "hrs": "Daily 07:00 to 18:00",
+   "place": "lefkara"
+  },
+  {
+   "i": "mk-madratzi-tis-yiayias",
+   "k": "activity",
+   "maker": true,
+   "cat": "Traditional delicacies",
+   "n": "To Madratzi tis Yiayias",
+   "tw": "Kato Drys",
+   "ll": [
+    34.851068,
+    33.304508
+   ],
+   "pr": "approx",
+   "ph": "97807307",
+   "desc": "Handmade sweet and savoury delicacies from old family recipes, made and tasted in Kato Drys.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/1629971213"
+    }
+   ],
+   "pinNote": "The pin is the centre of Kato Drys. Call ahead for directions.",
+   "hrs": "Daily 09:00 to 13:00 and 15:00 to 19:00 in summer, 09:00 to 13:00 and 14:30 to 16:30 in winter",
+   "place": "kato-drys"
+  },
+  {
+   "i": "mk-rouvis-lace-silver",
+   "k": "activity",
+   "maker": true,
+   "cat": "Lace and silver",
+   "n": "Rouvis Lace and Silver",
+   "tw": "Lefkara",
+   "ll": [
+    34.866552,
+    33.306852
+   ],
+   "pr": "approx",
+   "ph": "24342559",
+   "desc": "Lefkara's two crafts in one place: hand-embroidered lace and silverwork.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268651408"
+    }
+   ],
+   "pinNote": "The pin is the centre of Lefkara. Call ahead for directions.",
+   "hrs": "09:00 to 18:00",
+   "place": "lefkara"
+  },
+  {
+   "i": "mk-lefkara-handicraft-centre",
+   "k": "activity",
+   "maker": true,
+   "cat": "Lace and crafts",
+   "n": "Lefkara Handicraft Centre",
+   "tw": "Lefkara",
+   "ll": [
+    34.866552,
+    33.306852
+   ],
+   "pr": "approx",
+   "ph": "24342822",
+   "desc": "Lace and craft demonstrations in Lefkara for organised groups.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268651408"
+    }
+   ],
+   "pinNote": "The pin is the centre of Lefkara. Call ahead for directions.",
+   "hrs": "For organised groups, by request",
+   "place": "lefkara"
+  },
+  {
+   "i": "mk-demetris-stafylaris",
+   "k": "activity",
+   "maker": true,
+   "cat": "Silversmith",
+   "n": "Demetris Stafylaris",
+   "tw": "Lefkara",
+   "ll": [
+    34.866552,
+    33.306852
+   ],
+   "pr": "approx",
+   "ph": "99526577",
+   "desc": "A Lefkara silversmith working in the village's tradition of fine silverwork, including filigree.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268651408"
+    }
+   ],
+   "pinNote": "The pin is the centre of Lefkara. Call ahead for directions.",
+   "hrs": "Mornings by request, afternoons 16:00 to 19:30",
+   "place": "lefkara"
+  },
+  {
+   "i": "mk-marina-xenofontos",
+   "k": "activity",
+   "maker": true,
+   "cat": "Handmade pasta",
+   "n": "Marina Xenofontos",
+   "tw": "Agios Theodoros (Larnaca)",
+   "ll": [
+    34.799797,
+    33.383812
+   ],
+   "pr": "approx",
+   "ph": "99909042",
+   "desc": "Demonstrations of makaronia tis smilas, the thin handmade pasta that carries an EU protected name.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/302027321"
+    }
+   ],
+   "pinNote": "The pin is the centre of Agios Theodoros (Larnaca). Call ahead for directions.",
+   "hrs": "By request"
+  },
+  {
+   "i": "mk-theodora-demetrou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Handmade pasta",
+   "n": "Theodora Demetrou",
+   "tw": "Maroni",
+   "ll": [
+    34.756569,
+    33.355876
+   ],
+   "pr": "approx",
+   "ph": "99782951",
+   "desc": "Demonstrations of traditional handmade pasta in Maroni.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/1621220303"
+    }
+   ],
+   "pinNote": "The pin is the centre of Maroni. Call ahead for directions.",
+   "hrs": "By request"
+  },
+  {
+   "i": "mk-louiza-constantinou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Pottery",
+   "n": "Louiza Constantinou",
+   "tw": "Kornos",
+   "ll": [
+    34.920537,
+    33.398299
+   ],
+   "pr": "approx",
+   "ph": "99781458",
+   "desc": "A Kornos potter continuing the village's clay tradition. Visits by request.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268847222"
+    }
+   ],
+   "pinNote": "The pin is the centre of Kornos. Call ahead for directions.",
+   "hrs": "By request",
+   "place": "kornos"
+  },
+  {
+   "i": "mk-kornos-pottery-coop",
+   "k": "activity",
+   "maker": true,
+   "cat": "Pottery",
+   "n": "Kornos Pottery Co-op",
+   "tw": "Kornos",
+   "ll": [
+    34.920537,
+    33.398299
+   ],
+   "pr": "approx",
+   "ph": "22533712",
+   "desc": "The village potters of Kornos, known for its handmade clay pottery.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268847222"
+    }
+   ],
+   "pinNote": "The pin is the centre of Kornos. Call ahead for directions.",
+   "hrs": "10:00 to 13:00, more hours by request",
+   "place": "kornos"
+  },
+  {
+   "i": "mk-stelios-christou",
+   "k": "activity",
+   "maker": true,
+   "cat": "Icon painting",
+   "n": "Stelios Christou",
+   "tw": "Kornos",
+   "ll": [
+    34.920537,
+    33.398299
+   ],
+   "pr": "approx",
+   "ph": "22533293",
+   "desc": "A Byzantine icon painter at work in Kornos.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268847222"
+    }
+   ],
+   "pinNote": "The pin is the centre of Kornos. Call ahead for directions.",
+   "hrs": "Daily 07:30 to 13:00 and 15:00 to 19:00",
+   "place": "kornos"
+  },
+  {
+   "i": "mk-george-leonidas",
+   "k": "activity",
+   "maker": true,
+   "cat": "Icon painting",
+   "n": "George Leonidas",
+   "tw": "Kornos",
+   "ll": [
+    34.920537,
+    33.398299
+   ],
+   "pr": "approx",
+   "ph": "99901124",
+   "desc": "A Byzantine icon painter in Kornos. Visits by request.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: traditional local experiences",
+     "u": "https://www.larnakaregion.com/things-do/traditional-local-experiences"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/268847222"
+    }
+   ],
+   "pinNote": "The pin is the centre of Kornos. Call ahead for directions.",
+   "hrs": "By request",
+   "place": "kornos"
+  },
+  {
+   "i": "mk-ktima-erokritos",
+   "k": "activity",
+   "maker": true,
+   "cat": "Olive mill",
+   "n": "Ktima Erokritos",
+   "tw": "Choirokoitia",
+   "ll": [
+    34.798232,
+    33.334616
+   ],
+   "pr": "approx",
+   "ph": "99172691",
+   "desc": "A working olive mill at Choirokoitia: follow olives to oil and paste, then taste. Fully accessible.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/395251891"
+    }
+   ],
+   "pinNote": "The pin is the centre of Choirokoitia. Call ahead for directions.",
+   "hrs": "Monday to Saturday 08:00 to 17:00, Sunday by appointment"
+  },
+  {
+   "i": "mk-terra-oliva",
+   "k": "activity",
+   "maker": true,
+   "cat": "Olive farm",
+   "n": "Terra Oliva Bio Olive Farm",
+   "tw": "Lefkara",
+   "ll": [
+    34.872946,
+    33.293568
+   ],
+   "pr": "osm",
+   "ph": "99409223",
+   "desc": "Olive groves and fruit orchards near Lefkara. Walk the grounds, learn how olives are grown and taste in the farm shop.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: tours, demonstrations and markets",
+     "u": "https://www.larnakaregion.com/food-tours-cooking-demonstrations"
+    },
+    {
+     "t": "Location: OpenStreetMap contributors",
+     "u": "https://www.openstreetmap.org/node/6497700287"
+    }
+   ],
+   "pinNote": "From OpenStreetMap.",
+   "place": "lefkara"
+  }
+ ]
+}
