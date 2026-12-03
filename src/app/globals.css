@@ -2037,3 +2037,5 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .mk-vill{display:grid;gap:8px;padding:0}
 .mk-vill+.mk-vill{margin-top:6px}
 .mk-row-cat{font-size:13px;color:var(--muted)}
+/* Wine and golf hubs */
+.winep .ios-sec,.golfp .ios-sec{padding:0}

@@ -1,0 +1,46 @@
+{
+ "golf-aphrodite-hills": {
+  "ll": [
+   34.685005,
+   32.609867
+  ]
+ },
+ "golf-secret-valley": {
+  "ll": [
+   34.697608,
+   32.618193
+  ]
+ },
+ "golf-elea": {
+  "ll": [
+   34.756352,
+   32.484835
+  ]
+ },
+ "golf-limassol-greens": {
+  "ll": [
+   34.641725,
+   32.973826
+  ],
+  "osm": "w1082687995",
+  "pr": "osm",
+  "note": "The resort, from OpenStreetMap."
+ },
+ "golf-minthis": {
+  "ll": [
+   34.824324,
+   32.498703
+  ],
+  "osm": "w1039111042",
+  "pr": "osm",
+  "note": "The Minthis clubhouse, from OpenStreetMap."
+ },
+ "golf-cap-st-georges-range": {
+  "ll": [
+   34.897795,
+   32.32238
+  ],
+  "pr": "approx",
+  "note": "The pin is the Cap St Georges resort; the range is on site."
+ }
+}

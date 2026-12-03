@@ -31,6 +31,7 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/pharmacies-on-duty": { title: "Pharmacies on duty tonight", eyebrow: "From the official rota", chips: [] },
   "/know-before-you-go": { title: "Know before you go", eyebrow: "Checked facts for visiting Cyprus", chips: [] },
   "/living-in-cyprus": { title: "Living in Cyprus", eyebrow: "Residence, health, driving, bills and schools", chips: [] },
+  "/golf": { title: "Golf in Cyprus", eyebrow: "Courses and ranges", tint: "#3F7D4E", chips: ["5 courses", "Paphos", "Limassol"] },
   "/makers": { title: "Made in the village", eyebrow: "Makers of rural Larnaka", tint: "#7A4B2E", chips: ["Halloumi", "Clay", "Lace", "Honey"] },
   "/weddings": { title: "Getting married in Cyprus", eyebrow: "The full guide", img: "/img/own/love-bridge.jpg", tint: "#8E4A5E", chips: ["Paperwork", "Venues", "Guests"] },
   "/cats-of-cyprus": { title: "Cats of Cyprus", eyebrow: "9,500 years together", img: "/img/own/cat-ginger.jpg", tint: "#2E6E8E", chips: ["History", "The monastery of the cats"] },

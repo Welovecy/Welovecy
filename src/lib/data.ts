@@ -5,6 +5,7 @@ import poisJson from "@data/pois.json";
 import attractionsJson from "@data/attractions.json";
 import motoringJson from "@data/motoring.json";
 import makersJson from "@data/makers.json";
+import golfJson from "@data/golf.json";
 import { DEST_CENTRE as CENTRES } from "./centres";
 import imagesJson from "@data/images.json";
 import busJson from "@data/bus.json";
@@ -14,6 +15,7 @@ import researchJson from "@data/research.json";
 import placeFactsJson from "@data/place_facts.json";
 import type {
   BusData, BusRoute, Business, Destination, DestId, Experience, Interest, LL, Maker, Photo, Place, Poi, Profile, Spot, WineRoute,
+  Offer,
 } from "./types";
 import { stars } from "./text";
 import { directionsTo, km, searchMaps } from "./geo";
@@ -47,7 +49,7 @@ const PLACES_BASE: Place[] = [
  * each from its official source. Rows replace the same label; once a place has checked facts,
  * any row still marked "not yet verified" is dropped rather than shown.
  */
-type PlaceFacts = { why?: string; features?: string[]; practical?: Place["practical"]; sources?: Place["sources"] };
+type PlaceFacts = { why?: string; features?: string[]; practical?: Place["practical"]; sources?: Place["sources"]; offers?: Offer[] };
 const FACTS = (placeFactsJson as unknown as { places: Record<string, PlaceFacts> }).places;
 export const PLACES: Place[] = PLACES_BASE.map((p) => {
   const f = FACTS[p.slug];
@@ -56,7 +58,7 @@ export const PLACES: Place[] = PLACES_BASE.map((p) => {
   for (const r of f.practical ?? []) rows.set(r[0], r);
   const sources = [...p.sources];
   for (const x of f.sources ?? []) if (!sources.some((y) => y.u === x.u)) sources.push(x);
-  return { ...p, why: f.why ?? p.why, features: f.features ?? p.features, practical: [...rows.values()], sources };
+  return { ...p, why: f.why ?? p.why, features: f.features ?? p.features, practical: [...rows.values()], sources, ...(f.offers ? { offers: f.offers } : {}) };
 });
 export const WINE_ROUTES = guide.wineRoutes;
 export const GUIDE_SOURCE = guide.source;
@@ -77,6 +79,7 @@ const nearestArea = (ll: LL): DestId => {
 export const POIS = [
   ...(poisJson as unknown as Poi[]),
   ...ATTRACTIONS.map((a) => ({ ...a, d: a.d ?? nearestArea(a.ll!), sd: (attractionsJson as { checked: string }).checked })),
+  ...((golfJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (golfJson as { checked: string }).checked }))),
   ...((makersJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (makersJson as { checked: string }).checked }))),
   ...((motoringJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: nearestArea(m.ll!), sd: (motoringJson as { checked: string }).checked }))),
 ] as Poi[];
@@ -130,6 +133,7 @@ for (const r of POIS) {
 /** Walks, museums and offices that belong to a place page (attractions with a "place" link). */
 export const linkedToPlace = (slug: string) => POIS.filter((r) => r.place === slug);
 export const MAKERS_LIST = POIS.filter((r) => r.maker);
+export const GOLF_LIST = POIS.filter((r) => r.golf);
 /** The place page that stands in for this record, if any. */
 export const placeForPoi = (id: string) => POI_PLACE.get(id);
 

@@ -97,6 +97,15 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
         {beach ? <BeachNotes r={beach} area={d.name} /> : null}
         {beach ? <Facilities list={beach.fac ?? []} /> : null}
         {beach ? <InfoList rows={beachFacts(beach).filter(([l]) => l !== "Facilities" && l !== "Blue Flag" && l !== "Shore")} title="Good to know" /> : null}
+        {p.offers?.length ? (
+          <section className="doffers" aria-labelledby="h-offers">
+            <h2 id="h-offers" className="dsec-h">What you can do here</h2>
+            <ul className="ios-group">{p.offers.map((o) => (
+              <li key={o.n}><div className="ios-row"><span className="ios-row-t"><strong>{o.n}</strong><span>{[o.line, o.len, o.age].filter(Boolean).join(" · ")}</span></span></div></li>
+            ))}</ul>
+            <p className="ios-foot">Book ahead. Prices and times can change, so check when you book.</p>
+          </section>
+        ) : null}
         <InfoList rows={beach ? p.practical.filter(([l]) => !["Facilities", "Lifeguards", "Accessibility"].includes(l)) : p.practical} title="Practical" />
         {stay ? <Link className="dcard" href={hotelsNearHref(stay.slug)}><b>Hotels near {p.name}</b><span>Places to stay within an easy walk</span><i aria-hidden="true">›</i></Link> : null}
         {loc ? <Link className="dcard" href={loc.href}><b>{loc.title}</b><span>More in this part of {d.name}</span><i aria-hidden="true">›</i></Link> : null}
