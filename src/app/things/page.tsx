@@ -20,6 +20,8 @@ export default function Things() {
           <Link className="card panel" style={{ gap: 6 }} href="/adventure"><h3>Adventure parks</h3><p>Rope parks, ziplines and climbing in the pines</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/horse-riding"><h3>Horse riding</h3><p>Lessons, trail rides and ponies for the little ones</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/spa-days"><h3>Spa days</h3><p>A hammam, mountain springs and hotel day passes</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/indoor-fun"><h3>Indoor fun</h3><p>Soft play, bowling and trampolines for rain or heat</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/stargazing"><h3>Stargazing</h3><p>A planetarium, and telescopes under Troodos skies</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/golf"><h3>Golf</h3><p>Five championship courses and ranges for beginners</p></Link>
         </div>
       </section>

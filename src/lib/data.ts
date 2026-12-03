@@ -85,6 +85,13 @@ export const POIS = [
   ...((makersJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: m.d ?? nearestArea(m.ll!), sd: (makersJson as { checked: string }).checked }))),
   ...((motoringJson as unknown as { checked: string; items: Poi[] }).items.map((m) => ({ ...m, d: nearestArea(m.ll!), sd: (motoringJson as { checked: string }).checked }))),
 ] as Poi[];
+// Facts from operators' own pages added to records we already have (data/activities.json "patches").
+for (const pt of (activitiesJson as unknown as { patches: (Partial<Poi> & { i: string })[] }).patches ?? []) {
+  const r = POIS.find((x) => x.i === pt.i);
+  if (!r) continue;
+  const { i: _i, srcs, ...rest } = pt;
+  Object.assign(r, rest, { srcs: [...(r.srcs ?? []), ...(srcs ?? []).filter((s) => !(r.srcs ?? []).some((y) => y.u === s.u))] });
+}
 // Venues inside an attraction take the attraction's pin when theirs is rough or missing.
 {
   const byId = new Map((businessesJson as unknown as Business[]).map((b) => [b.i, b]));
@@ -139,9 +146,13 @@ export const GOLF_LIST = POIS.filter((r) => r.golf);
 export const ADVENTURE_LIST = POIS.filter((r) => r.th === "adventure");
 export const RIDING_LIST = POIS.filter((r) => r.th === "riding");
 export const WELLNESS_LIST = POIS.filter((r) => r.th === "wellness");
+/** Indoor fun for families: release-4 records plus the indoor play, bowling, trampoline and escape room attractions. */
+const FAMILY_CATS = new Set(["Indoor play", "Bowling", "Trampoline park", "Escape rooms", "Indoor attraction"]);
+export const INDOOR_FUN_LIST = POIS.filter((r) => r.th === "family" || (FAMILY_CATS.has(r.cat ?? "") && r.th !== "stars"));
+export const STARS_LIST = POIS.filter((r) => r.th === "stars");
 /** Hub page for a themed record (makers, golf, adventure, riding, spa days). */
 export const hubFor = (r: { maker?: boolean; golf?: boolean; th?: string }): [string, string] | undefined =>
-  r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : r.th === "adventure" ? ["Adventure parks", "/adventure"] : r.th === "riding" ? ["Horse riding", "/horse-riding"] : r.th === "wellness" ? ["Spa days", "/spa-days"] : undefined;
+  r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : r.th === "adventure" ? ["Adventure parks", "/adventure"] : r.th === "riding" ? ["Horse riding", "/horse-riding"] : r.th === "wellness" ? ["Spa days", "/spa-days"] : r.th === "stars" ? ["Stargazing", "/stargazing"] : r.th === "family" ? ["Indoor fun", "/indoor-fun"] : undefined;
 /** The place page that stands in for this record, if any. */
 export const placeForPoi = (id: string) => POI_PLACE.get(id);
 

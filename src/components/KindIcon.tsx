@@ -40,9 +40,12 @@ const RIDE = "M6 3v8a6 6 0 0 0 12 0V3M4.5 3h3M16.5 3h3M8.5 8v.01M15.5 8v.01M9.5 
 /** A lotus, for spas and day passes. */
 const SPA = "M12 20c-4 0-8-2-9-6 3 0 6 1 9 6 3-5 6-6 9-6-1 4-5 6-9 6ZM12 20c-2-3-2-9 0-13 2 4 2 10 0 13Z";
 /** Glyph and colour for themed records; the plain kind glyph otherwise. */
-export type IconV = "maker" | "golf" | "wine" | "adventure" | "riding" | "wellness";
+/** A star, for planetariums and observatories. */
+const STAR = "M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9Z";
+export type IconV = "maker" | "golf" | "wine" | "adventure" | "riding" | "wellness" | "stars" | "family";
 const V: Record<IconV, [string, string]> = {
   maker: [MAKER, MAKER_C], golf: [GOLF, GOLF_C], wine: [WINE, WINE_C],
+  stars: [STAR, "#3B4A8C"], family: [D.family!, KINDS.family.c],
   adventure: [ADV, "#C2562A"], riding: [RIDE, "#8A5A35"], wellness: [SPA, "#3E8582"],
 };
 /** The variant a record should show: makers, golf, or its release-3 theme. */
