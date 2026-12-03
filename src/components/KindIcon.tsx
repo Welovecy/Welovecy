@@ -33,12 +33,30 @@ const GOLF_C = "#3F7D4E";
 const WINE = "M8 3h8l-.5 5a3.5 3.5 0 0 1-7 0ZM12 11.5V20M8.5 20h7";
 const WINE_C = "#8A3B52";
 
-export function KindIcon({ k, size = 40, maker = false, golf = false, wine = false }: { k: AroundKind; size?: number; maker?: boolean; golf?: boolean; wine?: boolean }) {
+/** A rider on a zipline, for rope parks and adventure parks. */
+const ADV = "M3 4l18 6M12 7v4M12 15.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9 21l3-5.5 3 5.5";
+/** A horseshoe, for riding stables. */
+const RIDE = "M6 3v8a6 6 0 0 0 12 0V3M4.5 3h3M16.5 3h3M8.5 8v.01M15.5 8v.01M9.5 13.5v.01M14.5 13.5v.01";
+/** A lotus, for spas and day passes. */
+const SPA = "M12 20c-4 0-8-2-9-6 3 0 6 1 9 6 3-5 6-6 9-6-1 4-5 6-9 6ZM12 20c-2-3-2-9 0-13 2 4 2 10 0 13Z";
+/** Glyph and colour for themed records; the plain kind glyph otherwise. */
+export type IconV = "maker" | "golf" | "wine" | "adventure" | "riding" | "wellness";
+const V: Record<IconV, [string, string]> = {
+  maker: [MAKER, MAKER_C], golf: [GOLF, GOLF_C], wine: [WINE, WINE_C],
+  adventure: [ADV, "#C2562A"], riding: [RIDE, "#8A5A35"], wellness: [SPA, "#3E8582"],
+};
+/** The variant a record should show: makers, golf, or its release-3 theme. */
+export const iconV = (r: { maker?: boolean; golf?: boolean; th?: string }): IconV | undefined =>
+  r.maker ? "maker" : r.golf ? "golf" : (r.th as IconV | undefined);
+
+export function KindIcon({ k, size = 40, maker = false, golf = false, wine = false, v }: { k: AroundKind; size?: number; maker?: boolean; golf?: boolean; wine?: boolean; v?: IconV }) {
   const K = KINDS[k];
+  const vv: IconV | undefined = v ?? (maker ? "maker" : golf ? "golf" : wine ? "wine" : undefined);
+  const [d, c] = vv ? V[vv] : [D[k] ?? D.info!, K.c];
   return (
-    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: maker ? MAKER_C : golf ? GOLF_C : wine ? WINE_C : K.c, width: size, height: size }}>
+    <span className="kicon" aria-hidden="true" style={{ ["--kc" as string]: c, width: size, height: size }}>
       <svg viewBox="0 0 24 24" width={size * 0.5} height={size * 0.5} fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-        <path d={maker ? MAKER : golf ? GOLF : wine ? WINE : D[k] ?? D.info!} />
+        <path d={d} />
       </svg>
     </span>
   );

@@ -10,6 +10,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import {
   BUSINESSES, POIS, bizDirections, bizSub, getBusiness, getDest, getPlace, getPoi, isStay, listingHref, placeForPoi, placeHref, poiDirections, poiSub, photoFor,
+  hubFor,
 } from "@/lib/data";
 import { bizFacts, bizSources, poiFacts, poiSources } from "@/lib/listing";
 import { Crumbs } from "@/components/Bits";
@@ -20,6 +21,7 @@ import { hotelsNearFor, hotelsNearHref } from "@/lib/hotelsNear";
 import { InHotel } from "@/components/InHotel";
 import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
+import { iconV } from "@/components/KindIcon";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { ContribPhotos } from "@/components/ContribCredit";
 import { BeachNotes } from "@/components/BeachNotes";
@@ -137,11 +139,12 @@ function PoiView({ id }: { id: string }) {
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} more={slidesFor(r.n, isBeach ? `beach-${r.i}` : `poi-${r.i}`)} />
+      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} v={iconV(r)} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} more={slidesFor(r.n, isBeach ? `beach-${r.i}` : `poi-${r.i}`)} />
       <div className="wrap dwrap">
-        <Crumbs items={[["Home", "/"], r.maker ? ["Made in the village", "/makers"] : r.golf ? ["Golf", "/golf"] : [isBeach ? "Beaches" : sightish ? "Must-see" : "Essentials", isBeach ? "/beaches" : sightish ? "/must-see" : `/essentials/${r.d}/${r.k}`], [r.n]]} />
+        <Crumbs items={[["Home", "/"], hubFor(r) ?? [isBeach ? "Beaches" : sightish ? "Must-see" : "Essentials", isBeach ? "/beaches" : sightish ? "/must-see" : `/essentials/${r.d}/${r.k}`], [r.n]]} />
         {r.desc ? <p className="dlead">{r.desc}</p> : null}
         {pl ? <p className="dlead">{r.k === "nature" && r.cat === "Nature trail" ? "Starts at " : "At "}<Link href={placeHref(pl.slug)}>{pl.name}</Link></p> : null}
+        {r.biz && getBusiness(r.biz) && !pl ? <p className="dlead">At <Link href={listingHref(r.biz)}>{getBusiness(r.biz)!.n}</Link></p> : null}
         {r.notice ? <div className="notice" role="status"><strong>Check first</strong><p>{r.notice}</p></div> : null}
         <SeasonBanner k={r.i} built={cyMonth()} />
         <ActionBar dir={r.sea ? undefined : poiDirections(r)} around={r.ll ? `${href}/around` : undefined} tel={telOf(r.ph ? String(r.ph) : undefined)} web={r.web ?? undefined} save={{ key: href, n: r.n, href, sub: poiSub(r) }} ask={isBeach ? `What's ${r.n} like?` : `Tell me about ${r.n}`} />
@@ -160,7 +163,7 @@ function PoiView({ id }: { id: string }) {
             <ul className="ios-group">{r.offers.map((o) => (
               <li key={o.n}><div className="ios-row"><span className="ios-row-t"><strong>{o.n}</strong><span>{[o.line, o.len, o.age].filter(Boolean).join(" · ")}</span></span></div></li>
             ))}</ul>
-            <p className="ios-foot">{r.golf ? "Book a tee time or bay ahead. Fees and times change, so check when you book." : "Book ahead. Prices and times can change, so check when you call."}</p>
+            <p className="ios-foot">{r.golf ? "Book a tee time or bay ahead. Fees and times change, so check when you book." : r.th ? "Book ahead with them. What's on and the times change, so check when you book." : "Book ahead. Prices and times can change, so check when you call."}</p>
           </section>
         ) : null}
         <InfoList rows={facts} title={isBeach ? "Good to know" : "Details"} />

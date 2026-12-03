@@ -77,6 +77,11 @@ export function GET() {
     ["Living in Cyprus", "Residence, health, driving, bills", "/living-in-cyprus", "living expat residence yellow slip gesy driving licence"],
     ["Cyprus history", "From the first villages to today", "/cyprus-history", "history ancient medieval venetian ottoman british independence"],
     ["Wine", "Wine routes and villages", "/wine", "wine wineries vineyards commandaria"],
+    ["Adventure parks", "Rope parks, ziplines, climbing", "/adventure", "adventure zipline zip line rope park ropes climbing paintball archery laser tag kids active"],
+    ["Horse riding", "Stables, lessons, trail rides", "/horse-riding", "horse riding horses pony ponies stables equestrian trail ride lessons"],
+    ["Spa days", "Spas, hammam, hotel day passes", "/spa-days", "spa spas day pass hammam hamam massage wellness sauna thermal pool day"],
+    ["Golf", "Courses and driving ranges", "/golf", "golf course courses driving range tee time"],
+    ["Made in the village", "Village makers and crafts", "/makers", "makers crafts halloumi pottery lace honey workshop handmade"],
     ["UNESCO sites", "World Heritage in Cyprus", "/unesco", "unesco world heritage painted churches mosaics"],
   ];
   for (const [n, sub, h, words] of TOPICS) out.push({ t: "g", n, s: sub, h, q: norm(`${n} ${words}`) });

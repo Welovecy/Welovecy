@@ -112,6 +112,8 @@ export interface Poi {
   time?: string; shape?: "loop" | "one way";
   /** petrol stations and car hire (data/motoring.json): brand, fuels sold, open 24 hours, self-service, at an airport */
   brand?: string; fuels?: string[]; h24?: boolean; self?: boolean; airport?: boolean;
+  /** release 3 (data/activities.json): adventure parks, riding stables, spas and day passes */
+  th?: "adventure" | "riding" | "wellness"; biz?: string;
   /** village makers (data/makers.json): a maker or hands-on experience, and what you can do there */
   maker?: boolean; offers?: Offer[];
   /** golf courses and ranges (data/golf.json), with short facts for the hero */
