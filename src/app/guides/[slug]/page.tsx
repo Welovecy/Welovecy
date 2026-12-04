@@ -60,6 +60,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </aside>
         ) : null}
         <div className="prose g-prose" dangerouslySetInnerHTML={{ __html: g.html }} />
+        {/airport/.test(g.slug) ? <p className="g-cta"><Link className="btn btn-ghost" href="/flights">Live arrivals and departures</Link></p> : null}
         {g.cta ? <p className="g-cta"><Link className="btn btn-primary" href={g.cta.href}>{g.cta.text}</Link></p> : null}
         {partnerForGuide(g.slug) ? <PartnerSlot p={partnerForGuide(g.slug)!} /> : null}
         <Community compact />

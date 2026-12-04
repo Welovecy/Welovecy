@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ogMeta } from "@/lib/og";
 import { BusesNearMe } from "@/components/BusesNearMe";
@@ -27,6 +28,7 @@ export default function Buses() {
 
         <section id="airport" aria-labelledby="h-air" className="bus-air">
           <h2 id="h-air" className="sheet-h">To and from the airports</h2>
+          <p className="muted small">Meeting a flight or catching one? <Link href="/flights">See live arrivals and departures</Link>.</p>
           {(["LCA", "PFO"] as const).map((code) => {
             const list = routes.filter((r) => r.air === code).sort(byNum);
             return (

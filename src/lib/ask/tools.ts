@@ -891,6 +891,7 @@ export function pageContext(path?: string): string {
   const dd = /^\/pharmacies-on-duty\/([a-z]+)/.exec(p);
   if (dd) { const d = DISTRICTS.find((x) => x.id === dd[1]); if (d) return said(`tonight's duty pharmacies in ${d.name}`, [], "Call pharmacies_on_duty for this district."); }
   if (p.startsWith("/pharmacies-on-duty")) return said("the pharmacies on duty page", [], "Call pharmacies_on_duty.");
+  if (p.startsWith("/flights")) return said("the live flights page for Larnaca and Paphos airports", [], "Call flights for arrivals, departures and delays.");
   if (p.startsWith("/petrol")) return said("the fuel prices and petrol stations page", [], "Call fuel_prices for prices.");
   if (/^\/(explore\/events|explore\/festivals|events|christmas-markets|winter|this-weekend)/.test(p)) return said("what's on", [], "Call events for dates; say when a date isn't confirmed.");
   if (p.startsWith("/cats-of-cyprus")) return said("our Cats of Cyprus page (the 9,500-year-old cat burial, Saint Helena and the Monastery of the Cats at Cape Gata, being kind to street cats)", [], "Call know with \"cats\" first, and link /cats-of-cyprus.");

@@ -59,6 +59,7 @@ export function GET() {
   const TOPICS: [string, string, string, string][] = [
     ["Blue Flag beaches", "Every Blue Flag beach for 2026, by area", "/beaches/blue-flag", "blue flag beach beaches best clean water award 2026"],
     ["Beaches for families", "Lifeguards and a sandy shore", "/beaches/for-families", "family families kids children toddler toddlers beach beaches lifeguard lifeguards sandy safe"],
+    ["Flights", "Live arrivals and departures, Larnaca and Paphos", "/flights", "flight flights arrivals departures airport larnaca paphos lca pfo delayed delay landed cancelled on time plane"],
     ["Buses", "Timetables, stops near you, airport buses", "/buses", "bus buses timetable timetables route routes intercity airport bus coach"],
     ["Cats of Cyprus", "9,500 years of cats, and the monastery of the cats", "/cats-of-cyprus", "cat cats kitten kittens street cats stray monastery cape gata saint helena nicholas akrotiri"],
     ["Pharmacies on duty", "Open tonight, by district", "/pharmacies-on-duty", "pharmacy pharmacies chemist duty tonight open late night farmakeio"],
