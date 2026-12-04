@@ -13,6 +13,7 @@ import { essentials } from "@/lib/around";
 import { WALK_MAX_KM, driveMinutes, walkMinutes } from "@/lib/geo";
 import { ESSENTIAL_LABEL, KINDS } from "@/lib/kinds";
 import { HomeHero, QuickLinks } from "@/components/HomeHero";
+import { ThingsRow } from "@/components/ThingsRow";
 import { TodayCard } from "@/components/TodayCard";
 import { thisWeekend } from "@/lib/weekend";
 import { DISTRICTS, cyToday, dutyOn } from "@/lib/duty";
@@ -119,6 +120,7 @@ export default function Home() {
             fuel={euro(fuelWeek().fuels.u95.avg, 3)}
           />
           <QuickLinks />
+          <ThingsRow id="home-things" where="Home" />
           <p className="home-note">Answers come from our guide and official sources, with links to the pages behind them.</p>
         </div>
         <WinterStrip />
