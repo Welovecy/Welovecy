@@ -286,7 +286,13 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
   return (
     <AbsoluteFill style={{ background: "#8FC6EA" }}>
       <Fonts />
-      <Audio src={staticFile("audio/waves.wav")} loop volume={(fr) => (fr > sec(31.8) && fr < sec(50.4) ? 0.07 : 0.24) * (1 - seg(fr, sec(59.4), sec(60.4)) * 0.8)} />
+      {/* sound: three places, and the small noises of the day. Levels are set in the files (public/audio/ny/mix). */}
+      {([["waves", 0, 22.4, 1], ["waves", 21.6, 32, 0.3], ["terrace", 21.6, 32.1, 1], ["town", 31.5, 50.8, 1], ["waves", 50.2, 60.6, 0.85]] as [string, number, number, number][]).map(([n, a, b, v], i) => (
+        <Sequence key={`amb${i}`} from={sec(a)} durationInFrames={sec(b - a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} loop volume={(fr) => v * Math.min(1, fr / 14) * Math.min(1, Math.max(0, (sec(b - a) - fr) / 16))} /></Sequence>
+      ))}
+      {([["jet", 10.6, 0.9], ["tap1", 14.22, 0.8], ["tap1", 16.97, 0.8], ["tap1", 19.47, 0.8], ["tap1", 27.97, 0.8], ["wheels", 31.9, 0.55], ["tap1", 34.12, 0.8], ["chime", 52.1, 0.85], ["run", 56.7, 0.55], ["bus", 56.3, 1]] as [string, number, number][]).map(([n, a, v], i) => (
+        <Sequence key={`fx${i}`} from={sec(a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} volume={(fr) => v * (n === "bus" ? 1 - Math.min(1, Math.max(0, (fr - sec(3.6)) / sec(0.9))) : 1)} /></Sequence>
+      ))}
       {LINES.map((l, i) => <Sequence key={i} from={sec(AT[i])} durationInFrames={l.env.length + 6}><Audio src={staticFile(l.file)} /></Sequence>)}
       {pearl ? <Sequence from={sec(59.9)}><Audio src={staticFile(pearl)} /></Sequence> : null}
 
