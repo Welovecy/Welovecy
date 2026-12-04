@@ -72,7 +72,7 @@ export function LeaveBy({ ll, name }: { ll: LL; name: string }) {
                     <span className="busnum here-bus">{d.route}</span>
                     <span className="here-row-t">
                       <b className="leave-by">{d.by <= st.now ? "Leave now" : `Leave by ${clockText(d.by)}`}</b>
-                      <small className="dbus-l">Bus at {clockText(d.at)} to {d.to}</small>
+                      <small className="dbus-l">{d.air ? <span className="leave-air">Airport bus</span> : null}Bus at {clockText(d.at)} to {d.to}</small>
                       <small className="dbus-l">From {d.from.n}, {fmtD(d.from.d)}, about {d.walk} min on foot (estimate)</small>
                     </span>
                     {d.by - st.now > 0 && d.by - st.now < 60 ? <span className="here-when">{d.by - st.now} min</span> : null}

@@ -17,6 +17,13 @@ describe("leave by", () => {
     const l = leaveTimes(near, { s1: stop }, "2026-12-09", 1013);
     expect(l[0].at).toBe(1135);
   });
+  it("always keeps the next airport bus in the list", () => {
+    const busy: StopTimes = { d0: "2026-12-01", svc: { a: "1".repeat(60) }, r: [["417", "Papaflessa", "X", "000000", { a: "1001 1002 1003 1004" }], ["425", "Larnaka Airport", "X", "000000", { a: "986" }]] };
+    const far = [{ ...near[0], d: 0.61 }];
+    const l = leaveTimes(far, { s1: busy }, "2026-12-09", 940, 3);
+    expect(l.map((d) => d.route)).toContain("425");
+    expect(l.find((d) => d.air)!.by).toBe(970); // 16:26 - 9 walk - 3 spare = 16:14, so 16:10
+  });
   it("finds the last bus of the day", () => {
     expect(lastToday(near, { s1: stop }, "2026-12-09", 1000).map((d) => d.at)).toEqual([1295]);
   });
