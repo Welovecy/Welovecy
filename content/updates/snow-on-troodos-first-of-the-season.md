@@ -1,17 +1,26 @@
 ---
-title: "More snow possible on Troodos this weekend"
-summary: "Forecasters expect sleet or snow on the highest peaks on Thursday and again over the weekend, with frost at night and temperatures below normal for December."
+title: "Snow falling on Troodos, police ask drivers to take care"
+summary: "Snow fell between Platres and Troodos on Friday morning, 4 December, and police say the mountain roads are slippery and foggy. More sleet or snow is forecast on the peaks over the weekend, and it turns colder on Monday."
 status: developing
 category: weather
 regions: [troodos]
 places: [troodos-square]
-who: "If you're planning a day in the mountains between now and Sunday."
+who: "If you're driving up to the mountains this weekend."
 published: "2026-12-01T17:40:00+02:00"
-updated: "2026-12-03T08:00:00+02:00"
-expires: "2026-12-07T12:00:00+02:00"
+updated: "2026-12-04T17:40:00+02:00"
+expires: "2026-12-08T12:00:00+02:00"
 image: /img/explore/feature-snow.jpg
 alt: "Deep snow under the pine trees on Troodos, with a clear blue sky"
 sources:
+  - t: "Cyprus Mail: snow on Troodos, police urge caution"
+    u: "https://cyprus-mail.com/2026/12/04/snow-on-troodos-police-urge-caution"
+    date: "2026-12-04"
+  - t: "Cyprus Mail: rain and snow through the weekend, temperatures drop next week"
+    u: "https://cyprus-mail.com/2026/12/04/rain-and-snow-through-the-weekend-temperatures-drop-next-week"
+    date: "2026-12-04"
+  - t: "Sigmalive: weather brings storms across Cyprus and snow to Troodos (Department of Meteorology forecast)"
+    u: "https://en.sigmalive.com/weather-brings-storms-across-cyprus-and-snow-to-troodos/"
+    date: "2026-12-03"
   - t: "Cyprus Mail: rainy weather, thunderstorms and snow as low pressure system still in region"
     u: "https://cyprus-mail.com/2026/12/03/rainy-weather-thunderstorms-and-snow-as-low-pressure-system-still-in-region"
     date: "2026-12-03"
@@ -28,12 +37,14 @@ related:
     h: /places/troodos-square
   - t: "Weather across Cyprus"
     h: /weather
-caption: "More snow could fall on Troodos this weekend ❄️ Sleet or snow is possible on the peaks today and again on Saturday and Sunday, with frost at night. Going up? Check the forecast that morning and take it slow on the mountain roads."
+caption: "It's snowing on Troodos ❄️ Snow fell between Platres and Troodos this morning and police say the roads up there are slippery and foggy. More is forecast on the peaks this weekend. Going up? Take it slow."
 ---
-The low pressure that brought the first snow of the season is still with us. Sleet or snow is possible on the highest Troodos peaks on Thursday 3 December, and the wet spell carries on through the weekend, with more snow or sleet expected on Troodos.
+Snow was falling in the Limassol mountains on Friday morning, 4 December, between Platres and Troodos. Police are asking drivers to take care: the roads are slippery and fog is cutting visibility.
 
-It's cold up there. Daytime highs on the highest peaks sit around 6°C, and on Thursday night it drops to about 1°C, with frost. Down on the coast and inland, expect around 18°C by day and 8 to 10°C at night. Showers and isolated thunderstorms, some with hail, are likely on Thursday and Friday, and temperatures dip again on Saturday, staying below the usual for December.
+The wet spell isn't over. Friday brings rain and thunderstorms across the island, with snow or sleet in the mountains and a high of about 6°C on the highest peaks. Friday night drops to around 1°C up there, with frost. Clouds and rain carry on through the weekend and into Monday, with more snow or sleet possible on the Troodos peaks, and temperatures stay below the December average and fall further on Monday.
+
+These are light falls on the highest ground. Nothing so far says the roads to Troodos are closed.
 
 ## What it means for you
 
-A weekend trip to see the snow is possible, but these are light falls on the peaks, not a ski day. Wear warm layers and good shoes, watch for ice on the roads early and late, and check the forecast on the morning you go. Buses to Troodos Square are few, so check the times first.
+If you're going up to see the snow, go in daylight, drive slowly and leave plenty of distance, as the bends above Platres can be icy and misty. Wear warm layers and proper shoes, and check the forecast and any police notices that morning.
