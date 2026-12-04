@@ -1,0 +1,24 @@
+{
+  "id": "s01-sunday-2040",
+  "series": "stumped",
+  "cast": ["okafors", "cat"],
+  "clock": "20:40",
+  "day": "Sunday",
+  "placeName": "Paphos",
+  "ask": "Pharmacy open now? Paphos.",
+  "lines": [
+    { "say": "A fever, and it's Sunday.", "src": "story beat" },
+    { "say": "Is anything open?", "src": "story beat" },
+    { "say": "Two on duty tonight|in the Paphos district.", "src": "data/duty.json, Ministry of Health rota, paphos 2026-12-06: Paphos and Polis Chrysochous" },
+    { "say": "Sundays, duty pharmacies|open 08:00 to 22:00.", "src": "src/lib/duty.ts dutyHours(): Sunday hours 08:00 to 22:00, from the rota rules" }
+  ],
+  "pharmacies": [
+    { "town": "Paphos", "ll": [34.7652, 32.4179], "src": "duty.json, pha-00595, approximate pin" },
+    { "town": "Polis", "ll": [35.0392, 32.4243], "src": "duty.json, pha-00602, approximate pin" }
+  ],
+  "captureLabel": "The real page · rota for Sunday 6 December",
+  "capture": "/pharmacies-on-duty/paphos, rendered for Sunday 6 December 2026 20:40, phone width 390",
+  "link": "welovecy.com/pharmacy",
+  "lands": "/pharmacy (short link to /pharmacies-on-duty, still to build)",
+  "credit": "Rota: Ministry of Health, Pharmaceutical Services · Map © OpenStreetMap contributors"
+}

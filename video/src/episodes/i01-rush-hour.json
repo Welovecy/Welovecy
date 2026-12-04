@@ -1,0 +1,43 @@
+{
+ "id": "i01-rush-hour",
+ "series": "island",
+ "hook": [
+  "One day of buses in Cyprus.",
+  "In 30 seconds."
+ ],
+ "dayLabel": "Wednesday 9 December · scheduled",
+ "counter": "times a bus is due at a stop",
+ "moments": [
+  {
+   "at": 270,
+   "hold": 40,
+   "say": "First buses from 04:00.",
+   "src": "bus_day.json: earliest departure 04:15 on 2026-12-09"
+  },
+  {
+   "at": 905,
+   "hold": 55,
+   "say": "Busiest hour|15:00 to 16:00.",
+   "src": "bus_day.json hourly counts: 15:00 hour 10,404, the highest"
+  },
+  {
+   "at": 1470,
+   "hold": 50,
+   "say": "A few routes run|through the night.",
+   "src": "bus_day.json: departures between 00:30 and 04:59 on the 9 December service day"
+  }
+ ],
+ "total": "150,537 times a bus is due|at a stop. One Wednesday.",
+ "totalSrc": "bus_day.json total, every stop, every route, service day 2026-12-09",
+ "captureLabel": "The real page · Paphos Harbour Station, Wed 10:12",
+ "capture": "/buses/stop/bus-2-5549 rendered for Wednesday 9 December 2026 10:12, timetable times",
+ "link": "welovecy.com/bus",
+ "lands": "/bus (short link to /buses, still to build)",
+ "mapCredit": "© OpenStreetMap contributors · Timetable: Public Works Department (CC BY 4.0)",
+ "credit": "Timetables: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Map © OpenStreetMap contributors",
+ "dataSource": {
+  "t": "Public Works Department, Republic of Cyprus, via Motion Bus Card open data (CC BY 4.0)",
+  "u": "https://www.motionbuscard.org.cy/opendata",
+  "date": "2026-11-20"
+ }
+}
