@@ -19,5 +19,32 @@
    33.603151
   ],
   "note": "Registered at 5 Evropaikis Enosis Avenue, 6043: Metropolis Mall Larnaca. Pin is the mall (att-metropolis-mall). The earlier pin was the brand's other branch on Finikoudes."
+ },
+ "cy-00755": {
+  "ll": [
+   34.925113,
+   33.603151
+  ],
+  "note": "Registered at 5 Evropaikis Enosis Avenue, 6043: Metropolis Mall Larnaca. Pin is the mall (att-metropolis-mall). The earlier pin was the brand's other branch in the town centre."
+ },
+ "cy-00811": {
+  "ll": [
+   34.925113,
+   33.603151
+  ],
+  "note": "Registered at 5 Evropaikis Enosis Avenue, 6043: Metropolis Mall Larnaca. Pin is the mall (att-metropolis-mall). The earlier pin was the brand's other branch in the town centre."
+ },
+ "cy-00878": {
+  "ll": [
+   34.91338,
+   33.63771
+  ],
+  "ls": "us",
+  "pr": "approx",
+  "note": "KFC, registered at 38B Athinon Street, 6026 (the Finikoudes seafront). Placed between 30-32 Athinon (McDonald's, OSM) and 48 Athinon (T.G.I. Friday's, OSM); approximate. The earlier pin was 5.7 km away."
+ },
+ "cy-00892": {
+  "ll": null,
+  "note": "McDonald's registered at Spyrou Kyprianou and P. Delta Avenue, 6057. It had been given the Finikoudes branch's pin (30-32 Athinon, cy-00891). Unpinned until we have its own."
  }
 }

@@ -15,7 +15,13 @@ def main():
     # hand-checked pins win over everything
     manual = json.load(open("data/work/manual_pins.json", encoding="utf-8")) if os.path.exists("data/work/manual_pins.json") else {}
     for r in biz + pois:
-        if r["i"] in manual: r["ll"] = manual[r["i"]]["ll"]; r["ls"] = "ov"
+        if r["i"] in manual:
+            m = manual[r["i"]]
+            # "ll": null removes a pin we know is wrong; "pr" marks an address-level estimate
+            if m["ll"] is None: r.pop("ll", None); r.pop("ls", None); r.pop("pr", None)
+            else:
+                r["ll"] = m["ll"]; r["ls"] = m.get("ls", "ov")
+                if "pr" in m: r["pr"] = m["pr"]
     added = 0
     for r in biz + pois:
         p = pins.get(r["i"])

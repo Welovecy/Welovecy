@@ -24,6 +24,9 @@ pins = json.load(open("data/work/osm_pins.json", encoding="utf-8")) if os.path.e
 # register hotels we matched by hand to an OpenStreetMap pin (from the reviewed hotel list)
 checked = json.load(open("data/work/checked_pins.json", encoding="utf-8")) if os.path.exists("data/work/checked_pins.json") else {}
 hand = json.load(open("data/work/venue_tags.json", encoding="utf-8")) if os.path.exists("data/work/venue_tags.json") else {}
+# pins we removed by hand because the OpenStreetMap match was another branch (manual_pins.json, "ll": null)
+manual = json.load(open("data/work/manual_pins.json", encoding="utf-8")) if os.path.exists("data/work/manual_pins.json") else {}
+unpinned = {k for k, v in manual.items() if v.get("ll") is None}
 added = collections.Counter()
 for b in biz:
     if b["g"] in ("eat", "cafe", "night", "hotel", "apart"):
@@ -35,7 +38,7 @@ for b in biz:
     exact_only = b["g"] in ("hotel", "apart")
     if b.get("ls") == "osm" and b.get("ll") and not in_republic(b["ll"]):
         b.pop("ll"); b.pop("ls"); b.pop("pr", None); added["dropped (outside the Republic)"] += 1
-    if "ll" in p and not b.get("ll") and in_republic(p["ll"]) and not (exact_only and p["how"] in ("street", "postcode")):
+    if "ll" in p and not b.get("ll") and b["i"] not in unpinned and in_republic(p["ll"]) and not (exact_only and p["how"] in ("street", "postcode")):
         b["ll"] = p["ll"]; b["ls"] = "osm"
         if p["how"] == "street": b["pr"] = "approx"
         if p["how"] == "postcode": b["pr"] = "area"
