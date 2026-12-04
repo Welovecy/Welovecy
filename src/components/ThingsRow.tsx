@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { KindIcon, type IconV } from "./KindIcon";
+import { ThingsHint } from "./ThingsHint";
 
 /** The themed guides, in the order a trip tends to go: out on the water, active days, slow days, then the rainy-day and after-dark ones. */
 export const THINGS: { v: IconV | "wine"; label: string; line: string; href: string }[] = [
@@ -19,9 +20,9 @@ export function ThingsRow({ id = "things", title = "Things to do", where }: { id
   return (
     <section className="th-sec" aria-labelledby={`h-${id}`}>
       <div className="ex-sec-head th-head"><h2 id={`h-${id}`}>{title}</h2><Link prefetch={false} href="/things">See all</Link></div>
-      <ul className="th-row">
-        {THINGS.map((t) => (
-          <li key={t.href}>
+      <ul className="th-row" id={`${id}-row`}>
+        {THINGS.map((t, i) => (
+          <li key={t.href} style={{ ["--i" as string]: i }}>
             <Link prefetch={false} href={t.href} className="th-tile" data-ev="Things tap" data-ev-target={`${where}: ${t.label}`}>
               <KindIcon k="activity" size={56} v={t.v} />
               <b>{t.label}</b>
@@ -30,6 +31,7 @@ export function ThingsRow({ id = "things", title = "Things to do", where }: { id
           </li>
         ))}
       </ul>
+      <ThingsHint id={`${id}-row`} />
     </section>
   );
 }
