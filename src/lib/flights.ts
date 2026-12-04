@@ -55,12 +55,14 @@ export function stateOf(status: string | undefined, delay: number | undefined, l
   return live && delay !== undefined ? "ontime" : "scheduled";
 }
 
-function rows(list: RawRow[] | undefined, dir: "arr" | "dep"): Flight[] {
+function rows(list: RawRow[] | undefined, dir: "arr" | "dep", airport: AirportId): Flight[] {
   const out: (Flight & { op?: boolean })[] = [];
   for (const r of list ?? []) {
     const m = r.movement;
     const schedAt = ms(m?.scheduledTime), sched = hm(m?.scheduledTime);
     if (!m || !r.number || !sched || Number.isNaN(schedAt) || r.isCargo) continue;
+    // private and training flights slip through as a bare registration, a flight back to the same airport or no destination
+    if (!/\d/.test(r.number) || !m.airport?.name || m.airport.name === "Unknown" || m.airport.iata === airport) continue;
     const revAt = ms(m.revisedTime);
     const delay = Number.isNaN(revAt) ? undefined : Math.round((revAt - schedAt) / 60000);
     const live = !!m.quality?.includes("Live") || delay !== undefined;
@@ -86,7 +88,7 @@ function rows(list: RawRow[] | undefined, dir: "arr" | "dep"): Flight[] {
 }
 
 export function normalise(airport: AirportId, raw: { arrivals?: RawRow[]; departures?: RawRow[] }, at: number): Board {
-  const arrivals = rows(raw.arrivals, "arr"), departures = rows(raw.departures, "dep");
+  const arrivals = rows(raw.arrivals, "arr", airport), departures = rows(raw.departures, "dep", airport);
   return { airport, at, arrivals, departures, live: [...arrivals, ...departures].some((f) => f.live) };
 }
 

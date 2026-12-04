@@ -31,6 +31,14 @@ describe("flight board", () => {
     expect(x.arrivals[0].no).toBe("EK 110"); expect(x.arrivals[0].also).toEqual(["EK 2900"]);
     expect(x.arrivals[0].state).toBe("scheduled"); // no revised time, so not "on time"
   });
+  it("leaves out private flights and ones with no destination", () => {
+    const t = { utc: "2026-12-04 09:27Z", local: "2026-12-04 11:27+02:00" };
+    const x = normalise("PFO", { arrivals: [
+      { movement: { airport: { iata: "PFO", name: "Paphos" }, scheduledTime: t, quality: ["Live"] }, number: "OKSEV", status: "EnRoute", airline: { name: "OKSEV" } },
+      { movement: { airport: { name: "Unknown" }, scheduledTime: t, quality: ["Live"] }, number: "JSF 182", status: "Departed", airline: { name: "JSF" } },
+    ] }, 0);
+    expect(x.arrivals).toHaveLength(0);
+  });
   it("finds by flight number, codeshare, city or airline", () => {
     expect(findFlights(b.departures, "a3903")[0].no).toBe("A3 903");
     expect(findFlights(b.departures, "CY4903")[0].no).toBe("A3 903");
