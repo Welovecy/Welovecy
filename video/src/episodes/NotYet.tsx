@@ -5,6 +5,7 @@ import { Fonts } from "../kit/Fonts";
 import { Phone } from "../kit/Phone";
 import { blinkAt, Emo, Jess, mixEmo, Pose, Suitcase, Tom } from "../kit/duo";
 import { Bus, FinikoudesBase, KioskAndShelter, Lamp, lightAt, Mini, Palm, Umbrella, UMBRELLAS, WORLD } from "../kit/finikoudes";
+import { PromBack, TerraceBack } from "../kit/promenade";
 import lines from "./a02-lines.json";
 import ep from "./a02-not-yet.json";
 
@@ -119,6 +120,7 @@ const BeachBack = ({ f, warm, bare }: { f: number; warm: number; bare?: boolean 
       {/* gulls */}
       {[0, 1, 2].map((i) => { const x = ((f * (1.3 + i * 0.4) + i * 520) % 1500) - 200, y = 420 + i * 70 + Math.sin(f / 20 + i) * 16, w = 12 + Math.sin(f / 3.2 + i * 2) * 7; return <path key={i} d={`M${x - 20} ${y - w} Q${x - 8} ${y - w - 6} ${x} ${y} Q${x + 8} ${y - w - 6} ${x + 20} ${y - w}`} fill="none" stroke={INK} strokeWidth={3.5} strokeLinecap="round" />; })}
       <rect x={-100} y={hz} width={1280} height={shore - hz + 20} fill="url(#ny-sea)" />
+      <path d={`M-100 ${hz} Q60 ${hz - 44} 220 ${hz - 26} Q330 ${hz - 40} 430 ${hz} Z`} fill={mix("#9DB6CC", "#C9A9A8", warm)} />
       {/* the marina wall to the north, and a ship far out */}
       <path d={`M-100 ${hz + 34} L250 ${hz + 30} Q330 ${hz + 30} 350 ${hz + 46}`} fill="none" stroke="#8D9298" strokeWidth={20} strokeLinecap="round" />
       {[20, 70, 130, 190, 250].map((x, i) => <path key={i} d={`M${x} ${hz + 22} L${x} ${hz - 30 - (i % 3) * 16}`} stroke={INK} strokeWidth={2.5} opacity={0.7} />)}
@@ -134,6 +136,9 @@ const BeachBack = ({ f, warm, bare }: { f: number; warm: number; bare?: boolean 
       <rect x={-100} y={shore} width={1280} height={900} fill="url(#ny-sand)" />
       {(() => { const pts = Array.from({ length: 44 }, (_, i) => `L${-100 + i * 30} ${shore + 8 + Math.sin(i * 0.8 + f / 13) * 7 + Math.sin(f / 27) * 9}`).join(" "); return <><path d={`M-100 ${shore} ${pts} L1180 ${shore - 40} L-100 ${shore - 40} Z`} fill="url(#ny-sea)" /><path d={`M-100 ${shore + 10} ${pts}`} fill="none" stroke="#FFFFFF" strokeWidth={11} strokeLinecap="round" /></>; })()}
       {Array.from({ length: 40 }, (_, i) => { const r = (k: number) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); }; return <path key={i} d={`M${r(1) * 1180 - 50} ${shore + 60 + r(2) * 640} l${24 + r(3) * 40} 0`} stroke="#B9A072" strokeWidth={2.4} opacity={0.3} strokeLinecap="round" />; })}
+      {/* rows of folded winter umbrellas, and the wooden beach hut */}
+      {bare ? null : Array.from({ length: 18 }, (_, i) => { const x = 250 + (i % 9) * 74 + Math.floor(i / 9) * 30, y = 1236 + Math.floor(i / 9) * 26; return <g key={`u${i}`} stroke={INK} strokeWidth={2.4}><path d={`M${x} ${y} L${x} ${y - 46}`} /><path d={`M${x - 5} ${y - 16} L${x} ${y - 50} L${x + 5} ${y - 16} Z`} fill="#FFFFFF" /></g>; })}
+      {bare ? null : <g transform="translate(905 1262)" stroke={INK} strokeWidth={3.5} strokeLinejoin="round"><rect x={-70} y={-62} width={140} height={62} fill={mix("#B5683C", "#B8622F", warm)} /><path d="M-80 -62 L0 -88 L80 -62 Z" fill={mix("#8E4E2C", "#8F4A24", warm)} /><rect x={-46} y={-50} width={92} height={20} fill="#F4F1EA" /></g>}
       {/* winter umbrellas down the beach, and people walking the waterline */}
       {[[150, 1300, 2.3], [300, 1262, 1.9], [860, 1276, 2], [990, 1320, 2.4]].map(([x, y, sc], i) => <Umbrella key={i} x={x} y={y} s={sc} light={light} closed={i % 2 === 1} />)}
       {bare ? null : [[0, 1222, 1.1, 2.2], [700, 1226, -0.9, 2.3], [1500, 1218, 0.7, 2.1]].map(([x0, y, v, sc], i) => { const x = ((x0 + f * v + 3000) % 1500) - 200; return <Mini key={i} x={x} y={y} s={sc} light={{ sx: 0.2, sy: -0.5, warm }} walk={f / 3.4 + i} flip={v < 0} />; })}
@@ -160,7 +165,7 @@ const TableFront = ({ f }: { f: number }) => (
 );
 const ChairWithCase = ({ x, fill, f, flip }: { x: number; fill: string; f: number; flip?: boolean }) => (
   <g transform={`translate(${x} 1640) scale(${flip ? -1 : 1} 1)`} stroke={INK} strokeWidth={6} strokeLinejoin="round" strokeLinecap="round">
-    <path d="M-96 -330 Q-96 -372 -54 -372 L54 -372 Q96 -372 96 -330 L96 60 L-96 60 Z" fill="#E8DCC6" /><path d="M-60 -330 L-60 40 M0 -330 L0 40 M60 -330 L60 40" fill="none" opacity={0.35} />
+    <path d="M-96 -330 Q-96 -372 -54 -372 L54 -372 Q96 -372 96 -330 L96 60 L-96 60 Z" fill="#FFFFFF" /><path d="M-96 -250 L96 -250 M-96 -170 L96 -170 M-96 -90 L96 -90 M-96 -10 L96 -10" fill="none" opacity={0.35} />
     <Suitcase x={0} y={40} s={0.92} fill={fill} tilt={Math.sin(f / 40) * 0.6 - 3} />
     <path d="M-112 60 L112 60" fill="none" strokeWidth={10} />
   </g>
@@ -298,7 +303,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
 
         {on(f, "beach", 6) || on(f, "gold", 6) ? (
           <g opacity={on(f, "gold", 6) ? fadeIn(f, "gold") : fadeIn(f, "beach")}>
-            <g transform={`translate(0 ${-40 * up})`}><BeachBack f={f} warm={warm} /></g>
+            <g transform={`translate(0 ${-40 * up})`}>{on(f, "gold", 6) ? <PromBack f={f} warm={warm} /> : <BeachBack f={f} warm={warm} />}</g>
             <g transform={`translate(0 ${drop})`}>
               <Suitcase x={92} y={1900} s={1.15} fill={C.sun} tilt={-4} /><Suitcase x={1000} y={1910} s={1.1} fill={C.sea} tilt={5} />
               {duo}
@@ -308,13 +313,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
 
         {on(f, "table", 6) ? (
           <g opacity={fadeIn(f, "table")}>
-            <g transform={`translate(${540 - 540 * 1.25} ${-330 - 40 * up}) scale(1.25)`}><BeachBack f={f} warm={warm} bare /></g>
-            {/* the parasol overhead and the terrace rail */}
-            <g stroke={INK} strokeWidth={6} strokeLinejoin="round">
-              <path d={`M-40 0 L1120 0 L1120 150 ${Array.from({ length: 9 }, (_, i) => `Q${1120 - i * 129 - 64} ${214 + Math.sin(f / 16 + i) * 6} ${1120 - (i + 1) * 129} 150`).join(" ")} Z`} fill="#FFFFFF" />
-              {Array.from({ length: 5 }, (_, i) => <path key={i} d={`M${-40 + i * 258} 0 L${89 + i * 258} 0 L${89 + i * 258} 150 Q${24 + i * 258} 208 ${-40 + i * 258} 150 Z`} fill={C.sun} opacity={0.9} />)}
-              <path d="M-40 1206 L1120 1206" fill="none" strokeWidth={12} stroke="#FFFFFF" /><path d="M-40 1206 L1120 1206" fill="none" strokeWidth={3} />
-            </g>
+            <g transform={`translate(0 ${-40 * up})`}><TerraceBack f={f} warm={warm} /></g>
             <g transform={`translate(0 ${drop})`}>
               <ChairWithCase x={84} fill={C.sun} f={f} /><ChairWithCase x={996} fill={C.sea} f={f} flip />
               {duo}
