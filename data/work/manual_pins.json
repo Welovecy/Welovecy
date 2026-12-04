@@ -1,3 +1,23 @@
 {
-  "cy-01758": {"ll": [34.711725, 33.173746], "note": "Parklane, a Luxury Collection Resort & Spa: Overture place at 11 Giannou Kranidioti Street, Agios Tychonas/Pyrgos, matching the register's Pyrgos address. Overture's second record at 34.698, 32.934 is wrong."}
+ "cy-01758": {
+  "ll": [
+   34.711725,
+   33.173746
+  ],
+  "note": "Parklane, a Luxury Collection Resort & Spa: Overture place at 11 Giannou Kranidioti Street, Agios Tychonas/Pyrgos, matching the register's Pyrgos address. Overture's second record at 34.698, 32.934 is wrong."
+ },
+ "cy-00935": {
+  "ll": [
+   34.925113,
+   33.603151
+  ],
+  "note": "Registered at 5 Evropaikis Enosis Avenue, 6043: Metropolis Mall Larnaca. Pin is the mall (att-metropolis-mall). The earlier pin was the brand's other branch on Finikoudes."
+ },
+ "cy-00833": {
+  "ll": [
+   34.925113,
+   33.603151
+  ],
+  "note": "Registered at 5 Evropaikis Enosis Avenue, 6043: Metropolis Mall Larnaca. Pin is the mall (att-metropolis-mall). The earlier pin was the brand's other branch on Finikoudes."
+ }
 }
