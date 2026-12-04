@@ -100,7 +100,7 @@ const Sub = ({ f, up }: { f: number; up: number }) => {
   const y = 880 + (1262 - 880) * up;
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: y + 10 * (1 - seg(f, a, a + T.quick)), display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ position: "relative", transform: `translateX(${(tom ? -150 : 150) * (1 - up * 0.6)}px)`, background: tom ? C.paper : C.ink, color: tom ? C.ink : C.paper, borderRadius: 30, padding: "18px 34px 20px", fontFamily: FONT.display, fontWeight: 700, fontSize: 54, letterSpacing: -0.6, lineHeight: 1.15, maxWidth: 820, textAlign: "center", boxShadow: "0 10px 30px rgba(10,20,40,.18)" }}>
+      <div style={{ position: "relative", transform: `translateX(${(tom ? -150 : 150) * (1 - up * 0.6)}px)`, background: tom ? C.paper : C.ink, color: tom ? C.ink : C.paper, borderRadius: 30, padding: "18px 34px 20px", fontFamily: FONT.display, fontWeight: 700, fontSize: 54, letterSpacing: -0.6, lineHeight: 1.15, maxWidth: 730, textAlign: "center", boxShadow: "0 10px 30px rgba(10,20,40,.18)" }}>
         {l.text}
         <div style={{ position: "absolute", left: "50%", bottom: -15, width: 30, height: 30, marginLeft: -15, background: tom ? C.paper : C.ink, transform: "rotate(45deg)", borderRadius: 5 }} />
       </div>
