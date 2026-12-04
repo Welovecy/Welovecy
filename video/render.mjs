@@ -15,7 +15,7 @@ for (const id of ids) {
     for (const frame of stills) await renderStill({ composition, serveUrl, frame, output: `out/${id}-${frame}.png`, browserExecutable });
   } else {
     const tmp = `out/${id}.part.mp4`;
-    await renderMedia({ composition, serveUrl, codec: "h264", crf: 18, x264Preset: "veryfast", outputLocation: tmp, browserExecutable, concurrency: 2, muted: true });
+    await renderMedia({ composition, serveUrl, codec: "h264", crf: 18, x264Preset: "veryfast", outputLocation: tmp, browserExecutable, concurrency: 2 });
     fs.renameSync(tmp, `out/${id}.mp4`);
   }
   console.log("done", id);

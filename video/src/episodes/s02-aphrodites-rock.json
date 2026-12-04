@@ -1,0 +1,21 @@
+{
+  "id": "s02-aphrodites-rock",
+  "series": "stumped",
+  "cast": ["lou", "partner", "cat"],
+  "clock": "16:40",
+  "place": "Aphrodite's Rock",
+  "ask": "Last bus back to Paphos?",
+  "narration": "Pearl, recorded 4 Dec 2026",
+  "lines": [
+    { "say": "Aphrodite's Rock. 16:40.|The sun's going down.", "vo": "Aphrodite's Rock. Twenty to five, and the sun's going down.", "src": "story beat; December sunset in Paphos is around 16:40" },
+    { "say": "Legend says Aphrodite|was born here. So ask her.", "vo": "Legend says Aphrodite was born here. So ask her.", "src": "Petra tou Romiou is the legendary birthplace of Aphrodite (Visit Cyprus)" },
+    { "say": "The 631 to Paphos: 16:55.|About 3 min walk (estimate).", "vo": "The 631 back to Paphos leaves at five to five, from the stop up on the main road. About three minutes' walk.", "src": "bus_times.json.gz stop bus-6-1912, route 631 to Paphos Harbour Station: 15:15, 16:55, 19:30 daily in December 2026; walk from the beach pin bea-01046, 200 m, walkMinutes() = 3" },
+    { "say": "Leave the beach by 16:45.", "vo": "Leave the beach by quarter to five.", "src": "src/lib/leaveBy.ts: 16:55 minus 3 min walk minus 3 min spare, rounded down to 16:45" },
+    { "say": "Miss it? Next bus 19:30.", "vo": "Miss it, and the next one's not till half past seven.", "src": "same timetable: the next 631 to Paphos Harbour Station is 19:30" },
+    { "say": "", "vo": "Ask Aphrodite, at welovecy dot com.", "src": "end card" }
+  ],
+  "captureLabel": "The real page · Petra tou Romiou, Wed 9 Dec, 16:40",
+  "capture": "/listing/bea-01046 with Leaving by bus (preview branch design-leave-by), rendered for Wednesday 9 December 2026 16:40, phone width 390",
+  "link": "welovecy.com",
+  "credit": "Timetables: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Walking times are estimates"
+}
