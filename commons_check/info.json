@@ -1,31 +1,31 @@
 {
- "File:Fig Tree Bay, 2023.jpg": {
-  "title": "File:Fig Tree Bay, 2023.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fig_Tree_Bay,_2023.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Fig_Tree_Bay%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fig_Tree_Bay%2C_2023.jpg/960px-Fig_Tree_Bay%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 4032,
-  "h": 3024,
-  "artist": "Ssu",
+ "File:Cyprus-lazarus-church_hg.jpg": {
+  "title": "File:Cyprus-lazarus-church hg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus-lazarus-church_hg.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cyprus-lazarus-church_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cyprus-lazarus-church_hg.jpg/960px-Cyprus-lazarus-church_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2560,
+  "h": 1920,
+  "artist": "Hannes Grobe/BHV",
   "credit": "Own work",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "usage": "Creative Commons Attribution-Share Alike 4.0",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "usage": "Creative Commons Attribution 3.0",
   "attribution_required": "true",
   "restrictions": "",
-  "desc": "Fig Tree Bay, 2023",
-  "date": "2023-09-07 18:30:00",
+  "desc": "Saint Lazarus Church, Larnaca on Cyprus",
+  "date": "2008-10",
   "gps": [
-   "35.021717",
-   "34.050142"
+   "34.911500",
+   "33.634800"
   ],
   "coords": [
    [
-    35.021717,
-    34.050142
+    34.9115,
+    33.6348
    ]
   ],
-  "categories": "Fig Tree Bay|2023 in Cyprus|Self-published work|Files with coordinates missing SDC location of creation",
-  "prev": "Fig_Tree_Bay__2023.jpg.jpg"
+  "categories": "Taken with Leica Digilux 2|St Lazarus Cathedral, Larnaca|Files with coordinates missing SDC location of creation",
+  "prev": "Cyprus-lazarus-church_hg.jpg.jpg"
  }
 }
