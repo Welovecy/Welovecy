@@ -121,7 +121,8 @@ export let lastError = "";
 export async function getBoard(airport: AirportId, nowMs = Date.now()): Promise<Board | null> {
   const have = memo.get(airport);
   if (have && nowMs - have.at < TTL) return have.board;
-  const key = process.env.AERODATABOX_KEY;
+  // a key pasted from a code sample often carries a quote mark or a space: keep only the key itself
+  const key = (process.env.AERODATABOX_KEY ?? "").replace(/[^A-Za-z0-9]/g, "");
   if (!key) { lastError = "no key in this environment"; return null; }
   const base = process.env.AERODATABOX_URL ?? "https://aerodatabox.p.rapidapi.com";
   const url = `${base}/flights/airports/iata/${airport}?offsetMinutes=-120&durationMinutes=720&direction=Both&withLeg=false&withCancelled=true&withCodeshared=true&withCargo=false&withPrivate=false&withLocation=false`;
