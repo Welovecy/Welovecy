@@ -35,6 +35,7 @@ export function parseForecast(ts: Step[], nowMs: number): Now {
     dir: d.instant.details.wind_from_direction,
     sym: d.next_1_hours?.summary.symbol_code ?? d.next_6_hours?.summary.symbol_code ?? "cloudy",
     rain1h: d.next_1_hours?.details?.precipitation_amount ?? 0,
-    days: [...days.entries()].slice(0, 6).filter(([, e]) => e.sym).map(([date, e]) => ({ date, hi: Math.round(e.hi), lo: Math.round(e.lo), sym: e.sym!.replace("_night", "_day"), rain: Math.round(e.rain * 10) / 10 })),
+    // never show a day that has already passed, even if the source data is old
+    days: [...days.entries()].filter(([date]) => date >= dayKey(new Date(nowMs).toISOString())).slice(0, 6).filter(([, e]) => e.sym).map(([date, e]) => ({ date, hi: Math.round(e.hi), lo: Math.round(e.lo), sym: e.sym!.replace("_night", "_day"), rain: Math.round(e.rain * 10) / 10 })),
   };
 }
