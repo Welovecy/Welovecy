@@ -1357,6 +1357,7 @@ details.fold[open] summary{display:none}
 .dbus-back p{margin:0}.dbus-back p+p{margin-top:4px}
 .dbus-back.is-warn{background:color-mix(in srgb,var(--danger) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--danger) 35%,transparent)}
 .dbus-row{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 14px;color:var(--fg);text-decoration:none;transition:background-color var(--duration-quick) var(--ease-smooth-out)}
+.leave .leave-by{font-size:18px;letter-spacing:-0.01em}
 .dbus-row:hover{background:color-mix(in srgb,var(--fg) 4%,transparent)}
 @media (prefers-reduced-motion:reduce){.dbus-row{transition:none}}
 .bnm{display:grid;gap:12px;padding-block:0}

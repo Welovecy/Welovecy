@@ -1,6 +1,7 @@
 import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
+import { LeaveBy } from "@/components/LeaveBy";
 import { BusesNear } from "@/components/Buses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
@@ -11,7 +12,9 @@ import { notFound, permanentRedirect } from "next/navigation";
 import {
   BUSINESSES, POIS, bizDirections, bizSub, getBusiness, getDest, getPlace, getPoi, isStay, listingHref, placeForPoi, placeHref, poiDirections, poiSub, photoFor,
   hubFor,
+  BUS,
 } from "@/lib/data";
+import { km } from "@/lib/geo";
 import { bizFacts, bizSources, poiFacts, poiSources } from "@/lib/listing";
 import { Crumbs } from "@/components/Bits";
 import { absolute } from "@/lib/site";
@@ -154,7 +157,7 @@ function PoiView({ id }: { id: string }) {
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>
         ) : null}
         {r.k === "health" ? <p className="dnote">In an emergency call <strong>112</strong> or <strong>199</strong>.</p> : null}
-        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <DirectBuses ll={r.ll} name={r.n} /> : null}
+        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <>{BUS.stops.some((b) => km(b.ll, r.ll!) <= 0.8) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></> : null}
         {isBeach ? <BeachNotes r={r} area={getDest(r.d)?.name} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
         {r.offers?.length ? (
