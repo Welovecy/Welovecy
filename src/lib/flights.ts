@@ -118,34 +118,3 @@ export function findFlights(list: Flight[], q: string): Flight[] {
   if (!n) return list;
   return list.filter((f) => [f.no, ...(f.also ?? [])].some((x) => norm(x).includes(n)) || norm(f.place).includes(n) || norm(f.airline).includes(n) || (f.iata ? norm(f.iata) === n : false));
 }
-
-/* ---------- server: one shared copy per airport, refreshed at most every 5 minutes ---------- */
-const TTL = 5 * 60_000;
-const memo = new Map<AirportId, { at: number; board: Board }>();
-export const flightsReady = () => !!process.env.AERODATABOX_KEY;
-/** Why the last fetch failed, for our own checks. Never contains the key. */
-export let lastError = "";
-
-export async function getBoard(airport: AirportId, nowMs = Date.now()): Promise<Board | null> {
-  const have = memo.get(airport);
-  if (have && nowMs - have.at < TTL) return have.board;
-  // a key pasted from a code sample often carries a quote mark or a space: keep only the key itself
-  const key = (process.env.AERODATABOX_KEY ?? "").replace(/[^A-Za-z0-9]/g, "");
-  if (!key) { lastError = "no key in this environment"; return null; }
-  const base = process.env.AERODATABOX_URL ?? "https://aerodatabox.p.rapidapi.com";
-  const url = `${base}/flights/airports/iata/${airport}?offsetMinutes=-120&durationMinutes=720&direction=Both&withLeg=false&withCancelled=true&withCodeshared=true&withCargo=false&withPrivate=false&withLocation=false`;
-  const headers: Record<string, string> = base.includes("rapidapi") ? { "X-RapidAPI-Key": key, "X-RapidAPI-Host": new URL(base).host } : { "x-api-market-key": key };
-  try {
-    const r = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(25000) });
-    if (!r.ok) throw new Error(`source answered ${r.status}: ${(await r.text()).slice(0, 160)}`);
-    const board = normalise(airport, await r.json(), nowMs);
-    lastError = "";
-    memo.set(airport, { at: nowMs, board });
-    return board;
-  } catch (e) {
-    lastError = e instanceof Error ? e.message : "failed";
-    console.error("flights", airport, lastError);
-    // a copy up to 30 minutes old is better than nothing; the page shows its time
-    return have && nowMs - have.at < 30 * 60_000 ? have.board : null;
-  }
-}
