@@ -74,6 +74,16 @@ const emoOf = (who: "tom" | "jess", f: number): Emo => {
   return mixEmo(e, mixEmo(cur, REST[who], 0.55), seg(f, last + 30, last + 60));
 };
 
+/** Music level for a frame: low under speech, up in the gaps, up again for the walk and the ending. */
+const musicAt = (g: number) => {
+  const t = g / 30;
+  const talk = LINES.some((l, i) => g >= sec(AT[i]) - 5 && g < sec(AT[i]) + l.env.length + 5);
+  if (t >= 56.9) return 0.42;
+  if (t >= 46.7) return talk ? 0.2 : 0.3; // the break is quiet in the song itself
+  if (t >= 32 && t < 35.9) return 0.3;
+  return talk ? 0.09 : 0.17;
+};
+
 /** One subtitle, with a pointer to whoever is speaking. */
 const Sub = ({ f, up }: { f: number; up: number }) => {
   const i = LINES.findIndex((l, k) => f >= sec(AT[k]) - 1 && f < sec(AT[k]) + l.env.length + 7);
@@ -286,12 +296,14 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
   return (
     <AbsoluteFill style={{ background: "#8FC6EA" }}>
       <Fonts />
+      {/* music: "All I Need" by Northwestern (Uppbeat, Dami's licence). The song's own break falls under the sunset pause and its chorus lands on the run for the bus. */}
+      <Sequence from={sec(1.3)}><Audio src={staticFile("audio/ny/music-all-i-need.mp3")} startFrom={sec(35.3)} volume={(fr) => { const g = fr + sec(1.3); let a = 0; for (let k = -7; k <= 7; k++) a += musicAt(g + k); return (a / 15) * Math.min(1, fr / 40) * (1 - seg(g, DUR - 45, DUR - 2)); }} /></Sequence>
       {/* sound: three places, and the small noises of the day. Levels are set in the files (public/audio/ny/mix). */}
       {([["waves", 0, 22.4, 1], ["waves", 21.6, 32, 0.3], ["terrace", 21.6, 32.1, 1], ["town", 31.5, 50.8, 1], ["waves", 50.2, 60.6, 0.85]] as [string, number, number, number][]).map(([n, a, b, v], i) => (
-        <Sequence key={`amb${i}`} from={sec(a)} durationInFrames={sec(b - a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} loop volume={(fr) => v * Math.min(1, fr / 14) * Math.min(1, Math.max(0, (sec(b - a) - fr) / 16))} /></Sequence>
+        <Sequence key={`amb${i}`} from={sec(a)} durationInFrames={sec(b - a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} loop volume={(fr) => 0.72 * v * Math.min(1, fr / 14) * Math.min(1, Math.max(0, (sec(b - a) - fr) / 16))} /></Sequence>
       ))}
       {([["jet", 10.6, 0.9], ["tap1", 14.22, 0.8], ["tap1", 16.97, 0.8], ["tap1", 19.47, 0.8], ["tap1", 27.97, 0.8], ["wheels", 31.9, 0.55], ["tap1", 34.12, 0.8], ["chime", 52.1, 0.85], ["run", 56.7, 0.55], ["bus", 56.3, 1]] as [string, number, number][]).map(([n, a, v], i) => (
-        <Sequence key={`fx${i}`} from={sec(a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} volume={(fr) => v * (n === "bus" ? 1 - Math.min(1, Math.max(0, (fr - sec(3.6)) / sec(0.9))) : 1)} /></Sequence>
+        <Sequence key={`fx${i}`} from={sec(a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} volume={(fr) => 0.7 * v * (n === "bus" ? 1 - Math.min(1, Math.max(0, (fr - sec(3.6)) / sec(0.9))) : 1)} /></Sequence>
       ))}
       {LINES.map((l, i) => <Sequence key={i} from={sec(AT[i])} durationInFrames={l.env.length + 6}><Audio src={staticFile(l.file)} /></Sequence>)}
       {pearl ? <Sequence from={sec(59.9)}><Audio src={staticFile(pearl)} /></Sequence> : null}
