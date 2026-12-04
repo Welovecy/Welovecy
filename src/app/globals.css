@@ -2088,3 +2088,25 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .show-quotes blockquote::before{content:"\201C";color:var(--accent);font-weight:700;margin-right:2px}
 .show-quotes blockquote::after{content:"\201D";color:var(--accent);font-weight:700}
 @media (min-width:900px){.show-gallery li{flex-basis:32%}.show-tickets{grid-template-columns:repeat(3,minmax(0,1fr))}.show-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* live flight board */
+.fb{display:grid;gap:12px}
+.fb-pick{display:flex;gap:8px;flex-wrap:wrap}
+.fb-code{font-size:12px;font-weight:600;opacity:.7;letter-spacing:.04em}
+.fb-find input{width:100%;height:48px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:16px}
+.fb-find input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.fb-out{min-height:420px}
+.fb-row{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 16px;position:relative}
+.fb-list>li+li::before{content:"";position:absolute;top:0;right:0;left:16px;height:1px;background:var(--line)}
+.fb-time{flex:none;width:52px;display:grid;font-variant-numeric:tabular-nums;font-family:var(--display)}
+.fb-time b{font-size:18px;font-weight:700;letter-spacing:-0.01em}
+.fb-time b.is-old{font-size:14px;font-weight:500;color:var(--muted);text-decoration:line-through}
+.fb-time em{font-style:normal;font-size:18px;font-weight:700}
+.fb-time em.is-late{color:var(--danger)}
+.fb-main{flex:1;min-width:0;display:grid;gap:1px}
+.fb-main strong{font-weight:600;font-size:16px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fb-main span{font-size:13px;color:var(--muted);line-height:1.35}
+.fb-state{flex:none;max-width:38%;text-align:right;font-size:13px;font-weight:600;line-height:1.25;color:var(--muted)}
+.fb-state.ok{color:#1F7A4D}.fb-state.go{color:var(--accent)}.fb-state.warn{color:#9A5B00}.fb-state.bad{color:var(--danger)}
+:root[data-theme="dark"] .fb-state.ok{color:#6CCB97}:root[data-theme="dark"] .fb-state.warn{color:#FFC46B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fb-state.ok{color:#6CCB97}:root:not([data-theme="light"]) .fb-state.warn{color:#FFC46B}}

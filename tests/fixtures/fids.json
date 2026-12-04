@@ -1,0 +1,11 @@
+{
+ "departures": [
+  {"movement":{"airport":{"iata":"ATH","name":"Athens"},"scheduledTime":{"utc":"2026-12-04 14:26Z","local":"2026-12-04 16:26+02:00"},"revisedTime":{"utc":"2026-12-04 15:01Z","local":"2026-12-04 17:01+02:00"},"gate":"12","quality":["Basic","Live"]},"number":"A3 903","status":"Expected","codeshareStatus":"IsOperator","isCargo":false,"airline":{"name":"Aegean Airlines"}},
+  {"movement":{"airport":{"iata":"ATH","name":"Athens"},"scheduledTime":{"utc":"2026-12-04 14:26Z","local":"2026-12-04 16:26+02:00"},"quality":["Basic"]},"number":"CY 4903","status":"Expected","codeshareStatus":"IsCodeshared","isCargo":false,"airline":{"name":"Cyprus Airways"}},
+  {"movement":{"airport":{"iata":"LGW","name":"London"},"scheduledTime":{"utc":"2026-12-04 17:00Z","local":"2026-12-04 19:00+02:00"},"quality":["Basic"]},"number":"U2 8698","status":"Unknown","isCargo":false,"airline":{"name":"easyJet"}},
+  {"movement":{"airport":{"iata":"VIE","name":"Vienna"},"scheduledTime":{"utc":"2026-12-04 15:00Z","local":"2026-12-04 17:00+02:00"},"quality":["Basic","Live"]},"number":"OS 832","status":"Canceled","isCargo":false,"airline":{"name":"Austrian"}}
+ ],
+ "arrivals": [
+  {"movement":{"airport":{"iata":"MAN","name":"Manchester"},"scheduledTime":{"utc":"2026-12-04 12:10Z","local":"2026-12-04 14:10+02:00"},"revisedTime":{"utc":"2026-12-04 12:02Z","local":"2026-12-04 14:02+02:00"},"baggageBelt":"3","quality":["Basic","Live"]},"number":"LS 911","status":"Arrived","isCargo":false,"airline":{"name":"Jet2"}}
+ ]
+}

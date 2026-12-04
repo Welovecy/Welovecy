@@ -1,3 +1,4 @@
+import { AIRPORTS, findFlights, getBoard, isAirport, stateText, type Flight } from "@/lib/flights";
 import "server-only";
 import { isClosed, seasonFor, seasonLine } from "@/lib/season";
 import type { DestId, LL, Spot } from "../types";
@@ -110,6 +111,19 @@ export const TOOLS = [
     name: "fuel_prices",
     description: "This week's island-wide pump prices (average, cheapest, dearest) for unleaded 95, diesel and heating oil, from the government's fuel price observatory, plus how to check each station's price today. Use for petrol or diesel prices and where fuel is cheaper. For stations near a place use find_places with kind fuel.",
     input_schema: { type: "object", properties: {} },
+  },
+  {
+    name: "flights",
+    description: "Live arrivals and departures at Larnaca (LCA) and Paphos (PFO) airports for roughly the next 10 hours and the last 2: scheduled time, revised time, state (on time, delayed, landed, cancelled, boarding), gate and baggage belt when published. Use for 'is my flight on time', 'has the flight from Manchester landed', 'any delays at Larnaca', 'when does A3 903 leave'. A flight marked scheduled has no live update, only the timetable: say so, never call it on time.",
+    input_schema: {
+      type: "object",
+      properties: {
+        airport: { type: "string", enum: ["LCA", "PFO"], description: "LCA for Larnaca, PFO for Paphos. Ask which airport if the visitor hasn't said and it isn't obvious." },
+        direction: { type: "string", enum: ["arrivals", "departures"] },
+        query: { type: "string", description: "Flight number, city or airline to match, e.g. 'A3 903', 'Manchester', 'Jet2'. Leave out for delays and cancellations overall." },
+      },
+      required: ["airport"],
+    },
   },
   {
     name: "island_updates",
@@ -527,6 +541,28 @@ function events(a: Args) {
   };
 }
 
+async function flightsTool(a: Args) {
+  const id = String(a.airport ?? "").toUpperCase();
+  if (!isAirport(id)) return { error: "Ask which airport: Larnaca (LCA) or Paphos (PFO)." };
+  const air = AIRPORTS[id];
+  const board = await getBoard(id);
+  const link = url("/flights");
+  if (!board) return { airport: air.name, unavailable: true, say: `The live board isn't answering right now. Point them to ${air.official} and their airline.`, link };
+  const dirs = a.direction === "arrivals" || a.direction === "departures" ? [a.direction as "arrivals" | "departures"] : (["arrivals", "departures"] as const);
+  const q = typeof a.query === "string" ? a.query : "";
+  const row = (f: Flight, d: "arrivals" | "departures") => ({ flight: f.no, also: f.also, airline: f.airline, [d === "arrivals" ? "from" : "to"]: f.place, scheduled: f.sched, now: f.now, state: stateText(f, d === "arrivals" ? "arr" : "dep"), live_update: f.live, gate: f.gate, baggage_belt: f.belt });
+  const out: Record<string, unknown> = { airport: air.name, updated: new Date(board.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Nicosia" }), link, official: air.official, note: "Times are local Cyprus time. The airline and Hermes Airports have the final word; tell them to confirm before setting off. Never invent a gate or a delay." };
+  for (const d of dirs) {
+    const all = board[d];
+    if (q) out[d] = findFlights(all, q).slice(0, 6).map((f) => row(f, d));
+    else {
+      const upcoming = all.filter((f) => f.schedAt > board.at - 30 * 60_000);
+      out[d] = { disrupted: upcoming.filter((f) => f.state === "delayed" || f.state === "cancelled" || f.state === "diverted").slice(0, 8).map((f) => row(f, d)), next: upcoming.slice(0, 5).map((f) => row(f, d)), listed: upcoming.length };
+    }
+  }
+  return out;
+}
+
 export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unknown> {
   switch (name) {
     case "find_places": return findPlaces(args);
@@ -542,6 +578,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "island_updates": return islandUpdates(args);
     case "events": return events(args);
     case "fuel_prices": return fuelPrices();
+    case "flights": return flightsTool(args);
     case "transfer_partner": return transferPartner(args, ctx);
     case "boat_trips": return boatTrips(args, ctx);
     case "shows": return showsTool(args, ctx);
