@@ -159,6 +159,17 @@ export const TOOLS = [
     },
   },
   {
+    name: "shows",
+    description: "Call for ANY question about a show, a dinner show, cabaret, a drag show, a comedy night, a tribute act, live entertainment, or a fun night out or evening with friends, a hen or stag group or family, especially around Ayia Napa, Protaras or Paphos. Returns our advertising partner's show (what the night is, tickets, dinner, transfers, what guests say) when it suits where they're staying.",
+    input_schema: {
+      type: "object",
+      properties: {
+        where: { type: "string", description: "Where the visitor is staying, as they said it. 'my base' if they set their hotel on the site. Empty if they didn't say." },
+        want: { type: "string", description: "What they're after in a few words: family, couples, hen party, birthday, comedy, dinner and a show." },
+      },
+    },
+  },
+  {
     name: "weddings",
     description: "Call for ANY question about getting married, eloping, a civil wedding or civil partnership, a wedding blessing or vow renewal in Cyprus, wedding paperwork and documents, where you can marry (beaches, town halls, gardens, hotels), reception venues, or guests coming to a wedding. Returns the official steps and timing, each town's official ceremony spots and wedding office contact, hotels licensed for ceremonies, reception venues, and the wedding guide link.",
     input_schema: {
@@ -533,6 +544,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "fuel_prices": return fuelPrices();
     case "transfer_partner": return transferPartner(args, ctx);
     case "boat_trips": return boatTrips(args, ctx);
+    case "shows": return showsTool(args, ctx);
     default: return { error: "unknown tool" };
   }
 }
@@ -670,6 +682,29 @@ function boatTrips(a: Args, ctx: Ctx) {
   return { ...partner, visitor_area: area ?? (where || "not said"), operators: ops, hub: url("/boat-trips"), how_to_mention: rules };
 }
 
+function showsTool(a: Args, ctx: Ctx) {
+  const where = S(a.where);
+  const stay = where ? stayFrom(where, ctx) : (ctx.base ? stayFrom("my base", ctx) : null);
+  const p = ACTIVE_PARTNERS.find((x) => x.services.includes("show") && (!stay || covers(x, { ...stay, text: where })));
+  const o = p ? offersFor(p.id) : undefined;
+  if (!p || !o) return { partner: null, visitor_area: stay?.area ?? (where || "not said"), how_to_mention: `We don't list a show near there yet. Offer the events coming up instead (call events), and link [What's on](${url("/events")}).` };
+  const paphos = stay?.area === "paphos" || stay?.area === "akamas";
+  const intro = !!ctx.earlier && ctx.earlier.toLowerCase().includes(p.name.toLowerCase());
+  return {
+    partner: { name: p.name, label: PARTNER_LABEL, what: p.kind, about: p.intro, phone: p.phone ?? undefined, whatsapp: p.whatsapp, book: p.book, website: p.web, page: url(partnerHref(p.id)), covers: p.coverage.label },
+    evening: o.night?.map(([t, x]) => `${t}: ${x}`),
+    tickets: o.tickets?.map((x) => `${x.name}: ${x.inc.join(", ")}`),
+    dinner: o.dinner, transfers: o.transfers, paphos_show: o.paphos ? `${o.paphos.line} (${o.paphos.hrs}) ${o.paphos.u}` : undefined,
+    guests_say: o.quotes, reviews: o.reviews?.claim, good_to_know: o.know,
+    how_to_mention: [
+      paphos ? `They're in Paphos: lead with the Paphos show at sea (paphos_show), then say the main show is at The Octagon on the east coast.` : "Lead with the feeling of the night (comedy, music, costumes, dinner and the coach back to the hotel), then the evening times and what each ticket includes.",
+      intro ? `You already introduced ${p.name} as our advertising partner; don't repeat the label.` : `Say once, naturally, that ${p.name} is our advertising partner, and link [${p.name}](${url(partnerHref(p.id))}).`,
+      "You may quote one line from guests_say, saying it's from their website. Never quote prices; prices are on their booking page. Days and the 2027 season aren't on their site yet: say most nights sell out and to check dates on their booking page or WhatsApp.",
+      "Their site says the show is for couples, families and groups; for young children, suggest checking ages with them when booking.",
+    ].join(" "),
+  };
+}
+
 /* ---------- Links in answers: only pages that exist ---------- */
 let known: Set<string> | null = null;
 function knownPaths(): Set<string> {
@@ -756,6 +791,10 @@ export function cardsFrom(name: string, out: unknown): Card[] {
       if (Array.isArray(o.direct)) return list("direct").map((x) => ({ k: "bus", n: `${x.route} to ${x.final_stop}`, sub: `From ${x.board_at}, leaves ${x.leaves}`, meta: `Get off at ${x.get_off}`, href: own(x.stop_link) }));
       return list("stops").map((s) => ({ k: "bus", n: String(s.n), sub: String(s.direction ?? `Routes ${(s.routes as string[] | undefined)?.slice(0, 6).join(", ") ?? ""}`), meta: (s.next as string[] | undefined)?.[0] ? `Next: ${(s.next as string[])[0]}` : String(s.getting_there ?? "").replace(/ \(estimate\)/g, ""), href: own(s.link) }));
     case "guides":
+    case "shows": {
+      const p = o.partner as Record<string, string> | null;
+      return p ? [{ k: "partner", n: p.name, sub: p.covers, meta: p.label, href: own(p.page), book: p.book, tel: p.phone, pid: own(p.page)?.replace("/partners/", "") }] : [];
+    }
     case "boat_trips": {
       const ops = list("operators").map((r) => placeCard(r));
       const p = o.partner as Record<string, string> | null;

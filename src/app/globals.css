@@ -2067,3 +2067,22 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 @media (prefers-reduced-motion:reduce){.th-tile{transition:none}.th-tile:active,.th-tile:hover{transform:none}.th-row.th-in .th-tile,.th-row.th-in .th-tile .kicon::after{animation:none}}
 @media (min-width:900px){.home-below>.th-sec{grid-column:1/-1}.th-row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));overflow:visible;-webkit-mask-image:none;mask-image:none}.th-row li{flex:none}}
 .wed-links.wed-plan-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;padding:2px 16px 14px}
+
+/* Show partner (Stardust): photo strip, the evening as a timeline, ticket cards, guest quotes */
+.show-gallery{list-style:none;margin:22px 0 6px;padding:0 0 6px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.show-gallery::-webkit-scrollbar{display:none}
+.show-gallery li{flex:0 0 78%;max-width:420px;scroll-snap-align:start}
+.show-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:var(--surface)}
+.show-night{list-style:none;margin:0;padding:0;border-left:2px solid color-mix(in srgb,var(--accent) 40%,var(--line));display:grid;gap:12px}
+.show-night li{position:relative;padding-left:18px;display:grid;gap:2px}
+.show-night li::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.show-night b{font:600 13px/1.2 var(--body);color:var(--accent);letter-spacing:.02em}
+.show-tickets{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.show-tickets>li{padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.show-tickets>li:last-child{border-color:color-mix(in srgb,#C9A227 60%,var(--line));background:color-mix(in srgb,#C9A227 7%,var(--card))}
+.show-tickets h3{margin:0 0 6px;font:700 17px/1.2 var(--body)}
+.show-quotes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.show-quotes blockquote{margin:0;padding:14px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);font:500 16px/1.4 var(--body)}
+.show-quotes blockquote::before{content:"\201C";color:var(--accent);font-weight:700;margin-right:2px}
+.show-quotes blockquote::after{content:"\201D";color:var(--accent);font-weight:700}
+@media (min-width:900px){.show-gallery li{flex-basis:32%}.show-tickets{grid-template-columns:repeat(3,minmax(0,1fr))}.show-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}

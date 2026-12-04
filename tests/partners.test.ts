@@ -156,3 +156,22 @@ describe("boat trips", () => {
     expect(r.how_to_mention).toMatch(/already introduced/);
   });
 });
+
+describe("Stardust show partner", () => {
+  it("shows tool answers for Protaras with the partner and no prices", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("shows", { where: "Protaras" }, {})) as { partner: { name: string } | null; tickets: string[] };
+    expect(r.partner?.name).toBe("Stardust Variety Show");
+    expect(JSON.stringify(r)).not.toMatch(/€|£/);
+  });
+  it("Paphos visitors hear about the show at sea", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("shows", { where: "Paphos" }, {})) as { how_to_mention: string };
+    expect(r.how_to_mention).toMatch(/Paphos show at sea/);
+  });
+  it("Limassol gets no partner", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("shows", { where: "Limassol" }, {})) as { partner: unknown };
+    expect(r.partner).toBeNull();
+  });
+});
