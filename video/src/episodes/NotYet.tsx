@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrent
 import { C, FONT, life, mix, s as sec, seg, smooth, T } from "../kit/brand";
 import { Fonts } from "../kit/Fonts";
 import { Phone } from "../kit/Phone";
+import { Signature } from "../kit/Signature";
 import { blinkAt, Emo, Jess, mixEmo, Pose, Suitcase, Tom } from "../kit/duo";
 import { Bus, FinikoudesBase, KioskAndShelter, Lamp, lightAt, Mini, Palm, Umbrella, UMBRELLAS, WORLD } from "../kit/finikoudes";
 import { PromBack, TerraceBack } from "../kit/promenade";
@@ -13,7 +14,10 @@ type Line = { who: "tom" | "jess"; text: string; file: string; dur: number; env:
 const LINES = lines as Line[];
 /** When each spoken line starts, in seconds. The pictures are timed to these. */
 const AT = ep.at as number[];
-export const DUR = sec(65);
+/** The opening wide shot is held a second longer for Pearl's first line; everything after runs a second later. */
+const OFF = sec(1);
+const END = sec(68.5);
+export const DUR = END + OFF;
 
 const kf = (f: number, keys: [number, number][]) =>
   interpolate(f, keys.map((k) => sec(k[0])), keys.map((k) => k[1]), { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: smooth });
@@ -21,7 +25,7 @@ const hhmm = (m: number) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${St
 const INK = C.ink;
 
 /** Scenes, in seconds. */
-const SC = { wide1: [0, 2.6], beach: [2.6, 22], table: [22, 31.8], town: [31.8, 50.4], gold: [50.4, 56.9], wide2: [56.9, 59.6], end: [59.6, 62.8], install: [62.8, 65] } as const;
+const SC = { wide1: [0, 2.6], beach: [2.6, 22], table: [22, 31.8], town: [31.8, 50.4], gold: [50.4, 56.9], wide2: [56.9, 59.6], end: [59.6, 64.1], install: [64.1, 68.5] } as const;
 const on = (f: number, k: keyof typeof SC, pad = 0) => f >= sec(SC[k][0]) - pad && f < sec(SC[k][1]) + pad;
 const fadeIn = (f: number, k: keyof typeof SC) => (SC[k][0] === 0 ? 1 : seg(f, sec(SC[k][0]) - 4, sec(SC[k][0]) + 5));
 
@@ -78,7 +82,9 @@ const emoOf = (who: "tom" | "jess", f: number): Emo => {
 const musicAt = (g: number) => {
   const t = g / 30;
   const talk = LINES.some((l, i) => g >= sec(AT[i]) - 5 && g < sec(AT[i]) + l.env.length + 5);
+  if ((t >= 60.1 && t < 63.6) || (t >= 64.4 && t < 67.4)) return 0.17; // under Pearl
   if (t >= 56.9) return 0.42;
+  if (t < 2.6) return 0.1;
   if (t >= 46.7) return talk ? 0.2 : 0.3; // the break is quiet in the song itself
   if (t >= 32 && t < 35.9) return 0.3;
   return talk ? 0.09 : 0.17;
@@ -244,7 +250,8 @@ const Pill = ({ children, dark, size = 34 }: { children: React.ReactNode; dark?:
 
 /** Advert 02, "Not yet": two visitors on their last day, timed to the recorded dialogue. */
 export const NotYet = ({ pearl }: { pearl?: string }) => {
-  const f = useCurrentFrame();
+  const raw = useCurrentFrame();
+  const f = raw < sec(3.6) ? raw * (2.6 / 3.6) : raw - OFF;
   const t = f / 30;
   const CK: [number, number][] = [[0, 875], [8.6, 877], [11.4, 878], [12.3, 880], [15.9, 881], [22, 884], [24, 900], [27, 924], [31.8, 926], [32.2, 938], [36, 941], [40.8, 948], [43, 950], [47.4, 951], [50.4, 966], [52.9, 970], [56.9, 982], [59, 986]];
   const clock = interpolate(f, CK.map((k) => sec(k[0])), CK.map((k) => k[1]), { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -282,8 +289,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
       <Jess x={atTable ? 730 : 760} y={atTable ? 1760 : 1800} s={atTable ? 1.08 : 1.28} p={pose("jess")} />
     </g>
   );
-  const open1 = fadeIn(f, "wide1");
-  // the run for the bus
+    // the run for the bus
   const run = (f - sec(57.0)) / sec(1.7);
   const rp = Math.min(1, Math.max(0, run));
   const busX = kf(f, [[56.9, -520], [58.3, 590], [59.0, 590], [60.2, 1500]]);
@@ -297,7 +303,10 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
     <AbsoluteFill style={{ background: "#8FC6EA" }}>
       <Fonts />
       {/* music: "All I Need" by Northwestern (Uppbeat, Dami's licence). The song's own break falls under the sunset pause and its chorus lands on the run for the bus. */}
-      <Sequence from={sec(1.3)}><Audio src={staticFile("audio/ny/music-all-i-need.mp3")} startFrom={sec(35.3)} volume={(fr) => { const g = fr + sec(1.3); let a = 0; for (let k = -7; k <= 7; k++) a += musicAt(g + k); return (a / 15) * Math.min(1, fr / 40) * (1 - seg(g, DUR - 45, DUR - 2)); }} /></Sequence>
+      <Sequence from={0} durationInFrames={OFF + 12}><Audio src={staticFile("audio/ny/mix/waves.wav")} volume={(fr) => 0.72 * Math.min(1, fr / 10) * Math.min(1, Math.max(0, (OFF + 12 - fr) / 12))} /></Sequence>
+      {([["last", 0.35], ["less", 59.6 + 1 + 0.5], ["keep", 64.1 + 1 + 0.3]] as [string, number][]).map(([n, at]) => <Sequence key={n} from={sec(at)}><Audio src={staticFile(`audio/ny/pearl/${n}.wav`)} /></Sequence>)}
+      <Sequence from={OFF} name="timed to the dialogue">
+      <Sequence from={sec(-0.6)}><Audio src={staticFile("audio/ny/music-all-i-need.mp3")} startFrom={sec(33.4)} volume={(fr) => { const g = fr + sec(-0.6); if (g < 0) return 0; let a = 0; for (let k = -7; k <= 7; k++) a += musicAt(g + k); return (a / 15) * Math.min(1, g / 40) * (1 - seg(g, END - 50, END - 3)); }} /></Sequence>
       {/* sound: three places, and the small noises of the day. Levels are set in the files (public/audio/ny/mix). */}
       {([["waves", 0, 22.4, 1], ["waves", 21.6, 32, 0.3], ["terrace", 21.6, 32.1, 1], ["town", 31.5, 50.8, 1], ["waves", 50.2, 60.6, 0.85]] as [string, number, number, number][]).map(([n, a, b, v], i) => (
         <Sequence key={`amb${i}`} from={sec(a)} durationInFrames={sec(b - a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} loop volume={(fr) => 0.72 * v * Math.min(1, fr / 14) * Math.min(1, Math.max(0, (sec(b - a) - fr) / 16))} /></Sequence>
@@ -306,7 +315,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
         <Sequence key={`fx${i}`} from={sec(a)}><Audio src={staticFile(`audio/ny/mix/${n}.wav`)} volume={(fr) => 0.7 * v * (n === "bus" ? 1 - Math.min(1, Math.max(0, (fr - sec(3.6)) / sec(0.9))) : 1)} /></Sequence>
       ))}
       {LINES.map((l, i) => <Sequence key={i} from={sec(AT[i])} durationInFrames={l.env.length + 6}><Audio src={staticFile(l.file)} /></Sequence>)}
-      {pearl ? <Sequence from={sec(59.9)}><Audio src={staticFile(pearl)} /></Sequence> : null}
+      </Sequence>
 
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
         {on(f, "wide1", 6) ? (() => {
@@ -370,10 +379,19 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
         ) : null}
       </svg>
 
-      {/* opening caption */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", flexDirection: "column", alignItems: "center", gap: 14, opacity: life(f, 6, sec(2.75), 10, 8) * open1 }}>
-        <Pill size={62}>Last day in Cyprus.</Pill>
-        <div style={{ opacity: seg(f, 28, 38) }}><Pill size={62} dark>Flight tonight.</Pill></div>
+      {/* opening: the series ident, and Pearl's first line as a caption */}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 292, display: "flex", justifyContent: "center", opacity: life(raw, 4, 104, 10, 8), transform: `translateY(${-10 * (1 - seg(raw, 4, 14))}px)` }}>
+        <div style={{ background: C.paper, borderRadius: 40, padding: "26px 44px 30px", textAlign: "center", fontFamily: FONT.display, color: C.ink, boxShadow: "0 14px 40px rgba(10,20,40,.2)" }}>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 12, fontWeight: 700, fontSize: 26, letterSpacing: 3.4 }}>
+            <svg width={30} height={30} viewBox="130 94 252 228"><path d="M256 316 C 200 278, 136 236, 136 172 C 136 130, 168 100, 206 100 C 230 100, 248 114, 256 134 C 264 114, 282 100, 306 100 C 344 100, 376 130, 376 172 C 376 236, 312 278, 256 316 Z" fill={C.sun} /></svg>
+            WE LOVE CYPRUS ORIGINAL SHORTS
+          </div>
+          <div style={{ fontWeight: 800, fontSize: 70, letterSpacing: -2, wordSpacing: 8, marginTop: 8, lineHeight: 1.05 }}><span style={{ color: C.muted, fontWeight: 700, marginRight: 20 }}>EP. 1 –</span>Not Yet</div>
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1090, display: "flex", flexDirection: "column", alignItems: "center", gap: 14, opacity: 1 - seg(raw, 100, 108) }}>
+        <div style={{ opacity: seg(raw, 13, 20) }}><Pill size={58}>Last day in Cyprus.</Pill></div>
+        <div style={{ opacity: seg(raw, 66, 73) }}><Pill size={58} dark>Flight tonight.</Pill></div>
       </div>
 
       {/* the phone, with the real page on it */}
@@ -411,40 +429,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
 
       {f < sec(SC.end[0]) + 4 ? <Sub f={f} up={up} /> : null}
 
-      {/* end card: the line, the name */}
-      {f >= sec(SC.end[0]) - 6 ? (() => {
-        const a = sec(SC.end[0]), o = seg(f, a - 4, a + 6);
-        const b = sec(SC.install[0]), inst = seg(f, b - 2, b + 9);
-        const drop2 = interpolate(f, [b + 6, b + 16, b + 20, b + 24], [-520, 10, -8, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-        return (
-          <AbsoluteFill style={{ background: C.paper, opacity: o, fontFamily: FONT.display, color: C.ink }}>
-            <div style={{ position: "absolute", left: 0, right: 0, top: 470, textAlign: "center", opacity: 1 - inst, transform: `translateY(${-30 * inst}px)` }}>
-              <svg width={300} height={300} viewBox="56 60 400 400" style={{ display: "block", margin: "0 auto 40px" }}>
-                <g transform={`translate(256 208) scale(${0.6 + 0.4 * seg(f, a + 3, a + 14)}) translate(-256 -208)`}><path d="M256 316 C 200 278, 136 236, 136 172 C 136 130, 168 100, 206 100 C 230 100, 248 114, 256 134 C 264 114, 282 100, 306 100 C 344 100, 376 130, 376 172 C 376 236, 312 278, 256 316 Z" fill={C.sun} /></g>
-                <path d="M84 404 C 150 340, 200 470, 256 404 S 362 340, 428 404" fill="none" stroke={C.olive} strokeWidth={26} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - seg(f, a + 10, a + 24)} />
-              </svg>
-              <div style={{ fontWeight: 800, fontSize: 84, letterSpacing: -3, lineHeight: 1.08, opacity: seg(f, a + 10, a + 20) }}>A little less planning.</div>
-              <div style={{ fontWeight: 800, fontSize: 84, letterSpacing: -3, lineHeight: 1.08, color: C.sun, opacity: seg(f, a + 34, a + 44) }}>A little more Cyprus.</div>
-              <div style={{ fontWeight: 700, fontSize: 56, letterSpacing: -1, marginTop: 44, opacity: seg(f, a + 50, a + 60) }}>welovecy.com</div>
-            </div>
-            {/* keep it on your phone */}
-            <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", opacity: inst }}>
-              <div style={{ fontWeight: 800, fontSize: 80, letterSpacing: -3 }}>Keep it on your phone.</div>
-              <div style={{ fontWeight: 800, fontSize: 80, letterSpacing: -3, color: C.sun, opacity: seg(f, b + 30, b + 40) }}>It's free.</div>
-              <div style={{ margin: "56px auto 0", width: 620, height: 600, borderRadius: 70, background: "linear-gradient(160deg,#8FC6EA,#F7C98F)", position: "relative", boxShadow: "0 30px 60px rgba(10,20,40,.2)", border: `10px solid ${C.ink}`, overflow: "hidden" }}>
-                {Array.from({ length: 12 }, (_, i) => i === 5 ? null : <div key={i} style={{ position: "absolute", left: 50 + (i % 4) * 136, top: 60 + Math.floor(i / 4) * 170, width: 104, height: 104, borderRadius: 26, background: "rgba(255,255,255,.55)" }} />)}
-                <div style={{ position: "absolute", left: 50 + 136, top: 60 + 170 + drop2, width: 104, textAlign: "center" }}>
-                  <Img src={staticFile("capture/ny/icon.png")} style={{ width: 104, height: 104, borderRadius: 26, boxShadow: "0 10px 24px rgba(10,20,40,.3)", display: "block" }} />
-                </div>
-                <div style={{ position: "absolute", left: 136, width: 204, top: 60 + 170 + 112, textAlign: "center", fontFamily: FONT.body, fontWeight: 600, fontSize: 22, color: "#FFFFFF", opacity: seg(f, b + 22, b + 30), textShadow: "0 1px 4px rgba(0,0,0,.4)" }}>We Love Cyprus</div>
-              </div>
-              <div style={{ marginTop: 40, fontFamily: FONT.body, fontWeight: 600, fontSize: 40, color: C.ink, opacity: seg(f, b + 40, b + 50) }}>No download. Add to Home Screen.</div>
-              <div style={{ marginTop: 10, fontWeight: 700, fontSize: 46, opacity: seg(f, b + 46, b + 56) }}>welovecy.com</div>
-            </div>
-            <div style={{ position: "absolute", left: 60, right: 60, bottom: 70, textAlign: "center", fontFamily: FONT.body, fontSize: 22, lineHeight: 1.45, color: C.muted, opacity: seg(f, a + 30, a + 40) }}>{ep.credit.split(" · ").map((c: string, i: number) => <div key={i}>{c}</div>)}</div>
-          </AbsoluteFill>
-        );
-      })() : null}
+      <Signature f={f} a={sec(SC.end[0])} b={sec(SC.install[0])} credit={ep.credit} />
       <span style={{ display: "none" }}>{t}</span>
     </AbsoluteFill>
   );
