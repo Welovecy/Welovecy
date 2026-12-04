@@ -1,0 +1,91 @@
+{
+ "id": "a01-finikoudes",
+ "series": "advert",
+ "cast": [
+  "lou",
+  "cat"
+ ],
+ "place": "Finikoudes Beach, Larnaca",
+ "title": [
+  "Larnaca.",
+  "December."
+ ],
+ "narration": "Pearl, recorded 4 Dec 2026",
+ "captureDate": "real pages · 4 Dec 2026",
+ "lines": [
+  {
+   "say": "",
+   "vo": "Larnaca. December. And the sun's out on Finikoudes.",
+   "src": "opening title"
+  },
+  {
+   "say": "Last day. Flight tonight.",
+   "vo": "It's your last day. The flight's tonight.",
+   "src": "story beat"
+  },
+  {
+   "say": "How warm is it, really?",
+   "vo": "So. How warm is it, really?",
+   "src": "capture/fin/p-weather.png: /destinations/larnaca with the live reading of 4 Dec 2026 10:00 (15 degrees, clear sky, MET Norway), replayed"
+  },
+  {
+   "say": "Where's lunch?|Walks are estimates.",
+   "vo": "Where's lunch?",
+   "src": "Names from our listings on Athinon Avenue (licensed venue register), walking estimates from the north end of Finikoudes beach (34.9151, 33.6386) with walkMinutes(); then capture/fin/p-ocean.png, the real /listing/cy-00906 page"
+  },
+  {
+   "say": "How long can you stay?",
+   "vo": "And how long can you stay?",
+   "src": "story beat"
+  },
+  {
+   "say": "Airport bus 16:26.|Leave the beach by 16:10.",
+   "vo": "The airport bus leaves at four twenty-six. Leave the beach by ten past four.",
+   "src": "capture/fin/p-leave.png: /listing/bea-00986 Leaving by bus at 15:50. Route 425 to Larnaka Airport from Grigori Afxentiou Ave. - Foinikoudes, 16:26 daily in December 2026; 600 m, 9 min walk estimate, 3 min spare, rounded down"
+  },
+  {
+   "say": "Until then, the sun's all yours.",
+   "vo": "Until then, the sun's all yours.",
+   "src": "story beat"
+  },
+  {
+   "say": "",
+   "vo": "We Love Cyprus. Ask Aphrodite, at welovecy dot com.",
+   "src": "end card"
+  }
+ ],
+ "link": "welovecy.com",
+ "credit": "Weather: MET Norway (CC BY 4.0) · Bus times: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Walking times are estimates",
+ "eats": [
+  {
+   "n": "Ocean Basket",
+   "walk": 1,
+   "x": 330,
+   "src": "cy-00906, 8 Athinon Avenue, 62 m from Lou's sunbed"
+  },
+  {
+   "n": "Pizza Hut",
+   "walk": 1,
+   "x": 520,
+   "src": "cy-00911, 18 Athinon Avenue, 80 m"
+  },
+  {
+   "n": "McDonald's",
+   "walk": 3,
+   "x": 800,
+   "src": "cy-00891, 30-32 Athinon Avenue, 191 m"
+  },
+  {
+   "n": "KFC",
+   "walk": 3,
+   "x": 960,
+   "src": "cy-00878, 38B Athinon Street, about 208 m (approximate pin)"
+  },
+  {
+   "n": "TGI Fridays",
+   "walk": 4,
+   "x": 1120,
+   "src": "cy-00931, 48 Athinon Street, 235 m"
+  }
+ ]
+}
