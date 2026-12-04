@@ -1,14 +1,20 @@
 ---
-title: "EU Commission says Cyprus is ready for Schengen"
-summary: "On 1 December the European Commission said Cyprus has done all the work to join Schengen. EU governments still have to agree, unanimously, and no date is set."
+title: "Schengen for Cyprus: EU ministers discuss it, Germany urges caution"
+summary: "EU interior ministers were briefed on Cyprus' Schengen readiness on 3 December, two days after the Commission said Cyprus is ready. Germany says it wants to be sure Schengen's security isn't affected. No decision has been taken."
 status: announced
 category: rules
 regions: [all]
 places: []
 who: "If you're travelling to or from Cyprus in 2027, or living here."
 published: "2026-12-01T17:40:00+02:00"
-updated: "2026-12-02T07:40:00+02:00"
+updated: "2026-12-04T07:40:00+02:00"
 sources:
+  - t: "Cyprus Mail: Germany cautious over Cyprus' Schengen accession and Green Line"
+    u: "https://cyprus-mail.com/2026/12/03/germany-cautious-over-cyprus-schengen-accession-and-green-line"
+    date: "2026-12-03"
+  - t: "Cyprus Inform: Deputy Migration Minister Ioannides to attend EU Home Affairs Council (Deputy Ministry announcement)"
+    u: "https://www.kiprinform.com/en/news/cyprus-deputy-migration-minister-ioannides-to-visit-paris-and-attend-eu-home-affairs-council-in-brussels/"
+    date: "2026-12-01"
   - t: "Euronews: EU Commission gives Cyprus green light to join Schengen area"
     u: "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area"
     date: "2026-12-01"
@@ -32,14 +38,14 @@ related:
     h: /know-before-you-go
   - t: "Entering Cyprus: passports, visas, Schengen and ETIAS"
     h: /guides/entering-cyprus-passports-visas-schengen-etias
-caption: "A step closer to Schengen: the EU Commission said today that Cyprus is ready to join. It isn't decided yet and nothing changes for your trip for now. Here's what happens next."
+caption: "Schengen update: EU interior ministers talked about Cyprus on Thursday, and Germany says it wants to be sure about security first. Nothing is decided and nothing changes for your trip yet."
 ---
-The European Commission said on Tuesday 1 December that Cyprus has done all the work needed to join the Schengen area. "Cyprus has done all the work and is ready to join Schengen," Internal Affairs Commissioner Magnus Brunner said in Brussels, and he asked EU governments to take the next step.
+EU interior ministers took up Cyprus' Schengen bid at their meeting in Brussels on Thursday 3 December. It was a briefing from the European Commission, with Cyprus giving its position, not a vote.
 
-It isn't decided yet. Joining needs a unanimous decision by the member states in the EU Council, and Brunner did not give a target date. Interior ministers meet on Thursday and Friday this week, but reports differ on whether Cyprus is on their agenda. If it isn't, their next meeting is on 4 March. Greek Prime Minister Kyriakos Mitsotakis has spoken of 1 July as the date Cyprus is looking forward to.
+Two days earlier, on 1 December, the Commission said Cyprus "has done all the work and is ready to join Schengen". Germany has signalled caution: an interior ministry spokesperson told the Cyprus Mail that Germany welcomes the progress, but wants to be sure the security of the Schengen area is not compromised.
 
-The Commission said the Green Line is not an EU external border and that crossings will carry on under the current rules.
+The Commission has named two things still to settle: the legal framework for controls along the Green Line, and checks on people using the crossing points at the British bases. It also said passport checks for non-EU travellers will stay, with checks before departure at Larnaca and Paphos airports and the ports. All EU governments have to agree, and no date is set. The government is aiming for July 2027.
 
 ## What it means for you
 
-Nothing changes for your trip yet. Keep travelling with the passport or ID and any visa you need now, and expect passport checks on flights between Cyprus and Schengen countries until Cyprus joins. Crossing points on the Green Line work as before. We'll update this page when the Council decides.
+Nothing changes yet. Keep travelling with your passport or ID card and any visa you need now, and expect passport checks on flights between Cyprus and Schengen countries until Cyprus joins. Green Line crossings work as before.
