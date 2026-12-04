@@ -7,12 +7,12 @@
   "jess"
  ],
  "place": "Finikoudes Beach and old Larnaca",
- "voices": "ElevenLabs v4, take 2 of 4 Dec 2026 (Tom: Alexander Kensington; Jess: Helen). Opening and closing lines: Pearl, recorded 4 Dec 2026 (public/audio/ny/pearl).",
+ "voices": "ElevenLabs v4 (Tom: Alexander Kensington; Jess: Helen). Take 2 of 4 Dec 2026, with Tom's third line from the 16:15 take. Pearl's opening and closing lines are left silent for her to dub; her first recordings are kept in public/audio/ny/pearl.",
  "at": [
   2.9,
   4.3,
-  5.9,
-  7.8,
+  5.65,
+  7.95,
   11.6,
   13.4,
   16.0,
@@ -53,7 +53,7 @@
   "busFare": "https://publictransport.com.cy/cms/page/cash-tickets: single cash ticket €2.70 by day, from 3 August 2026 (read 4 Dec 2026)",
   "taxi": "taxiRange() for 5.7 km: €15–25 (estimate)"
  },
- "credit": "Photo of the Church of Saint Lazarus: Hannes Grobe, CC BY 3.0 · Weather: MET Norway (CC BY 4.0) · Bus times: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Flight data: AeroDataBox · Music: All I Need by Northwestern · Walking and taxi figures are estimates · Tom and Jess are voiced with AI. Narration by Pearl",
+ "credit": "Photo of the Church of Saint Lazarus: Hannes Grobe, CC BY 3.0 · Weather: MET Norway (CC BY 4.0) · Bus times: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Flight data: AeroDataBox · Music: All I Need by Northwestern · Walking and taxi figures are estimates · Tom and Jess are voiced with AI.",
  "episode": 1,
  "music": "All I Need by Northwestern, from Uppbeat (Dami's licence; keep the certificate with the project)"
 }

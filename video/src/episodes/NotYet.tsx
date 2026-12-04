@@ -304,7 +304,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
       <Fonts />
       {/* music: "All I Need" by Northwestern (Uppbeat, Dami's licence). The song's own break falls under the sunset pause and its chorus lands on the run for the bus. */}
       <Sequence from={0} durationInFrames={OFF + 12}><Audio src={staticFile("audio/ny/mix/waves.wav")} volume={(fr) => 0.72 * Math.min(1, fr / 10) * Math.min(1, Math.max(0, (OFF + 12 - fr) / 12))} /></Sequence>
-      {([["last", 0.35], ["less", 59.6 + 1 + 0.5], ["keep", 64.1 + 1 + 0.3]] as [string, number][]).map(([n, at]) => <Sequence key={n} from={sec(at)}><Audio src={staticFile(`audio/ny/pearl/${n}.wav`)} /></Sequence>)}
+      {/* Pearl dubs her three lines herself. Her cues: opening at 0.35 s, "A little less planning" at 61.1 s, "Keep it on your phone" at 65.4 s. */}
       <Sequence from={OFF} name="timed to the dialogue">
       <Sequence from={sec(-0.6)}><Audio src={staticFile("audio/ny/music-all-i-need.mp3")} startFrom={sec(33.4)} volume={(fr) => { const g = fr + sec(-0.6); if (g < 0) return 0; let a = 0; for (let k = -7; k <= 7; k++) a += musicAt(g + k); return (a / 15) * Math.min(1, g / 40) * (1 - seg(g, END - 50, END - 3)); }} /></Sequence>
       {/* sound: three places, and the small noises of the day. Levels are set in the files (public/audio/ny/mix). */}
