@@ -18,7 +18,8 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   if (!c) return NextResponse.json({ error: "unknown area" }, { status: 404 });
   try {
     const url = `https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${c[0].toFixed(3)}&lon=${c[1].toFixed(3)}`;
-    const r = await fetch(url, { headers: { "User-Agent": UA }, next: { revalidate: 1800 } });
+    // no data cache here: a stored copy was once served for days. The edge cache below keeps calls to a few an hour.
+    const r = await fetch(url, { headers: { "User-Agent": UA }, cache: "no-store" });
     if (!r.ok) throw new Error(String(r.status));
     const j = (await r.json()) as { properties: { timeseries: Step[] } };
     const out = parseForecast(j.properties.timeseries, Date.now());
