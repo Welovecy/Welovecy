@@ -127,7 +127,7 @@ export async function getBoard(airport: AirportId, nowMs = Date.now()): Promise<
   const url = `${base}/flights/airports/iata/${airport}?offsetMinutes=-120&durationMinutes=720&direction=Both&withLeg=false&withCancelled=true&withCodeshared=true&withCargo=false&withPrivate=false&withLocation=false`;
   const headers: Record<string, string> = base.includes("rapidapi") ? { "X-RapidAPI-Key": key, "X-RapidAPI-Host": new URL(base).host } : { "x-api-market-key": key };
   try {
-    const r = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(8000) });
+    const r = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(25000) });
     if (!r.ok) throw new Error(`source answered ${r.status}: ${(await r.text()).slice(0, 160)}`);
     const board = normalise(airport, await r.json(), nowMs);
     lastError = "";

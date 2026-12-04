@@ -3,6 +3,7 @@ import { getBoard, isAirport, lastError } from "@/lib/flights";
 
 /** The live board for one airport, shared by every visitor: the edge keeps it for 5 minutes. */
 export const dynamic = "force-dynamic";
+export const maxDuration = 30; // the source can take a while to assemble 12 hours of flights
 export async function GET(_req: Request, ctx: { params: Promise<{ airport: string }> }) {
   const id = (await ctx.params).airport.toUpperCase();
   if (!isAirport(id)) return NextResponse.json({ error: "unknown airport" }, { status: 404 });
