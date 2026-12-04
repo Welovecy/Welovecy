@@ -28,7 +28,10 @@ export function LeaveBy({ ll, name }: { ll: LL; name: string }) {
     await Promise.all(near.map(async (s) => { const r = await fetch(`/data/bus/${s.id}.json`).catch(() => null); if (r?.ok) data[s.id] = await r.json(); }));
     const c = cyClock();
     const list = leaveTimes(near, data, c.date, c.mins, 3);
-    setSt(list.length ? { s: "done", list, last: lastToday(near, data, c.date, c.mins), me, now: c.mins } : { s: "none" });
+    // at a busy stop the full list of last buses runs to a page: keep it to the airport bus there
+    const all = lastToday(near, data, c.date, c.mins);
+    const last = all.length <= 3 ? all : all.filter((d) => /airport/i.test(d.to));
+    setSt(list.length ? { s: "done", list, last, me, now: c.mins } : { s: "none" });
   };
 
   useEffect(() => {
