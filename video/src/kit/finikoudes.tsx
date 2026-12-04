@@ -218,7 +218,6 @@ export const KioskAndShelter = ({ light, f }: { light: Light; f: number }) => (
       {[14, 60, 106, 146].map((x, i) => <rect key={x} x={x} y={-44} width={i === 3 ? 22 : 34} height={30} fill={[C.sun, "#BFDDF0", "#F2C4D0", "#BFDDF0"][i]} stroke={INK} strokeWidth={1.6} />)}
       <path d="M-10 -54 Q-10 -98 90 -98 Q190 -98 190 -54 Z" fill="#3B4046" stroke={INK} strokeWidth={2.5} strokeLinejoin="round" />
       {[20, 55, 90, 125, 160].map((x) => <path key={x} d={`M${x} -54 Q${x} -92 ${x + (x - 90) * 0.06} -97`} stroke="#6C737B" strokeWidth={2} fill="none" />)}
-      <MiniCat x={128} y={-97} s={0.9} f={f} />
     </g>
     <g transform="translate(730 1398)">
       <ellipse cx={60 + light.sx * 26} cy={4 + light.sy * 24} rx={72} ry={13} fill="#000" opacity={0.14} />

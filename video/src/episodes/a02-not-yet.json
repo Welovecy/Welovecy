@@ -1,0 +1,25 @@
+{
+ "id": "a02-not-yet",
+ "series": "advert",
+ "title": "Not yet",
+ "cast": ["tom", "jess"],
+ "place": "Finikoudes Beach and old Larnaca",
+ "voices": "ElevenLabs v4, take 2 of 4 Dec 2026 (Tom: Alexander Kensington; Jess: to be noted). Closing lines: Pearl, to record.",
+ "at": [2.9, 4.3, 5.9, 7.8, 11.6, 13.4, 16.0, 18.6, 20.1, 24.6, 25.9, 36.0, 37.6, 38.8, 40.8, 41.9, 47.6, 49.4, 52.9, 55.2],
+ "fares": [
+  { "k": "Bus, two singles", "v": "€5.40", "n": "€2.70 each, paid to the driver" },
+  { "k": "Taxi", "v": "€15–25", "n": "estimate" }
+ ],
+ "sources": {
+  "weather": "capture/fin/p-weather.png: /destinations/larnaca with the MET Norway reading of 4 Dec 2026 10:00 (15 degrees, clear sky), replayed",
+  "flights": "capture/ny/p-flba*.png: /flights, Larnaca departures as served by welovecy.com/api/flights/LCA at 14:40 on 4 Dec 2026 (AeroDataBox), replayed. BA 661 to London Heathrow 18:35, On time",
+  "seafood": "capture/ny/p-sea*.png: /eat-drink/larnaca/fish-seafood with 'Where I am' at the north end of Finikoudes beach (34.9151, 33.6386): Ocean Basket 50 m, 1 min walk (estimate)",
+  "ocean": "capture/fin/p-ocean.png: /listing/cy-00906",
+  "aphrodite": "capture/ny/ask-*.png: Aphrodite's own answer from welovecy.com/api/ask on 4 Dec 2026 to 'What's worth seeing near here before we fly?' with the spot shared, replayed in the real sheet",
+  "lazarus": "capture/ny/p-laz*.png: /places/st-lazarus. Photo: Hannes Grobe, CC BY 3.0 (Wikimedia Commons)",
+  "leave": "capture/fin/p-leave.png: /listing/bea-00986 Leaving by bus at 15:50. Route 425 to Larnaka Airport, 16:26; 600 m, 9 min walk estimate, 3 min spare, rounded down: leave by 16:10",
+  "busFare": "https://publictransport.com.cy/cms/page/cash-tickets: single cash ticket €2.70 by day, from 3 August 2026 (read 4 Dec 2026)",
+  "taxi": "taxiRange() for 5.7 km: €15–25 (estimate)"
+ },
+ "credit": "Photo of the Church of Saint Lazarus: Hannes Grobe, CC BY 3.0 · Weather: MET Norway (CC BY 4.0) · Bus times: Public Works Department via Motion Bus Card open data (CC BY 4.0) · Flight data: AeroDataBox · Walking and taxi figures are estimates · Tom and Jess are voiced with AI"
+}

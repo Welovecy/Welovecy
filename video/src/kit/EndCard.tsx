@@ -1,5 +1,4 @@
 import { C, FONT, seg } from "./brand";
-import { Cat } from "./cast";
 /** End card: the heart-sun fills, the olive branch draws on, then the spoken short link. Holds 1.5 s at least. */
 export const EndCard = ({ f, from, W, H, link, credit }: { f: number; from: number; W: number; H: number; link: string; credit: string }) => {
   const o = seg(f, from, from + 8);
@@ -24,7 +23,6 @@ export const EndCard = ({ f, from, W, H, link, credit }: { f: number; from: numb
         <text x={W / 2} y={cy + 420 * k} fontWeight={600} fontSize={40 * k} fill={C.ink}>Cyprus, answered for where you are right now.</text>
         {credit.split(" · ").map((c, i, a) => <text key={i} x={W / 2} y={H - (70 + 36 * (a.length - 1 - i)) * k} fontSize={26 * k} fill={C.muted}>{c}</text>)}
       </g>
-      <Cat x={W - 170 * k} y={H - 190 * k} s={2.2 * k} ink={C.muted} blink={(f - from) % 50 > 44} />
     </g>
   );
 };

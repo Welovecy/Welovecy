@@ -3,6 +3,7 @@ import { Sunday2040 } from "./episodes/Sunday2040";
 import { RushHour } from "./episodes/RushHour";
 import { Rock, DUR } from "./episodes/Rock";
 import { Finikoudes, DUR as FDUR } from "./episodes/Finikoudes";
+import { NotYet, DUR as NDUR } from "./episodes/NotYet";
 export const Root = () => (
   <>
     <Composition id="s01-9x16" component={Sunday2040} durationInFrames={720} fps={30} width={1080} height={1920} />
@@ -12,5 +13,6 @@ export const Root = () => (
     <Composition id="s02-9x16" component={Rock} durationInFrames={DUR} fps={30} width={1080} height={1920} defaultProps={{ vo: undefined as string | undefined }} />
     <Composition id="s02-4x5" component={Rock} durationInFrames={DUR} fps={30} width={1080} height={1350} defaultProps={{ vo: undefined as string | undefined }} />
     <Composition id="a01-9x16" component={Finikoudes} durationInFrames={FDUR} fps={30} width={1080} height={1920} defaultProps={{ vo: undefined as string | undefined }} />
+    <Composition id="a02-9x16" component={NotYet} durationInFrames={NDUR} fps={30} width={1080} height={1920} defaultProps={{ pearl: undefined as string | undefined }} />
   </>
 );
