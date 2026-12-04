@@ -32,7 +32,7 @@ export function FlightBoard({ first = "LCA" }: { first?: AirportId }) {
     const load = () => fetch(`/api/flights/${airport}`).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((b) => { if (live) setBoard(b); });
     setBoard(undefined);
     load();
-    const id = setInterval(() => { if (document.visibilityState === "visible") load(); }, 5 * 60_000);
+    const id = setInterval(() => { if (document.visibilityState === "visible") load(); }, 15 * 60_000);
     return () => { live = false; clearInterval(id); };
   }, [airport]);
 
@@ -121,7 +121,7 @@ export function FlightBoard({ first = "LCA" }: { first?: AirportId }) {
       </div>
       {board ? (
         <p className="nb-note">
-          Refreshed every 5 minutes. “Scheduled” means we only have the timetable for that flight, not a live update. Your airline and <a href={a.official} target="_blank" rel="noopener noreferrer">Hermes Airports</a> have the final word, so check with them before you set off. Flight data: AeroDataBox.
+          Refreshed every 15 minutes. “Scheduled” means we only have the timetable for that flight, not a live update. Your airline and <a href={a.official} target="_blank" rel="noopener noreferrer">Hermes Airports</a> have the final word, so check with them before you set off. Flight data: AeroDataBox.
         </p>
       ) : null}
     </section>

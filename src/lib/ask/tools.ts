@@ -1,4 +1,5 @@
-import { AIRPORTS, findFlights, getBoard, isAirport, stateText, type Flight } from "@/lib/flights";
+import { AIRPORTS, findFlights, isAirport, stateText, type Flight } from "@/lib/flights";
+import { getBoard } from "@/lib/flightsServer";
 import "server-only";
 import { isClosed, seasonFor, seasonLine } from "@/lib/season";
 import type { DestId, LL, Spot } from "../types";
@@ -63,6 +64,7 @@ export const TOOLS = [
       properties: {
         place: { type: "string", description: "Name of a hotel, beach or place. Use 'my base' for where the visitor said they are staying." },
         kind: { type: "string", enum: KINDS },
+        cuisine: { type: "string", description: "Only with kind=eat, when they name a kind of food ('seafood near me', 'pizza near the hotel'): cypriot, greek, seafood, italian, asian, indian, middleeast, grill, burger, mexican, brunch, dessert, british, vegan. Gives the nearest places serving it." },
         limit: { type: "number", description: "How many, 1 to 8. Default 5." },
       },
       required: ["place", "kind"],
@@ -352,15 +354,31 @@ function aboutBiz(id: string): string | undefined {
   return [b.vt ?? b.l, b.cz?.map(cuisineLabel).join("/"), host ? `inside ${host}${b.fl ? `, ${b.fl}` : ""}` : "", park ? `inside ${park}` : "", b.hrs].filter(Boolean).join(" · ");
 }
 
+let bizMap: Map<string, (typeof BUSINESSES)[number]> | null = null;
+const bizById = () => (bizMap ??= new Map(BUSINESSES.map((b) => [b.i, b])));
+/** A closure or renovation notice for a spot, so Aphrodite says it before recommending the place. */
+export function noticeOf(key: string): string | undefined {
+  if (key.startsWith("place-")) {
+    const p = PLACES.find((x) => `place-${x.slug}` === key);
+    const season = seasonFor(key);
+    return p?.notice?.t ?? (isClosed(season) ? seasonLine(season!) : undefined);
+  }
+  const r = POIS.find((x) => x.i === key);
+  if (!r) return undefined;
+  const season = seasonFor(r.i);
+  return r.notice ?? (isClosed(season) ? seasonLine(season!) : undefined);
+}
 function whatsNear(a: Args, ctx: Ctx) {
   const at = resolve(S(a.place), ctx);
   if (!at) return { error: northNote(S(a.place)) ?? `Couldn't find "${S(a.place)}". Ask which hotel, beach or town they mean.` };
   const n = Math.min(8, Math.max(1, Number(a.limit) || 5));
   const kind = S(a.kind) as Spot["k"];
-  const list = nearestOf(at.ll, spots(), kind, n, at.key);
+  const cz = kind === "eat" ? S(a.cuisine) : "";
+  const pool = cz ? spots().filter((s) => s.k !== "eat" || bizById().get(s.key)?.cz?.includes(cz as never)) : spots();
+  const list = nearestOf(at.ll, pool, kind, n, at.key);
   return {
     from: { n: at.n, link: url(at.href) },
-    results: list.map(({ s, d }) => ({ n: s.n, about: aboutBiz(s.key) ?? s.sub, ...near(s.ll, d), approx_pin: s.approx || undefined, link: url(s.href) })),
+    results: list.map(({ s, d }) => ({ n: s.n, NOTICE: noticeOf(s.key), about: aboutBiz(s.key) ?? s.sub, ...near(s.ll, d), approx_pin: s.approx || undefined, link: url(s.href) })),
     see_all: url(`${at.href.startsWith("/listing/") ? at.href + "/around" : "/around"}`),
   };
 }
