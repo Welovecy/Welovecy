@@ -6,7 +6,7 @@ import { norm } from "./text";
  * Advertising partners. The data says who covers what; this file decides, in code, whether a partner may be
  * mentioned for a request. Aphrodite never judges that herself: if partnerFor() returns nothing, she can't name one.
  */
-export type PartnerService = "airport_transfer" | "local_taxi" | "car_hire" | "boat_trip";
+export type PartnerService = "airport_transfer" | "local_taxi" | "car_hire" | "boat_trip" | "show";
 export interface Partner {
   id: string; status: "active" | "paused"; name: string; legal?: string; kind: string; services: PartnerService[];
   coverage: { label: string; areas?: DestId[]; places: string[]; aliases: string[]; box?: [number, number, number, number]; towns?: string[]; maybe?: string[] };
@@ -18,7 +18,12 @@ import offersJson from "../../data/partner_offers.json";
 
 /** What a partner sells to visitors (cruises and so on), from their own public pages. */
 export interface Offer { id: string; name: string; line: string; hrs: string; route: string; inc: string[]; price: string; img: string; u: string }
-export interface Offers { checked: string; source: string; list: string; items: Offer[]; charter?: { line: string; u: string }; know?: string[] }
+export interface Offers {
+  checked: string; source: string; list: string; items: Offer[]; charter?: { line: string; u: string }; know?: string[];
+  /** Shows (Stardust): the evening, ticket types (never prices), dinner, transfers, a second venue, guest quotes from their own site, gallery. */
+  kind?: "show"; night?: [string, string][]; tickets?: { name: string; inc: string[] }[]; dinner?: string; transfers?: string;
+  paphos?: { line: string; hrs: string; u: string }; quotes?: string[]; reviews?: { claim: string; u: string }; gallery?: [string, string][];
+}
 export const offersFor = (id: string) => (offersJson as unknown as Record<string, Offers>)[id];
 
 export const PARTNERS = (partnersJson as unknown as { partners: Partner[] }).partners;

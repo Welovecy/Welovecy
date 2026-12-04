@@ -6,7 +6,7 @@ import { Photo } from "@/components/Photo";
 import { Sources } from "@/components/Bits";
 import { photoFor } from "@/lib/data";
 import { guideHref, GUIDES } from "@/lib/guides";
-import { PARTNERS, PARTNER_LABEL, getPartner, offersFor } from "@/lib/partners";
+import { PARTNERS, PARTNER_LABEL, getPartner, offersFor, type Offers, type Partner } from "@/lib/partners";
 
 /** Unlisted partner pages: reachable by link and from Aphrodite, kept out of navigation, search and the sitemap. */
 export const dynamicParams = false;
@@ -22,6 +22,7 @@ const SERVICE: Record<string, string> = {
   local_taxi: "Local taxis around Coral Bay and Peyia",
   car_hire: "Car hire, collected and returned at Larnaca Airport or their Larnaca office",
   boat_trip: "Boat trips and private charters from Ayia Napa harbour",
+  show: "A comedy drag variety show with dinner, and return transfers from the east coast resorts",
 };
 
 export default async function PartnerPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -49,7 +50,7 @@ export default async function PartnerPage({ params }: { params: Promise<{ slug: 
           <h1 className="h-hero">{p.name}</h1>
           <p className="lead">{p.intro}</p>
           <div className="actions">
-            <a className="btn btn-primary" href={p.book} target="_blank" rel="noopener sponsored" data-ev="Partner book" data-ev-target={p.id}>{p.services.includes("boat_trip") ? "See cruises and dates" : p.services.includes("car_hire") ? "Book a car" : p.book === p.web ? "Book or enquire" : "Book your transfer"}</a>
+            <a className="btn btn-primary" href={p.book} target="_blank" rel="noopener sponsored" data-ev="Partner book" data-ev-target={p.id}>{p.services.includes("show") ? "Book your seats" : p.services.includes("boat_trip") ? "See cruises and dates" : p.services.includes("car_hire") ? "Book a car" : p.book === p.web ? "Book or enquire" : "Book your transfer"}</a>
             {p.phone ? <a className="btn btn-ghost" href={tel(p.phone)} data-ev="Partner call" data-ev-target={p.id}>Call</a> : null}
           </div>
         </div>
@@ -69,7 +70,9 @@ export default async function PartnerPage({ params }: { params: Promise<{ slug: 
           </div>
         </div>
 
-        {offers ? (
+        {offers?.kind === "show" ? <ShowDetails p={p} o={offers} /> : null}
+
+        {offers && offers.items.length ? (
           <>
             <h2 className="partner-h">Their cruises</h2>
             <ul className="offers">
@@ -112,8 +115,76 @@ export default async function PartnerPage({ params }: { params: Promise<{ slug: 
           You book, pay and confirm the price directly with {p.name}. We Love Cyprus is paid to feature them and doesn&apos;t take bookings or payments.
           {guide ? <> For every way to get there, including the bus, see <Link href={guideHref(guide.slug)}>{guide.title}</Link>.</> : null}
         </p>
-        <Sources list={offers ? [...p.sources, ...offers.items.map((o) => ({ t: `${p.name}: ${o.name}`, u: o.u }))] : p.sources} reviewed={`details from their own website, checked ${p.checked ?? "26 November 2026"}`} />
+        <Sources list={offers && offers.items.length ? [...p.sources, ...offers.items.map((o) => ({ t: `${p.name}: ${o.name}`, u: o.u }))] : p.sources} reviewed={`details from their own website, checked ${p.checked ?? "26 November 2026"}`} />
       </section>
     </article>
+  );
+}
+
+/** A show partner's evening, tickets, dinner, transfers, second venue, what guests say and photos. No prices. */
+function ShowDetails({ p, o }: { p: Partner; o: Offers }) {
+  return (
+    <>
+      {o.gallery?.length ? (
+        <ul className="show-gallery" aria-label={`Photos from ${p.name}`}>
+          {o.gallery.map(([img, alt]) => (
+            <li key={img}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/img/partners/${img}.webp`} alt={alt} loading="lazy" decoding="async" />
+            </li>
+          ))}
+        </ul>
+      ) : null}
+
+      {o.night?.length ? (
+        <>
+          <h2 className="partner-h">Your evening</h2>
+          <ol className="show-night">{o.night.map(([t, x]) => <li key={t + x}><b>{t}</b><span>{x}</span></li>)}</ol>
+        </>
+      ) : null}
+
+      {o.tickets?.length ? (
+        <>
+          <h2 className="partner-h">Tickets</h2>
+          <ul className="show-tickets">
+            {o.tickets.map((t) => (
+              <li key={t.name}><h3>{t.name}</h3><ul className="partner-list">{t.inc.map((x) => <li key={x}>{x}</li>)}</ul></li>
+            ))}
+          </ul>
+          <p className="partner-note offer-note">What each ticket includes is from {p.name}&apos;s website on {o.checked}. Prices are on their booking page.</p>
+        </>
+      ) : null}
+
+      <div className="partner-cols">
+        {o.dinner ? <div><h2 className="partner-h">Dinner</h2><p>{o.dinner}</p></div> : null}
+        {o.transfers ? <div><h2 className="partner-h">Getting there</h2><p>{o.transfers}</p></div> : null}
+      </div>
+
+      {o.quotes?.length ? (
+        <>
+          <h2 className="partner-h">What guests say</h2>
+          <ul className="show-quotes">{o.quotes.map((q) => <li key={q}><blockquote>{q}</blockquote></li>)}</ul>
+          <p className="partner-note offer-note">
+            Guest comments as quoted on {p.name}&apos;s website. {o.reviews?.claim}{" "}
+            {o.reviews ? <a href={o.reviews.u} target="_blank" rel="noopener" data-ev="Partner website" data-ev-target={`${p.id}:reviews`}>Read the reviews on Tripadvisor</a> : null}
+          </p>
+        </>
+      ) : null}
+
+      {o.paphos ? (
+        <>
+          <h2 className="partner-h">Staying in Paphos?</h2>
+          <p>{o.paphos.line} It takes {o.paphos.hrs.toLowerCase()}.</p>
+          <p><a className="btn btn-ghost" href={o.paphos.u} target="_blank" rel="noopener sponsored" data-ev="Partner book" data-ev-target={`${p.id}:paphos`}>The Paphos show</a></p>
+        </>
+      ) : null}
+
+      {o.know?.length ? (
+        <>
+          <h2 className="partner-h">Good to know</h2>
+          <ul className="partner-list">{o.know.map((x) => <li key={x}>{x}</li>)}</ul>
+        </>
+      ) : null}
+    </>
   );
 }

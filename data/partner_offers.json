@@ -5,17 +5,137 @@
     "source": "https://cycruises.com/",
     "list": "https://cycruises.com/ayia-napa-boat-trips/",
     "items": [
-      { "id": "black-pearl", "name": "Black Pearl Pirate Cruise", "line": "The family favourite. Pirate entertainers, swim stops and lunch on board the Black Pearl.", "hrs": "4 hours", "route": "Ayia Napa, Blue Lagoon, Konnos Bay", "inc": ["Lunch included", "Pirate entertainers"], "price": "Adult €45, child €25", "img": "cycruises/black-pearl-card", "u": "https://cycruises.com/ayia-napa-boat-trips/black-pearl-pirate-cruise-ayia-napa/" },
-      { "id": "santa-napa", "name": "Santa Napa Relax Cruise", "line": "A slower day along the coast with lunch included.", "hrs": "4 hours", "route": "Ayia Napa, Blue Lagoon, Konnos Bay", "inc": ["Lunch included", "Relaxing cruise"], "price": "Adult €35, child €20", "img": "cycruises/santa-napa", "u": "https://cycruises.com/ayia-napa-boat-trips/santa-napa-chill-relax/" },
-      { "id": "blue-lagoon", "name": "Blue Lagoon and Turtle Cove Cruise", "line": "Their longest swim trip, out to the Blue Lagoon and the coves beyond.", "hrs": "4.5 hours", "route": "Ayia Napa, Blue Lagoon, Konnos Bay", "inc": ["Lunch as an optional extra", "Relaxing cruise"], "price": "Adult €35, child €20", "img": "cycruises/blue-lagoon", "u": "https://cycruises.com/ayia-napa-boat-trips/blue-lagoon-cruise-ayia-napa/" },
-      { "id": "harmony", "name": "Harmony Morning and Sunset Cruise", "line": "A small-group sail with swim stops, in the morning or at sunset.", "hrs": "3 hours", "route": "Ayia Napa, Blue Lagoon, Konnos Bay", "inc": ["Small group", "Snacks to buy on board"], "price": "€40 per person", "img": "cycruises/harmony", "u": "https://cycruises.com/ayia-napa-boat-trips/harmony-day-sunset-cruise/" },
-      { "id": "greatest-hits", "name": "Greatest Hits Sunset Cruise", "line": "A sunset party boat playing hits through the decades.", "hrs": "3 hours", "route": "Ayia Napa, Blue Lagoon", "inc": ["Lunch included", "One free drink"], "price": "Adult €45", "img": "cycruises/greatest-hits", "u": "https://cycruises.com/ayia-napa-boat-trips/greatest-hits-through-decades/" },
-      { "id": "fantasy", "name": "Fantasy Boat Party", "line": "The party boat. Adults only, 18 and over.", "hrs": "4 hours", "route": "Ayia Napa, Blue Lagoon, Konnos Bay", "inc": ["Lunch included", "30-minute open bar", "Adults only (18+)"], "price": "Adult €60", "img": "cycruises/fantasy", "u": "https://cycruises.com/ayia-napa-boat-trips/fantasy-boat-party/" },
-      { "id": "fishing", "name": "Fishing Cruise", "line": "Out to fishing spots along the south-east coast.", "hrs": "3 hours", "route": "Ayia Napa, fishing spots on the south-east coast", "inc": ["Snacks and soft drinks", "Fishing"], "price": "Adult €50, child €25", "img": "cycruises/fishing", "u": "https://cycruises.com/ayia-napa-boat-trips/fishing-cruise-ayia-napa/" },
-      { "id": "turtle-safari", "name": "Turtle Safari on the Yellow Fin", "line": "A small-group trip past the sea caves to look for turtles. On request.", "hrs": "2 hours", "route": "Ayia Napa, Sea Caves, Turtle Beach", "inc": ["Small group", "Turtle sightseeing"], "price": "On request", "img": "cycruises/turtle-safari", "u": "https://cycruises.com/ayia-napa-boat-trips/yellow-fin-charter-cruise/" },
-      { "id": "musan", "name": "MUSAN Cruise on the Screamer", "line": "A short small-group trip to the underwater sculpture park. On request.", "hrs": "1 hour", "route": "Ayia Napa harbour, MUSAN underwater sculpture park", "inc": ["Small group"], "price": "On request", "img": "cycruises/musan", "u": "https://cycruises.com/ayia-napa-boat-trips/screamer-charter-boat-on-request/" }
+      {
+        "id": "black-pearl",
+        "name": "Black Pearl Pirate Cruise",
+        "line": "The family favourite. Pirate entertainers, swim stops and lunch on board the Black Pearl.",
+        "hrs": "4 hours",
+        "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+        "inc": [
+          "Lunch included",
+          "Pirate entertainers"
+        ],
+        "price": "Adult €45, child €25",
+        "img": "cycruises/black-pearl-card",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/black-pearl-pirate-cruise-ayia-napa/"
+      },
+      {
+        "id": "santa-napa",
+        "name": "Santa Napa Relax Cruise",
+        "line": "A slower day along the coast with lunch included.",
+        "hrs": "4 hours",
+        "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+        "inc": [
+          "Lunch included",
+          "Relaxing cruise"
+        ],
+        "price": "Adult €35, child €20",
+        "img": "cycruises/santa-napa",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/santa-napa-chill-relax/"
+      },
+      {
+        "id": "blue-lagoon",
+        "name": "Blue Lagoon and Turtle Cove Cruise",
+        "line": "Their longest swim trip, out to the Blue Lagoon and the coves beyond.",
+        "hrs": "4.5 hours",
+        "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+        "inc": [
+          "Lunch as an optional extra",
+          "Relaxing cruise"
+        ],
+        "price": "Adult €35, child €20",
+        "img": "cycruises/blue-lagoon",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/blue-lagoon-cruise-ayia-napa/"
+      },
+      {
+        "id": "harmony",
+        "name": "Harmony Morning and Sunset Cruise",
+        "line": "A small-group sail with swim stops, in the morning or at sunset.",
+        "hrs": "3 hours",
+        "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+        "inc": [
+          "Small group",
+          "Snacks to buy on board"
+        ],
+        "price": "€40 per person",
+        "img": "cycruises/harmony",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/harmony-day-sunset-cruise/"
+      },
+      {
+        "id": "greatest-hits",
+        "name": "Greatest Hits Sunset Cruise",
+        "line": "A sunset party boat playing hits through the decades.",
+        "hrs": "3 hours",
+        "route": "Ayia Napa, Blue Lagoon",
+        "inc": [
+          "Lunch included",
+          "One free drink"
+        ],
+        "price": "Adult €45",
+        "img": "cycruises/greatest-hits",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/greatest-hits-through-decades/"
+      },
+      {
+        "id": "fantasy",
+        "name": "Fantasy Boat Party",
+        "line": "The party boat. Adults only, 18 and over.",
+        "hrs": "4 hours",
+        "route": "Ayia Napa, Blue Lagoon, Konnos Bay",
+        "inc": [
+          "Lunch included",
+          "30-minute open bar",
+          "Adults only (18+)"
+        ],
+        "price": "Adult €60",
+        "img": "cycruises/fantasy",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/fantasy-boat-party/"
+      },
+      {
+        "id": "fishing",
+        "name": "Fishing Cruise",
+        "line": "Out to fishing spots along the south-east coast.",
+        "hrs": "3 hours",
+        "route": "Ayia Napa, fishing spots on the south-east coast",
+        "inc": [
+          "Snacks and soft drinks",
+          "Fishing"
+        ],
+        "price": "Adult €50, child €25",
+        "img": "cycruises/fishing",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/fishing-cruise-ayia-napa/"
+      },
+      {
+        "id": "turtle-safari",
+        "name": "Turtle Safari on the Yellow Fin",
+        "line": "A small-group trip past the sea caves to look for turtles. On request.",
+        "hrs": "2 hours",
+        "route": "Ayia Napa, Sea Caves, Turtle Beach",
+        "inc": [
+          "Small group",
+          "Turtle sightseeing"
+        ],
+        "price": "On request",
+        "img": "cycruises/turtle-safari",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/yellow-fin-charter-cruise/"
+      },
+      {
+        "id": "musan",
+        "name": "MUSAN Cruise on the Screamer",
+        "line": "A short small-group trip to the underwater sculpture park. On request.",
+        "hrs": "1 hour",
+        "route": "Ayia Napa harbour, MUSAN underwater sculpture park",
+        "inc": [
+          "Small group"
+        ],
+        "price": "On request",
+        "img": "cycruises/musan",
+        "u": "https://cycruises.com/ayia-napa-boat-trips/screamer-charter-boat-on-request/"
+      }
     ],
-    "charter": { "line": "Every boat in the fleet can be hired for your own group: birthdays, hen and stag parties, weddings, family celebrations and theme parties. Drinks, fruit platters and snack packages are available. Prices and times on request.", "u": "https://cycruises.com/event-bookings/" },
+    "charter": {
+      "line": "Every boat in the fleet can be hired for your own group: birthdays, hen and stag parties, weddings, family celebrations and theme parties. Drinks, fruit platters and snack packages are available. Prices and times on request.",
+      "u": "https://cycruises.com/event-bookings/"
+    },
     "know": [
       "Every cruise leaves from Ayia Napa harbour. Meet at the Black Pearl 30 minutes before departure.",
       "Most cruises run the coast past Love Bridge, the sea caves and Cape Greco to the Blue Lagoon and Konnos Bay. The route can change with the weather and sea.",
@@ -24,6 +144,117 @@
       "Every rate includes a free date change. Choose the refundable rate if you might need to cancel.",
       "Drinks are on sale on every cruise. Bring swimwear, a towel and sunscreen. No pets on board.",
       "Hotel transfers are available for some cruises at an extra charge. Ask them when you book."
+    ]
+  },
+  "stardust-variety-show": {
+    "kind": "show",
+    "checked": "4 December 2026",
+    "source": "https://www.stardustvarietyshow.co.uk/",
+    "list": "https://www.stardustvarietyshow.co.uk/book-here",
+    "items": [],
+    "night": [
+      [
+        "19:00",
+        "Doors open at The Octagon"
+      ],
+      [
+        "19:30",
+        "Seated for dinner, served at your table"
+      ],
+      [
+        "After dinner",
+        "Act one: comedy, music and costumes"
+      ],
+      [
+        "Interval",
+        "Time for the bar and the merchandise stand"
+      ],
+      [
+        "Act two",
+        "The big finish"
+      ],
+      [
+        "23:15",
+        "The evening ends and the coaches take you back"
+      ]
+    ],
+    "tickets": [
+      {
+        "name": "Show and Dinner",
+        "inc": [
+          "The show",
+          "One-course dinner",
+          "Return transfers",
+          "Drinks from the bar"
+        ]
+      },
+      {
+        "name": "Silver",
+        "inc": [
+          "The show",
+          "One-course dinner",
+          "Return transfers",
+          "Beers, house wine and soft drinks included"
+        ]
+      },
+      {
+        "name": "Gold",
+        "inc": [
+          "The show",
+          "Two-course dinner",
+          "Return transfers",
+          "Prosecco, cider, cocktails and top-shelf spirits included",
+          "Seats in the Gold section, closest to the stage"
+        ]
+      }
+    ],
+    "dinner": "A roast dinner before the show: roast chicken and gammon with Yorkshire pudding, potatoes, vegetables and gravy. Vegetarian and vegan roasts too, and a children's meal with every child ticket. Tell them about allergies when you book.",
+    "transfers": "Return coaches are included from pick-up points near most hotels in Protaras, Ayia Napa, Pernera and Kapparis. Pick your accommodation when you book and it shows your pick-up point and time. A private taxi can be arranged on WhatsApp.",
+    "paphos": {
+      "line": "In Paphos, Stardust goes to sea: a late-afternoon sail on Wave Dancer 1 to Riccos Bay, anchored for the sunset, with a buffet and the show on board. Drinks are extra.",
+      "hrs": "2 to 4 hours",
+      "u": "https://www.stardustvarietyshow.co.uk/paphos-show"
+    },
+    "quotes": [
+      "The highlight of our Cyprus holiday!",
+      "Non-stop laughter from start to finish.",
+      "If you're staying in Protaras or Ayia Napa you must see this show.",
+      "Fantastic evening with dinner, drinks and a hilarious show."
+    ],
+    "reviews": {
+      "claim": "Stardust says it has more than 1,000 five-star reviews on Tripadvisor.",
+      "u": "https://www.tripadvisor.com/Attraction_Review-g1931354-d11669217-Reviews-Stardust_Variety_Show-Vrysoulles_Famagusta_District.html"
+    },
+    "gallery": [
+      [
+        "stardust/cast",
+        "The Stardust cast on stage"
+      ],
+      [
+        "stardust/rainbow",
+        "Rainbow feathers in the finale"
+      ],
+      [
+        "stardust/drag",
+        "Comedy and costume"
+      ],
+      [
+        "stardust/vocals",
+        "A big vocal number"
+      ],
+      [
+        "stardust/stage",
+        "Feathers and lights"
+      ],
+      [
+        "stardust/crowd",
+        "A full room at The Octagon"
+      ]
+    ],
+    "know": [
+      "Most nights sell out, so book early.",
+      "Joining in is up to you: nobody gets dragged on stage who doesn't want to be.",
+      "Every table has a view of the stage."
     ]
   }
 }

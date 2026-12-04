@@ -331,6 +331,87 @@
         "Approved description",
         "Which WhatsApp number to show (site lists +357 97 969640 and +357 99 574148)"
       ]
+    },
+    {
+      "id": "stardust-variety-show",
+      "status": "active",
+      "name": "Stardust Variety Show",
+      "legal": "K2 Entertainment LTD",
+      "kind": "Comedy drag dinner show on the east coast",
+      "services": [
+        "show"
+      ],
+      "coverage": {
+        "label": "The Octagon in Vrysoulles, with transfers from Ayia Napa, Protaras, Pernera and Kapparis; and a Paphos show at sea",
+        "areas": [
+          "ayianapa",
+          "protaras",
+          "paphos"
+        ],
+        "places": [
+          "Ayia Napa",
+          "Protaras",
+          "Pernera",
+          "Kapparis",
+          "Vrysoulles",
+          "Paphos"
+        ],
+        "aliases": [
+          "ayia napa",
+          "agia napa",
+          "napa",
+          "protaras",
+          "pernera",
+          "kapparis",
+          "kaparis",
+          "paralimni",
+          "vrysoulles",
+          "famagusta",
+          "paphos",
+          "pafos",
+          "kato paphos"
+        ]
+      },
+      "intro": "A night of comedy, music and costume. Stardust is a comedy drag variety show with dinner at The Octagon in Vrysoulles: two acts, big songs and bigger outfits, with return coaches from Ayia Napa, Protaras, Pernera and Kapparis. It has run since 2016.",
+      "address": "The Octagon, Vrysoulles",
+      "web": "https://www.stardustvarietyshow.co.uk/",
+      "book": "https://www.stardustvarietyshow.co.uk/book-here",
+      "phone": "+357 96 902280",
+      "whatsapp": "+357 96 902281",
+      "email": "info@stardustvarietyshow.co.uk",
+      "airports": null,
+      "checked": "4 December 2026",
+      "photo": "partner-stardust-feathers",
+      "logo": null,
+      "guides": [],
+      "excludes": "An evening show with dinner. Included transfers run from the resorts listed; ask them about anywhere else.",
+      "sources": [
+        {
+          "t": "Stardust Variety Show",
+          "u": "https://www.stardustvarietyshow.co.uk/"
+        },
+        {
+          "t": "Stardust: about the show",
+          "u": "https://www.stardustvarietyshow.co.uk/about-stardust-variety-show"
+        },
+        {
+          "t": "Stardust: plan your visit",
+          "u": "https://www.stardustvarietyshow.co.uk/planning-your-visit"
+        },
+        {
+          "t": "Stardust: tickets",
+          "u": "https://www.stardustvarietyshow.co.uk/book-here"
+        },
+        {
+          "t": "Stardust: Paphos show",
+          "u": "https://www.stardustvarietyshow.co.uk/paphos-show"
+        }
+      ],
+      "pending": [
+        "Show days and the 2027 season dates",
+        "Age guidance for children",
+        "Named guest reviews they'd like shown (with permission)"
+      ]
     }
   ]
 }

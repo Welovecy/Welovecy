@@ -161,7 +161,7 @@ export function ogFor(path: string): OgCard {
   }
   if (a === "partners" && b) {
     const x = getPartner(b);
-    if (x) return { title: x.name, eyebrow: x.kind, img: x.id === "cy-cruises" ? "/img/partners/cycruises/black-pearl-og.jpg" : undefined, tint: "#2E6E8E", chips: ["Advertising partner"] };
+    if (x) return { title: x.name, eyebrow: x.kind, img: x.id === "cy-cruises" ? "/img/partners/cycruises/black-pearl-og.jpg" : x.id === "stardust-variety-show" ? "/img/partners/stardust/og.jpg" : undefined, tint: "#2E6E8E", chips: ["Advertising partner"] };
   }
   if (a === "updates" && b) {
     const u = getUpdate(b);
