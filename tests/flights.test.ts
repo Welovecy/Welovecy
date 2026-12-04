@@ -14,12 +14,22 @@ describe("flight board", () => {
   });
   it("never calls a timetable-only flight on time", () => {
     const f = b.departures[2];
-    expect(f.live).toBe(false); expect(stateText(f, "dep")).toBe("Scheduled");
+    expect(f.no).toBe("U2 8698"); expect(stateText(f, "dep")).toBe("Scheduled");
     expect(stateOf("Unknown", undefined, false, "dep")).toBe("scheduled");
   });
   it("shows cancellations and landings", () => {
     expect(stateText(b.departures[1], "dep")).toBe("Cancelled");
     expect(stateText(b.arrivals[0], "arr")).toBe("Landed 14:02"); expect(b.arrivals[0].belt).toBe("3");
+  });
+  it("folds a second number for the same airline and minute, even without an airport code", () => {
+    const t = { utc: "2026-12-04 16:00Z", local: "2026-12-04 18:00+02:00" };
+    const x = normalise("LCA", { arrivals: [
+      { movement: { airport: { name: "Malta" }, scheduledTime: t, quality: ["Basic", "Live"] }, number: "EK 2900", status: "Expected", airline: { name: "Emirates" } },
+      { movement: { airport: { iata: "MLA", name: "Luqa" }, scheduledTime: t, quality: ["Basic", "Live"] }, number: "EK 110", status: "Expected", airline: { name: "Emirates" } },
+    ] }, 0);
+    expect(x.arrivals).toHaveLength(1);
+    expect(x.arrivals[0].no).toBe("EK 110"); expect(x.arrivals[0].also).toEqual(["EK 2900"]);
+    expect(x.arrivals[0].state).toBe("scheduled"); // no revised time, so not "on time"
   });
   it("finds by flight number, codeshare, city or airline", () => {
     expect(findFlights(b.departures, "a3903")[0].no).toBe("A3 903");

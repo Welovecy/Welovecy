@@ -51,11 +51,12 @@ export function stateOf(status: string | undefined, delay: number | undefined, l
   if (delay !== undefined && delay >= 15) return "delayed";
   if (status === "Delayed") return "delayed";
   if (delay !== undefined && delay <= -15) return "early";
-  return live ? "ontime" : "scheduled";
+  // "On time" needs a revised time from the feed that agrees with the timetable; without one we only know the plan
+  return live && delay !== undefined ? "ontime" : "scheduled";
 }
 
 function rows(list: RawRow[] | undefined, dir: "arr" | "dep"): Flight[] {
-  const out = new Map<string, Flight>();
+  const out: (Flight & { op?: boolean })[] = [];
   for (const r of list ?? []) {
     const m = r.movement;
     const schedAt = ms(m?.scheduledTime), sched = hm(m?.scheduledTime);
@@ -63,20 +64,25 @@ function rows(list: RawRow[] | undefined, dir: "arr" | "dep"): Flight[] {
     const revAt = ms(m.revisedTime);
     const delay = Number.isNaN(revAt) ? undefined : Math.round((revAt - schedAt) / 60000);
     const live = !!m.quality?.includes("Live") || delay !== undefined;
-    const key = `${schedAt}|${m.airport?.iata ?? m.airport?.name}`;
-    const f: Flight = {
+    const f: Flight & { op?: boolean } = {
       no: r.number, airline: r.airline?.name ?? "", place: m.airport?.name ?? "", iata: m.airport?.iata, sched, schedAt,
       ...(delay !== undefined && Math.abs(delay) >= 1 ? { now: hm(m.revisedTime), delay } : {}),
       state: stateOf(r.status, delay, live, dir), live,
       ...(m.gate ? { gate: m.gate } : {}), ...(m.baggageBelt ? { belt: m.baggageBelt } : {}), ...(m.terminal ? { terminal: m.terminal } : {}),
+      op: r.codeshareStatus === "IsOperator",
     };
-    // codeshares: one aircraft, several flight numbers. Keep the operating airline's row and list the others.
-    const have = out.get(key);
-    if (!have) out.set(key, f);
-    else if (r.codeshareStatus === "IsOperator") out.set(key, { ...f, also: [have.no, ...(have.also ?? [])] });
-    else have.also = [...(have.also ?? []), f.no];
+    // One aircraft can be listed under several numbers (codeshares), and the extra rows often lack the airport code.
+    // Same minute and the same airport, or the same minute and the same airline, is the same flight.
+    const i = out.findIndex((h) => h.schedAt === schedAt && ((!!f.iata && h.iata === f.iata) || (!!f.airline && h.airline === f.airline && (!f.iata || !h.iata))));
+    if (i < 0) { out.push(f); continue; }
+    const have = out[i];
+    // keep the operating airline's row, or failing that the fuller one, and list the other number beside it
+    const better = f.op && !have.op ? true : have.op && !f.op ? false : (!!f.iata && !have.iata) || (f.delay !== undefined && have.delay === undefined);
+    const [keep, other] = better ? [f, have] : [have, f];
+    const also = [...new Set([...(keep.also ?? []), other.no, ...(other.also ?? [])])].filter((n) => n !== keep.no);
+    out[i] = { ...keep, iata: keep.iata ?? other.iata, ...(also.length ? { also } : {}) };
   }
-  return [...out.values()].sort((a, b) => a.schedAt - b.schedAt);
+  return out.map(({ op: _op, ...f }) => f).sort((a, b) => a.schedAt - b.schedAt);
 }
 
 export function normalise(airport: AirportId, raw: { arrivals?: RawRow[]; departures?: RawRow[] }, at: number): Board {
