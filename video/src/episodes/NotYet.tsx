@@ -12,7 +12,7 @@ type Line = { who: "tom" | "jess"; text: string; file: string; dur: number; env:
 const LINES = lines as Line[];
 /** When each spoken line starts, in seconds. The pictures are timed to these. */
 const AT = ep.at as number[];
-export const DUR = sec(66.2);
+export const DUR = sec(65);
 
 const kf = (f: number, keys: [number, number][]) =>
   interpolate(f, keys.map((k) => sec(k[0])), keys.map((k) => k[1]), { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: smooth });
@@ -20,7 +20,7 @@ const hhmm = (m: number) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${St
 const INK = C.ink;
 
 /** Scenes, in seconds. */
-const SC = { wide1: [0, 2.6], beach: [2.6, 22], table: [22, 31.8], town: [31.8, 50.4], gold: [50.4, 56.9], wide2: [56.9, 59.6], end: [59.6, 62.8], install: [62.8, 66.2] } as const;
+const SC = { wide1: [0, 2.6], beach: [2.6, 22], table: [22, 31.8], town: [31.8, 50.4], gold: [50.4, 56.9], wide2: [56.9, 59.6], end: [59.6, 62.8], install: [62.8, 65] } as const;
 const on = (f: number, k: keyof typeof SC, pad = 0) => f >= sec(SC[k][0]) - pad && f < sec(SC[k][1]) + pad;
 const fadeIn = (f: number, k: keyof typeof SC) => (SC[k][0] === 0 ? 1 : seg(f, sec(SC[k][0]) - 4, sec(SC[k][0]) + 5));
 
@@ -94,11 +94,12 @@ const Sub = ({ f, up }: { f: number; up: number }) => {
 /** Sky, sea and sand behind the two of them. The beach faces east, so late sun comes from behind the camera. */
 const BeachBack = ({ f, warm, bare }: { f: number; warm: number; bare?: boolean }) => {
   const hz = 760, shore = 1190;
+  const dusk = Math.max(0, (warm - 0.6) / 0.4);
   const light = { sx: 0, sy: 0, warm };
   return (
     <g>
       <defs>
-        <linearGradient id="ny-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix("#6FB4E6", "#8FB3D6", warm)} /><stop offset="1" stopColor={mix("#DFF1FB", "#FBD9B0", warm)} /></linearGradient>
+        <linearGradient id="ny-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix(mix("#6FB4E6", "#8FB3D6", Math.min(1, warm * 1.6)), "#8C97C6", dusk)} /><stop offset="0.62" stopColor={mix(mix("#BFE0F5", "#F3D3B4", Math.min(1, warm * 1.6)), "#F2B7B0", dusk)} /><stop offset="1" stopColor={mix(mix("#DFF1FB", "#FBD9B0", Math.min(1, warm * 1.6)), "#FBC58E", dusk)} /></linearGradient>
         <linearGradient id="ny-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix("#1F6FA8", "#3B6C9C", warm)} /><stop offset="0.7" stopColor={mix("#49A0CF", "#6FA1C0", warm)} /><stop offset="1" stopColor={mix("#A8DCEB", "#D9D2C2", warm)} /></linearGradient>
         <linearGradient id="ny-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix("#F3E6C8", "#F6D9AC", warm)} /><stop offset="1" stopColor={mix("#E6CF9F", "#ECC68F", warm)} /></linearGradient>
       </defs>
@@ -107,6 +108,14 @@ const BeachBack = ({ f, warm, bare }: { f: number; warm: number; bare?: boolean 
         const x = ((cx + f * 0.16 * (1 + i * 0.3) + 700) % 1700) - 350;
         return <g key={i} transform={`translate(${x} ${cy}) scale(${sc})`} fill="#FFFFFF" opacity={0.9}><ellipse cx={0} cy={0} rx={70} ry={18} /><ellipse cx={-30} cy={-12} rx={36} ry={16} /><ellipse cx={26} cy={-16} rx={44} ry={20} /></g>;
       })}
+      {/* the flight they are talking about: a jet heading south to the airport */}
+      {(() => { const p = (f - sec(11.0)) / sec(3.6); if (p < 0 || p > 1) return null; const x = -160 + p * 1400, y = 300 + p * 150; return (
+        <g>
+          <path d={`M${x - 60} ${y - 6} L${Math.max(-160, x - 520)} ${y - 6 - (x - Math.max(-160, x - 520) - 60) * 0.107}`} stroke="#FFFFFF" strokeWidth={9} strokeLinecap="round" opacity={0.7} />
+          <g transform={`translate(${x} ${y}) rotate(6) scale(2.1)`} fill="#FFFFFF" stroke={INK} strokeWidth={1.8} strokeLinejoin="round">
+            <path d="M30 0 Q34 -4 24 -5 L-22 -5 Q-30 -4 -30 0 Q-30 3 -22 3 L24 3 Q32 3 30 0 Z" /><path d="M2 -4 L-14 -20 L-20 -20 L-10 -4 Z M2 2 L-14 16 L-20 16 L-10 2 Z M-22 -5 L-30 -16 L-34 -16 L-30 -4 Z" /><path d="M-30 -16 L-34 -16 L-31 -8 Z" fill={C.sea} />
+          </g>
+        </g>); })()}
       {/* gulls */}
       {[0, 1, 2].map((i) => { const x = ((f * (1.3 + i * 0.4) + i * 520) % 1500) - 200, y = 420 + i * 70 + Math.sin(f / 20 + i) * 16, w = 12 + Math.sin(f / 3.2 + i * 2) * 7; return <path key={i} d={`M${x - 20} ${y - w} Q${x - 8} ${y - w - 6} ${x} ${y} Q${x + 8} ${y - w - 6} ${x + 20} ${y - w}`} fill="none" stroke={INK} strokeWidth={3.5} strokeLinecap="round" />; })}
       <rect x={-100} y={hz} width={1280} height={shore - hz + 20} fill="url(#ny-sea)" />
@@ -121,6 +130,7 @@ const BeachBack = ({ f, warm, bare }: { f: number; warm: number; bare?: boolean 
         for (let x = -100; x <= 1180; x += 30) d += ` L${x} ${y + Math.sin(x / 70 + f * 0.07 + i * 1.3) * (2 + i * 0.6)}`;
         return <path key={i} d={d} fill="none" stroke="#FFFFFF" strokeWidth={2.4 + i * 0.25} opacity={0.22 + i * 0.05} />;
       })}
+      {dusk > 0 ? Array.from({ length: 14 }, (_, i) => <path key={`g${i}`} d={`M${380 + Math.sin(i * 2.1 + f / 9) * 30 - i * 6} ${hz + 40 + i * 28} l${200 + i * 16 + Math.sin(f / 7 + i) * 40} 0`} stroke="#FFE2A8" strokeWidth={5} strokeLinecap="round" opacity={0.5 * dusk * (0.5 + 0.5 * Math.sin(f / 5 + i * 1.7))} />) : null}
       <rect x={-100} y={shore} width={1280} height={900} fill="url(#ny-sand)" />
       {(() => { const pts = Array.from({ length: 44 }, (_, i) => `L${-100 + i * 30} ${shore + 8 + Math.sin(i * 0.8 + f / 13) * 7 + Math.sin(f / 27) * 9}`).join(" "); return <><path d={`M-100 ${shore} ${pts} L1180 ${shore - 40} L-100 ${shore - 40} Z`} fill="url(#ny-sea)" /><path d={`M-100 ${shore + 10} ${pts}`} fill="none" stroke="#FFFFFF" strokeWidth={11} strokeLinecap="round" /></>; })()}
       {Array.from({ length: 40 }, (_, i) => { const r = (k: number) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); }; return <path key={i} d={`M${r(1) * 1180 - 50} ${shore + 60 + r(2) * 640} l${24 + r(3) * 40} 0`} stroke="#B9A072" strokeWidth={2.4} opacity={0.3} strokeLinecap="round" />; })}
@@ -160,6 +170,9 @@ const ChairWithCase = ({ x, fill, f, flip }: { x: number; fill: string; f: numbe
 const TownBack = ({ f, warm }: { f: number; warm: number }) => (
   <g>
     <rect x={-100} y={-200} width={1280} height={1200} fill={mix("#BFE0F5", "#F6D9B4", warm)} />
+    {/* the sun going down behind the roofs */}
+    <defs><radialGradient id="ny-sun"><stop offset="0" stopColor="#FFF3C9" /><stop offset="0.35" stopColor="#FFD98A" stopOpacity={0.9} /><stop offset="1" stopColor="#FFD98A" stopOpacity={0} /></radialGradient></defs>
+    {(() => { const y = interpolate(f, [sec(31.8), sec(50.4)], [250, 520]); return <g><circle cx={880} cy={y} r={330} fill="url(#ny-sun)" /><circle cx={880} cy={y} r={64} fill="#FFE9A8" /></g>; })()}
     {/* bell tower */}
     <g stroke={INK} strokeWidth={5} strokeLinejoin="round" fill={mix("#E9D7B5", "#EFCB98", warm)}>
       <path d="M430 1000 L430 470 L650 470 L650 1000 Z" /><path d="M446 470 L446 330 L634 330 L634 470 Z" /><path d="M464 330 L464 220 L616 220 L616 330 Z" /><path d="M478 220 Q540 120 602 220 Z" fill={mix("#C96F4A", "#C9643C", warm)} /><path d="M540 150 L540 96 M522 114 L558 114" fill="none" />
@@ -220,7 +233,8 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
   const t = f / 30;
   const CK: [number, number][] = [[0, 875], [8.6, 877], [11.4, 878], [12.3, 880], [15.9, 881], [22, 884], [24, 900], [27, 924], [31.8, 926], [32.2, 938], [36, 941], [40.8, 948], [43, 950], [47.4, 951], [50.4, 966], [52.9, 970], [56.9, 982], [59, 986]];
   const clock = interpolate(f, CK.map((k) => sec(k[0])), CK.map((k) => k[1]), { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const warm = kf(f, [[0, 0.04], [22, 0.12], [31.8, 0.3], [43, 0.5], [50.4, 0.92]]);
+  const WM: [number, number][] = [[0, 0.02], [22, 0.14], [31.8, 0.34], [43, 0.52], [50.4, 0.7], [51.6, 0.95], [56.9, 1]];
+  const warm = interpolate(f, WM.map((k) => sec(k[0])), WM.map((k) => k[1]), { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const up = phoneUp(f), arm = phoneUp(f, 10);
   const sp = speaking(f);
   const who = sp >= 0 ? LINES[sp].who : null;
@@ -236,7 +250,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
     const g = Math.max(0, ...gestures.map((n) => life(f, sec(AT[n - 1]), sec(AT[n - 1]) + LINES[n - 1].env.length + 6, 7, 10)));
     return {
       emo, open: openOf(w, f), blink: blinkAt(f, w === "tom" ? 17 : 61),
-      gaze: lookUp ? [side * 0.5, -1] : [side * (other ? 0.9 : me ? 0.6 : 0.25) * (quiet ? 0 : 1), 0],
+      gaze: w === "tom" && f > sec(11.5) && f < sec(12.5) ? [-0.5, -0.9] : lookUp ? [side * 0.5, -1] : [side * (other ? 0.9 : me ? 0.6 : 0.25) * (quiet ? 0 : 1), 0],
       turn: side * (lookUp ? 0.25 : other ? 0.75 : me ? 0.5 : 0.2) * (quiet ? 0.1 : 1),
       tilt: (lookUp ? -5 * side * 0.4 : 0) + Math.sin(f / 47 + (w === "tom" ? 0 : 2)) * 1.2 + (me ? Math.sin(f / 5) * 1.3 : 0) + (w === "tom" && sp === 13 ? 7 : 0),
       breathe: Math.sin(f / 19 + (w === "tom" ? 0 : 1.7)),
@@ -356,7 +370,7 @@ export const NotYet = ({ pearl }: { pearl?: string }) => {
               </>
             )}
           </Phone>
-          <div style={{ position: "absolute", left: 0, right: 0, top: 1178 + 70 * (1 - gup), display: "flex", justifyContent: "center", opacity: gl }}><Pill dark size={32}>{screen.label}</Pill></div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 1178 + 70 * (1 - gup), display: "flex", justifyContent: "center", opacity: gl }}><Pill dark size={28}>{screen.label}<span style={{ color: C.sunNight, fontWeight: 600 }}>{"  ·  real page, today's data"}</span></Pill></div>
         </>
       ) : null}
 
