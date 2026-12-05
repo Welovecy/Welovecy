@@ -1,3 +1,5 @@
+import { OpenNow } from "@/components/OpenNow";
+import { parseHours } from "@/lib/openNow";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Fact, LL, Photo, Source, AroundKind } from "@/lib/types";
@@ -86,7 +88,7 @@ export function InfoList({ rows, title = "Details" }: { rows: Fact[]; title?: st
       <h2 className="dsec-h">{title}</h2>
       {known.length ? (
         <dl className="ilist">
-          {known.map(([l, v]) => <div key={l}><dt>{l}</dt><dd>{linkify(l, v)}</dd></div>)}
+          {known.map(([l, v]) => { const h = l === "Opening hours" ? parseHours(v) : null; return <div key={l}><dt>{l}{h ? <OpenNow hours={h} /> : null}</dt><dd>{linkify(l, v)}</dd></div>; })}
         </dl>
       ) : null}
       {unsure.length ? (

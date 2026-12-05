@@ -1,3 +1,4 @@
+import { openLine, openState, parseHours } from "@/lib/openNow";
 import { AIRPORTS, findFlights, isAirport, stateText, type Flight } from "@/lib/flights";
 import { getBoard } from "@/lib/flightsServer";
 import "server-only";
@@ -329,7 +330,7 @@ function findPlaces(a: Args) {
   for (const r of POIS) {
     if (!want(r.k) || (area && r.d !== area) || (indoor && !isIndoor(r.cat))) continue;
     const s = Math.max(score(r.n, q), ...(r.alt ? r.alt.split(";").map((x) => score(x, q)) : [0])) || (q && r.cat && norm(r.cat).includes(q) ? 20 : 0) || (q && r.tw && norm(r.tw).includes(q) ? 15 : 0) || (q && r.maker && (MAKER_WORDS.some((w) => q.includes(w)) || norm(`${r.desc ?? ""} ${(r.offers ?? []).map((o) => `${o.n} ${o.line}`).join(" ")}`).includes(q)) ? 18 : 0) || (q && r.th && THEME_WORDS[r.th]!.some((w) => new RegExp(`\\b${w}s?\\b`).test(q)) ? 18 : 0);
-    if (s) out.push({ n: r.n, kind: r.maker ? "village maker" : r.th ? THEME_KIND[r.th]! : r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.k === "beach" && r.bf ? "Blue Flag 2026" : "", r.k === "beach" && r.sf ? `${r.sf}` : "", r.k === "beach" && r.fac?.length ? `facilities: ${r.fac.join(", ")}` : "", r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.offers?.length ? `things to do: ${r.offers.map((o) => [o.n, o.len].filter(Boolean).join(" ")).join("; ")}` : "", r.maker ? "visits mostly by request: call first" : "", r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs && !r.hrsNote ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
+    if (s) out.push({ n: r.n, kind: r.maker ? "village maker" : r.th ? THEME_KIND[r.th]! : r.k, area: [r.tw, areaName(r.d)].filter(Boolean).join(", "), facts: [r.notice ? `NOTICE: ${r.notice}` : "", isClosed(seasonFor(r.i)) ? `NOTICE: ${seasonLine(seasonFor(r.i)!)}` : "", r.cat, r.k === "beach" && r.bf ? "Blue Flag 2026" : "", r.k === "beach" && r.sf ? `${r.sf}` : "", r.k === "beach" && r.fac?.length ? `facilities: ${r.fac.join(", ")}` : "", r.len ? `${r.len}${r.grade ? `, difficulty grade ${r.grade} (1 easiest to 3 hardest)` : ""}` : "", r.time ? `about ${r.time}` : "", r.shape === "one way" ? "one-way walk: plan the way back" : r.shape === "loop" ? "loop" : "", r.desc, r.offers?.length ? `things to do: ${r.offers.map((o) => [o.n, o.len].filter(Boolean).join(" ")).join("; ")}` : "", r.maker ? "visits mostly by request: call first" : "", r.a, r.ph ? `tel ${r.ph}` : "", r.hrs, nowLine(r.hrs), r.hrsNote, r.web ? `website ${r.web}` : "", r.srcs && !r.hrs && !r.hrsNote ? "opening hours not verified" : ""].filter(Boolean).join(" · "), link: url(`/listing/${encodeURIComponent(r.i)}`), s });
   }
   for (const b of indoor ? [] : BUSINESSES) {
     const k = isStay(b) ? "stay" : b.g === "night" ? "night" : "eat";
@@ -337,7 +338,7 @@ function findPlaces(a: Args) {
     if (cz && !b.cz?.includes(cz as never)) continue;
     const s = Math.max(score(b.n, q), ...(ALIAS[b.i] ?? []).map((a) => score(a, q))) || (q && b.cz?.some((c) => norm(cuisineLabel(c)).includes(q)) ? 15 : 0) || (q && b.vt && b.vt.includes(q) ? 15 : 0);
     if (!s) continue;
-    const facts = [b.l, b.c, b.cz?.map(cuisineLabel).join("/"), b.a, b.tw, b.p ? `tel ${b.p}` : "", b.in ? `inside a hotel${b.fl ? `, ${b.fl}` : ""}` : "", b.hrs].filter(Boolean).join(" · ");
+    const facts = [b.l, b.c, b.cz?.map(cuisineLabel).join("/"), b.a, b.tw, b.p ? `tel ${b.p}` : "", b.in ? `inside a hotel${b.fl ? `, ${b.fl}` : ""}` : "", b.hrs, nowLine(b.hrs)].filter(Boolean).join(" · ");
     out.push({ n: b.n, kind: k, area: areaName(b.d), facts, link: url(`/listing/${encodeURIComponent(b.i)}`), s });
   }
   out.sort((x, y) => y.s - x.s || x.n.localeCompare(y.n));
@@ -368,6 +369,8 @@ export function noticeOf(key: string): string | undefined {
   const season = seasonFor(r.i);
   return r.notice ?? (isClosed(season) ? seasonLine(season!) : undefined);
 }
+/** "RIGHT NOW: Open now, until 17:00" when we can read the hours with confidence; nothing otherwise. */
+const nowLine = (hrs?: string) => { const l = openLine(openState(parseHours(hrs), new Date())); return l ? `RIGHT NOW: ${l} (from the published hours)` : ""; };
 function whatsNear(a: Args, ctx: Ctx) {
   const at = resolve(S(a.place), ctx);
   if (!at) return { error: northNote(S(a.place)) ?? `Couldn't find "${S(a.place)}". Ask which hotel, beach or town they mean.` };
