@@ -1,4 +1,5 @@
 "use client";
+import { headText } from "@/lib/towns";
 import { useEffect, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
 import { covers, cyClock, lateText, liveMap, nextDepartures, whenText, type Departure, type LiveRow, type StopTimes } from "@/lib/busTimes";
@@ -7,7 +8,7 @@ import { covers, cyClock, lateText, liveMap, nextDepartures, whenText, type Depa
 /** One "Next buses" analytics event per page view, however many stop cards are showing. */
 let seenOn = "";
 let shared: { at: number; p: Promise<Map<string, number> | undefined> } | null = null;
-function liveDelays() {
+export function liveDelays() {
   if (!shared || Date.now() - shared.at > 25_000) {
     shared = { at: Date.now(), p: fetch("/api/bus-live").then((r) => (r.ok ? r.json() : null)).then((j: { t: number; u: LiveRow[] } | null) => (j?.t ? liveMap(j.u) : undefined)).catch(() => undefined) };
   }
@@ -65,7 +66,7 @@ export function NextBuses({ ids, limit = 4, title, note = true }: { ids: string[
           ? deps.map((d) => (
               <li key={d.route + d.to + d.at} className="nb-row t-reveal">
                 <span className="busnum nb-num">{d.route}</span>
-                <span className="nb-to">{d.to}</span>
+                <span className="nb-to">{headText(d.to, d.op)}</span>
                 <span className="nb-right">
                   <span className={`nb-when${d.at + (d.late ?? 0) - clock!.mins < 60 ? " soon" : ""}`}><span key={whenText(d.at + (d.late ?? 0), clock!.mins)} className="t-subtle">{whenText(d.at + (d.late ?? 0), clock!.mins)}</span></span>
                   {d.late !== undefined
