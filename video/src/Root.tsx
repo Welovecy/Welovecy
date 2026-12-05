@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { HowToAdd, HOWTO_DUR } from "./episodes/HowToAdd";
 import { SigaLook, LOOK_DUR } from "./episodes/SigaLook";
 import { Sunday2040 } from "./episodes/Sunday2040";
 import { RushHour } from "./episodes/RushHour";
@@ -14,6 +15,7 @@ export const Root = () => (
     <Composition id="s02-9x16" component={Rock} durationInFrames={DUR} fps={30} width={1080} height={1920} defaultProps={{ vo: undefined as string | undefined }} />
     <Composition id="s02-4x5" component={Rock} durationInFrames={DUR} fps={30} width={1080} height={1350} defaultProps={{ vo: undefined as string | undefined }} />
     <Composition id="a01-9x16" component={Finikoudes} durationInFrames={FDUR} fps={30} width={1080} height={1920} defaultProps={{ vo: undefined as string | undefined }} />
+    <Composition id="h01-9x16" component={HowToAdd} durationInFrames={HOWTO_DUR} fps={30} width={1080} height={1920} />
     <Composition id="e02-look" component={SigaLook} durationInFrames={LOOK_DUR} fps={30} width={1080} height={1920} />
     <Composition id="a02-9x16" component={NotYet} durationInFrames={NDUR} fps={30} width={1080} height={1920} defaultProps={{ pearl: undefined as string | undefined }} />
   </>
