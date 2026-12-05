@@ -63,7 +63,7 @@ export function JourneyTo({ from, label }: { from: LL; label: string }) {
     } catch { setSt({ s: "none", town }); }
   };
 
-  if (!towns?.length) return null;
+  if (towns && !towns.length) return null;
   const j = st.s === "ok" ? st.j : null;
   const now = st.s === "ok" ? st.now : 0;
   const on = st.s === "idle" ? "" : st.s === "ok" ? st.j.town : st.town;
@@ -71,7 +71,8 @@ export function JourneyTo({ from, label }: { from: LL; label: string }) {
     <section className="jrny" aria-labelledby="h-jrny">
       <h3 id="h-jrny" className="jrny-h">Going to another town?</h3>
       <div className="bnm-btns">
-        {towns.map((town) => <button key={town} type="button" className={`bnm-btn${on === town ? " is-on" : ""}`} onClick={() => go(town)}>{town}</button>)}
+        {!towns ? <span className="bnm-btn" aria-hidden="true" style={{ visibility: "hidden" }}>Larnaca</span> : null}
+        {(towns ?? []).map((town) => <button key={town} type="button" className={`bnm-btn${on === town ? " is-on" : ""}`} onClick={() => go(town)}>{town}</button>)}
       </div>
       <div aria-live="polite">
         {st.s === "busy" ? <div className="bnm-ghost" aria-busy="true"><span style={{ height: 220 }} /></div>
