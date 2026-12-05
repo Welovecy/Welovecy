@@ -13,18 +13,19 @@ const EXAMPLES = [
   "What's on this weekend?",
 ];
 
-/** One tap asks the full question. An entry that starts with "/" opens that page instead (the live flight board answers better than a sentence can). */
-const CHIPS: [string, string][] = [
-  ["Pharmacies open tonight", "Which pharmacies are open tonight?"],
+/** One tap asks the full question. An entry that starts with "/" opens that page instead (the live bus and flight boards answer better than a sentence can); `true` marks it live. */
+const CHIPS: [string, string, boolean?][] = [
+  ["Next bus near me", "/buses", true],
+  ["Flight on time?", "/flights", true],
+  ["Pharmacies tonight", "Which pharmacies are open tonight?"],
+  ["On this weekend", "What's on this weekend?"],
   ["Fuel this week", "What are fuel prices this week?"],
-  ["What's on this weekend", "What's on this weekend?"],
-  ["Rainy day ideas", "What can we do on a rainy day?"],
-  ["Is my flight on time?", "/flights"],
+  ["Food near me", "Where can I eat near me?"],
 ];
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 
-/** Aphrodite at the top of the homepage: who she is, a question box and five one-tap questions. */
+/** Aphrodite at the top of the homepage: who she is, a question box and six one-tap buttons: the two live boards first (a green dot marks them), then four questions. */
 export function HomeAsk() {
   const [q, setQ] = useState("");
   const [i, setI] = useState(0);
@@ -71,8 +72,8 @@ export function HomeAsk() {
         </button>
       </form>
       <div className="hask-chips">
-        {CHIPS.map(([label, full]) => full.startsWith("/")
-          ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{label}</Link>
+        {CHIPS.map(([label, full, live]) => full.startsWith("/")
+          ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{live ? <i className="hask-live" aria-hidden /> : null}{label}</Link>
           : <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
       </div>
     </div>

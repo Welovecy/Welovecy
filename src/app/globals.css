@@ -1419,6 +1419,9 @@ details.fold[open] summary{display:none}
 .hask-box button{flex:none;width:44px;height:44px;border-radius:22px;border:0;background:#0A64A6;color:#fff;display:grid;place-items:center;cursor:pointer}
 .hask-chips{display:flex;flex-wrap:wrap;gap:8px}
 .hask-chips button,.hask-chips a{height:36px;display:inline-flex;align-items:center;text-decoration:none;padding:0 14px;border-radius:18px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:600 13px var(--body);cursor:pointer;white-space:nowrap}
+/* phones: three tidy rows of two */
+@media (max-width:899px){.hask-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hask-chips button,.hask-chips a{justify-content:center;padding:0 8px;white-space:nowrap;min-width:0}}
+.hask-live{flex:none;width:8px;height:8px;border-radius:50%;background:#2BB673;box-shadow:0 0 0 3px rgba(43,182,115,.3);margin-right:8px}
 .hask-chips button:hover,.hask-chips a:hover{background:rgba(255,255,255,.26)}
 .home-below{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:14px}
 @media (max-width:700px){.vhero.vhero-ask{min-height:max(470px,calc(100svh - 310px))}}
