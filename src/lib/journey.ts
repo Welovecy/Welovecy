@@ -5,12 +5,15 @@
 import { nextDepartures, type StopTimes } from "./busTimes";
 import { km, walkMinutes } from "./geo";
 import { down5, SPARE } from "./leaveBy";
-import type { StopNear } from "./direct";
+import { directBuses, type StopNear } from "./direct";
+import type { LL } from "./types";
 import { isIntercity, townOf } from "./towns";
 
 export { townOf, isIntercity, headText } from "./towns";
 
 export const TOWNS = ["Larnaca", "Nicosia", "Limassol", "Paphos"] as const;
+/** Town centres, for local buses that run all the way into town with no change. */
+export const TOWN_CENTRE: Record<string, LL> = { Larnaca: [34.915, 33.63], Nicosia: [35.17, 33.36], Limassol: [34.68, 33.04], Paphos: [34.775, 32.43] };
 /** Minutes we ask for between getting off one bus and the intercity bus leaving: missing it can cost over an hour. */
 export const CHANGE = 8;
 
@@ -35,6 +38,8 @@ export interface Journey {
   ride: number | null;
   /** the intercity bus after this one, in case the first is missed */
   after?: number;
+  /** a local bus all the way, no change: where it drops you in town */
+  off?: { n: string; d: number };
 }
 
 type Row = StopTimes["r"][number];
@@ -93,4 +98,29 @@ export function planJourney(
   const w = walkBest as Journey | null, b = busBest as Journey | null;
   if (w && b) return due(b.second) + 20 <= due(w.second) ? b : w;
   return w ?? b;
+}
+
+const arrives = (j: Journey) => due(j.second) + (j.ride ?? 24 * 60);
+
+/**
+ * The trip we would take: a local bus straight into town when one gets there about as soon as changing for the
+ * intercity bus (no change is worth a quarter of an hour), otherwise the walk or local bus to the intercity bus.
+ * `alt` is the other way, when both exist.
+ */
+export function bestToTown(
+  town: string, near: StopNear[], hubs: (StopNear & { rides: Record<string, number | null> })[], centre: StopNear[],
+  data: Record<string, StopTimes>, date: string, mins: number, live?: Map<string, number>,
+): { main: Journey; alt?: Journey } | null {
+  const viaHub = planJourney(town, near, hubs, data, date, mins, live);
+  const d = directBuses(near, centre, data, date, mins, 4).filter((x) => x.ride !== undefined && !isIntercity(x.op)).sort((a, b) => a.at + a.ride! - (b.at + b.ride!))[0];
+  const w = d ? walkMinutes(d.from.d) : 0;
+  const direct: Journey | null = d ? {
+    town, by: Math.max(mins, down5(d.at - w - SPARE)), walk: w, from: d.from, hub: { id: d.from.id, n: d.from.n },
+    second: { route: d.route, to: d.to, colour: d.colour, stop: d.from.id, at: d.at, late: live?.get(`${d.from.id.slice(d.from.id.lastIndexOf("-") + 1)}|${d.route}|${d.at % 1440}`) === undefined ? undefined : Math.round(live!.get(`${d.from.id.slice(d.from.id.lastIndexOf("-") + 1)}|${d.route}|${d.at % 1440}`)! / 60) },
+    ride: d.ride!, off: { n: d.off.n, d: d.off.d },
+  } : null;
+  if (!viaHub && !direct) return null;
+  if (!viaHub) return { main: direct! };
+  if (!direct) return { main: viaHub };
+  return arrives(direct) <= arrives(viaHub) + 15 ? { main: direct, alt: viaHub } : { main: viaHub, alt: direct };
 }

@@ -1384,6 +1384,7 @@ details.fold[open] summary{display:none}
 .jrny-t b{font-weight:650;font-size:15px}
 .jrny-t small{color:var(--muted);font-size:13px;line-height:1.35}
 .jrny-t a{color:inherit}
+.jrny-alt{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:14px;line-height:1.4}
 .bnm-btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 14px var(--body);text-decoration:none;cursor:pointer;transition:background-color var(--duration-quick) var(--ease-smooth-out),color var(--duration-quick) var(--ease-smooth-out)}
 .bnm-btn.is-on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .bnm-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}

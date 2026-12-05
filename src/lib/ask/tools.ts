@@ -26,6 +26,8 @@ import { FUEL, FUEL_NAME, fuelWeek, type FuelKey } from "../fuel";
 import { clockText, cyClock, nextDepartures, whenClock, type StopTimes } from "../busTimes";
 import { directBuses, lastBack, stopsNear } from "../direct";
 import { stopTimes, towards } from "../stopDir";
+import { bestToTown, TOWN_CENTRE as TOWN_MID, TOWNS, type Journey } from "../journey";
+import { hubList } from "../hubs";
 import { liveUpdates } from "../updates";
 import { getBeachHotels } from "../hotelsNear";
 import { getGoing } from "../going";
@@ -99,7 +101,7 @@ export const TOOLS = [
   },
   {
     name: "buses",
-    description: "Bus stops near a place, which way each stop's buses go, and the next departures from the official timetable (Cyprus time), plus the routes that call there. With `to`, the direct buses (no change) from the place to that destination: where to board, departure time, scheduled ride time and where to get off. Also airport bus services.",
+    description: "Bus stops near a place, which way each stop's buses go, and the next departures from the official timetable (Cyprus time), plus the routes that call there. With `to`, the direct buses (no change) from the place to that destination: where to board, departure time, scheduled ride time and where to get off. When `to` is another town (Larnaca, Nicosia, Limassol, Paphos) it gives the whole journey with one change at most: when to leave, the local bus, where to change and the intercity bus. Also airport bus services.",
     input_schema: {
       type: "object",
       properties: {
@@ -430,6 +432,33 @@ async function weather(a: Args) {
   return out;
 }
 
+const TOWN_WORDS: Record<string, string[]> = { Larnaca: ["larnaca", "larnaka"], Nicosia: ["nicosia", "lefkosia"], Limassol: ["limassol", "lemesos"], Paphos: ["paphos", "pafos"] };
+/** The big town a destination means, when they name one ("Larnaca", "Finikoudes in Larnaka" stays a place). */
+const townAsked = (q: string) => { const n = norm(q).trim(); return TOWNS.find((t) => TOWN_WORDS[t].includes(n)); };
+/** To another town: a local bus all the way, or the walk or local bus to the stop where the intercity bus calls, then that bus. Timetable times. */
+function changeTrip(from: LL, town: string, date: string, mins: number) {
+  const entries = BUS.stops.map((s) => [s.i, s.ll[0], s.ll[1], s.n, towards(s.i)] as [string, number, number, string, string]);
+  const near = stopsNear(from, entries, 0.8, 5, true), centre = stopsNear(TOWN_MID[town], entries, 0.8, 6, false);
+  const hubs = hubList().filter((h) => h[4][town]).map((h) => ({ id: h[0], n: h[3], ll: [h[1], h[2]] as LL, d: km(from, [h[1], h[2]]), rides: h[4][town] })).filter((h) => h.d <= 8).sort((a, b) => a.d - b.d).slice(0, 6);
+  const data = Object.fromEntries([...near, ...hubs, ...centre].map((s) => [s.id, stopTimes(s.id)]).filter((e) => e[1])) as Record<string, StopTimes>;
+  const got = bestToTown(town, near, hubs, centre, data, date, mins);
+  if (!got) return null;
+  const day = (m: number) => clockText(m) + (m >= 1440 ? " tomorrow" : "");
+  const tell = (j: Journey) => ({
+    leave_by: day(j.by),
+    walk_to: `${j.from.n}, ${fmtD(j.from.d)}, about ${j.walk} min on foot (estimate)`,
+    ...(j.first ? { first_bus: { route: j.first.route, leaves: day(j.first.at), from: j.from.n, get_off: j.hub.n, arrives: `about ${clockText(j.first.arr)}${j.first.est ? " (estimate)" : ""}` }, change_at: `${j.hub.n}, ${j.spare} minutes to spare` } : {}),
+    [j.off ? "bus_no_change" : "intercity_bus"]: { route: j.second.route, to: town, leaves: day(j.second.at), from: j.hub.n, ...(j.off ? { get_off: `${j.off.n}, ${fmtD(j.off.d)} from the centre` } : {}), ...(j.ride ? { in_town_from: `about ${clockText(j.second.at + j.ride)} (timetable)`, ride: `${j.ride} min` } : {}) },
+    ...(j.after ? { next_if_missed: day(j.after) } : {}),
+    stop_link: url(`/buses/stop/${j.from.id}`),
+  });
+  return {
+    ...tell(got.main), ...(got.alt ? { other_way: tell(got.alt) } : {}),
+    say: "Give the main journey as short numbered steps with the leave-by time first, then the other way in one line if there is one. Times are the official timetable; say so. Do not add a price.",
+    page: url("/buses"),
+  };
+}
+
 function buses(a: Args, ctx: Ctx) {
   if (a.airport) {
     return { services: BUS.airport.map((s) => ({ airport: s.air, operator: s.op, route: s.route, number: s.num, change: s.change, board: s.board, timetable: s.web, book: s.book, phone: s.ph })), link: url("/buses"), source: BUS.source.t };
@@ -440,6 +469,9 @@ function buses(a: Args, ctx: Ctx) {
   const c = later ?? cyClock();
   const dayWord = later && later.date !== cyClock().date ? ` on ${new Date(later.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" })}` : "";
   if (a.to) {
+    const town = townAsked(S(a.to));
+    const trip = town ? changeTrip(at.ll, town, c.date, c.mins) : null;
+    if (town && trip) return { from: at.n, to: town, [later ? "from_time" : "now"]: clockText(c.mins) + dayWord, journey: trip, source: BUS.source.t };
     const dest = resolve(S(a.to), { ...ctx, base: null });
     if (!dest) return { error: northNote(S(a.to)) ?? "Where do they want to go?", link: url("/buses") };
     const entries = BUS.stops.map((s) => [s.i, s.ll[0], s.ll[1], s.n, towards(s.i)] as [string, number, number, string, string]);
@@ -846,6 +878,9 @@ export function cardsFrom(name: string, out: unknown): Card[] {
     case "whats_near":
       return list("results").map((r) => placeCard(r, [r.distance, String(r.getting_there ?? "").replace(/ \(estimate\)/g, "")].filter(Boolean).join(" · ")));
     case "buses":
+      if (o.journey) { const jj = o.journey as { leave_by: string; first_bus?: { route: string; leaves: string; from: string }; intercity_bus?: { route: string; leaves: string; from: string }; bus_no_change?: { route: string; leaves: string; from: string }; stop_link: string };
+        const j = { ...jj, intercity_bus: (jj.intercity_bus ?? jj.bus_no_change)! };
+        return [{ k: "bus", n: `Leave by ${j.leave_by} for ${o.to}`, sub: j.first_bus ? `${j.first_bus.route} at ${j.first_bus.leaves} from ${j.first_bus.from}` : `Walk to ${j.intercity_bus.from}`, meta: `${j.intercity_bus.route} to ${o.to} at ${j.intercity_bus.leaves}`, href: own(j.stop_link) }]; }
       if (Array.isArray(o.direct)) return list("direct").map((x) => ({ k: "bus", n: `${x.route} to ${x.final_stop}`, sub: `From ${x.board_at}, leaves ${x.leaves}`, meta: `Get off at ${x.get_off}`, href: own(x.stop_link) }));
       return list("stops").map((s) => ({ k: "bus", n: String(s.n), sub: String(s.direction ?? `Routes ${(s.routes as string[] | undefined)?.slice(0, 6).join(", ") ?? ""}`), meta: (s.next as string[] | undefined)?.[0] ? `Next: ${(s.next as string[])[0]}` : String(s.getting_there ?? "").replace(/ \(estimate\)/g, ""), href: own(s.link) }));
     case "guides":

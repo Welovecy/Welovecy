@@ -18,3 +18,16 @@ describe("Aphrodite: what's near", { timeout: 20000 }, () => {
     expect(r.results?.[0]?.n).toMatch(/Ocean Basket/i);
   });
 });
+
+describe("Aphrodite: getting to another town", () => {
+  it("gives the journey from Paralimni to Larnaca with the intercity bus", async () => {
+    const { runTool } = await import("../src/lib/ask/tools");
+    const r = (await runTool("buses", { place: "where I am", to: "Larnaca", when: "monday 10:30" }, { here: { n: "where you are", ll: [35.0452, 33.9777], href: "/around" } })) as { journey?: { leave_by: string; bus_no_change?: { route: string; leaves: string }; other_way?: { first_bus?: { route: string }; intercity_bus?: { route: string; leaves: string } } } };
+    // a local bus runs all the way from this stop, so that leads; the intercity bus with one change is the other way
+    expect(r.journey?.bus_no_change?.route).toBe("711");
+    expect(r.journey?.bus_no_change?.leaves).toBe("10:32");
+    expect(r.journey?.other_way?.intercity_bus?.route).toBe("43");
+    expect(r.journey?.other_way?.intercity_bus?.leaves).toBe("11:03");
+    expect(r.journey?.other_way?.first_bus).toBeTruthy();
+  }, 20000);
+});
