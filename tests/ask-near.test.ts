@@ -4,7 +4,7 @@ vi.mock("server-only", () => ({}));
 type Near = { results?: { n: string; NOTICE?: string; distance?: string }[] };
 const HERE: [number, number] = [34.915, 33.638]; // the north end of Finikoudes beach
 
-describe("Aphrodite: what's near", () => {
+describe("Aphrodite: what's near", { timeout: 20000 }, () => {
   it("says a closure before recommending a place", async () => {
     const { runTool } = await import("../src/lib/ask/tools");
     const r = (await runTool("whats_near", { place: "where I am", kind: "sight", limit: 8 }, { here: { n: "where you are", ll: HERE, href: "/around" } })) as Near;

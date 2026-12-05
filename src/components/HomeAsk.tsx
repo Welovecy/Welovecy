@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
+import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { Orb, openAphrodite } from "./Ask";
 
@@ -12,17 +13,18 @@ const EXAMPLES = [
   "What's on this weekend?",
 ];
 
-/** One tap asks the full question. */
+/** One tap asks the full question. An entry that starts with "/" opens that page instead (the live flight board answers better than a sentence can). */
 const CHIPS: [string, string][] = [
   ["Pharmacies open tonight", "Which pharmacies are open tonight?"],
   ["Fuel this week", "What are fuel prices this week?"],
   ["What's on this weekend", "What's on this weekend?"],
   ["Rainy day ideas", "What can we do on a rainy day?"],
+  ["Is my flight on time?", "/flights"],
 ];
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 
-/** Aphrodite at the top of the homepage: who she is, a question box and four one-tap questions. */
+/** Aphrodite at the top of the homepage: who she is, a question box and five one-tap questions. */
 export function HomeAsk() {
   const [q, setQ] = useState("");
   const [i, setI] = useState(0);
@@ -69,7 +71,9 @@ export function HomeAsk() {
         </button>
       </form>
       <div className="hask-chips">
-        {CHIPS.map(([label, full]) => <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
+        {CHIPS.map(([label, full]) => full.startsWith("/")
+          ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{label}</Link>
+          : <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
       </div>
     </div>
   );

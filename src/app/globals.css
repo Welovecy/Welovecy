@@ -1418,8 +1418,8 @@ details.fold[open] summary{display:none}
 .hask-box:focus-within{box-shadow:0 0 0 3px rgba(90,169,230,.55),0 10px 40px rgba(0,0,0,.25)}
 .hask-box button{flex:none;width:44px;height:44px;border-radius:22px;border:0;background:#0A64A6;color:#fff;display:grid;place-items:center;cursor:pointer}
 .hask-chips{display:flex;flex-wrap:wrap;gap:8px}
-.hask-chips button{height:36px;padding:0 14px;border-radius:18px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:600 13px var(--body);cursor:pointer;white-space:nowrap}
-.hask-chips button:hover{background:rgba(255,255,255,.26)}
+.hask-chips button,.hask-chips a{height:36px;display:inline-flex;align-items:center;text-decoration:none;padding:0 14px;border-radius:18px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:600 13px var(--body);cursor:pointer;white-space:nowrap}
+.hask-chips button:hover,.hask-chips a:hover{background:rgba(255,255,255,.26)}
 .home-below{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:14px}
 @media (max-width:700px){.vhero.vhero-ask{min-height:max(470px,calc(100svh - 310px))}}
 .now-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -1479,7 +1479,7 @@ details.fold[open] summary{display:none}
   .vhero-ask .hask-box input{font-size:18px}
   .vhero-ask .hask-box button{width:50px;height:50px;border-radius:25px}
   .vhero-ask .hask-chips{justify-content:center;gap:10px}
-  .vhero-ask .hask-chips button{height:40px;font-size:14px;padding:0 16px}
+  .vhero-ask .hask-chips button,.vhero-ask .hask-chips a{height:40px;font-size:14px;padding:0 16px}
   .home-below{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 28px;margin-top:24px;align-items:start}
   .home-below .quick{max-width:none}
   .home-note{grid-column:1/-1}
