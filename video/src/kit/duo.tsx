@@ -137,3 +137,65 @@ export const Suitcase = ({ x, y, s = 1, fill, tilt = 0 }: { x: number; y: number
     <circle cx={-52} cy={-4} r={12} fill={INK} /><circle cx={52} cy={-4} r={12} fill={INK} />
   </g>
 );
+
+/** David: British, mid fifties, a fortnight of sun on his nose. Polo shirt, reading glasses, not much hair. Episode 2. */
+export const David = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p: Pose }) => {
+  const skin = "#F2BE9C", polo = "#C8553D", hair = "#B9B4AA";
+  const b = p.breathe * 4, a = p.arm;
+  const hx = 200 + 16 * a, hy = 250 - 440 * a;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={SW} strokeLinecap="round" strokeLinejoin="round">
+      <path d={`M-186 ${-240 - b} Q-184 ${-326 - b} -64 ${-342 - b} L64 ${-342 - b} Q184 ${-326 - b} 186 ${-240 - b} L204 420 L-204 420 Z`} fill={polo} />
+      <path d={`M-58 ${-344 - b} L-20 ${-268 - b} L0 ${-300 - b} L20 ${-268 - b} L58 ${-344 - b}`} fill="#E7DCCB" />
+      <path d={`M0 ${-300 - b} L0 ${-180 - b}`} fill="none" strokeWidth={SW * 0.7} /><circle cx={0} cy={-236 - b} r={4} fill={INK} stroke="none" />
+      <Sleeve d={`M168 ${-246 - b} Q${220 + 26 * a} ${-40 - 60 * a} ${hx} ${hy + 40}`} fill={skin} w={50} />
+      <path d={`M150 ${-262 - b} Q196 ${-200 - b} 206 ${-120 - b}`} fill="none" stroke={polo} strokeWidth={70} /><path d={`M150 ${-262 - b} Q196 ${-200 - b} 206 ${-120 - b}`} fill="none" strokeWidth={SW} opacity={0} />
+      <g transform={`translate(${hx} ${hy}) rotate(${18 * a})`}><ellipse cx={0} cy={0} rx={32} ry={35} fill={skin} /><path d="M14 -30 L18 -52 M2 -33 L3 -58 M-10 -31 L-13 -54 M-22 -22 L-32 -40" fill="none" strokeWidth={13} stroke={INK} /><path d="M14 -30 L18 -52 M2 -33 L3 -58 M-10 -31 L-13 -54 M-22 -22 L-32 -40" fill="none" strokeWidth={8} stroke={skin} /></g>
+      <rect x={-34} y={-404} width={68} height={74} rx={22} fill={skin} />
+      <g transform={`translate(${p.turn * 10} ${-474 - b * 0.7 - p.open * 3}) rotate(${p.tilt})`}>
+        <ellipse cx={-94} cy={6} rx={14} ry={21} fill={skin} /><ellipse cx={94} cy={6} rx={14} ry={21} fill={skin} />
+        <path d="M-92 -4 Q-96 -104 0 -106 Q96 -104 92 -4 Q92 74 44 96 Q0 110 -44 96 Q-92 74 -92 -4 Z" fill={skin} />
+        {/* sun on the nose and forehead */}
+        <ellipse cx={p.turn * 14} cy={12} rx={30} ry={20} fill="#E2694E" opacity={0.22} stroke="none" /><ellipse cx={0} cy={-76} rx={54} ry={16} fill="#E2694E" opacity={0.12} stroke="none" />
+        {/* hair at the sides only */}
+        <path d="M-94 -6 Q-104 -60 -78 -84 Q-74 -44 -84 4 Z" fill={hair} /><path d="M94 -6 Q104 -60 78 -84 Q74 -44 84 4 Z" fill={hair} />
+        <Face p={p} skin={skin} />
+        {/* glasses */}
+        <g fill="none" strokeWidth={SW * 0.8} transform={`translate(${p.turn * 16} 0)`}><rect x={-52} y={-28} width={42} height={36} rx={12} /><rect x={10} y={-28} width={42} height={36} rx={12} /><path d="M-10 -14 Q0 -20 10 -14 M-52 -16 L-88 -22 M52 -16 L88 -22" /></g>
+      </g>
+    </g>
+  );
+};
+
+/** Maria: Cypriot, forties, never in a hurry. Dark curls, gold hoops, linen shirt. She holds the phone. Episode 2. */
+export const Maria = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p: Pose }) => {
+  const skin = "#E2B089", shirt = "#F6F1E6", hair = "#2B2220", gold = "#D9A441";
+  const b = p.breathe * 4, a = p.arm, show = p.show ?? 0;
+  const hx = -150 + 20 * a, hy = 260 - 420 * a;
+  const curl = (cx: number, cy: number, r: number) => <circle cx={cx} cy={cy} r={r} fill={hair} />;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={SW} strokeLinecap="round" strokeLinejoin="round">
+      {/* curls behind the shoulders */}
+      <g transform={`translate(${p.turn * 6} ${-b})`}>{[[-112, -420, 46], [-128, -350, 44], [-118, -280, 40], [112, -420, 46], [128, -350, 44], [118, -280, 40], [-70, -250, 34], [70, -250, 34]].map(([cx, cy, r], i) => <React.Fragment key={i}>{curl(cx, cy, r)}</React.Fragment>)}</g>
+      <path d={`M-162 ${-240 - b} Q-160 ${-318 - b} -58 ${-338 - b} L58 ${-338 - b} Q160 ${-318 - b} 162 ${-240 - b} L178 420 L-178 420 Z`} fill={shirt} />
+      <path d={`M-40 ${-338 - b} L0 ${-236 - b} L40 ${-338 - b}`} fill={skin} /><path d={`M-58 ${-338 - b} L-30 ${-250 - b} L0 ${-236 - b} L30 ${-250 - b} L58 ${-338 - b}`} fill="none" /><path d={`M0 ${-236 - b} L0 420`} fill="none" strokeWidth={SW * 0.7} opacity={0.5} />
+      <path d={`M-14 ${-286 - b} Q0 ${-270 - b} 14 ${-286 - b}`} fill="none" stroke={gold} strokeWidth={4} />
+      <Sleeve d={`M-144 ${-244 - b} Q${-196 + 20 * a} ${-30 - 40 * a} ${hx} ${hy + 44}`} fill={shirt} w={56} />
+      <g transform={`translate(${hx} ${hy}) rotate(${-8 + 6 * show})`}>
+        <rect x={-34} y={-104} width={68} height={128} rx={13} fill={show > 0.5 ? C.paper : "#1E2126"} />
+        {show > 0.5 ? <g stroke="none"><rect x={-22} y={-86} width={30} height={9} rx={4} fill={C.ink} /><rect x={-22} y={-66} width={18} height={13} rx={4} fill={C.accent} /><rect x={0} y={-64} width={22} height={5} rx={2} fill={C.line} /><rect x={-22} y={-42} width={18} height={13} rx={4} fill={C.accent} /><rect x={0} y={-40} width={22} height={5} rx={2} fill={C.line} /><circle cx={18} cy={-82} r={4} fill="#2BB673" /></g>
+          : <g stroke="none"><circle cx={-16} cy={-86} r={6} fill="#3A3F47" /><circle cx={-16} cy={-70} r={6} fill="#3A3F47" /></g>}
+        <ellipse cx={-4} cy={10} rx={30} ry={24} fill={skin} />
+        <path d="M-30 -14 L-40 -34 M24 -6 L38 -22" fill="none" strokeWidth={13} stroke={INK} /><path d="M-30 -14 L-40 -34 M24 -6 L38 -22" fill="none" strokeWidth={8} stroke={skin} />
+      </g>
+      <rect x={-26} y={-396} width={52} height={66} rx={18} fill={skin} />
+      <g transform={`translate(${p.turn * 10} ${-470 - b * 0.7 - p.open * 3}) rotate(${p.tilt})`}>
+        <path d="M-84 -4 Q-88 -94 0 -96 Q88 -94 84 -4 Q82 64 38 88 Q0 100 -38 88 Q-82 64 -84 -4 Z" fill={skin} />
+        {/* curls on top, parted off centre */}
+        {[[-78, -58, 34], [-44, -92, 36], [4, -104, 38], [50, -92, 36], [82, -56, 34], [-92, -14, 26], [94, -12, 26]].map(([cx, cy, r], i) => <React.Fragment key={i}>{curl(cx + p.turn * 8, cy, r)}</React.Fragment>)}
+        <circle cx={-86 + p.turn * 6} cy={40} r={15} fill="none" stroke={gold} strokeWidth={5} /><circle cx={86 + p.turn * 6} cy={40} r={15} fill="none" stroke={gold} strokeWidth={5} />
+        <Face p={p} skin={skin} lash />
+      </g>
+    </g>
+  );
+};
