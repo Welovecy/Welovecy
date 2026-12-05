@@ -2,6 +2,7 @@ import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
 import { LeaveBy } from "@/components/LeaveBy";
+import type { LL } from "@/lib/types";
 import { BusesNear } from "@/components/Buses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
@@ -95,6 +96,7 @@ export default async function ListingPage({ params }: P) {
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
+        {!stay && b.ll && !b.pr && stopNear(b.ll) ? <LeaveBy ll={b.ll} name={b.n} /> : null}
         {stay && districtsFor(b.d).length ? (
           <Link className="dcard" href={dutyHref(districtsFor(b.d)[0].id)}><b>Need a pharmacy tonight?</b><span>See the duty pharmacies near here</span><i aria-hidden="true">›</i></Link>
         ) : null}
@@ -108,6 +110,9 @@ export default async function ListingPage({ params }: P) {
     </>
   );
 }
+
+/** A bus stop within 800 m: decided on the server, so "Leaving by bus" never appears late and moves the page. */
+const stopNear = (ll: LL) => BUS.stops.some((s) => km(s.ll, ll) <= 0.8);
 
 const telOf = (n?: string) => {
   if (!n) return undefined;
@@ -157,7 +162,7 @@ function PoiView({ id }: { id: string }) {
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>
         ) : null}
         {r.k === "health" ? <p className="dnote">In an emergency call <strong>112</strong> or <strong>199</strong>.</p> : null}
-        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <>{BUS.stops.some((b) => km(b.ll, r.ll!) <= 0.8) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></> : null}
+        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <>{stopNear(r.ll) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></> : null}
         {isBeach ? <BeachNotes r={r} area={getDest(r.d)?.name} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
         {r.offers?.length ? (
