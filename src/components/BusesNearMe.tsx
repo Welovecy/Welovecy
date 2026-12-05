@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { NextBuses } from "./NextBuses";
+import { JourneyTo } from "./JourneyTo";
 import { directionsTo, howFar } from "@/lib/geo";
 import { loadStops, locate, nearestStops, saveHere, type NearStop } from "@/lib/here";
 import { useBase } from "@/lib/store";
@@ -60,6 +61,7 @@ export function BusesNearMe() {
         : st.s === "none" ? <p className="bnm-msg">No bus stop with departures within a 15-minute walk. Try a taxi, or <Link href="/search">search for a place</Link> to start from.</p>
         : (
           <div className="stops">
+            <JourneyTo from={st.from.ll} label={st.from.how === "base" ? base?.n ?? "your hotel" : "where you are"} />
             {st.stops.map((s) => (
               <div key={s.id} className="stop">
                 <div className="stop-head">

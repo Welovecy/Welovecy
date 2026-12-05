@@ -7,6 +7,7 @@ import { stopsNear, type StopNear } from "@/lib/direct";
 import { fmtD, km } from "@/lib/geo";
 import { loadStops, locate, saveHere } from "@/lib/here";
 import { lastToday, leaveTimes, SPARE, type Leave } from "@/lib/leaveBy";
+import { headText } from "@/lib/journey";
 import type { LL } from "@/lib/types";
 
 type State = { s: "wait" } | { s: "done"; list: Leave[]; last: Departure[]; me: boolean; now: number } | { s: "none" } | { s: "off" };
@@ -72,7 +73,7 @@ export function LeaveBy({ ll, name }: { ll: LL; name: string }) {
                     <span className="busnum here-bus">{d.route}</span>
                     <span className="here-row-t">
                       <b className="leave-by">{d.by <= st.now ? "Leave now" : `Leave by ${clockText(d.by)}`}</b>
-                      <small className="dbus-l">{d.air ? <span className="leave-air">Airport bus</span> : null}Bus at {clockText(d.at)} to {d.to}</small>
+                      <small className="dbus-l">{d.air ? <span className="leave-air">Airport bus</span> : null}Bus at {clockText(d.at)} to {headText(d.to, d.op)}</small>
                       <small className="dbus-l">From {d.from.n}, {fmtD(d.from.d)}, about {d.walk} min on foot (estimate)</small>
                     </span>
                     {d.by - st.now > 0 && d.by - st.now < 60 ? <span className="here-when">{d.by - st.now} min</span> : null}
@@ -83,7 +84,7 @@ export function LeaveBy({ ll, name }: { ll: LL; name: string }) {
           )}
       </div>
       {st.s === "done" && st.last.length ? (
-        <p className="dbus-back">{st.last.map((d, i) => <span key={d.to}>{i ? <br /> : null}<b>Last bus today to {d.to}: {clockText(d.at)}</b> ({d.route})</span>)}</p>
+        <p className="dbus-back">{st.last.map((d, i) => <span key={d.to}>{i ? <br /> : null}<b>Last bus today to {headText(d.to, d.op)}: {clockText(d.at)}</b> ({d.route})</span>)}</p>
       ) : null}
       {st.s === "done" ? <p className="nb-note">Bus times are from the official timetable. Walking time is an estimate {st.me ? "from where you are" : `from ${name}`}, with {SPARE} minutes to spare at the stop.</p> : null}
     </section>
