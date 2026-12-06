@@ -56,3 +56,15 @@ describe("journey: close to the intercity stop", () => {
     expect(j.second.at).toBe(11 * 60 + 3);
   });
 });
+
+describe("ride time is the same bus, not the next one to arrive", () => {
+  it("the 711 from 1st April Avenue takes over two hours to central Larnaca", async () => {
+    const { directBuses } = await import("../src/lib/direct");
+    const cafe: LL = [35.04432, 33.97758];
+    const ids = ["bus-4-7280", "bus-10-6102"];
+    const data = Object.fromEntries(ids.map((i) => [i, st(i)]));
+    const d = directBuses([stop("bus-4-7280", cafe)], [stop("bus-10-6102", [34.915, 33.63])], data, day, 10 * 60 + 20, 3).find((x) => x.route === "711")!;
+    expect(d.at).toBe(10 * 60 + 32);
+    expect(d.ride).toBeGreaterThan(115); // it goes round by Protaras and Ayia Napa
+  });
+});

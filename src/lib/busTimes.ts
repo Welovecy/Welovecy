@@ -116,3 +116,24 @@ export function lateText(late: number) {
   if (Math.abs(late) < 1) return "on time";
   return late > 0 ? `${late} min late` : `${-late} min early`;
 }
+
+/**
+ * When the bus that leaves one stop at `at` reaches a later stop on the same trip. The timetable lists each stop's times
+ * in trip order within a service, so the same position in both lists is the same bus. Counting "the next time after" is
+ * wrong on long routes, where an earlier bus is still arriving. Returns undefined when the two lists do not line up.
+ */
+export function sameTripAt(a: StopTimes["r"][number], b: StopTimes["r"][number], at: number): number | undefined {
+  const base = ((at % 1440) + 1440) % 1440, shift = at - base;
+  for (const [k, list] of Object.entries(a[4])) {
+    const A = list.split(" "), B = b[4][k]?.split(" ");
+    if (!B || B.length !== A.length) continue;
+    const i = A.findIndex((t) => Number(t) === base || Number(t) === at);
+    if (i < 0) continue;
+    const dep = Number(A[i]);
+    let arr = Number(B[i]);
+    if (arr < dep) arr += 1440; // past midnight
+    if (arr - dep > 6 * 60) continue;
+    return arr + (dep === at ? 0 : shift);
+  }
+  return undefined;
+}

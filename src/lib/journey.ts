@@ -2,7 +2,7 @@
  * A trip to another town with one change: a local bus (or a short walk) to a stop where the intercity bus calls,
  * then the intercity bus. Worked out in the browser from the per-stop timetable files, like direct buses.
  */
-import { nextDepartures, type StopTimes } from "./busTimes";
+import { nextDepartures, sameTripAt, type StopTimes } from "./busTimes";
 import { km, walkMinutes } from "./geo";
 import { down5, SPARE } from "./leaveBy";
 import { directBuses, type StopNear } from "./direct";
@@ -84,8 +84,8 @@ export function planJourney(
         const deps = nextDepartures({ [a.id]: only(A, [row]) }, date, mins + w, 14, 10 * 60, live);
         const legs = deps.map((d) => {
           const gap = Math.max(1, Math.floor(km(a.ll, h.ll)));
-          const hit = later ? nextDepartures({ [h.id]: only(H, [later]) }, date, d.at + gap, 1, 180)[0] : undefined;
-          const arr = (hit ? hit.at : d.at + Math.max(2, Math.round(km(a.ll, h.ll) * 2.5))) + Math.max(0, d.late ?? 0);
+          const hit = later ? sameTripAt(row, later, d.at) ?? nextDepartures({ [h.id]: only(H, [later]) }, date, d.at + gap, 1, 180)[0]?.at : undefined;
+          const arr = (hit ?? d.at + Math.max(2, Math.round(km(a.ll, h.ll) * 2.5))) + Math.max(0, d.late ?? 0);
           return { route, to: head, colour, stop: a.id, at: d.at, late: d.late, arr, est: !hit };
         });
         seconds.forEach((s, i) => {

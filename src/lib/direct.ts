@@ -3,7 +3,7 @@
  * A bus is direct when the same route and final stop call at a stop near you and later at a stop near
  * the place (each stop's position along the trip is in the timetable), or when that trip ends there.
  */
-import { nextDepartures, type StopTimes } from "./busTimes";
+import { nextDepartures, sameTripAt, type StopTimes } from "./busTimes";
 import { km, walkMinutes } from "./geo";
 import type { LL } from "./types";
 import type { StopEntry } from "./here";
@@ -49,8 +49,9 @@ export function directBuses(from: StopNear[], to: StopNear[], data: Record<strin
         let ride: number | undefined;
         if (later) {
           // the same trip reaches the second stop after the first: at least a minute per km
-          const arr = nextDepartures({ [b.id]: { ...B, r: [later] } }, date, dep.at + Math.max(1, Math.floor(km(a.ll, b.ll))), 1, 180)[0];
-          if (arr) ride = arr.at - dep.at;
+          const same = sameTripAt(row, later, dep.at);
+          const arr = same ?? nextDepartures({ [b.id]: { ...B, r: [later] } }, date, dep.at + Math.max(1, Math.floor(km(a.ll, b.ll))), 1, 180)[0]?.at;
+          if (arr !== undefined) ride = arr - dep.at;
         }
         const total = dep.at - mins + (ride ?? Math.round(km(a.ll, b.ll) * 2.5)) + walkMinutes(b.d);
         const key = `${route}|${head}`;
