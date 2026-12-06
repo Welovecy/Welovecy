@@ -9,6 +9,7 @@ export const mixEmo = (a: Emo, b: Emo, t: number): Emo => ({ brow: a.brow + (b.b
 export type Pose = {
   emo: Emo; /** 0 closed to 1 wide open, from the voice */ open: number; /** 0 open to 1 shut */ blink: number;
   gaze: [number, number]; /** -1 looks left, 1 looks right */ turn: number; tilt: number; breathe: number; /** 0 arm down, 1 raised */ arm: number; /** Jess only: the phone faces out */ show?: number;
+  /** move the hand to a point (x, y in the body's own space) by t: an ear, a mouth */ reach?: [number, number, number]; /** what that hand holds */ hold?: "phone" | "glass"; /** the other arm, 0 down to 1 flung out */ armL?: number; /** the glass comes up to her mouth (Episode 2) */ sip?: number;
 };
 
 const INK = C.ink;
@@ -142,14 +143,21 @@ export const Suitcase = ({ x, y, s = 1, fill, tilt = 0 }: { x: number; y: number
 export const David = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p: Pose }) => {
   const skin = "#F2BE9C", polo = "#C8553D", hair = "#B9B4AA";
   const b = p.breathe * 4, a = p.arm;
-  const hx = 200 + 16 * a, hy = 250 - 440 * a;
+  const r = p.reach ?? [0, 0, 0], aL = p.armL ?? 0;
+  const hx = (200 + 16 * a + 70 * aL) * (1 - r[2]) + r[0] * r[2], hy = (250 - 440 * a) * (1 - r[2]) + r[1] * r[2];
+  const lx = -200 - 44 * aL, ly = 250 - 440 * aL;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={SW} strokeLinecap="round" strokeLinejoin="round">
       <path d={`M-186 ${-240 - b} Q-184 ${-326 - b} -64 ${-342 - b} L64 ${-342 - b} Q184 ${-326 - b} 186 ${-240 - b} L204 420 L-204 420 Z`} fill={polo} />
       <path d={`M-58 ${-344 - b} L-20 ${-268 - b} L0 ${-300 - b} L20 ${-268 - b} L58 ${-344 - b}`} fill="#E7DCCB" />
       <path d={`M0 ${-300 - b} L0 ${-180 - b}`} fill="none" strokeWidth={SW * 0.7} /><circle cx={0} cy={-236 - b} r={4} fill={INK} stroke="none" />
-      <Sleeve d={`M168 ${-246 - b} Q${220 + 26 * a} ${-40 - 60 * a} ${hx} ${hy + 40}`} fill={skin} w={50} />
+      <Sleeve d={`M-168 ${-246 - b} Q${-230 - 40 * aL} ${-40 - 40 * aL} ${lx} ${ly + 40}`} fill={skin} w={50} />
+      <path d={`M-150 ${-262 - b} Q-196 ${-200 - b} -206 ${-120 - b}`} fill="none" stroke={polo} strokeWidth={70} />
+      {aL > 0.05 ? <g transform={`translate(${lx} ${ly}) rotate(${-18 * aL})`}><ellipse cx={0} cy={0} rx={32} ry={35} fill={skin} /><path d="M-14 -30 L-18 -52 M-2 -33 L-3 -58 M10 -31 L13 -54 M22 -22 L32 -40" fill="none" strokeWidth={13} stroke={INK} /><path d="M-14 -30 L-18 -52 M-2 -33 L-3 -58 M10 -31 L13 -54 M22 -22 L32 -40" fill="none" strokeWidth={8} stroke={skin} /></g> : null}
+      <Sleeve d={`M168 ${-246 - b} Q${(220 + 26 * a + 60 * aL) * (1 - r[2] * 0.4)} ${-40 - 60 * a - 120 * r[2]} ${hx} ${hy + 40}`} fill={skin} w={50} />
       <path d={`M150 ${-262 - b} Q196 ${-200 - b} 206 ${-120 - b}`} fill="none" stroke={polo} strokeWidth={70} /><path d={`M150 ${-262 - b} Q196 ${-200 - b} 206 ${-120 - b}`} fill="none" strokeWidth={SW} opacity={0} />
+      {p.hold === "glass" ? <g transform={`translate(${hx - 6} ${hy + 60}) scale(0.5)`}><path d="M-58 -250 L-50 0 L50 0 L58 -250 Z" fill="#E9D5B5" /><path d="M-56 -150 L-50 0 L50 0 L56 -150 Z" fill="#8B5A3C" /><path d="M-66 -270 L-50 0 L50 0 L66 -270" fill="none" strokeWidth={10} /><path d="M10 -20 L-60 -380" stroke={INK} strokeWidth={22} fill="none" /><path d="M10 -20 L-60 -380" stroke="#E8850C" strokeWidth={12} fill="none" /></g> : null}
+      {p.hold === "phone" ? <rect x={hx - 30} y={hy - 86} width={46} height={96} rx={10} fill="#1E2126" transform={`rotate(-8 ${hx} ${hy})`} /> : null}
       <g transform={`translate(${hx} ${hy}) rotate(${18 * a})`}><ellipse cx={0} cy={0} rx={32} ry={35} fill={skin} /><path d="M14 -30 L18 -52 M2 -33 L3 -58 M-10 -31 L-13 -54 M-22 -22 L-32 -40" fill="none" strokeWidth={13} stroke={INK} /><path d="M14 -30 L18 -52 M2 -33 L3 -58 M-10 -31 L-13 -54 M-22 -22 L-32 -40" fill="none" strokeWidth={8} stroke={skin} /></g>
       <rect x={-34} y={-404} width={68} height={74} rx={22} fill={skin} />
       <g transform={`translate(${p.turn * 10} ${-474 - b * 0.7 - p.open * 3}) rotate(${p.tilt})`}>
@@ -170,7 +178,8 @@ export const David = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p:
 /** Maria: Cypriot, forties, never in a hurry. Dark curls, gold hoops, linen shirt. She holds the phone. Episode 2. */
 export const Maria = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p: Pose }) => {
   const skin = "#E2B089", shirt = "#F6F1E6", hair = "#2B2220", gold = "#D9A441";
-  const b = p.breathe * 4, a = p.arm, show = p.show ?? 0;
+  const b = p.breathe * 4, a = p.arm, show = p.show ?? 0, sip = p.sip ?? 0;
+  const gx = 190 - 130 * sip, gy = 250 - 596 * sip;
   const hx = -150 + 20 * a, hy = 260 - 420 * a;
   const curl = (cx: number, cy: number, r: number) => <circle cx={cx} cy={cy} r={r} fill={hair} />;
   return (
@@ -188,6 +197,11 @@ export const Maria = ({ x, y, s = 1, p }: { x: number; y: number; s?: number; p:
         <ellipse cx={-4} cy={10} rx={30} ry={24} fill={skin} />
         <path d="M-30 -14 L-40 -34 M24 -6 L38 -22" fill="none" strokeWidth={13} stroke={INK} /><path d="M-30 -14 L-40 -34 M24 -6 L38 -22" fill="none" strokeWidth={8} stroke={skin} />
       </g>
+      {sip > 0.02 ? <>
+        <Sleeve d={`M144 ${-244 - b} Q${230 - 40 * sip} ${-20 - 120 * sip} ${gx} ${gy + 44}`} fill={shirt} w={56} />
+        <g transform={`translate(${gx - 4} ${gy + 64}) scale(0.5)`}><path d="M-58 -250 L-50 0 L50 0 L58 -250 Z" fill="#E9D5B5" /><path d="M-56 -170 L-50 0 L50 0 L56 -170 Z" fill="#8B5A3C" /><path d="M-66 -270 L-50 0 L50 0 L66 -270" fill="none" strokeWidth={10} /><path d="M-10 -20 L-56 -372" stroke={INK} strokeWidth={22} fill="none" /><path d="M-10 -20 L-56 -372" stroke="#E8850C" strokeWidth={12} fill="none" /></g>
+        <ellipse cx={gx} cy={gy} rx={30} ry={32} fill={skin} />
+      </> : null}
       <rect x={-26} y={-396} width={52} height={66} rx={18} fill={skin} />
       <g transform={`translate(${p.turn * 10} ${-470 - b * 0.7 - p.open * 3}) rotate(${p.tilt})`}>
         <path d="M-84 -4 Q-88 -94 0 -96 Q88 -94 84 -4 Q82 64 38 88 Q0 100 -38 88 Q-82 64 -84 -4 Z" fill={skin} />
