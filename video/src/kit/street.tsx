@@ -18,21 +18,33 @@ export const Roofline = ({ y = 760, tint = "#E9E2D3" }: { y?: number; tint?: str
   </g>
 );
 
-/** A bus, side on, about 760 wide. `kind` picks the livery: the green intercity coach or the blue local bus. Wheels turn with `roll`. */
-export const Bus = ({ x, y, s = 1, kind, num, roll = 0 }: { x: number; y: number; s?: number; kind: "intercity" | "local"; num: string; roll?: number }) => {
-  const body = kind === "intercity" ? "#2E8B57" : "#1F6FA8", band = kind === "intercity" ? "#F4F1E8" : "#F2B33D";
-  const wheel = (cx: number) => (<g transform={`translate(${cx} 208)`}><circle r={46} fill="#24262B" stroke={INK} strokeWidth={6} /><circle r={20} fill="#B9BDC4" stroke={INK} strokeWidth={4} /><g transform={`rotate(${roll})`} stroke={INK} strokeWidth={4}><path d="M-20 0 L20 0 M0 -20 L0 20" /></g></g>);
+/**
+ * The blue OSEA bus of Famagusta district, side on, about 760 wide, nose to the right. `coach` is the Irizar coach
+ * that runs the 711 to Larnaca (raked nose, one door at the front); otherwise the low-floor town bus. Wheels turn with `roll`.
+ */
+export const Bus = ({ x, y, s = 1, kind, num, roll = 0, flip = false }: { x: number; y: number; s?: number; kind: "coach" | "local" | "intercity"; num: string; roll?: number; flip?: boolean }) => {
+  const body = kind === "intercity" ? "#2E8B57" : "#2F7BD0", dark = kind === "intercity" ? "#1F6B41" : "#1E5FA8";
+  const wheel = (cx: number) => (<g transform={`translate(${cx} 208)`}><circle r={46} fill="#24262B" stroke={INK} strokeWidth={6} /><circle r={21} fill="#B9BDC4" stroke={INK} strokeWidth={4} /><g transform={`rotate(${roll})`} stroke={INK} strokeWidth={4}><path d="M-21 0 L21 0 M0 -21 L0 21" /></g></g>);
+  const coach = kind !== "local";
   return (
-    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
-      <ellipse cx={380} cy={258} rx={390} ry={16} fill="#000" opacity={0.16} />
-      <path d="M26 0 L700 0 Q760 0 760 60 L760 190 Q760 208 742 208 L18 208 Q0 208 0 190 L0 26 Q0 0 26 0 Z" fill={body} stroke={INK} strokeWidth={6} />
-      <rect x={0} y={128} width={760} height={30} fill={band} opacity={0.95} />
-      {[40, 160, 280, 400, 520].map((wx) => <rect key={wx} x={wx} y={26} width={104} height={84} rx={10} fill="#BFDDEB" stroke={INK} strokeWidth={5} />)}
-      <path d="M644 26 L716 26 Q738 26 738 52 L738 110 L644 110 Z" fill="#BFDDEB" stroke={INK} strokeWidth={5} />
-      <rect x={596} y={22} width={38} height={176} rx={6} fill={body} stroke={INK} strokeWidth={5} />
-      <rect x={648} y={-2} width={84} height={24} rx={6} fill="#16181C" /><text x={690} y={17} textAnchor="middle" fontFamily="Inter, Arial" fontWeight={800} fontSize={20} fill="#FFB02E">{num}</text>
-      <circle cx={748} cy={172} r={9} fill="#FFE9A8" stroke={INK} strokeWidth={3} />
-      {wheel(150)}{wheel(590)}
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} strokeLinejoin="round">
+      <ellipse cx={380} cy={258} rx={392} ry={15} fill="#000" opacity={0.18} />
+      {coach
+        ? <path d="M30 -8 L640 -8 Q716 -8 742 54 L764 150 Q768 208 740 208 L18 208 Q0 208 0 188 L0 22 Q0 -8 30 -8 Z" fill={body} stroke={INK} strokeWidth={6} />
+        : <path d="M26 0 L716 0 Q760 0 760 44 L760 190 Q760 208 742 208 L18 208 Q0 208 0 190 L0 26 Q0 0 26 0 Z" fill={body} stroke={INK} strokeWidth={6} />}
+      <path d="M0 150 H764 V190 Q764 208 742 208 H18 Q0 208 0 190 Z" fill={dark} opacity={0.55} />
+      {coach
+        ? <><path d="M26 18 H596 V112 H26 Z" fill="#1F2A33" stroke={INK} strokeWidth={5} />{[140, 260, 380, 500].map((wx) => <path key={wx} d={`M${wx} 18 V112`} stroke="#3B4A55" strokeWidth={4} />)}
+            <path d="M612 14 H650 Q706 14 726 62 L744 132 H612 Z" fill="#BFDDEB" stroke={INK} strokeWidth={5} /><path d="M612 14 V200" stroke={INK} strokeWidth={5} /><rect x={560} y={18} width={48} height={182} rx={6} fill={body} stroke={INK} strokeWidth={5} /><rect x={568} y={28} width={32} height={84} rx={4} fill="#1F2A33" />
+            <path d="M722 20 q26 6 30 40" stroke={body} strokeWidth={14} fill="none" strokeLinecap="round" /><path d="M722 20 q26 6 30 40" stroke={INK} strokeWidth={3} fill="none" /></>
+        : <><path d="M26 20 H640 V118 H26 Z" fill="#1F2A33" stroke={INK} strokeWidth={5} />{[150, 300, 450].map((wx) => <path key={wx} d={`M${wx} 20 V118`} stroke="#3B4A55" strokeWidth={4} />)}
+            <path d="M654 20 H716 Q738 20 738 46 V118 H654 Z" fill="#BFDDEB" stroke={INK} strokeWidth={5} />{[230, 560].map((dx) => <g key={dx}><rect x={dx} y={20} width={92} height={182} rx={5} fill="#2A3640" stroke={INK} strokeWidth={5} /><path d={`M${dx + 46} 20 V202`} stroke={INK} strokeWidth={4} /></g>)}</>}
+      <g transform={flip ? "translate(700 0) scale(-1 1) translate(-700 0)" : undefined}>
+        <rect x={coach ? 630 : 656} y={coach ? 20 : 24} width={84} height={24} rx={5} fill="#16181C" /><text x={coach ? 672 : 698} y={coach ? 39 : 43} textAnchor="middle" fontFamily="Inter, Arial" fontWeight={800} fontSize={20} fill="#FFB02E">{num}</text>
+      </g>
+      <g transform={flip ? "translate(110 0) scale(-1 1) translate(-110 0)" : undefined}><text x={110} y={182} textAnchor="middle" fontFamily="Inter, Arial" fontStyle="italic" fontWeight={800} fontSize={26} fill="#fff" opacity={0.92}>osea</text></g>
+      <path d="M736 168 q18 -4 24 8" stroke="#FFF3C4" strokeWidth={8} fill="none" strokeLinecap="round" />
+      {wheel(150)}{wheel(coach ? 600 : 610)}
     </g>
   );
 };
