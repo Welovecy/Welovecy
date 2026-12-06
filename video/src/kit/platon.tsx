@@ -53,13 +53,14 @@ export const Bambina = ({ x = 250, y = 1000 }: { x?: number; y?: number }) => {
       {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={0} y={-250 + i * 42} width={W - 60} height={3} fill="#8E6842" opacity={0.6} />)}
       {[[0, -210, 60, "#D9B58B"], [120, -128, 90, "#C79A6C"], [330, -170, 120, "#D2A97C"], [60, -44, 140, "#C99F72"]].map(([px, py, pw, f], i) => <rect key={i} x={px as number} y={py as number} width={pw as number} height={40} fill={f as string} opacity={0.55} />)}
       {/* discs */}
-      {[[400, -212, 28, "#7CC6B4"], [468, -160, 16, "#66AEE6"], [520, -206, 24, "#E8BF4F"], [352, -128, 22, "#E0655A"], [208, -150, 10, "#E0A23B"], [150, -128, 12, "#C9A66B"]].map(([cx, cy, r, f], i) => <circle key={i} cx={cx as number} cy={cy as number} r={r as number} fill={f as string} stroke="#2A2A2A" strokeWidth={5} />)}
+      {[[400, -212, 28, "#7CC6B4"], [468, -160, 16, "#66AEE6"], [520, -206, 24, "#E8BF4F"], [352, -128, 22, "#E0655A"], [60, -206, 12, "#E0A23B"], [300, -214, 12, "#C9A66B"]].map(([cx, cy, r, f], i) => <circle key={i} cx={cx as number} cy={cy as number} r={r as number} fill={f as string} stroke="#2A2A2A" strokeWidth={5} />)}
       {/* the name, each letter its own colour */}
-      {"BAMBINA".split("").map((ch, i) => <text key={i} x={222 + i * 23} y={-128} fontFamily="Arial Rounded MT Bold, Arial, sans-serif" fontWeight={900} fontSize={34} fill={["#F2B33D", "#E0655A", "#66AEE6", "#7CC6B4", "#E59ACF", "#F2B33D", "#E0655A"][i]} stroke="#fff" strokeWidth={1.5}>{ch}</text>)}
+      {"BAMBINA".split("").map((ch, i) => <text key={i} x={96 + i * 25} y={-150} fontFamily="Arial Rounded MT Bold, Arial, sans-serif" fontWeight={900} fontSize={38} fill={["#F2B33D", "#E0655A", "#66AEE6", "#7CC6B4", "#E59ACF", "#F2B33D", "#E0655A"][i]} stroke="#fff" strokeWidth={1.5}>{ch}</text>)}
       {/* round windows with wreaths */}
       {[410, 520].map((cx, i) => <g key={i}><circle cx={cx} cy={-62} r={54} fill="#1E2A30" /><circle cx={cx} cy={-62} r={50} fill="none" stroke="#2F6B3C" strokeWidth={12} strokeDasharray="10 5" /><circle cx={cx - 30} cy={-104} r={7} fill="#D2463A" /><circle cx={cx + 34} cy={-24} r={6} fill="#D2463A" /><rect x={cx - 26} y={-84} width={52} height={40} fill="#3A4C55" opacity={0.7} /></g>)}
       {/* awning and door */}
-      <path d="M250 -112 h76 l16 30 h-108 Z" fill="#EFE7D6" /><rect x={262} y={-82} width={56} height={82} fill="#27343A" />
+      <path d="M140 -118 h120 l18 34 h-156 Z" fill="#EFE7D6" stroke="#CFC6B2" strokeWidth={2} /><rect x={160} y={-84} width={84} height={84} fill="#27343A" /><path d="M202 -84 V0" stroke="#4A5A62" strokeWidth={3} />
+      <rect x={0} y={-250} width={W - 60} height={26} fill="#000" opacity={0.16} /><path d={`M${W - 60} -250 h60 v250 h-60 Z`} fill="#000" opacity={0.08} />
       <rect x={0} y={0} width={W} height={10} fill="#C9C4B8" />
     </g>
   );
@@ -141,5 +142,37 @@ export const Sofa = ({ y = 1560 }: { y?: number }) => (
     <rect x={90} y={y + 150} width={900} height={400} rx={26} fill="#6E6A66" stroke={INK} strokeWidth={6} />
     <rect x={130} y={y + 96} width={380} height={170} rx={30} fill="#B9C39A" stroke={INK} strokeWidth={6} /><rect x={560} y={y + 96} width={380} height={170} rx={30} fill="#B9C39A" stroke={INK} strokeWidth={6} />
     <rect x={30} y={y + 120} width={90} height={440} rx={14} fill="#2B2E34" stroke={INK} strokeWidth={6} /><rect x={960} y={y + 120} width={90} height={440} rx={14} fill="#2B2E34" stroke={INK} strokeWidth={6} />
+  </g>
+);
+
+/**
+ * Platon from across the road: the white two-storey row, the black fascia with the name in Greek, dark awnings over the
+ * terrace, the gazebo with the pink smiley, palms behind. The neighbours are drawn without their names.
+ */
+export const PlatonFront = ({ x = 60, y = 1000 }: { x?: number; y?: number }) => (
+  <g transform={`translate(${x} ${y})`}>
+    {/* palms behind the roofline */}
+    {[[330, -560], [1010, -600]].map(([px, py], i) => <g key={i} transform={`translate(${px} ${py})`}><rect x={-6} y={0} width={12} height={90} fill="#7A6248" />{[-70, -40, -10, 20, 50, 80].map((a) => <path key={a} d={`M0 0 Q${a * 0.7} -50 ${a * 1.3} -14`} stroke="#3F6B33" strokeWidth={12} fill="none" strokeLinecap="round" />)}</g>)}
+    {/* the row */}
+    <rect x={-360} y={-360} width={330} height={360} fill="#F1F0EC" /><rect x={-330} y={-190} width={270} height={190} fill="#A9BECA" opacity={0.75} /><rect x={-330} y={-190} width={270} height={190} fill="none" stroke="#3A3E45" strokeWidth={5} />
+    <rect x={0} y={-470} width={560} height={470} fill="#F6F5F1" /><rect x={560} y={-470} width={420} height={470} fill="#F1F0EC" /><rect x={980} y={-500} width={420} height={500} fill="#F6F5F1" />
+    {[[60, -430, 120, 70], [240, -430, 120, 70], [640, -420, 110, 70], [800, -420, 110, 70]].map(([wx, wy, ww, wh], i) => <g key={i}><rect x={wx} y={wy} width={ww} height={wh} fill="#B9CBD6" /><rect x={wx} y={wy} width={ww} height={wh} fill="none" stroke="#fff" strokeWidth={5} /></g>)}
+    <rect x={30} y={-352} width={300} height={44} fill="#9AA39B" /><rect x={120} y={-352} width={80} height={44} fill="#B5674A" />
+    <circle cx={470} cy={-486} r={20} fill="#E3E1DB" stroke="#B5B3AD" strokeWidth={3} /><circle cx={760} cy={-486} r={20} fill="#E3E1DB" stroke="#B5B3AD" strokeWidth={3} />
+    {/* fascia */}
+    <rect x={-30} y={-300} width={620} height={84} fill="#17181A" />
+    <text x={10} y={-240} fontFamily="Georgia, 'Times New Roman', serif" fontWeight={700} fontSize={58} fill="#F6F5F1">πλάτων</text>
+    <text x={570} y={-246} textAnchor="end" fontFamily="Inter, Arial" fontWeight={800} fontSize={20} letterSpacing={2} fill="#F6F5F1">ALL DAY CAFE</text>
+    {/* awnings and the terrace under them */}
+    {[0, 1, 2].map((i) => <path key={i} d={`M${-30 + i * 190} -216 h190 l-14 62 h-190 Z`} fill="#D9D5CC" stroke="#17181A" strokeWidth={5} />)}
+    <rect x={-44} y={-154} width={570} height={14} fill="#17181A" /><rect x={-44} y={-140} width={570} height={140} fill="#1E1E20" />
+    {[40, 150, 260, 370, 470].map((px, i) => <g key={px} transform={`translate(${px} -6) scale(0.42)`}>{Array.from({ length: 9 }).map((_, j) => { const a = -60 + j * 15; return <path key={j} d={`M0 -90 Q${a} -220 ${a * 2.4} ${-230 + Math.abs(a)}`} stroke={i % 2 === 0 && j % 3 === 1 ? "#D5467E" : "#4F7D3A"} strokeWidth={14} fill="none" strokeLinecap="round" />; })}<path d="M-80 -96 H80 L70 0 H-70 Z" fill="#2B2E34" /></g>)}
+    {[90, 230, 400].map((lx) => <circle key={lx} cx={lx} cy={-110} r={5} fill="#FFD98A" />)}
+    {/* gazebo with the smiley */}
+    <path d="M560 -270 L690 -330 L820 -270 Z" fill="#3A3D44" /><rect x={560} y={-270} width={260} height={270} fill="#26282D" /><rect x={580} y={-250} width={150} height={250} fill="#141517" />
+    <rect x={740} y={-240} width={70} height={120} fill="#1B1C1F" stroke="#3A3D44" strokeWidth={3} /><g transform="translate(775 -180)" stroke="#F0519B" strokeWidth={6} fill="none" strokeLinecap="round"><circle r={26} /><path d="M-13 -11 l8 8 m0 -8 l-8 8 M5 -11 l8 8 m0 -8 l-8 8 M-14 8 Q0 20 14 8" /></g>
+    {/* arch and the plain shopfronts beside it */}
+    <path d="M880 -210 a70 60 0 0 1 140 0 V0 H880 Z" fill="#E2E0DA" /><rect x={1060} y={-250} width={200} height={250} fill="#2B2E34" /><rect x={1060} y={-320} width={200} height={70} fill="#17181A" /><rect x={1290} y={-240} width={220} height={240} fill="#C9D6DD" opacity={0.8} />
+    <rect x={-400} y={0} width={2000} height={10} fill="#C9C4B8" />
   </g>
 );
