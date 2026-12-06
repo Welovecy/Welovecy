@@ -49,7 +49,8 @@ const SHOTS: Shot[] = [
   { name: "two", a: 5.6, b: 8.0, s: 1.22, x: 540, y: 1230 },
   { name: "david", a: 8.0, b: 10.4, s: 1.7, x: D[0], y: D[1] },
   { name: "maria", a: 10.4, b: 12.95, s: 1.7, x: M[0], y: M[1] },
-  { name: "two", a: 12.95, b: 14.5, s: 1.3, x: 540, y: 1220 },
+  { name: "two", a: 12.95, b: 13.75, s: 1.3, x: 540, y: 1220 },
+  { name: "david", a: 13.75, b: 14.5, s: 2.0, x: D[0], y: D[1] - 20 },
   { name: "david-arms", a: 14.5, b: 17.75, s: 1.24, x: 300, y: 1250 },
   { name: "two", a: 17.75, b: 19.0, s: 1.22, x: 540, y: 1230 },
   { name: "maria", a: 19.0, b: 20.0, s: 1.5, x: M[0] - 40, y: M[1] + 60 },
@@ -92,11 +93,11 @@ const Scene = ({ f }: { f: number }) => {
   const armsOut = life(f, sec(14.6), sec(17.9), 6, 10);
   const jab = between(f, 8.1, 10.2) ? 0.35 + 0.12 * Math.sin(f / 2.2) : 0;
   const glassUp = ease(f, 39.6, 40.3, 0, 0.55) + ease(f, 41.7, 42.3, 0, 0.45);
-  const twitch = between(f, 13.2, 14.5) ? (Math.sin(f * 2.3) > 0.2 ? 0.75 : 0) : 0;
+  const twitch = between(f, 13.3, 14.5) ? (Math.sin(f * 1.9) > 0.1 ? 1 : 0) : 0;
   const lookStop = life(f, sec(24.0), sec(26.0), 6, 8) + life(f, sec(31.6), sec(32.8), 8, 8) + life(f, sec(36.5), sec(38.9), 8, 8);
   const dPose: Pose = {
-    emo: f > sec(41.7) ? E(0.1, 0, 0.55, 0.9, 0) : emoOf("david", f), open: openOf("david", f), blink: Math.max(blinkAt(f, 0), twitch),
-    gaze: [lookStop > 0.3 ? 0.9 : 0.75, lookStop > 0.3 ? -0.3 : 0.1], turn: 0.45 + 0.25 * lookStop, tilt: -2 + 4 * armsOut + twitch * 2, breathe: Math.sin(f / (sit ? 24 : 9)),
+    emo: f > sec(41.7) ? E(0.1, 0, 0.55, 0.9, 0) : between(f, 13.3, 14.5) ? E(-0.2 + twitch * 0.5, -0.6, 0.3, -0.5, 0) : emoOf("david", f), open: openOf("david", f), blink: Math.max(blinkAt(f, 0), twitch),
+    gaze: [lookStop > 0.3 ? 0.9 : 0.75, lookStop > 0.3 ? -0.3 : 0.1], turn: 0.45 + 0.25 * lookStop, tilt: -2 + 4 * armsOut + twitch * 3.5, breathe: Math.sin(f / (sit ? 24 : 9)),
     arm: Math.max(jab, armsOut * 0.92), armL: armsOut,
     reach: ear > 0.02 ? [112, -456, ear] : glassUp > 0.02 ? [56, -330 - 70 * Math.max(0, glassUp - 0.55) / 0.45, Math.min(1, glassUp * 1.6)] : undefined,
     hold: ear > 0.02 || between(f, 5, 12.9) ? "phone" : f >= sec(39.6) ? "glass" : undefined,
@@ -118,7 +119,10 @@ const Scene = ({ f }: { f: number }) => {
       <Camera cam={cam}>
         <Layer d={20}><Sky /></Layer>
         <Layer d={10}><FarStreet /></Layer>
-        <Layer d={6.5}><Neighbours /><Bambina /><StopPylon x={640} /><path d="M610 1002 l-250 44 h60 l250 -44 Z" fill="#000" opacity={0.14} /></Layer>
+        <Layer d={6.5}><Neighbours /><Bambina /><StopPylon x={640} />
+          <path d="M610 1002 l-330 52 h70 l330 -52 Z" fill="#000" opacity={0.2} />
+          <path d="M250 500 h640 v500 h-640 Z" fill="url(#sun-wash)" opacity={0.5} /><defs><linearGradient id="sun-wash" x1="1" y1="0" x2="0" y2="0.6"><stop offset="0" stopColor="#FFE9B8" /><stop offset="0.55" stopColor="#FFE9B8" stopOpacity="0" /><stop offset="1" stopColor="#3B4A66" stopOpacity="0.28" /></linearGradient></defs>
+        </Layer>
         <Layer d={5.2}><Road />{f > sec(36) ? <Bus x={busX} y={806} s={1} kind="local" num="102" roll={busX * 1.1} /> : null}</Layer>
         <Layer d={3.6}><NearSide /></Layer>
         <Layer d={2.2}>
@@ -129,7 +133,8 @@ const Scene = ({ f }: { f: number }) => {
           <rect x={300} y={1760} width={480} height={30} rx={8} fill="#9A9FA6" stroke={C.ink} strokeWidth={6} /><rect x={330} y={1790} width={30} height={200} fill="#2B2E34" /><rect x={720} y={1790} width={30} height={200} fill="#2B2E34" />
           {f < sec(39.6) ? <Frappe x={450} y={1762} s={0.62} level={0.45} /> : null}
           {sip < 0.05 ? <Frappe x={640} y={1762} s={0.62} level={f > sec(14) ? 0.6 : 0.85} /> : null}
-          <path d="M1100 1480 L420 1920 H1100 Z" fill="#FFE2A6" opacity={0.16} />
+          <path d="M1100 1440 L300 1920 H1100 Z" fill="#FFDD98" opacity={0.26} />
+          <path d="M64 1540 L-200 1920 H40 L110 1540 Z" fill="#000" opacity={0.2} />
         </Layer>
         <Layer d={1.5}><Pergola f={f} /></Layer>
         <Layer d={1}><Planter x={-30} y={2010} s={2.1} pink /><Planter x={1110} y={2030} s={2.2} /></Layer>
@@ -147,7 +152,7 @@ const PhoneShot = ({ f }: { f: number }) => {
   const ring = seg(f, a + 20, a + 30);
   return (
     <AbsoluteFill style={{ background: "rgba(251,250,247,0.94)", opacity: seg(f, a - 2, a + 4) }}>
-      <div style={{ position: "absolute", left: (1080 - W) / 2, top: 548 + 40 * (1 - inn), width: W, borderRadius: 60, background: C.paper, boxShadow: "0 0 0 14px #101114, 0 50px 110px rgba(0,0,0,.3)", overflow: "hidden", transform: `scale(${0.96 + 0.04 * inn + k * 0.0003})`, transformOrigin: "50% 40%" }}>
+      <div style={{ position: "absolute", left: (1080 - W) / 2, top: 606 + 40 * (1 - inn), width: W, borderRadius: 60, background: C.paper, boxShadow: "0 0 0 14px #101114, 0 50px 110px rgba(0,0,0,.3)", overflow: "hidden", transform: `scale(${0.96 + 0.04 * inn + k * 0.0003})`, transformOrigin: "50% 40%" }}>
         <div style={{ height: 120, display: "flex", alignItems: "center", gap: 16, padding: "0 40px", borderBottom: `2px solid ${C.line}`, fontFamily: FONT.display, fontWeight: 800, fontSize: 36, letterSpacing: -1, color: C.ink }}>
           <svg width={50} height={50} viewBox="56 60 400 400"><path d="M256 316 C 200 278, 136 236, 136 172 C 136 130, 168 100, 206 100 C 230 100, 248 114, 256 134 C 264 114, 282 100, 306 100 C 344 100, 376 130, 376 172 C 376 236, 312 278, 256 316 Z" fill={C.sun} /><path d="M84 404 C 150 340, 200 470, 256 404 S 362 340, 428 404" fill="none" stroke={C.olive} strokeWidth={30} strokeLinecap="round" /></svg>
           We Love Cyprus
@@ -161,7 +166,7 @@ const PhoneShot = ({ f }: { f: number }) => {
           </div>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1610, textAlign: "center", fontFamily: FONT.body, fontWeight: 600, fontSize: 28, color: C.muted, opacity: seg(f, a + 30, a + 40) }}>The real screen, Sunday 09:35. The 102 runs via Pernera and Protaras.</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1668, textAlign: "center", fontFamily: FONT.body, fontWeight: 600, fontSize: 28, color: C.muted, opacity: seg(f, a + 30, a + 40) }}>The real screen, Sunday 09:35. The 102 runs via Pernera and Protaras.</div>
     </AbsoluteFill>
   );
 };
@@ -191,7 +196,7 @@ export const SigaSiga: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#A9D2F2" }}>
       {f < sec(END_AT) + 6 ? <Scene f={f} /> : null}
-      <AbsoluteFill style={{ background: "radial-gradient(120% 80% at 85% 10%, rgba(255,232,180,.4), rgba(255,236,190,0) 62%), radial-gradient(120% 100% at 50% 45%, rgba(0,0,0,0) 62%, rgba(20,24,30,.26) 100%)", pointerEvents: "none" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(120% 80% at 85% 10%, rgba(255,226,160,.6), rgba(255,236,190,0) 58%), linear-gradient(200deg, rgba(255,240,200,.10), rgba(40,60,110,.16)), radial-gradient(120% 100% at 50% 45%, rgba(0,0,0,0) 60%, rgba(20,24,30,.32) 100%)", pointerEvents: "none" }} />
       <PhoneShot f={f} />
       {/* the series ident */}
       <div style={{ position: "absolute", left: 0, right: 0, top: 292, display: "flex", justifyContent: "center", opacity: life(f, 4, 72, 10, 8), transform: `translateY(${-10 * (1 - seg(f, 4, 14))}px)` }}>
