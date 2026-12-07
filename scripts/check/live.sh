@@ -2,6 +2,13 @@
 # Live check of welovecy.com from GitHub's servers: pages, noindex, sitemap, guide cards, and Aphrodite's partner answers.
 set -u
 B=https://www.welovecy.com
+# Our own check token (GitHub secret WLC_CHECK) lets the firewall tell this run from a bot.
+# It is added only to requests for our own site, never to the outside links this script also checks.
+curl(){
+  local mine=0 a
+  for a in "$@"; do case "$a" in "$B"*|https://welovecy.com*) mine=1;; esac; done
+  if [ "$mine" = 1 ] && [ -n "${WLC_CHECK:-}" ]; then command curl -H "x-wlc-check: $WLC_CHECK" "$@"; else command curl "$@"; fi
+}
 ok(){ echo "PASS  $1"; }; no(){ echo "FAIL  $1"; }
 page(){ curl -sL --max-time 30 -A "Mozilla/5.0 welovecy-livecheck" "$B$1"; }
 for p in /partners/go-airport-transfers /partners/coral-bay-taxi-transfers /partners/dukes-car-rental /partners/cy-cruises; do

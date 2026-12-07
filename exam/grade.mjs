@@ -19,7 +19,7 @@ if (second === "--collect") {
   for (const g of golden.filter((x) => !x.stale)) {
     const t0 = Date.now();
     const body = { messages: [{ role: "user", text: g.q }], base: g.ctx.base ?? null, here: g.ctx.here ?? null, page: g.ctx.page ?? "/" };
-    const r = await fetch(`${previewUrl.replace(/\/$/, "")}/api/ask`, { method: "POST", headers: { "content-type": "application/json", "x-wlc-test": "1" }, body: JSON.stringify(body) });
+    const r = await fetch(`${previewUrl.replace(/\/$/, "")}/api/ask`, { method: "POST", headers: { "content-type": "application/json", "x-wlc-test": "1", ...(process.env.WLC_CHECK ? { "x-wlc-check": process.env.WLC_CHECK } : {}) }, body: JSON.stringify(body) });
     const j = await r.json().catch(() => ({}));
     out.write(JSON.stringify({ id: g.id, status: r.status, ms: Date.now() - t0, ...j }) + "\n");
     await new Promise((res) => setTimeout(res, 42_000)); // 15 per 10 minutes per visitor // stay under the 15-per-10-minutes limit per instance
