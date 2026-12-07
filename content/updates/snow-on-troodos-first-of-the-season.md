@@ -1,17 +1,26 @@
 ---
-title: "Ice on Troodos roads: Olympus road for 4x4s and chains only"
-summary: "Police say ice has formed on the Troodos roads on Monday 7 December. The road from Troodos Square up to Olympus is open only to four-wheel drives and cars with snow chains; Platres and Karvounas to Troodos are open to all, but slippery."
+title: "17 cm of snow on Troodos, ice on the roads and a colder Tuesday"
+summary: "Snow on the Troodos peaks reached 17 cm on Monday 7 December and police say ice has formed on the mountain roads. The road from Troodos Square up to Olympus is open only to four-wheel drives and cars with snow chains. Tuesday is the coldest day of the spell."
 status: developing
 category: weather
 regions: [troodos]
 places: [troodos-square]
-who: "If you're driving up to the mountains today or tomorrow."
+who: "If you're driving up to the mountains or staying in a hill village early this week."
 published: "2026-12-01T17:40:00+02:00"
-updated: "2026-12-07T12:40:00+02:00"
-expires: "2026-12-08T12:00:00+02:00"
+updated: "2026-12-07T17:40:00+02:00"
+expires: "2026-12-09T23:59:00+02:00"
 image: /img/explore/feature-snow.jpg
 alt: "Deep snow under the pine trees on Troodos, with a clear blue sky"
 sources:
+  - t: "Sigmalive: Cyprus cold snap brings snow to lower mountain areas (Department of Meteorology bulletin)"
+    u: "https://en.sigmalive.com/cyprus-cold-snap-brings-snow-to-lower-mountain-areas/"
+    date: "2026-12-07"
+  - t: "Cyprus Mail: Monday chilly and rainy, snow in lower mountains"
+    u: "https://cyprus-mail.com/2026/12/07/monday-chilly-and-rainy-snow-on-lower-mountains"
+    date: "2026-12-07"
+  - t: "Cyprus Inform: police warn of dense fog on roads around Evrychou, Karvounas and Pedoulas (Cyprus Police)"
+    u: "https://www.kiprinform.com/en/news/police-warn-of-dense-fog-on-roads-around-evrychou-karvounas-and-pedoulas/"
+    date: "2026-12-07"
   - t: "Sigmalive: drivers warned of icy and slippery roads in Troodos mountains (Cyprus Police)"
     u: "https://en.sigmalive.com/drivers-warned-of-icy-and-slippery-roads-in-troodos-mountains/"
     date: "2026-12-07"
@@ -46,14 +55,14 @@ related:
     h: /places/troodos-square
   - t: "Weather across Cyprus"
     h: /weather
-caption: "Ice on the Troodos roads this morning ❄️ Police say the road from Troodos Square up to Olympus is for four-wheel drives and cars with chains only. Platres and Karvounas to Troodos are open, but slippery. Going up? Take it slow."
+caption: "17 cm of snow on the Troodos peaks and ice on the roads ❄️ Police say the road from Troodos Square up to Olympus is for four-wheel drives and cars with chains only. Platres and Karvounas to Troodos are open, but slippery. Going up? Take it slow."
 ---
-Snow has been falling on Troodos since Friday, and on Monday morning, 7 December, police said ice had formed in several places on the mountain roads.
+Snow has been falling on Troodos since Friday. By Monday morning, 7 December, there was 17 cm on the highest peaks, according to the Department of Meteorology, and police said ice had formed in several places on the mountain roads. There was dense fog too around Evrychou, Karvounas and Pedoulas.
 
 The road from Troodos Square up to Olympus is open only to four-wheel-drive vehicles and cars fitted with snow chains. The roads from Platres and from Karvounas up to Troodos are open to all traffic, but slippery in places.
 
-Showers are forecast in places today, and temperatures on the peaks are below zero, so ice can form again overnight and early in the morning.
+Monday night drops to about -3°C on the peaks, with frost up high. Tuesday is a little colder again, with light snow in the mountains, and the north wind eases from midday. Temperatures start to rise slowly from Wednesday, though light mountain snow is still possible.
 
 ## What it means for you
 
-In an ordinary hire car, you can still reach Troodos Square, but stop there: the Olympus road is not for you today unless you have a four-wheel drive or chains. Go in daylight, drive slowly, leave plenty of distance, and check for new police notices before you set off.
+In an ordinary hire car, you can still reach Troodos Square, but stop there: the Olympus road is not for you unless you have a four-wheel drive or chains. Expect ice early on Tuesday morning. Go in daylight, drive slowly with headlights on, leave plenty of distance, and check for new police notices before you set off.
