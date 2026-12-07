@@ -42,5 +42,13 @@
   ],
   "pr": "approx",
   "note": "The pin is the Cap St Georges resort; the range is on site."
+ },
+ "golf-vikla": {
+  "ll": [
+   34.825435,
+   33.19242
+  ],
+  "pr": "source",
+  "note": "From Overture Maps, matched by the club's phone number."
  }
 }

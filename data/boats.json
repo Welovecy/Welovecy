@@ -271,11 +271,21 @@
    "offers": [
     {
      "n": "Sunseeker 50 Dry Gin",
-     "line": "A private motor yacht for up to 12 guests"
+     "line": "A private motor yacht for up to 12 guests, most comfortable with 10",
+     "len": "From 3 hours"
     },
     {
      "n": "Bali 4.1 Dry Martini",
-     "line": "A private catamaran"
+     "line": "A private catamaran for up to 14 guests",
+     "len": "From 4 hours"
+    },
+    {
+     "n": "On board",
+     "line": "Soft drinks, coffee, beer, towels, masks and a paddleboard are included. Bring your own food, or order catering through them"
+    },
+    {
+     "n": "Not allowed",
+     "line": "Red wine and red juices, open flames, shisha and high heels"
     },
     {
      "n": "Routes",
@@ -292,6 +302,10 @@
     {
      "t": "Smart Yacht Cyprus: private charter in Limassol",
      "u": "https://promo.smart-yacht.com.cy/yacht-rental-limassol/"
+    },
+    {
+     "t": "Smart Yacht Cyprus: private yacht charter",
+     "u": "https://smart-yacht.com.cy/en/trips/private-yacht-charter/"
     },
     {
      "t": "Location: OpenStreetMap contributors",
@@ -568,7 +582,8 @@
    "offers": [
     {
      "n": "Zenobia and turtle cruise",
-     "line": "See the wreck from the underwater cabin, or snorkel"
+     "line": "See the wreck from the underwater cabin, or snorkel",
+     "len": "2 hours"
     },
     {
      "n": "Mini cruise",
@@ -577,7 +592,8 @@
     },
     {
      "n": "Sunset cruise",
-     "line": "A glass of bubbly and a swim stop"
+     "line": "A glass of bubbly and a swim stop",
+     "len": "90 minutes"
     }
    ],
    "chips": [
@@ -590,6 +606,10 @@
     {
      "t": "Yellow Semi-Submarine Larnaca",
      "u": "https://www.yellowsemisubmarinelarnaca.com/"
+    },
+    {
+     "t": "Larnaca Sea Lines: tours",
+     "u": "https://larnacasealines.com/tours/"
     },
     {
      "t": "Location: OpenStreetMap contributors",
