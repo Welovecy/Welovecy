@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AppHead } from "@/components/Bits";
+import { ogMeta } from "@/lib/og";
 import { KindIcon } from "@/components/KindIcon";
 import { getPlace, listingHref, placeHref } from "@/lib/data";
 import { poisFor } from "@/lib/views";
@@ -9,8 +10,7 @@ export const metadata: Metadata = {
   title: "Protaras Riviera: the seven places, beaches and how to get around",
   description: "Protaras Riviera is the name Paralimni-Deryneia gives its coast and villages: Protaras, Kapparis, Pernera, Paralimni, Deryneia, Frenaros and Acheritou. Beaches, buses and what's on.",
   alternates: { canonical: "/protaras-riviera" },
-  // a draft: kept out of search until it has been approved
-  robots: { index: false },
+  openGraph: ogMeta("/protaras-riviera"),
 };
 
 const SOURCES: [string, string][] = [

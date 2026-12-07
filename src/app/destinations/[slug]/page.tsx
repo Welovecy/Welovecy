@@ -110,6 +110,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         </section>
         <ListingSection dest={d.id} kind="sight" title="Sights" id="s-must" limit={8} viewAll={`/must-see#ms-${d.id}`} skip={profile.start.map(([r]) => r.split(":")[1])} />
         <ListingSection dest={d.id} kind="beach" title="Beaches" id="s-beach" limit={8} viewAll="/beaches" skip={profile.start.map(([r]) => r.split(":")[1])} />
+        {d.id === "protaras" ? <p className="wrap"><Link href="/protaras-riviera" className="dlink">Protaras Riviera: the seven places under one name <span aria-hidden="true">›</span></Link></p> : null}
         <section className="wrap" id="s-eat" aria-labelledby="h-eat">
           <div className="sec-head"><h2 id="h-eat">Eat &amp; drink</h2></div>
           <p style={{ maxWidth: 720 }}>{profile.food}</p>

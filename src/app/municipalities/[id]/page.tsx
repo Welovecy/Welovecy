@@ -14,8 +14,7 @@ export function generateStaticParams() { return Object.keys(ALL).map((id) => ({ 
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const m = ALL[(await params).id];
-  // a draft for the municipality to check: kept out of search until it has
-  return m ? { title: m.name, description: `What ${m.name} covers, how to reach it, and what it is doing for the area, in one place.`, robots: { index: false } } : {};
+  return m ? { title: m.name, description: `What ${m.name} covers, how to reach it, and what it is doing for the area, in one place.`, alternates: { canonical: `/municipalities/${(await params).id}` } } : {};
 }
 
 /** One page for a municipality: the places it covers, how to reach it, and what it is doing, each line with its source. */
