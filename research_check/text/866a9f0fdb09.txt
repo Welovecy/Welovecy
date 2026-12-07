@@ -62,6 +62,164 @@
  The Mythos Collection Villas 
  Room Name 
  All 
+ 1 BEDROOM APARTMENT 
+ 2 Bedroom Deluxe Apartment 
+ 3 Bedroom Deluxe Apartment 
+ 2 BEDROOM APARTMENT 
+ 3 BEDROOM APARTMENT 
+ 1 Bedroom Apartment - AHA12 
+ 2 Bedroom Apartment - AB11TH 
+ 3 Bedroom Apartment - BB02 
+ 1 bedroom Apartment - AHE13 
+ 1 Bedroom Apartment - AHJ13 
+ 2 Bedroom Apartment - OZ11 
+ 1 Bedroom Apartment - AHQ01 
+ 2 Bedroom Apartment - AHQ02 
+ 1 Bedroom Apartment - DE11 
+ 2 Bedroom Apartment - CE12 
+ 2 Bedroom Apartment - BC01 
+ 2 bedroom Apartment - AHC12 
+ 1 Bedroom Apartment - BC11 
+ 2 Bedroom Apartment - AHD12 
+ 1 Bedroom Apartment - BI12 
+ 1 Bedroom Apartment - BG12 
+ 2 Bedroom Apartment - AHE12 
+ 1 Bedroom Apartment - BH12 
+ 2 Bedroom Apartment - AHI02 
+ 2 Bedroom Apartment - AHB11 
+ 1 Bedroom Apartment - AB12 
+ 2 Bedroom Apartment - BM02 
+ 2 Bedroom Apartment - CB03 
+ 2 Bedroom Apartment - CB11 
+ 3 Bedroom Apartment - PC12 
+ 1 Bedroom Apartment - CE11 
+ 1 Bedroom Apartment - DA12 
+ 1 Bedroom Apartment - NZ12 
+ 1 Bedroom Apartment - OZ12 
+ 2 Bedroom Apartment - PA12 
+ 2 Bedroom Apartment - PC01 
+ 2 Bedroom Apartment - ZB12 
+ 2 Bedroom Apartment - AHC11 
+ 2 Bedroom Apartment - BE02 
+ 1 Bedroom Apartment - PB11 
+ 1 Bedroom Apartment - 00O6 
+ 2 Bedroom Apartment - AHB12 
+ 2 Bedroom Apartment - AA12 
+ 2 Bedroom Apartment - BE11 
+ 1 Bedroom Apartment - BE12 
+ 1 Bedroom Apartment - CA12 
+ 3 Bedroom Apartment - BM01 
+ 1 Bedroom Apartment - BD11 
+ 2 Bedroom Apartment - CB02 
+ 1 Bedroom Apartment - 00M6 
+ 2 Bedroom Apartment - AHE01 
+ 2 Bedroom Apartment - AHK01 
+ 2 Bedroom Apartment - AHP01 
+ 1 Bedroom Apartment - PC11 
+ 2 Bedroom Apartment - DF12 
+ 3 Bedroom Apartment - CB01 
+ 2 Bedroom Apartment - AHH02 
+ 3 Bedroom Apartment - AB01 
+ 3 Bedroom Premium Serviced Apartments 
+ 2 Bedroom Premium Serviced Apartments 
+ 3 Bedroom Premium Serviced Apartment - AK11 
+ 3 Bedroom Premium Serviced Apartment - AL01 
+ 3 Bedroom Premium Serviced Apartment - AM01 
+ 3 Bedroom Premium Serviced Apartment - AM02 
+ 3 Bedroom Premium Serviced Apartment - AN01 
+ 2 Bedroom Premium Serviced Apartment - AT12 
+ 2 Bedroom Premium Serviced Apartment - AR11 
+ 3 Bedroom Premium Serviced Apartment - AK01 
+ 2 Bedroom Premium Serviced Apartment - AR12 
+ 3 Bedroom Premium Serviced Apartment - AK02 
+ 2 Bedroom Premium Serviced Apartment - AL21 
+ 2 Bedroom Premium Serviced Apartment - AL22 
+ 2 Bedroom Premium Serviced Apartment - AP12 
+ 3 Bedroom Premium Serviced Apartment - AL02 
+ 3 Bedroom Premium Serviced Apartment - AN02 
+ 3 Bedroom Premium Serviced Apartment - AQ01 
+ 3 Bedroom Premium Serviced Apartment - MC21 
+ 2 Bedroom Premium Serviced Apartment - MD22 
+ 3 Bedroom Premium Serviced Apartment - MA21 
+ 2 Bedroom Premium Serviced Apartment - MC22 
+ 2 Bedroom Premium Serviced Apartment - MD12 
+ 3 Bedroom Premium Serviced Apartment - MD21 
+ 2 Bedroom Premium Serviced Apartment - AL12 
+ 2 Bedroom Premium Serviced Apartment - AM12 
+ 2 Bedroom Premium Serviced Apartment - AM22 
+ 3 Bedroom Premium Serviced Apartment - AS02 
+ 3 Bedroom Premium Serviced Apartment - MD11 
+ 3 Bedroom Premium Serviced Apartment - MF01 
+ 3 Bedroom Premium Serviced Apartment - MF02 
+ 3 Bedroom Premium Serviced Apartment - MG02 
+ 3 Bedroom Premium Serviced Apartment - MH02 
+ 3 Bedroom Premium Serviced Apartment - ML01 
+ 2 Bedroom Junior Villas with Private Pool 
+ 2 Bedroom Junior Villas with Shared Pool 
+ 2 Bedroom Junior Villa with Communal Pool - AC02 
+ 3 Bedroom Junior Villas with Private Pool 
+ 3 Bedroom Junior Villas with Shared Pool 
+ 3 Bedroom Junior Villa with Communal Pool - FZ02 
+ 3 Bedroom Junior Villa with Private Pool - CC01 
+ 2 Bedroom Junior Villa with Private Pool - J003 
+ 2 Bedroom Junior Villa with Private Pool - J004 
+ 3 Bedroom Junior Villa with Communal Pool - OOC1 
+ 3 Bedroom Junior Villa with Private Pool - J009 
+ 2 Bedroom Junior Villa with Private Pool - J032 
+ 3 Bedroom Junior Villa with Private Pool - J027 
+ 2 Bedroom Junior Villa with Private Pool - J026 
+ 3 Bedroom Junior Villa with Private Pool - AR01 
+ 2 Bedroom Junior Villa with Private Pool - J010 
+ 3 Bedroom Junior Villa with Private Pool - CZ01 
+ 2 Bedroom Junior Villa with Communal Pool - AD02 
+ 3 Bedroom Junior Villa with Private Pool - J017 
+ 2 Bedroom Junior Villa with Private Pool - J002 
+ 3 Bedroom Junior Villa with Private Pool - AHR02 
+ 3 Bedroom Junior Villa with Private Pool - AHR04 
+ 3 Bedroom Junior Villa with Private Pool - J023 
+ 3 Bedroom Junior Villa with Private Pool - J016 
+ 3 Bedroom Junior Villa with Private Pool - J012 
+ 2 Bedroom Superior Villas 
+ 3 Bedroom Superior Villas 
+ 4 Bedroom Superior Villas 
+ 5 Bedroom Superior Villas 
+ 2 Bedroom Superior Villa - 0065 
+ 3 Bedroom Superior Villa - 0238 
+ 6 Bedroom Superior Villa - 0341 
+ 5 Bedroom Superior villa - 0135 
+ 5 Bedroom Superior Villa - 0403 
+ 3 Bedroom Superior Villa - 0085 
+ 4 Bedroom Superior Villa - 0336 
+ 3 Bedroom Superior Villa - 0367 
+ 3 Bedroom Superior Villa - 0368 
+ 3 Bedroom Superior villa - 0309 
+ 3 Bedroom Superior Villa - 0117 
+ 2 Bedroom Superior Villa - 0320 
+ 4 Bedroom Superior Villa - 0193 
+ 5 Bedroom Superior Villa - 0100 
+ 2 Bedroom Elite Junior Villa - AJ07 
+ 3 Bedroom Elite Junior Villa - UJ01 
+ 3 Bedroom Elite Junior Villa - UJ07 
+ 2 Bedroom Elite Junior Villa - TE02 
+ 2 Bedroom Elite Junior Villa - UJ03 
+ 3 Bedroom Elite Junior Villa - AJ08 
+ 3 Bedroom Elite Junior Villa - UJ08 
+ 5 Bedroom Elite Superior Villa - 0264 
+ 5 Bedroom Elite Superior Villa - GV05 
+ 5 Bedroom Elite Superior Villa - UV10 
+ 5 Bedroom Elite Superior Villa - UV07 
+ 5 Bedroom Elite Superior Villa - UV06 
+ 2 Bedroom Elite Junior Villa - MJ01 
+ 2 Bedroom Elite Junior Villa - MJ03 
+ 2 Bedroom Elite Junior Villa - MJ11 
+ 3 Bedroom Elite Junior Villa - MJ20 
+ 3 Bedroom Elite Junior Villa - MJ12 
+ 5 Bedroom Mythos Collection Villa - AV06 
+ 5 Bedroom Mythos Collection Villa - AV05 
+ 4 Bedroom Mythos Collection Villa - AV21 
+ 4 Bedroom Mythos Collection Villa - GV02 
+ 4 Bedroom Mythos Collection Villa - AV09 
+ 5 Bedroom Mythos Collection Villa - AV07 
  Check in 
  Check Out 
  ADULTS 
@@ -78,6 +236,164 @@
  All 
  Room Name 
  All 
+ 1 BEDROOM APARTMENT 
+ 2 Bedroom Deluxe Apartment 
+ 3 Bedroom Deluxe Apartment 
+ 2 BEDROOM APARTMENT 
+ 3 BEDROOM APARTMENT 
+ 1 Bedroom Apartment - AHA12 
+ 2 Bedroom Apartment - AB11TH 
+ 3 Bedroom Apartment - BB02 
+ 1 bedroom Apartment - AHE13 
+ 1 Bedroom Apartment - AHJ13 
+ 2 Bedroom Apartment - OZ11 
+ 1 Bedroom Apartment - AHQ01 
+ 2 Bedroom Apartment - AHQ02 
+ 1 Bedroom Apartment - DE11 
+ 2 Bedroom Apartment - CE12 
+ 2 Bedroom Apartment - BC01 
+ 2 bedroom Apartment - AHC12 
+ 1 Bedroom Apartment - BC11 
+ 2 Bedroom Apartment - AHD12 
+ 1 Bedroom Apartment - BI12 
+ 1 Bedroom Apartment - BG12 
+ 2 Bedroom Apartment - AHE12 
+ 1 Bedroom Apartment - BH12 
+ 2 Bedroom Apartment - AHI02 
+ 2 Bedroom Apartment - AHB11 
+ 1 Bedroom Apartment - AB12 
+ 2 Bedroom Apartment - BM02 
+ 2 Bedroom Apartment - CB03 
+ 2 Bedroom Apartment - CB11 
+ 3 Bedroom Apartment - PC12 
+ 1 Bedroom Apartment - CE11 
+ 1 Bedroom Apartment - DA12 
+ 1 Bedroom Apartment - NZ12 
+ 1 Bedroom Apartment - OZ12 
+ 2 Bedroom Apartment - PA12 
+ 2 Bedroom Apartment - PC01 
+ 2 Bedroom Apartment - ZB12 
+ 2 Bedroom Apartment - AHC11 
+ 2 Bedroom Apartment - BE02 
+ 1 Bedroom Apartment - PB11 
+ 1 Bedroom Apartment - 00O6 
+ 2 Bedroom Apartment - AHB12 
+ 2 Bedroom Apartment - AA12 
+ 2 Bedroom Apartment - BE11 
+ 1 Bedroom Apartment - BE12 
+ 1 Bedroom Apartment - CA12 
+ 3 Bedroom Apartment - BM01 
+ 1 Bedroom Apartment - BD11 
+ 2 Bedroom Apartment - CB02 
+ 1 Bedroom Apartment - 00M6 
+ 2 Bedroom Apartment - AHE01 
+ 2 Bedroom Apartment - AHK01 
+ 2 Bedroom Apartment - AHP01 
+ 1 Bedroom Apartment - PC11 
+ 2 Bedroom Apartment - DF12 
+ 3 Bedroom Apartment - CB01 
+ 2 Bedroom Apartment - AHH02 
+ 3 Bedroom Apartment - AB01 
+ 3 Bedroom Premium Serviced Apartments 
+ 2 Bedroom Premium Serviced Apartments 
+ 3 Bedroom Premium Serviced Apartment - AK11 
+ 3 Bedroom Premium Serviced Apartment - AL01 
+ 3 Bedroom Premium Serviced Apartment - AM01 
+ 3 Bedroom Premium Serviced Apartment - AM02 
+ 3 Bedroom Premium Serviced Apartment - AN01 
+ 2 Bedroom Premium Serviced Apartment - AT12 
+ 2 Bedroom Premium Serviced Apartment - AR11 
+ 3 Bedroom Premium Serviced Apartment - AK01 
+ 2 Bedroom Premium Serviced Apartment - AR12 
+ 3 Bedroom Premium Serviced Apartment - AK02 
+ 2 Bedroom Premium Serviced Apartment - AL21 
+ 2 Bedroom Premium Serviced Apartment - AL22 
+ 2 Bedroom Premium Serviced Apartment - AP12 
+ 3 Bedroom Premium Serviced Apartment - AL02 
+ 3 Bedroom Premium Serviced Apartment - AN02 
+ 3 Bedroom Premium Serviced Apartment - AQ01 
+ 3 Bedroom Premium Serviced Apartment - MC21 
+ 2 Bedroom Premium Serviced Apartment - MD22 
+ 3 Bedroom Premium Serviced Apartment - MA21 
+ 2 Bedroom Premium Serviced Apartment - MC22 
+ 2 Bedroom Premium Serviced Apartment - MD12 
+ 3 Bedroom Premium Serviced Apartment - MD21 
+ 2 Bedroom Premium Serviced Apartment - AL12 
+ 2 Bedroom Premium Serviced Apartment - AM12 
+ 2 Bedroom Premium Serviced Apartment - AM22 
+ 3 Bedroom Premium Serviced Apartment - AS02 
+ 3 Bedroom Premium Serviced Apartment - MD11 
+ 3 Bedroom Premium Serviced Apartment - MF01 
+ 3 Bedroom Premium Serviced Apartment - MF02 
+ 3 Bedroom Premium Serviced Apartment - MG02 
+ 3 Bedroom Premium Serviced Apartment - MH02 
+ 3 Bedroom Premium Serviced Apartment - ML01 
+ 2 Bedroom Junior Villas with Private Pool 
+ 2 Bedroom Junior Villas with Shared Pool 
+ 2 Bedroom Junior Villa with Communal Pool - AC02 
+ 3 Bedroom Junior Villas with Private Pool 
+ 3 Bedroom Junior Villas with Shared Pool 
+ 3 Bedroom Junior Villa with Communal Pool - FZ02 
+ 3 Bedroom Junior Villa with Private Pool - CC01 
+ 2 Bedroom Junior Villa with Private Pool - J003 
+ 2 Bedroom Junior Villa with Private Pool - J004 
+ 3 Bedroom Junior Villa with Communal Pool - OOC1 
+ 3 Bedroom Junior Villa with Private Pool - J009 
+ 2 Bedroom Junior Villa with Private Pool - J032 
+ 3 Bedroom Junior Villa with Private Pool - J027 
+ 2 Bedroom Junior Villa with Private Pool - J026 
+ 3 Bedroom Junior Villa with Private Pool - AR01 
+ 2 Bedroom Junior Villa with Private Pool - J010 
+ 3 Bedroom Junior Villa with Private Pool - CZ01 
+ 2 Bedroom Junior Villa with Communal Pool - AD02 
+ 3 Bedroom Junior Villa with Private Pool - J017 
+ 2 Bedroom Junior Villa with Private Pool - J002 
+ 3 Bedroom Junior Villa with Private Pool - AHR02 
+ 3 Bedroom Junior Villa with Private Pool - AHR04 
+ 3 Bedroom Junior Villa with Private Pool - J023 
+ 3 Bedroom Junior Villa with Private Pool - J016 
+ 3 Bedroom Junior Villa with Private Pool - J012 
+ 2 Bedroom Superior Villas 
+ 3 Bedroom Superior Villas 
+ 4 Bedroom Superior Villas 
+ 5 Bedroom Superior Villas 
+ 2 Bedroom Superior Villa - 0065 
+ 3 Bedroom Superior Villa - 0238 
+ 6 Bedroom Superior Villa - 0341 
+ 5 Bedroom Superior villa - 0135 
+ 5 Bedroom Superior Villa - 0403 
+ 3 Bedroom Superior Villa - 0085 
+ 4 Bedroom Superior Villa - 0336 
+ 3 Bedroom Superior Villa - 0367 
+ 3 Bedroom Superior Villa - 0368 
+ 3 Bedroom Superior villa - 0309 
+ 3 Bedroom Superior Villa - 0117 
+ 2 Bedroom Superior Villa - 0320 
+ 4 Bedroom Superior Villa - 0193 
+ 5 Bedroom Superior Villa - 0100 
+ 2 Bedroom Elite Junior Villa - AJ07 
+ 3 Bedroom Elite Junior Villa - UJ01 
+ 3 Bedroom Elite Junior Villa - UJ07 
+ 2 Bedroom Elite Junior Villa - TE02 
+ 2 Bedroom Elite Junior Villa - UJ03 
+ 3 Bedroom Elite Junior Villa - AJ08 
+ 3 Bedroom Elite Junior Villa - UJ08 
+ 5 Bedroom Elite Superior Villa - 0264 
+ 5 Bedroom Elite Superior Villa - GV05 
+ 5 Bedroom Elite Superior Villa - UV10 
+ 5 Bedroom Elite Superior Villa - UV07 
+ 5 Bedroom Elite Superior Villa - UV06 
+ 2 Bedroom Elite Junior Villa - MJ01 
+ 2 Bedroom Elite Junior Villa - MJ03 
+ 2 Bedroom Elite Junior Villa - MJ11 
+ 3 Bedroom Elite Junior Villa - MJ20 
+ 3 Bedroom Elite Junior Villa - MJ12 
+ 5 Bedroom Mythos Collection Villa - AV06 
+ 5 Bedroom Mythos Collection Villa - AV05 
+ 4 Bedroom Mythos Collection Villa - AV21 
+ 4 Bedroom Mythos Collection Villa - GV02 
+ 4 Bedroom Mythos Collection Villa - AV09 
+ 5 Bedroom Mythos Collection Villa - AV07 
  We are updating to a new, more user-friendly system that will soon offer additional sports and enhanced features. 
 For inquiries during this transition, please contact us via email at [email protected] or via telephone on 26 828 203. 
 Thank you for your understanding! 
@@ -296,4 +612,3 @@ Enjoy a ride with one of our beautifully behaved horses, always ready to take yo
  1.5-hour trail ride: €75.00 
  It is recommended that any bookings are made in advance direct with the Riding Stables 
  Tel: +357 99 998 989   / +44 7502 572 205 (WhatsApp only) 
- 
