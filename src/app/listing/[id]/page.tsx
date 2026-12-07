@@ -2,6 +2,7 @@ import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
 import { LeaveBy } from "@/components/LeaveBy";
+import { WayBack } from "@/components/WayBack";
 import type { LL } from "@/lib/types";
 import { BusesNear } from "@/components/Buses";
 import { ogMeta } from "@/lib/og";
@@ -97,6 +98,7 @@ export default async function ListingPage({ params }: P) {
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
         {!stay && b.ll && !b.pr && stopNear(b.ll) ? <LeaveBy ll={b.ll} name={b.n} /> : null}
+        {!stay && b.ll && !b.pr ? <WayBack ll={b.ll} name={b.n} /> : null}
         {stay && districtsFor(b.d).length ? (
           <Link className="dcard" href={dutyHref(districtsFor(b.d)[0].id)}><b>Need a pharmacy tonight?</b><span>See the duty pharmacies near here</span><i aria-hidden="true">›</i></Link>
         ) : null}
