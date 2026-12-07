@@ -1,4 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build && npx vitest run"
+  "buildCommand": "npm run build && npx vitest run",
+  "routes": [
+    {
+      "src": "/(wp-.*|wordpress.*|xmlrpc\\.php|phpmyadmin.*|cgi-bin/.*|vendor/.*|\\.env.*|\\.git/.*|\\.aws/.*|config\\.php|admin\\.php)",
+      "mitigate": { "action": "deny" }
+    },
+    {
+      "src": "/(.*)",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(GPTBot|CCBot|Bytespider|ClaudeBot|anthropic-ai|meta-externalagent|Amazonbot|Diffbot|ImagesiftBot|omgili|PetalBot|Timpibot|img2dataset).*" }],
+      "mitigate": { "action": "deny" }
+    }
+  ]
 }
