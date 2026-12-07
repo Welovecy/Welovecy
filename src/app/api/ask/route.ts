@@ -96,6 +96,7 @@ function context(ctx: Ctx) {
     `Today in Cyprus is ${fmtDay(today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })} (${today}), around ${hour}:00.`,
     ctx.here ? `The visitor shared where they are right now for this chat. "Near me", "here", "where I am" and "the next bus" mean that spot: pass "where I am" as the place to tools. Never repeat coordinates.` : "",
     ctx.base ? (ctx.base.kind === "start" ? `The visitor chose ${ctx.base.n} as their starting point. "Near me" or "from here" means there.` : `The visitor told the site they are staying at ${ctx.base.n}. "Near me" or "my hotel" means there.`) : "You don't know where the visitor is staying. If it matters, ask, or use the page they are on.",
+    !ctx.here && !ctx.base ? `If the whole message is only "here", "near me", "around me" or "where am I", the visitor wants what's around them but hasn't shared where they are. Don't say you can't help: ask them, in one or two short lines, to tap the "Use where I am" button, or to tell you their hotel, beach or town, and say you'll show what's close.` : "",
     pageContext(ctx.page),
   ].filter(Boolean).join("\n");
 }

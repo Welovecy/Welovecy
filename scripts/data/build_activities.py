@@ -277,6 +277,13 @@ PATCH = [
      "hrs": "Tuesday to Sunday 10:00 to 20:00; closed Monday. Last entry an hour before closing", "hrsNote": "Book online; tickets at the door depend on space.",
      "chips": ["Illusions", "Indoors", "Buses 26, 46"],
      "srcs": [S("Paradox Museum Limassol: plan your visit", "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/")]},
+    # Ayia Napa Sculpture Park (pois.json p37): from Visit Cyprus, added 7 Dec 2026 after a missed Aphrodite question.
+    {"i": "p37", "cat": "Sculpture park",
+     "desc": "An open-air park of about 20,000 square metres where Kryou Nerou Avenue meets the Cape Greco road, with work by more than 50 artists from around the world from Ayia Napa Municipality's yearly sculpture symposium; the collection keeps growing. Next door, a park of Mediterranean plants, cacti and succulents. Benches along the paths and wide sea views.",
+     "a": "Kryou Nerou Avenue, Ayia Napa", "ph": "23816300", "hrs": "Sunrise to sunset, all year",
+     "hrsNote": "Hours from Visit Cyprus, which says they can change without notice. Entry is free.",
+     "chips": ["Open air", "50+ artists", "Cactus park"],
+     "srcs": [S("Visit Cyprus: Agia Napa Sculpture Park / Park of Mediterranean Plants, Cacti and Succulents", "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agia-napa-sculpture-park-park-of-mediterranean-plants-cacti-and-succulents/")]},
 ]
 
 
