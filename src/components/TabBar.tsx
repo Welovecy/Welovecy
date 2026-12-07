@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSaved } from "@/lib/store";
+import { Orb, openAphrodite } from "@/components/Ask";
 
 const I = {
   home: <path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5v-5.5h-5V21H5a1 1 0 0 1-1-1z" />,
@@ -11,10 +12,10 @@ const I = {
   search: <><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4-4" /></>,
 };
 const TABS: [string, string, keyof typeof I][] = [
-  ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/around", "Around you", "around"], ["/saved", "Saved", "saved"], ["/search", "Search", "search"],
+  ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/around", "Around", "around"], ["/saved", "Saved", "saved"], ["/search", "Search", "search"],
 ];
 
-/** Phone-style tab bar. Shown on small screens only; the header menu covers everything else. */
+/** Phone-style tab bar, with Aphrodite as its last button. Shown on small screens only; the header menu covers everything else. */
 export function TabBar() {
   const path = usePathname();
   const saved = useSaved();
@@ -30,6 +31,11 @@ export function TabBar() {
           <span className="tab-label">{label}</span>
         </Link>
       ))}
+      {/* Aphrodite lives in the bar on phones, so her button never sits on top of a page's own buttons */}
+      <button type="button" className="tab tab-ask" onClick={() => openAphrodite()} aria-label="Ask Aphrodite, our AI guide">
+        <span className="tab-icon"><Orb size={26} /></span>
+        <span className="tab-label">Ask</span>
+      </button>
     </nav>
   );
 }
