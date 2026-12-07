@@ -15,6 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Ask
+        env: { WLC_CHECK: "${{ secrets.WLC_CHECK }}" }
         run: OUT=exam/answers.jsonl node exam/grade.mjs exam/golden.jsonl --collect https://www.welovecy.com
       - name: Grade
         run: node exam/grade.mjs exam/golden.jsonl exam/answers.jsonl > exam/report.txt || true

@@ -176,5 +176,17 @@ export function ogFor(path: string): OgCard {
 }
 
 /** The share image address for a page. `v` changes when the card design changes, so platforms fetch it again. */
+/** The one address for a share card: unknown pages fall back to the home card, and stray query values are dropped,
+ * so nobody can make us draw the same card again and again under endless addresses. */
+export function ogCanonical(search: URLSearchParams): string {
+  const raw = search.get("p") ?? "/";
+  const path = raw.startsWith("/trip") ? raw : raw.split(/[?#]/)[0].replace(/\/$/, "") || "/";
+  const p = ogFor(path) === BRAND ? "/" : path;
+  const out = new URLSearchParams({ p });
+  const v = search.get("v"); if (v && /^\d{1,3}$/.test(v)) out.set("v", v);
+  const w = search.get("w"); if (p === "/petrol" && w && /^\d{4}-\d{2}-\d{2}$/.test(w)) out.set("w", w);
+  return "?" + out.toString();
+}
+
 export const ogImage = (path: string) => `/api/og?p=${encodeURIComponent(path)}&v=2${path === "/petrol" ? `&w=${fuelWeek().date}` : ""}`;
 export const ogMeta = (path: string, alt?: string) => ({ type: "website" as const, siteName: "We Love Cyprus", locale: "en_GB", images: [{ url: ogImage(path), width: 1200, height: 630, alt: alt ?? ogFor(path).title }] });

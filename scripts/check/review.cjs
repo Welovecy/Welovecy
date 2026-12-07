@@ -19,6 +19,8 @@ const rows = [], notes = [];
 for (const [name, path] of PAGES) {
   const ctx = await browser.newContext({ ...devices["iPhone 13"] });
   await ctx.addInitScript((b) => { try { localStorage.setItem("wlc-base-v2", JSON.stringify(b)); localStorage.setItem("wlc-consent", "no"); } catch {} }, BASE_HOTEL);
+  // our own check token (GitHub secret WLC_CHECK) lets the firewall tell this run from a bot; sent to our own host only
+  if (process.env.WLC_CHECK) await ctx.route((u) => u.host === new URL(BASE).host, (r) => r.continue({ headers: { ...r.request().headers(), "x-wlc-check": process.env.WLC_CHECK } }));
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message.slice(0, 120)));

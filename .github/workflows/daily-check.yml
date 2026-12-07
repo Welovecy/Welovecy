@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: livecheck }
       - name: Live check
-        env: { DAILY: "1" }
+        env: { DAILY: "1", WLC_CHECK: "${{ secrets.WLC_CHECK }}" }
         run: |
           bash scripts/check/live.sh | tee out.txt
           echo "$(grep -c '^PASS' out.txt) passed, $(grep -c '^FAIL' out.txt) failed"

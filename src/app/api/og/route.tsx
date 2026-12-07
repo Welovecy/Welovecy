@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import sharp from "sharp";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { ogFor } from "@/lib/og";
+import { ogFor, ogCanonical } from "@/lib/og";
 import { ISLAND_PATH, ISLAND_W, ISLAND_H, toMap } from "@/lib/island";
 import { SITE_URL } from "@/lib/site";
 
@@ -37,6 +37,8 @@ const Logo = () => (
 
 export async function GET(req: Request) {
   const url = new URL(req.url);
+  const canon = ogCanonical(url.searchParams);
+  if (canon !== url.search) return Response.redirect(new URL(url.pathname + canon, url.origin).toString(), 308);
   const card = ogFor(url.searchParams.get("p") ?? "/");
   const origin = process.env.NODE_ENV === "production" ? SITE_URL : url.origin;
   const [img, fnt] = await Promise.all([photo(card.img, origin), loadFonts()]);
