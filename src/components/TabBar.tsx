@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSaved } from "@/lib/store";
 import { Orb, openAphrodite } from "@/components/Ask";
+import { tr, type Lang } from "@/lib/el";
 
 const I = {
   home: <path d="M4 11.5 12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5v-5.5h-5V21H5a1 1 0 0 1-1-1z" />,
@@ -19,6 +20,7 @@ const TABS: [string, string, keyof typeof I][] = [
 export function TabBar() {
   const path = usePathname();
   const saved = useSaved();
+  const lang: Lang = path.startsWith("/el/") ? "el" : "en";
   const on = (h: string) => (h === "/" ? path === "/" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
   return (
     <nav className="tabbar" aria-label="Quick links">
@@ -28,13 +30,13 @@ export function TabBar() {
             <svg width="24" height="24" viewBox="0 0 24 24" fill={on(h) && icon === "saved" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{I[icon]}</svg>
             {icon === "saved" && saved.length ? <span className="tab-badge">{saved.length > 99 ? "99+" : saved.length}</span> : null}
           </span>
-          <span className="tab-label">{label}</span>
+          <span className="tab-label">{tr(lang, label)}</span>
         </Link>
       ))}
       {/* Aphrodite lives in the bar on phones, so her button never sits on top of a page's own buttons */}
       <button type="button" className="tab tab-ask" onClick={() => openAphrodite()} aria-label="Ask Aphrodite, our AI guide">
         <span className="tab-icon"><Orb size={26} /></span>
-        <span className="tab-label">Ask</span>
+        <span className="tab-label">{tr(lang, "Ask")}</span>
       </button>
     </nav>
   );
