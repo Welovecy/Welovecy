@@ -1,0 +1,38 @@
+{
+  "paralimni-deryneia": {
+    "name": "Paralimni-Deryneia Municipality",
+    "nameEl": "Δήμος Παραλιμνίου-Δερύνειας",
+    "brand": "Protaras Riviera",
+    "mayor": "Giorgos Nikolettos",
+    "phone": "23819300",
+    "website": "https://www.paralimni.org.cy",
+    "formed": "Since the 2024 local government reform, Paralimni, Deryneia, Frenaros and Acheritou are one municipality.",
+    "covers": [
+      { "n": "Paralimni", "was": "town" },
+      { "n": "Deryneia", "was": "town", "place": "deryneia" },
+      { "n": "Frenaros", "was": "village" },
+      { "n": "Acheritou", "was": "village" }
+    ],
+    "coast": ["Protaras", "Pernera", "Kapparis"],
+    "works": [
+      { "t": "Kapparis Avenue rebuilt", "d": "Paralimni. Described as the flagship project.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "A new children's club", "d": "Paralimni.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "New signs along the coastal walkway", "d": "Paralimni.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "Ayios Georgios and Ayia Varvara parks upgraded", "d": "Paralimni.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "A new municipal market", "d": "Deryneia.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "Sotiras road", "d": "Deryneia.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "A new events hall", "d": "Acheritou.", "when": "Reported 2 February 2026", "src": 0 },
+      { "t": "A multi-storey car park for the town centre", "d": "About 300 spaces. Announced as the lead project for 2026.", "when": "Announced 9 February 2026", "src": 1 },
+      { "t": "The coastal walkway, fourth phase", "d": "Announced in the 2026 plan.", "when": "Announced 9 February 2026", "src": 1 },
+      { "t": "One name for the coast: Protaras Riviera", "d": "Protaras, Kapparis, Pernera, Paralimni, Deryneia, Frenaros and Acheritou under one tourism brand.", "when": "Launched 22 May 2026", "src": 2 }
+    ],
+    "sources": [
+      { "t": "Cyprus Mail: Over €10m in public works completed across Paralimni", "u": "https://cyprus-mail.com/2026/02/02/over-e10m-in-public-works-completed-across-paralimni" },
+      { "t": "Kiprinform: Paralimni mayor outlines 2026 project pipeline", "u": "https://www.kiprinform.com/en/cyprus_news/paralimni-mayor-outlines-2026-project-pipeline-led-by-e6-7-million-multi-storey-car-park" },
+      { "t": "Politis: Protaras Riviera unveils new unified tourism branding", "u": "https://en.politis.com.cy/news/1006998/protaras-riviera-development-unveils-new-unified-tourism-branding" },
+      { "t": "Union of Cyprus Municipalities: Ammochostos district", "u": "https://ucm.org.cy/en/municipalities/ammochostos-district/" },
+      { "t": "Wikipedia: Local government reform (Cyprus)", "u": "https://en.wikipedia.org/wiki/Local_government_reform_(Cyprus)" }
+    ],
+    "checked": "7 December 2026"
+  }
+}
