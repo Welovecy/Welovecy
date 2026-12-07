@@ -108,7 +108,7 @@ export function clockText(at: number) {
 export function whenText(at: number, mins: number, lang?: Lang) {
   const d = at - mins;
   if (d <= 0) return tr(lang, "Now");
-  if (d < 60) return tr(lang, "in {n} min", d);
+  if (d < 60) return d === 1 && lang === "el" ? tr(lang, "in 1 min") : tr(lang, "in {n} min", d);
   return at >= 1440 ? `${tr(lang, "Tomorrow")} ${clockText(at)}` : clockText(at);
 }
 

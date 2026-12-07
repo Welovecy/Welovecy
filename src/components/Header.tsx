@@ -15,6 +15,14 @@ const NAV: [string, string][] = [
   ["/around", "Around you"],
 ];
 
+// the Greek pages we have so far: on those, the menu is theirs
+const NAV_EL: [string, string][] = [
+  ["/el/buses", "Λεωφορεία"],
+  ["/el/pharmacies-on-duty/famagusta", "Φαρμακεία"],
+  ["/el/petrol", "Καύσιμα"],
+  ["/el/flights", "Πτήσεις"],
+];
+
 export function Header() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -41,21 +49,24 @@ export function Header() {
     return () => { window.removeEventListener("scroll", on); cancelAnimationFrame(raf); };
   }, []);
   useEffect(() => setHide(false), [path]);
+  const el = path === "/el" || path.startsWith("/el/");
   const cur = (h: string) => (path === h || path.startsWith(h + "/") ? "page" : undefined);
   return (
     <header className="top" data-hide={hide && !open ? "1" : undefined} onFocusCapture={() => setHide(false)}>
       <div className="wrap">
-        <Link className="brand" href="/" aria-label="We Love Cyprus, home">
+        <Link className="brand" href={el ? "/el" : "/"} aria-label="We Love Cyprus, home">
           <Mark />
           We Love Cyprus
         </Link>
         <nav className="mainnav" aria-label="Main">
-          {NAV.map(([h, l]) => (
+          {(el ? NAV_EL : NAV).map(([h, l]) => (
             <Link key={h} href={h} aria-current={cur(h)}>{l}</Link>
           ))}
-          <Link href="/saved" aria-current={cur("/saved")}>
-            Saved{saved.length ? ` (${saved.length})` : ""}
-          </Link>
+          {el ? <Link href="/" hrefLang="en">English</Link> : (
+            <Link href="/saved" aria-current={cur("/saved")}>
+              Saved{saved.length ? ` (${saved.length})` : ""}
+            </Link>
+          )}
         </nav>
         <div className="tools">
           <ThemeToggle />
@@ -73,11 +84,15 @@ export function Header() {
       </div>
       <div className="sheet" id="sheet" hidden={!open}>
         <nav className="wrap" aria-label="Main, mobile">
-          {NAV.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}
-          <Link href="/saved">Saved{saved.length ? ` (${saved.length})` : ""}</Link>
-          <Link href="/buses">Buses</Link>
-          <Link href="/essentials">Essentials</Link>
-          <Link href="/practical">Practical info</Link>
+          {el ? <>{NAV_EL.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/" hrefLang="en">English</Link></> : (
+            <>
+              {NAV.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}
+              <Link href="/saved">Saved{saved.length ? ` (${saved.length})` : ""}</Link>
+              <Link href="/buses">Buses</Link>
+              <Link href="/essentials">Essentials</Link>
+              <Link href="/practical">Practical info</Link>
+            </>
+          )}
         </nav>
       </div>
     </header>

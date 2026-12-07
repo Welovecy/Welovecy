@@ -20,12 +20,12 @@ const TABS: [string, string, keyof typeof I][] = [
 export function TabBar() {
   const path = usePathname();
   const saved = useSaved();
-  const lang: Lang = path.startsWith("/el/") ? "el" : "en";
-  const on = (h: string) => (h === "/" ? path === "/" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
+  const lang: Lang = path === "/el" || path.startsWith("/el/") ? "el" : "en";
+  const on = (h: string) => (h === "/" ? path === "/" || path === "/el" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
   return (
     <nav className="tabbar" aria-label="Quick links">
       {TABS.map(([h, label, icon]) => (
-        <Link key={h} href={h} className="tab" aria-current={on(h) ? "page" : undefined}>
+        <Link key={h} href={h === "/" && lang === "el" ? "/el" : h} className="tab" aria-current={on(h) ? "page" : undefined}>
           <span className="tab-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill={on(h) && icon === "saved" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{I[icon]}</svg>
             {icon === "saved" && saved.length ? <span className="tab-badge">{saved.length > 99 ? "99+" : saved.length}</span> : null}

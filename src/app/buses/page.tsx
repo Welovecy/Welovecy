@@ -1,3 +1,4 @@
+import { LangSwitch } from "@/components/LangSwitch";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ogMeta } from "@/lib/og";
@@ -23,6 +24,7 @@ export default function Buses() {
   return (
     <div className="app-page">
       <AppHead title="Buses" crumbs={[["Home", "/"], ["Buses"]]} />
+      <div className="wrap" style={{ marginTop: 8 }}><LangSwitch to="/el/buses" label="Ελληνικά" set="el" /></div>
       <div className="wrap bus-wrap">
         <BusesNearMe />
 

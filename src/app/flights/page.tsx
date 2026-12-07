@@ -1,3 +1,4 @@
+import { GreekHop, LangSwitch } from "@/components/LangSwitch";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AppHead } from "@/components/Bits";
@@ -13,6 +14,7 @@ export default function Flights() {
   return (
     <>
       <AppHead title="Flights" sub="Larnaca and Paphos, live" crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Flights", "/flights"]]} />
+      <div className="wrap" style={{ marginTop: 8 }}><LangSwitch to="/el/flights" label="Ελληνικά" set="el" /><GreekHop to="/el/flights" /></div>
       <div className="wrap ios ios-col">
         <p className="ios-lead">Is it on time? Find your flight, or the one you&apos;re meeting, at either airport.</p>
         <FlightBoard />

@@ -92,22 +92,22 @@ export function normalise(airport: AirportId, raw: { arrivals?: RawRow[]; depart
   return { airport, at, arrivals, departures, live: [...arrivals, ...departures].some((f) => f.live) };
 }
 
-/** Words for a state, for the page and for Aphrodite. */
-export function stateText(f: Flight, dir: "arr" | "dep"): string {
+/** Words for a state, for the page and for Aphrodite. `say` puts the words into another language (the Greek board). */
+export function stateText(f: Flight, dir: "arr" | "dep", say: (en: string) => string = (x) => x): string {
   const now = f.now ? ` ${f.now}` : "";
   switch (f.state) {
-    case "cancelled": return "Cancelled";
-    case "diverted": return "Diverted";
-    case "landed": return `Landed${now}`;
-    case "departed": return `Departed${now}`;
-    case "enroute": return f.now ? `In the air, due ${f.now}` : "In the air";
-    case "boarding": return "Boarding";
-    case "closed": return "Gate closed";
-    case "checkin": return "Check-in open";
-    case "delayed": return f.now ? `Delayed, now ${f.now}` : "Delayed";
-    case "early": return f.now ? `Early, now ${f.now}` : "Early";
-    case "ontime": return "On time";
-    default: return dir === "arr" ? "Scheduled" : "Scheduled";
+    case "cancelled": return say("Cancelled");
+    case "diverted": return say("Diverted");
+    case "landed": return `${say("Landed")}${now}`;
+    case "departed": return `${say("Departed")}${now}`;
+    case "enroute": return f.now ? `${say("In the air")}, ${say("due")} ${f.now}` : say("In the air");
+    case "boarding": return say("Boarding");
+    case "closed": return say("Gate closed");
+    case "checkin": return say("Check-in open");
+    case "delayed": return f.now ? `${say("Delayed")}, ${say("now")} ${f.now}` : say("Delayed");
+    case "early": return f.now ? `${say("Early")}, ${say("now")} ${f.now}` : say("Early");
+    case "ontime": return say("On time");
+    default: return dir === "arr" ? say("Scheduled") : say("Scheduled");
   }
 }
 

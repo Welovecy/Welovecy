@@ -1,3 +1,4 @@
+import { LangSwitch } from "@/components/LangSwitch";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -21,6 +22,7 @@ export default function Petrol() {
   return (
     <>
       <PageHead title="Fuel prices and stations" lead={`What fuel cost in the latest week, how much the cheapest pump saves you, and the nearest of ${stations.length} stations.`} crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Fuel prices and stations"]]} />
+      <div className="wrap" style={{ marginTop: 8 }}><LangSwitch to="/el/petrol" label="Ελληνικά" set="el" /></div>
       <div className="wrap pad-top">
         <FuelPrices week={week} dayLabel={dayText(week.date)} />
         <div className="fp-more">
