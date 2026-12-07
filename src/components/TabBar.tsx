@@ -11,9 +11,18 @@ const I = {
   around: <><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z" /><circle cx="12" cy="10" r="2.2" /></>,
   saved: <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />,
   search: <><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4-4" /></>,
+  bus: <><rect x="5" y="4" width="14" height="13" rx="2.5" /><path d="M5 11h14M8 20v-3M16 20v-3M8.5 14h.01M15.5 14h.01" /></>,
+  pharm: <path d="M12 5v14M5 12h14" />,
+  fuel: <><path d="M5 20V6a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v14M4 20h11M7.5 8.5h4" /><path d="M14 11h2a1.5 1.5 0 0 1 1.5 1.5V16a1.5 1.5 0 0 0 3 0V9l-2.5-2.5" /></>,
+  plane: <path d="M3 18h18M5 13l4 1 9-5c1.5-.8 2.6.9 1.2 1.9L13 15l-3 5-1.5-.4.5-4-3 .9L4 15z" />,
 };
 const TABS: [string, string, keyof typeof I][] = [
   ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/around", "Around", "around"], ["/saved", "Saved", "saved"], ["/search", "Search", "search"],
+];
+
+// On Greek pages the bar is the Greek pages themselves (the logo is home): every button stays in Greek, and five fit a narrow phone.
+const TABS_EL: [string, string, keyof typeof I][] = [
+  ["/el/buses", "Λεωφορεία", "bus"], ["/el/pharmacies-on-duty/famagusta", "Φαρμακεία", "pharm"], ["/el/petrol", "Καύσιμα", "fuel"], ["/el/flights", "Πτήσεις", "plane"],
 ];
 
 /** Phone-style tab bar, with Aphrodite as its last button. Shown on small screens only; the header menu covers everything else. */
@@ -21,16 +30,17 @@ export function TabBar() {
   const path = usePathname();
   const saved = useSaved();
   const lang: Lang = path === "/el" || path.startsWith("/el/") ? "el" : "en";
-  const on = (h: string) => (h === "/" ? path === "/" || path === "/el" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
+  const onEl = (h: string) => (h === "/el" ? path === "/el" : path.startsWith(h.replace(/\/famagusta$/, "")));
+  const on = (h: string) => (lang === "el" ? onEl(h) : h === "/" ? path === "/" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
   return (
-    <nav className="tabbar" aria-label="Quick links">
-      {TABS.map(([h, label, icon]) => (
-        <Link key={h} href={h === "/" && lang === "el" ? "/el" : h} className="tab" aria-current={on(h) ? "page" : undefined}>
+    <nav className="tabbar" aria-label="Quick links" style={lang === "el" ? { gridTemplateColumns: "repeat(5,1fr)" } : undefined}>
+      {(lang === "el" ? TABS_EL : TABS).map(([h, label, icon]) => (
+        <Link key={h} href={h} className="tab" aria-current={on(h) ? "page" : undefined}>
           <span className="tab-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill={on(h) && icon === "saved" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{I[icon]}</svg>
             {icon === "saved" && saved.length ? <span className="tab-badge">{saved.length > 99 ? "99+" : saved.length}</span> : null}
           </span>
-          <span className="tab-label">{tr(lang, label)}</span>
+          <span className="tab-label">{label}</span>
         </Link>
       ))}
       {/* Aphrodite lives in the bar on phones, so her button never sits on top of a page's own buttons */}

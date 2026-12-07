@@ -2206,3 +2206,6 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 @media (min-width:700px){.rv-now{grid-template-columns:repeat(4,minmax(0,1fr))}.rv-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.rv-guides{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){.rv .rv-sec{margin-top:44px}.rv-rail{grid-auto-columns:240px}.rv-cards{grid-template-columns:repeat(6,minmax(0,1fr))}.rv-guides{grid-template-columns:repeat(3,minmax(0,1fr))}.rv-two{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.rv-tile{transition:none}}
+
+/* Greek flight details: one column, because the Greek labels are longer */
+.fb-more dl.fb-dl-1{grid-template-columns:1fr}

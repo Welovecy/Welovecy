@@ -105,10 +105,10 @@ export function FlightBoard({ first = "LCA", lang }: { first?: AirportId; lang?:
                         <strong>{f.place}</strong>
                         <span>{f.no} · {f.airline}</span>
                       </span>
-                      <span className={`fb-state ${TONE[f.state]}`}>{pill(f, d, T)}</span>
+                      {el && f.state === "scheduled" ? null : <span className={`fb-state ${TONE[f.state]}`}>{pill(f, d, T)}</span>}
                     </summary>
                     <div className="fb-more">
-                      <dl>
+                      <dl className={el ? "fb-dl-1" : undefined}>
                         <div><dt>{T("Scheduled")}</dt><dd>{f.sched}</dd></div>
                         {f.now ? <div><dt>{T(DONE.has(f.state) ? (dir === "arrivals" ? "Landed" : "Left") : "Now expected")}</dt><dd>{f.now}{f.delay && Math.abs(f.delay) >= 5 ? ` (${tr(lang, f.delay > 0 ? "{n} min late" : "{n} min early", Math.abs(f.delay))})` : ""}</dd></div> : null}
                         {f.gate ? <div><dt>{T("Gate")}</dt><dd>{f.gate}</dd></div> : null}

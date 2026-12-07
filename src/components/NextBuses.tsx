@@ -71,8 +71,8 @@ export function NextBuses({ ids, limit = 4, title, note = true, lang, names }: {
                 <span className="nb-right">
                   <span className={`nb-when${d.at + (d.late ?? 0) - clock!.mins < 60 ? " soon" : ""}`}><span key={whenText(d.at + (d.late ?? 0), clock!.mins, lang)} className="t-subtle">{whenText(d.at + (d.late ?? 0), clock!.mins, lang)}</span></span>
                   {d.late !== undefined
-                    ? <span className={`nb-live${d.late >= 3 ? " late" : ""}`}><i aria-hidden="true" />{tr(lang, "Live")} · {lateText(d.late, lang)}</span>
-                    : <span className="nb-live nb-sched">{tr(lang, "Timetable")}</span>}
+                    ? <span className={`nb-live${d.late >= 3 ? " late" : ""}`}><i aria-hidden="true" />{tr(lang, "Live")} · {lang === "el" && Math.abs(d.late) >= 1 ? `${d.late > 0 ? "+" : "−"}${Math.abs(d.late)}′` : lateText(d.late, lang)}</span>
+                    : lang === "el" ? null : <span className="nb-live nb-sched">Timetable</span>}
                 </span>
               </li>
             ))

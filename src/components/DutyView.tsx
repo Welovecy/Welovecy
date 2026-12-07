@@ -29,7 +29,7 @@ export function DutyView({ district }: { district: string }) {
         <div className="duty-hours"><strong>{h.text}</strong><span className="muted">{h.why}</span></div>
         <p className="tag duty-fresh">From the official rota. This page refreshes every 10 minutes.</p>
         {cards.length > 1 ? <DutyMap items={cards} name={D.name} /> : null}
-        <p className="tag" style={{ marginBottom: 18 }}>After 22:00, call the duty pharmacy for an urgent prescription. In an emergency call 112 or 199.</p>
+        <p className="tag" style={{ marginBottom: 18 }}>After closing time, call the duty pharmacy if you need an urgent prescription. In an emergency, call 112 or 199.</p>
         {cards.length ? <DutyCards items={cards} /> : (
           <div className="empty"><p>The official rota for this date hasn&apos;t been published yet. Any pharmacy window shows the duty list, or check the <a href={DUTY_SOURCE} target="_blank" rel="noopener noreferrer">Ministry of Health rota</a>.</p></div>
         )}

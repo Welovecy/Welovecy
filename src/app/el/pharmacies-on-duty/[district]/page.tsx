@@ -60,7 +60,7 @@ export default async function DutyDistrictEl({ params }: P) {
             ))}
           </ol>
         ) : <div className="empty"><p>{T("The official rota for this date hasn't been published yet.")}</p></div>}
-        <p className="tag" style={{ marginTop: 14 }}>{T("After 22:00, call the duty pharmacy for an urgent prescription. In an emergency call 112 or 199.")}</p>
+        <p className="tag" style={{ marginTop: 14 }}>{T("After closing time, call the duty pharmacy if you need an urgent prescription. In an emergency, call 112 or 199.")}</p>
       </section>
       {week.some((w) => w.list) ? (
         <section className="wrap" aria-labelledby="h-week">

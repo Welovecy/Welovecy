@@ -7,8 +7,8 @@ import { tr } from "@/lib/el";
 
 const T = (en: string) => tr("el", en);
 export const metadata: Metadata = {
-  title: "We Love Cyprus στα ελληνικά: λεωφορεία, φαρμακεία, καύσιμα, πτήσεις",
-  description: "Το επόμενο λεωφορείο από τη στάση σας, τα εφημερεύοντα φαρμακεία, οι τιμές καυσίμων και οι πτήσεις σε Λάρνακα και Πάφο, στα ελληνικά.",
+  title: "We Love Cyprus στα ελληνικά: λεωφορεία, φαρμακεία, καύσιμα και πτήσεις",
+  description: "Το επόμενο λεωφορείο από τη στάση σας, τα διημερεύοντα φαρμακεία, οι τιμές καυσίμων και οι πτήσεις σε Λάρνακα και Πάφο, στα ελληνικά.",
   alternates: { canonical: "/el", languages: { en: "/", el: "/el" } },
 };
 const ROWS: [string, string, string, "bus" | "pharmacy" | "fuel" | "info"][] = [

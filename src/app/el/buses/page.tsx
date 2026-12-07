@@ -7,7 +7,7 @@ import { tr } from "@/lib/el";
 
 const T = (en: string) => tr("el", en);
 export const metadata: Metadata = {
-  title: "Λεωφορεία στην Κύπρο: το επόμενο λεωφορείο από τη στάση σας",
+  title: "Λεωφορεία στην Κύπρο: πότε περνά το επόμενο από τη στάση σας;",
   description: "Οι επόμενες αναχωρήσεις από τη στάση σας, με τις επίσημες ώρες και τις καθυστερήσεις όπου τα λεωφορεία στέλνουν τη θέση τους.",
   alternates: { canonical: "/el/buses", languages: { en: "/buses", el: "/el/buses" } },
 };
