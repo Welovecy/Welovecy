@@ -17,7 +17,7 @@ const I = {
   plane: <path d="M3 18h18M5 13l4 1 9-5c1.5-.8 2.6.9 1.2 1.9L13 15l-3 5-1.5-.4.5-4-3 .9L4 15z" />,
 };
 const TABS: [string, string, keyof typeof I][] = [
-  ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/around", "Around", "around"], ["/saved", "Saved", "saved"], ["/search", "Search", "search"],
+  ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/search", "Search", "search"], ["/saved", "Saved", "saved"],
 ];
 
 // On Greek pages the bar is the Greek pages themselves (the logo is home): every button stays in Greek, and five fit a narrow phone.
@@ -25,15 +25,15 @@ const TABS_EL: [string, string, keyof typeof I][] = [
   ["/el/buses", "Λεωφορεία", "bus"], ["/el/pharmacies-on-duty/famagusta", "Φαρμακεία", "pharm"], ["/el/petrol", "Καύσιμα", "fuel"], ["/el/flights", "Πτήσεις", "plane"],
 ];
 
-/** Phone-style tab bar, with Aphrodite as its last button. Shown on small screens only; the header menu covers everything else. */
+/** Phone-style tab bar: five buttons, with Aphrodite as the last. Search holds "around you" too (find a place, or see what is near where you are staying). Shown on small screens only; the header menu covers everything else. */
 export function TabBar() {
   const path = usePathname();
   const saved = useSaved();
   const lang: Lang = path === "/el" || path.startsWith("/el/") ? "el" : "en";
   const onEl = (h: string) => (h === "/el" ? path === "/el" : path.startsWith(h.replace(/\/famagusta$/, "")));
-  const on = (h: string) => (lang === "el" ? onEl(h) : h === "/" ? path === "/" : path === h || path.startsWith(h + "/") || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
+  const on = (h: string) => (lang === "el" ? onEl(h) : h === "/" ? path === "/" : path === h || path.startsWith(h + "/") || (h === "/search" && (path === "/around" || path.startsWith("/around/"))) || (h === "/explore" && /^\/(destinations|places|beaches|must-see|stay|things|buses)/.test(path)));
   return (
-    <nav className="tabbar" aria-label="Quick links" style={lang === "el" ? { gridTemplateColumns: "repeat(5,1fr)" } : undefined}>
+    <nav className="tabbar" aria-label="Quick links">
       {(lang === "el" ? TABS_EL : TABS).map(([h, label, icon]) => (
         <Link key={h} href={h} className="tab" aria-current={on(h) ? "page" : undefined}>
           <span className="tab-icon">

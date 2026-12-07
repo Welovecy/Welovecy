@@ -5,6 +5,7 @@ import { WhereSearch, SearchIcon, RECENT, type Recent } from "./WhereSearch";
 import { KindIcon } from "./KindIcon";
 import { openAphrodite } from "./Ask";
 import type { AroundKind } from "@/lib/types";
+import { setBase, useBase } from "@/lib/store";
 
 const NEARBY: [AroundKind, string, string][] = [
   ["beach", "Beaches", "/beaches"], ["eat", "Eat & drink", "/eat-drink"], ["sight", "Must-see", "/must-see"], ["pharmacy", "Pharmacies", "/pharmacies-on-duty"],
@@ -19,8 +20,27 @@ export function SearchHome() {
   // a search in the link (/search?q=…) opens with it typed in
   useEffect(() => { try { const v = new URLSearchParams(location.search).get("q"); if (v) setInitial(v.slice(0, 80)); } catch {} }, []);
   const clear = () => { try { localStorage.removeItem(RECENT); } catch {} setRecent([]); };
+  const base = useBase();
   const idle = (
     <div className="shome">
+      {/* "Around you" lives here now: the same box finds a place, and this card opens what is near where you are staying */}
+      <section className="around-card" aria-labelledby="h-around">
+        <p className="app-sub">{base ? "Where you're staying" : "Around you"}</p>
+        <h2 id="h-around" className="sheet-h" style={{ marginTop: 0 }}>{base ? base.n : "Where are you staying?"}</h2>
+        <div className="sheet-acts">
+          {base ? (
+            <>
+              <Link className="btn btn-primary" href={base.around}>See what&apos;s around</Link>
+              <button className="btn btn-ghost" type="button" onClick={() => setBase(null)}>Change</button>
+            </>
+          ) : (
+            <>
+              <Link className="btn btn-primary" href="/around">Find my hotel</Link>
+              <Link className="btn btn-ghost" href="/around#h-where">Start from a town</Link>
+            </>
+          )}
+        </div>
+      </section>
       <section aria-labelledby="h-nearby">
         <h2 id="h-nearby" className="sheet-h">Find nearby</h2>
         <div className="nearby-grid">
