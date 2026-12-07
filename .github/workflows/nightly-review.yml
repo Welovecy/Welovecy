@@ -16,9 +16,9 @@ jobs:
         with: { node-version: 22 }
       - name: Browser
         run: |
-          npm init -y >/dev/null
-          npm i --no-save playwright@1.56.1 >/dev/null
-          npx playwright install --with-deps chromium >/dev/null
+          echo '{"private":true}' > package.json
+          npm i --no-save --no-audit --no-fund playwright@1.56.1
+          npx playwright install --with-deps chromium
       - name: Review
         run: node scripts/check/review.cjs || true
       - uses: actions/upload-artifact@v4
