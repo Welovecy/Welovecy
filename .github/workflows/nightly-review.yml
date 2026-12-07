@@ -16,7 +16,7 @@ jobs:
         with: { node-version: 22 }
       - name: Browser
         run: |
-          echo '{"private":true}' > package.json
+          rm -f package-lock.json .npmrc && echo '{"private":true}' > package.json
           npm i --no-save --no-audit --no-fund playwright@1.56.1
           npx playwright install --with-deps chromium
       - name: Review
