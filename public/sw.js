@@ -1,5 +1,5 @@
 /* We Love Cyprus service worker: pages network-first with an offline fallback, static files cache-first. */
-const VERSION = "wlc-v3";
+const VERSION = "wlc-v4";
 /** How long to wait for the network before showing the copy already on the phone. */
 const WAIT = 1500;
 const OFFLINE = "/offline";

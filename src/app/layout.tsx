@@ -49,11 +49,17 @@ export const viewport: Viewport = {
   ],
 };
 
+// After a new release, a page saved on the phone can ask for script files that no longer exist, and the screen
+// goes blank with "Application error". When a script file fails to load, clear the saved copies and load the page
+// fresh, once (the session flag stops a loop if the fault is something else).
+const STALE_SCRIPT = `(function(){function fresh(){try{if(sessionStorage.getItem("wlc-fresh"))return;sessionStorage.setItem("wlc-fresh","1")}catch(e){return}var go=function(){location.reload()};if(window.caches&&caches.keys){caches.keys().then(function(k){return Promise.all(k.map(function(n){return caches.delete(n)}))}).then(go,go)}else go()}window.addEventListener("error",function(e){var t=e&&e.target;if(t&&t.tagName==="SCRIPT"&&/\\/_next\\/static\\//.test(t.src||""))fresh();else if(e&&/ChunkLoadError|Loading chunk|Loading CSS chunk/.test(String(e.message||"")))fresh()},true);window.addEventListener("unhandledrejection",function(e){var r=e&&e.reason;if(r&&/ChunkLoadError|Loading chunk|Failed to fetch dynamically imported module/.test(String(r.name||"")+" "+String(r.message||"")))fresh()});window.addEventListener("load",function(){setTimeout(function(){try{sessionStorage.removeItem("wlc-fresh")}catch(e){}},15000)})})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: STALE_SCRIPT }} />
         <JsonLd data={{
           "@context": "https://schema.org",
           "@graph": [
