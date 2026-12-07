@@ -1,3 +1,4 @@
+import { tr, type Lang } from "./el";
 /** Scheduled departures from the official timetables (public/data/bus/<stop>.json, built by scripts/bus). */
 
 export type StopTimes = {
@@ -104,17 +105,17 @@ export function clockText(at: number) {
 }
 
 /** "Now", "in 6 min", "14:35" or "Tomorrow 06:10". */
-export function whenText(at: number, mins: number) {
+export function whenText(at: number, mins: number, lang?: Lang) {
   const d = at - mins;
-  if (d <= 0) return "Now";
-  if (d < 60) return `in ${d} min`;
-  return at >= 1440 ? `Tomorrow ${clockText(at)}` : clockText(at);
+  if (d <= 0) return tr(lang, "Now");
+  if (d < 60) return tr(lang, "in {n} min", d);
+  return at >= 1440 ? `${tr(lang, "Tomorrow")} ${clockText(at)}` : clockText(at);
 }
 
 /** "on time", "3 min late", "2 min early" */
-export function lateText(late: number) {
-  if (Math.abs(late) < 1) return "on time";
-  return late > 0 ? `${late} min late` : `${-late} min early`;
+export function lateText(late: number, lang?: Lang) {
+  if (Math.abs(late) < 1) return tr(lang, "on time");
+  return late > 0 ? tr(lang, "{n} min late", late) : tr(lang, "{n} min early", -late);
 }
 
 /**

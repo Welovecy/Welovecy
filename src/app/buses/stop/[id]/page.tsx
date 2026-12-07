@@ -10,6 +10,7 @@ import { FromBase } from "@/components/FromBase";
 import { directionsTo } from "@/lib/geo";
 import { NextBuses } from "@/components/NextBuses";
 import { towards } from "@/lib/stopDir";
+import { GreekHop, LangSwitch } from "@/components/LangSwitch";
 
 type P = { params: Promise<{ id: string }> };
 /** 4,800 stops: each page renders on first visit, then stays cached. */
@@ -34,6 +35,8 @@ export default async function BusStopPage({ params }: P) {
           <p className="eyebrow">Bus stop{s.g && s.g !== s.n ? ` · ${s.g}` : ""}</p>
           <h1>{s.n}</h1>
           <p className="stop-dir big">{to || "Last stop: buses end their journey here"}</p>
+          <LangSwitch to={`/el/buses/stop/${s.i}`} label="Ελληνικά" set="el" />
+          <GreekHop to={`/el/buses/stop/${s.i}`} />
           <FromBase ll={s.ll} />
           <div className="actions">
             <a className="btn btn-primary" href={directionsTo(s.ll)} target="_blank" rel="noopener noreferrer">Walking directions</a>
