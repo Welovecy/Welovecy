@@ -7,6 +7,7 @@ import { PageHead } from "@/components/Bits";
 import { DutyView } from "@/components/DutyView";
 import { JsonLd } from "@/components/JsonLd";
 import { absolute } from "@/lib/site";
+import { GreekHop, LangSwitch } from "@/components/LangSwitch";
 
 type P = { params: Promise<{ district: string }> };
 export const dynamicParams = false;
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     // dated, like the searches people make ("duty pharmacy Paphos tonight"); rebuilt every 10 minutes
     title: { absolute: dutyTitle(d.name, fmtDay(cyToday(), { day: "numeric", month: "short" })) },
     description: `Which pharmacies are open tonight in ${d.name}, from the official Ministry of Health rota. Addresses, phone numbers, directions and today's opening hours.`,
-    openGraph: ogMeta(dutyHref(d.id)), alternates: { canonical: dutyHref(d.id) },
+    openGraph: ogMeta(dutyHref(d.id)), alternates: { canonical: dutyHref(d.id), languages: { en: dutyHref(d.id), el: `/el/pharmacies-on-duty/${d.id}` } },
   };
 }
 
@@ -50,6 +51,7 @@ export default async function DutyDistrict({ params }: P) {
           {DISTRICTS.map((x) => <Link key={x.id} className="chip stay-chip" href={dutyHref(x.id)} aria-current={x.id === d.id ? "page" : undefined}>{x.name}</Link>)}
         </div>
       </PageHead>
+      <div className="wrap" style={{ marginTop: 10 }}><LangSwitch to={`/el/pharmacies-on-duty/${d.id}`} label="Ελληνικά" set="el" /><GreekHop to={`/el/pharmacies-on-duty/${d.id}`} /></div>
       <DutyView district={d.id} />
     </>
   );
