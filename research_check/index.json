@@ -39,7 +39,7 @@
   "file": "text/46e4faed0940.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 4388
+  "chars": 4394
  },
  "https://latchicharters.com/": {
   "url": "https://latchicharters.com/",
@@ -184,7 +184,7 @@
   "file": "text/c1bc5ed4958c.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8340
+  "chars": 8332
  },
  "https://www.astronomycyprus.eu/": {
   "url": "https://www.astronomycyprus.eu/",
@@ -231,7 +231,7 @@
   "file": "text/acfdfadb0314.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 2018
+  "chars": 2024
  },
  "https://charter.cy/charters/catamaran": {
   "url": "https://charter.cy/charters/catamaran",
@@ -376,7 +376,9 @@
  "https://www.straphael.com/": {
   "url": "https://www.straphael.com/",
   "file": "text/f0387432ce89.txt",
-  "error": "<HTTPError 503: 'Service Unavailable'>"
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "chars": 6724
  },
  "https://shop.straphael.com/hotel-services/p/day-pass": {
   "url": "https://shop.straphael.com/hotel-services/p/day-pass",
@@ -518,7 +520,7 @@
   "url": "https://cosmicbowlingpaphos.com/",
   "file": "text/7e25256ee1dc.txt",
   "status": 200,
-  "type": "text/html; charset=utf-8",
+  "type": "text/html;charset=utf-8",
   "chars": 5967
  },
  "https://www.cydive.com/": {
@@ -624,7 +626,7 @@
   "file": "text/3c2e690bb135.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8365
+  "chars": 8359
  },
  "https://paphosplayland.com/": {
   "url": "https://paphosplayland.com/",
@@ -910,1099 +912,123 @@
   "type": "text/html;charset=utf-8",
   "chars": 1926
  },
- "render:https://smart-yacht.com.cy/en/trips/private-yacht-charter/": {
-  "url": "https://smart-yacht.com.cy/en/trips/private-yacht-charter/",
-  "file": "text/dc42e8e62c23.txt",
+ "render:https://www.vikla4golf.com": {
+  "url": "https://www.vikla4golf.com",
+  "file": "text/c5a0502ad684.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://smart-yacht.com.cy/_clients/smart-yacht/images/logo.svg",
-   "https://smart-yacht.com.cy/_clients/smart-yacht/images/0FF7DFDE-F8C8-43D7-B46C-5E949EF92B91.jpeg.webp"
+   "https://static.wixstatic.com/media/27dcb9_52aeb00664194c9f8c61188bb09ca920~mv2.jpg/v1/fill/w_1011,h_853,al_t,q_85,enc_avif,quality_auto/27dcb9_52aeb00664194c9f8c61188bb09ca920~mv2.jpg",
+   "https://static.wixstatic.com/media/27dcb9_6d45e3d264a440b2909bf835bc43f2d7~mv2.png/v1/fill/w_79,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/vikla_logo_01_edited.png",
+   "https://static.wixstatic.com/media/27dcb9_617ffc4653f541ffafd4f3005441ab6f~mv2_d_1752_2138_s_2.png/v1/fill/w_81,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_617ffc4653f541ffafd4f3005441ab6f~mv2_d_1752_2138_s_2.png",
+   "https://static.wixstatic.com/media/7daeb9be305f4ffcc3916acaaf5b60d1.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7daeb9be305f4ffcc3916acaaf5b60d1.png",
+   "https://static.wixstatic.com/media/7ed6601248f3e7a786c9917e0f1f1837.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7ed6601248f3e7a786c9917e0f1f1837.png",
+   "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
+   "https://static.wixstatic.com/media/aa15b518717141db9d0fb129b9d51e39.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aa15b518717141db9d0fb129b9d51e39.png"
   ],
   "links": [
-   "tel:+35799837213"
+   "mailto:viklagolfcc@gmail.com",
+   "https://wa.me/35799312798"
   ],
-  "chars": 4956
+  "chars": 226
  },
- "render:https://smart-yacht.com.cy/en/trips/": {
-  "url": "https://smart-yacht.com.cy/en/trips/",
-  "file": "text/38793dcb743d.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://smart-yacht.com.cy/_clients/smart-yacht/images/logo.svg",
-   "https://smart-yacht.com.cy/_clients/smart-yacht/images/FA35DF25-sunset-solo-hd.webp",
-   "https://smart-yacht.com.cy/_site/img/246b820f17-480.webp",
-   "https://smart-yacht.com.cy/_site/img/f1dbb99c96-480.webp",
-   "https://smart-yacht.com.cy/_site/img/317db76710-480.webp",
-   "https://smart-yacht.com.cy/_site/img/aa3b57caa0-480.webp",
-   "https://smart-yacht.com.cy/_site/img/54a1585e70-480.webp",
-   "https://smart-yacht.com.cy/_site/img/6a2c1a25a6-480.webp",
-   "https://smart-yacht.com.cy/_site/img/b21c6e495a-480.webp",
-   "https://smart-yacht.com.cy/_site/img/7bcb94326f-480.webp"
-  ],
-  "links": [
-   "tel:+35799837213"
-  ],
-  "chars": 4966
- },
- "render:https://charter.cy/": {
-  "url": "https://charter.cy/",
-  "file": "text/653bd1da1329.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://charter.cy/assets/hero-sea-QDhK7UW_.jpg",
-   "https://charter.cy/__l5e/assets-v1/ca116b58-1807-46b0-917b-5f82a543a0a6/charter-cy-logo-light.png",
-   "https://charter.cy/__l5e/assets-v1/3e67cc5b-8d99-4053-b2ff-0d7f41fc7bca/perfect-day.jpg",
-   "https://charter.cy/__l5e/assets-v1/c2082078-fe08-4190-8189-a3990772ab70/cat-catamaran.jpg",
-   "https://charter.cy/__l5e/assets-v1/d1cf2435-d96e-43a1-a218-4375442b6b8a/perfect-sailing-yachts.jpg"
-  ],
-  "links": [],
-  "chars": 1944
- },
- "render:https://latchicharters.com/": {
-  "url": "https://latchicharters.com/",
-  "file": "text/a6ef71505b7b.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://latchicharters.com/\nCall log:\n  - navigating to \"https://latchicharters.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://latchisailingcharters.com/": {
-  "url": "https://latchisailingcharters.com/",
-  "file": "text/3db55379fdd4.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-iledbnd.nitrocdn.com/ojiLSOCvIRjPfLfOFRbyoxJNBjCdasCA/assets/images/optimized/rev-d780bd0/latchisailingcharters.com/wp-content/uploads/2025/03/logo-sunnycyprus-blue.png",
-   "https://cdn-iledbnd.nitrocdn.com/ojiLSOCvIRjPfLfOFRbyoxJNBjCdasCA/assets/images/optimized/rev-d780bd0/latchisailingcharters.com/wp-content/uploads/2023/02/bottom_cover_white.png",
-   "https://cdn-iledbnd.nitrocdn.com/ojiLSOCvIRjPfLfOFRbyoxJNBjCdasCA/assets/images/optimized/rev-d780bd0/latchisailingcharters.com/wp-content/plugins/bold-page-builder/img/blank.gif"
-  ],
-  "links": [],
-  "chars": 5294
- },
- "render:https://paphosadventures.com/yacht/": {
-  "url": "https://paphosadventures.com/yacht/",
-  "file": "text/96c83d50afdd.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://paphosadventures.com/images/yacht-usp-cr-yacht.webp?v=1",
-   "https://paphosadventures.com/images/yacht-usp-cr-sunbed.webp?v=1",
-   "https://paphosadventures.com/images/yacht-usp-cr-bar.webp?v=1",
-   "https://paphosadventures.com/images/yacht-usp-cr-coffee.webp?v=1",
-   "https://paphosadventures.com/images/yacht-usp-cr-snorkel.webp?v=1",
-   "https://paphosadventures.com/images/yacht-cr-aerial.webp",
-   "https://paphosadventures.com/images/yacht-cr-bow.webp",
-   "https://paphosadventures.com/images/yacht-cr-cockpit.webp",
-   "https://paphosadventures.com/images/yacht-cr-saloon.webp",
-   "https://paphosadventures.com/images/yacht-cat-cabins.webp",
-   "https://paphosadventures.com/images/yacht-cat-galley.webp",
-   "https://paphosadventures.com/images/yacht-cr-swim.webp",
-   "https://paphosadventures.com/images/yacht-cat-shower.webp",
-   "https://paphosadventures.com/images/yacht-fishing-hero.webp",
-   "https://paphosadventures.com/images/card-akamas.webp"
-  ],
-  "links": [
-   "https://wa.me/35796602991?text=Hi%2C%20I%27d%20like%20to%20book%20a%20private%20yacht%20cruise%20from%20Limassol.",
-   "https://wa.me/35796602991?text=Hi%2C%20I%27d%20like%20to%20book%20a%20private%20yacht%20cruise%20from%20Limassol.%20I%27ll%20give%20the%20details%20in%20chat."
-  ],
-  "chars": 4497
- },
- "render:https://www.paphosseacruises.com/bookings/index.php?ln=en&showAgencyCode=no": {
-  "url": "https://www.paphosseacruises.com/bookings/index.php?ln=en&showAgencyCode=no",
-  "file": "text/b11dbbd41686.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.paphosseacruises.com/bookings/index.php?ln=en&showAgencyCode=no\nCall log:\n  - navigating to \"https://www.paphosseacruises.com/bookings/in"
- },
- "render:https://www.latchiboatcruises.com/": {
-  "url": "https://www.latchiboatcruises.com/",
-  "file": "text/27f12046d961.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.latchiboatcruises.com/\nCall log:\n  - navigating to \"https://www.latchiboatcruises.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.bluediamondlatchi.com/boat-cruises/": {
-  "url": "https://www.bluediamondlatchi.com/boat-cruises/",
-  "file": "text/15d35cb37744.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bluediamondlatchi.com/boat-cruises/\nCall log:\n  - navigating to \"https://www.bluediamondlatchi.com/boat-cruises/\", waiting until \"network"
- },
- "render:https://larnacasealines.com/tours/": {
-  "url": "https://larnacasealines.com/tours/",
-  "file": "text/dfe3a421ad4e.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://larnacasealines.com/wp-content/plugins/cookie-law-info/lite/frontend/images/revisit.svg",
-   "https://larnacasealines.com/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg",
-   "https://larnacasealines.com/wp-content/uploads/2025/06/LARNACA-SEA-LINES2-e1751298629152.png",
-   "https://larnacasealines.com/wp-content/uploads/2025/06/145-10-720x606.jpg",
-   "https://larnacasealines.com/wp-content/uploads/2025/06/1747743415977-scaled-e1749450497769-720x606.jpg",
-   "https://larnacasealines.com/wp-content/uploads/2025/06/145-720x574.jpg",
-   "https://pixel.wp.com/g.gif?v=ext&blog=245355755&post=0&tz=0&srv=larnacasealines.com&arch_results=3&j=1%3A16.3.1&host=larnacasealines.com&ref=&fcp=3706&rand=0.2954125425778049"
-  ],
-  "links": [
-   "tel:+35799663861",
-   "mailto:tania@larnacasealines.com"
-  ],
-  "chars": 1193
- },
- "render:https://paphosglassbottomboat.com/check-availability-make-a-reservation/": {
-  "url": "https://paphosglassbottomboat.com/check-availability-make-a-reservation/",
-  "file": "text/645d8a74e6b3.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://paphosglassbottomboat.com/wp-content/uploads/2026/07/Paphos-Super-Jumbo-St.-Raphael-1-Real-Glass-Bottom-Boat-1536x481.webp",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2025/06/check-availability-button.png",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2026/07/paphos-glass-bottom-boat-2-90-minutes-300x175.webp",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2026/07/Your-paragraph-text-1-300x56.webp",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2026/07/super-slide-paphos-glass-bottom-boat-1-300x169.webp",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2026/07/Sun-set-Cruise-Paphos-Cyprus-300x169.webp",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2022/12/WhatsApp-Logo35d54a-35d54a-scaled-e1783688394724-150x150.png",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2025/06/00e5d6e9fc16bd1a90d709a76ec11c9e-150x150.png",
-   "https://paphosglassbottomboat.com/wp-content/uploads/2023/10/Super-Jumbo-St.-Raphael-Glass-Bottom-Boat-Paphos-Cyprus-scaled-e1697278075786-1x1.jpg"
-  ],
-  "links": [
-   "tel://0035799404193",
-   "mailto:info@paphosglassbottomboat.com"
-  ],
-  "chars": 1103
- },
- "render:https://limassol.crowneplaza.com/experience/spa-wellness/": {
-  "url": "https://limassol.crowneplaza.com/experience/spa-wellness/",
-  "file": "text/e482dd91710a.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://limassol.crowneplaza.com/wp-content/uploads/2025/08/CP-logo-BLACK-2025-landscape.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Relax-by-pool.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-pool-membership.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Spa.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/03/spa-indoor-facilities.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/04/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Sauna.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/03/spa-Outdoor-Facilties.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/03/spa-gym.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2023/07/Crowne-Plaza-Limassol-Hotel-Gym-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/03/spa-treatment.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2023/04/Crowne-Plaza-Limassol-Hotel-In-Cyprus-Seafront-Jogging-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Cyprus-Beach-Holiday-Offers-Crowne-Plaza-Limassol-Hotel.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Romantic-Getaway-1.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Summer-Adventures.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/04/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-Summer-Holiday.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/04/Crowne-Plaza-Limassol-Hotel-Cyprus-Black-Friday-Sale-2020.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/04/Crowne-Plaza-Limassol-Beach-Hotel-Cyprus-summer-holidays.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Limassol-Spa-Crowne-Plaza-Limassol-Hotel-1024x673.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/CP-logo-white-2025-landscape.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/Best-Price-1.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/ihgor-brand-bar-2026-neg-rgb-horz-en-1536x301.png"
-  ],
-  "links": [
-   "tel:+35725851515",
-   "mailto:reservations@cplimassol.com"
-  ],
-  "chars": 5140
- },
- "render:https://limassol.crowneplaza.com/offers/": {
-  "url": "https://limassol.crowneplaza.com/offers/",
-  "file": "text/192c8cc82412.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://limassol.crowneplaza.com/wp-content/uploads/2025/08/CP-logo-BLACK-2025-landscape.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/mother-with-baby-daughter-dacorating-christmas-tree-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/La-brezza-xmas-terrace-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/shirish4ss-christmas-9948325-1024x717.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/Crowne-plaza-limassol-festive-offers-1024x576.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/Cozy-Holiday-Hug-by-the-Seaside-Tree_edited-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/gift-vouchers-day-pass-1024x682.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Untitled-1.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/05/Cyprus-Romantic-Getaway-Offers-Crowne-Plaza-Limassol-Hotel.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2026/07/couple-on-terrace-summerphoto3-2-1024x683.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/06/Untitled-1-min-1024x683.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/10/Crowne-Plaza-Limassol-Hotel-Quick-Spa-Limassol-12-1024x576.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/10/Crowne-Plaza-Limassol-Hotel-Quick-Spa-Limassol-14-1024x576.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/04/Crowne-Plaza-Limassol-Hotel-Healthy-Breakfast-Options.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2025/12/pressfoto-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2025/09/Crowne-Plaza-Limassol-Hotel-Hens-Weekend.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2022/08/Crowne-Plaza-Limassol-Family-Fun-Day-Pass-1024x683.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2024/06/summer-pool-concept-with-couple-from-FREEPIK-low-cropped.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2025/09/Crowne-Plaza-Limassol-Hotel-Hens-Stays-1.jpg",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/CP-logo-white-2025-landscape.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/Best-Price-1.png",
-   "https://limassol.crowneplaza.com/wp-content/uploads/2021/02/ihgor-brand-bar-2026-neg-rgb-horz-en-1536x301.png"
-  ],
-  "links": [
-   "tel:+35725851515",
-   "mailto:reservations@cplimassol.com"
-  ],
-  "chars": 4497
- },
- "render:https://www.capstgeorges.com/spa-day-and-packages/": {
-  "url": "https://www.capstgeorges.com/spa-day-and-packages/",
-  "file": "text/7d5832786d8b.txt",
+ "render:https://www.vikla4golf.com/the-course": {
+  "url": "https://www.vikla4golf.com/the-course",
+  "file": "text/16791dc03c71.txt",
   "rendered": true,
   "status": 404,
-  "imgs": [
-   "https://www.capstgeorges.com/wp-content/uploads/2022/09/404-1440x810.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/04/facebook.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/04/instagram.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/04/linkedin.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/12/youtbe.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-28.png",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/vir_logo_preferred_int_color_rgb.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-2.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/10/img-20261005-wa0004.jpg",
-   "https://cm.g.doubleclick.net/pixel?google_cm=true&google_hm=MjIzYTg0NGYtNzJmZC00YTEzLTk3MWYtMjA3M2I3ZWEyZDlh&google_nid=sojern_dmp&sjrn_id=vV2sXRzfiqv-_igYweby4BpUIoEu-jDaEBthHjRfv_BKvwJZr6JODy6i2-TgHxtC&sjrn_lbid=f0c1cf712ea02a947f38b67c06d69bd3&sjrn_src=1&sjrn_ts=1796668658",
-   "https://ib.adnxs.com/getuid?https://pixel.sojern.com/idsync/apn?a=1&consent=1&id=$UID&sjrn_id=vV2sXRzfiqv-_igYweby4BpUIoEu-jDaEBthHjRfv_BKvwJZr6JODy6i2-TgHxtC&sjrn_lbid=f0c1cf712ea02a947f38b67c06d69bd3&sjrn_src=1&sjrn_ts=1796668658",
-   "https://match.adsrvr.org/track/cmf/generic?gdpr=0&ttd_passthrough=sjrn_id%3D223a844f-72fd-4a13-971f-2073b7ea2d9a%26sjrn_lbid%3Df0c1cf712ea02a947f38b67c06d69bd3%26sjrn_src%3D1%26sjrn_ts%3D1796668658&ttd_pid=90g73w4&ttd_tpi=1",
-   "https://c1.adform.net/serving/cookie/match?cid=223a844f-72fd-4a13-971f-2073b7ea2d9a&party=1296&sjrn_lbid=f0c1cf712ea02a947f38b67c06d69bd3&sjrn_src=1&sjrn_ts=1796668658",
-   "https://ad.doubleclick.net/ddm/activity/src=12680455;type=track0;cat=capst0;qty=1;cost=0;u1=;u4=;u5=;u10=;u11=;u12=;u13=;u14=;u16=;u19=;u20=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;npa=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ord=UNKNOWN",
-   "https://insight.adsrvr.org/track/pxl/?adv=dc0argc&ct=0%3A5i3hpj0&fmt=3",
-   "https://ib.adnxs.com/px?consent=1&id=1757422&t=1",
-   "https://ib.adnxs.com/seg?add=36493525&consent=1&t=1",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=4774a564-89c0-4664-b5c2-f17b80cea56a&bo=1&sid=47b130e0f26d11f1b144895e57e8daa5&vid=47b141b0f26d11f19373870206889d0d&vids=1&msclkid=N&pi=0&lg=en-US@posix&sw=1280&sh=900&sc=24&nwd=1&tl=Page%20not%20found%20%7C%20Cap%20St%20Georges&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa-day-and-packages%2F&r=&lt=2037&evt=pageLoad&sv=2&cdb=AQAQ&rn=212499",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=4774a564-89c0-4664-b5c2-f17b80cea56a&bo=2&sid=47b130e0f26d11f1b144895e57e8daa5&vid=47b141b0f26d11f19373870206889d0d&vids=0&msclkid=N&ec=TRACKING&ea=TRACKING&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa-day-and-packages%2F&sw=1280&sh=900&sc=24&nwd=1&evt=custom&cdb=AQAQ&rn=583129"
-  ],
-  "links": [
-   "tel:+357 2600 0000",
-   "mailto:enquiries@capstgeorges.com"
-  ],
-  "chars": 669
- },
- "render:https://www.pendeliresort.com/Main.aspx?Module=NewsItem&NewsId=3122&PageId=4084&id=NewsPetitpalais": {
-  "url": "https://www.pendeliresort.com/Main.aspx?Module=NewsItem&NewsId=3122&PageId=4084&id=NewsPetitpalais",
-  "file": "text/641f93e3986d.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://www.pendeliresort.com/Resources/PageImages/pendeli-resort/promotions/festive-promo-2025.jpg",
-   "https://www.pendeliresort.com/Content/img/icons/x.svg",
-   "https://www.pendeliresort.com/Resources/Images/pendeli-logo-white.svg",
-   "https://www.pendeliresort.com/Resources/NewsImages/pendeli-resort/Pocket-Spa-1.webp",
-   "https://www.pendeliresort.com/Resources/NewsImages/pendeli-resort/Pocket-Spa-2.webp",
-   "https://www.pendeliresort.com/resources/files/icons/location-bk-w.png",
-   "https://www.pendeliresort.com/resources/files/icons/telephone-w.png",
-   "https://www.pendeliresort.com/resources/files/icons/mail-w.png",
-   "https://www.pendeliresort.com/resources/files/icons/facebook.png",
-   "https://www.pendeliresort.com/resources/files/icons/instagram.png",
-   "https://www.pendeliresort.com/resources/files/icons/linkedin.png"
-  ],
-  "links": [
-   "tel:+35725550044",
-   "tel:+357 25550044",
-   "mailto:info@pendeliresort.com"
-  ],
-  "chars": 2142
- },
- "render:https://earthspa.com.cy/packages/": {
-  "url": "https://earthspa.com.cy/packages/",
-  "file": "text/108792584165.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://earthspa.com.cy/wp-content/uploads/2019/07/earth-spa-logo.png",
-   "https://earthspa.com.cy/wp-content/uploads/2019/07/earth-spa-logo-inline-1024x354.png"
-  ],
+  "imgs": [],
   "links": [],
-  "chars": 1241
+  "chars": 67
  },
- "render:https://althaea.paphosspa.com/": {
-  "url": "https://althaea.paphosspa.com/",
-  "file": "text/116e3822fe84.txt",
+ "render:https://www.vikla4golf.com/about-us": {
+  "url": "https://www.vikla4golf.com/about-us",
+  "file": "text/6dca262f3a55.txt",
   "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://althaea.paphosspa.com/althaea-logo.svg",
-   "https://althaea.paphosspa.com/_next/image?url=%2Fimages%2Fspa-reception.jpg&w=1920&q=75&dpl=dpl_2q25CYM82cZQkZPLzXpy9yLn1wjs",
-   "https://althaea.paphosspa.com/_next/image?url=%2Fimages%2Fphilosophy-spa.jpg&w=750&q=75&dpl=dpl_2q25CYM82cZQkZPLzXpy9yLn1wjs",
-   "https://althaea.paphosspa.com/_next/image?url=%2Fimages%2Fwellness-atmosphere.jpg&w=3840&q=75&dpl=dpl_2q25CYM82cZQkZPLzXpy9yLn1wjs"
-  ],
-  "links": [
-   "tel:+35799005436",
-   "mailto:althaea.paphosspa@gmail.com"
-  ],
-  "chars": 6269
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/about-us\", waiting until \"networkidle\"\n"
  },
- "render:https://www.medbeach.com/offers/mediterranean-spa/": {
-  "url": "https://www.medbeach.com/offers/mediterranean-spa/",
-  "file": "text/0067d7616189.txt",
+ "render:https://www.vikla4golf.com/about": {
+  "url": "https://www.vikla4golf.com/about",
+  "file": "text/a42a2ea30432.txt",
   "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.medbeach.com/favicon.ico"
-  ],
+  "status": 404,
+  "imgs": [],
   "links": [],
-  "chars": 264
+  "chars": 67
  },
- "render:https://onestepfurther.cy/explore-cyprus/": {
-  "url": "https://onestepfurther.cy/explore-cyprus/",
-  "file": "text/52e7d8669480.txt",
+ "render:https://www.vikla4golf.com/to-find-us": {
+  "url": "https://www.vikla4golf.com/to-find-us",
+  "file": "text/bd971d982ea9.txt",
   "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://onestepfurther.com.cy/wp-content/uploads/2022/07/logos_One-Step-Further-logo-2022.svg",
-   "https://onestepfurther.com.cy/wp-content/uploads/2023/06/climb_logo.svg",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/842281835_18338570452279328_754544614074442136_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d-4f1EpunawQ7kNvwFgwMC4&_nc_oc=AdrLMdau17NBci5bza-v5u1k4G7VgHJvznbjdzjYDi91lTw9wBUmex2rOwVBSLSveI5qSIR43OAermk3trbvFif5&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=42-VzAwopjJoKADoFWlAIg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVvsAbtZfVB4Buy8EEoQty6xzw78Nx-WOQX1XDbmoAwVg&oe=6B1C5A21",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/813841789_18334800553279328_4609209951892116740_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=N3Xls5faNUcQ7kNvwH48wBY&_nc_oc=AdozocOpmKUp9gXQpZFMFOdfD1ZMpF5e_lxfT4RAu-Bdm6vu8rB35uEPu-kFNyBAXs1Yc8b3jobNVE5Q9Fc2KtQB&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=42-VzAwopjJoKADoFWlAIg&_nc_tpa=Q5bMBQJQMfYJLiJBT1c3CF_h8Zl9aCf8pj84qJig4gp8t8KMr88chQ8aVtwPQB_XP-YZyzYJtdveHli3&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUxJebIUTYYCdUGc5sdj6XhsilhBzdcd7F0SqLelJn4gQ&oe=6B1C6E7A",
-   "https://scontent-ams2-1.cdninstagram.com/v/t39.30808-6/797783814_1861596661866671_1190564564118340839_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=P7vkjPG6-tAQ7kNvwHT7F-3&_nc_oc=Adpg4xHAiqVGbppQf29LHhe89tQMIFV3kYiTYPuonBfCm2vy2dIrGzd5rWkebrrZvpSRI0B9NSZdkH_J3bbaApT5&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=42-VzAwopjJoKADoFWlAIg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU_CkBalgTov7FJG9IKeE5Y6GTzBc7AU7_HBDkXEr7x4Q&oe=6B1C476B",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/773895926_18329562544279328_1876467747545544090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AfMT0uBHwEEQ7kNvwH4dDCu&_nc_oc=AdqveA7sfKeUxTnw-zhZFSxUpNCZUc-LaYrqpf4-QBQBcdcnoYZSkqbOZJd8T1R_lJ7KwdJirMpU3C2kGLC6P0lB&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=42-VzAwopjJoKADoFWlAIg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWWn7kNsupH7b45jRl40Nd53YhLE1PIUZZCwpU_r2Qqzg&oe=6B1C3F53",
-   "https://onestepfurther.com.cy/wp-content/uploads/2023/06/rappel_logo.svg",
-   "https://onestepfurther.com.cy/wp-content/uploads/2023/06/climb_and_rapel_logo.svg",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/655157925_18143683645490497_7706055071392012309_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yyq3FZGGcsgQ7kNvwFbABl5&_nc_oc=AdozbTZ-8arOhw-GkTtMmhEcJDO_QC6MuiMShMaco4IQiXUevP3OROQ7NjKkKbD7g0iWDZSpasdmaYfX_O-J4FLi&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QfVrTjf-S7U5iVOVoFur_g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX-ZbcIaT9bMLohOeNPC8sa583WsyTgXwHE_5EzmuDHSw&oe=6B1C3C6F",
-   "https://scontent-ams4-1.cdninstagram.com/v/t39.30808-6/481172163_1378330093526666_6444202461008842388_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2rDVO6An1gYQ7kNvwHfeSdc&_nc_oc=AdouwZyqkh8aqU10Cjgaofx22xPF1urJeiuKFIShtCUQsdCBtR-WJKcc3Hg3PB-aP2bes57IHGu2OqZDPVgek_uY&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=RHPgL2OY4iC1rpeOANaYDQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU6D5eJCEzz-F8ZDv2Y1EMKBWiLfpwjyYFYU0jgP3mY9g&oe=6B1C3EED",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/650556326_18055980119460651_1863555163967717571_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XCmSLlV7snwQ7kNvwFhfG5u&_nc_oc=AdpKBhRUWA1f11coG2obgpx05C-O8wxgn7JqLhHsgnqSKX1wOr4Fh075_-uvjb4_U86jWZ_ZoQXiML6cs8hcxris&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0wqSWT7DlvRjb_AAAGFG_g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXERr6NP49bQo1qmdnRyqjgSA6HYAgn_xXEHA9idwu2xA&oe=6B1C5DC3",
-   "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/651580418_18108749170760327_468689394314784655_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1XghaYEFaxEQ7kNvwFYGT_V&_nc_oc=AdopmCcfXjnqt9UwPZum7CEtK-_vLue_S6uetuaLoEdhuIDUhh-6ZjTq_d0-vb9MYqfrQsZeRHtoXR8ip8ev9mzz&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0wqSWT7DlvRjb_AAAGFG_g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWcJ022GSit5VPMLc5YRBgTRqhc_akuW5EOCobRGZUtlw&oe=6B1C3B1D",
-   "https://onestepfurther.com.cy/wp-content/uploads/2023/06/hike_logo.svg",
-   "https://onestepfurther.com.cy/wp-content/uploads/2023/06/orienteering.svg",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/650861412_18005585066849379_7407146847111714582_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jq0ldmVpnOYQ7kNvwFGCOjh&_nc_oc=AdrkJ7cN_nv7uhR3uL8mYHLsmroeh52YMkE8DcjJUsaNRo43eN8vVjVQP3GlzPyugKWKgzUzqu13RgugTBM6IxgM&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=OYW-YDANhQWjIcLKlrJTUA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVmWHCPCXJfZMoI_mYYsVmH9CS9JMycEu4E_wgQwdsdPg&oe=6B1C6C61",
-   "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/649985198_18056897309682212_4418389620153058454_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IA18rCD_YFoQ7kNvwG3iPkn&_nc_oc=AdpFg7smBRzjwI5NVrHr2xdOX_Zy5pKY-cfFuUWAma1REk8-k5fvc7OrDIGhkUnmnzQmwqoFSf8W8YUlITXd6d8_&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7-r9cSBE5kHu1pGYTkkY1A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXtuTKb8a5vmTbBv0VzZFHeqnllM8h5JSZdt3vDIWmWOQ&oe=6B1C6980",
-   "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/656611619_18156004462447947_6712295503506263160_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CFNbUV8mNmsQ7kNvwG2qaxe&_nc_oc=Adp2hpqprZiVlEWB-d2AoQdC19UFsCgPbhMCELIQbpD2MWCtDKwWH19O22BMbUPHS41VEdZAtQxTUARQjl_topaV&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7-r9cSBE5kHu1pGYTkkY1A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUTOnCH4KM23CRvVOiUaNDTC2IQIHeWzdTY_OR2jvGU7Q&oe=6B1C587D",
-   "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/656240097_18383352226083735_7106787952636256442_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VY2cvxZtxiQQ7kNvwF9q6bW&_nc_oc=AdrMauIfNde-M2c8rocrTEbVk3n43dZwB7JKMydL-tGxZtRVuMO8bBobg5DGI5zbrmEIUFHqa3Fs2RiTP1ZIvTFk&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ZFlp0tPSSi7k0gy7jtQk-g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUrksJrk_mT_0eA-P3VPEeXyrWkxaixdUqlOLs8TQN6mQ&oe=6B1C7355",
-   "https://onestepfurther.cy/explore-cyprus/"
-  ],
-  "links": [
-   "tel:+35722254612",
-   "tel:+357%2022254612"
-  ],
-  "chars": 3327
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/to-find-us\", waiting until \"networkidle\"\n"
  },
- "render:https://machairasadventures.com/activities/": {
-  "url": "https://machairasadventures.com/activities/",
-  "file": "text/9df5b59478a9.txt",
+ "render:https://www.vikla4golf.com/green-fees": {
+  "url": "https://www.vikla4golf.com/green-fees",
+  "file": "text/f86c8ba3fa98.txt",
   "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Logo.svg",
-   "https://machairasadventures.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Default.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Variant4.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Variant2.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Variant3.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/saf.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/mountain.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/BERGAMONT-E-REVOX-SPORT-1490x1536.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/BERGAMONT-E-REVOX-FS-150-EXPERT.png",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/ADRIATICA-RAYON-29.png",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/macharas-climbing.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/hiking-1.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/archery-1.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/trekking-1.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/rating-custom.svg",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/canyoning-1.webp",
-   "https://machairasadventures.com/wp-content/uploads/2025/11/Frame-93.png",
-   "https://machairasadventures.com/wp-content/uploads/2025/11/Frame-94.png",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/EN_Funded_by_the_European_Union_RGB_NEG-1024x245.png",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/CYpros-to-aurio-logo-eng-1024x345.jpg",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/Logo-white.svg",
-   "https://machairasadventures.com/wp-content/uploads/2025/07/footer-divider.svg"
-  ],
-  "links": [
-   "mailto:machairas@cytanet.com.cy",
-   "tel:+35722511711",
-   "https://wa.me/+35799755288"
-  ],
-  "chars": 1493
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/green-fees\", waiting until \"networkidle\"\n"
  },
- "render:https://climbing-cyprus.com/en/activities": {
-  "url": "https://climbing-cyprus.com/en/activities",
-  "file": "text/4f94688ec987.txt",
+ "render:https://www.vikla4golf.com/club-house": {
+  "url": "https://www.vikla4golf.com/club-house",
+  "file": "text/1029d750a573.txt",
   "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://climbing-cyprus.com/pics/climbing-cyprus-logo.webp",
-   "https://climbing-cyprus.com/pics/Galerry/climb22.webp",
-   "https://climbing-cyprus.com/pics/Galerry/climb1.webp",
-   "https://climbing-cyprus.com/pics/Galerry/young-climbers-cyprus-2026-08-31.webp",
-   "https://climbing-cyprus.com/pics/Galerry/family-climbing-cyprus-2026-08-15.webp",
-   "https://climbing-cyprus.com/pics/Galerry/yotam-climbing-cyprus-2026-08-18.webp",
-   "https://climbing-cyprus.com/pics/Galerry/ineia-climbing-2026-08-03.webp",
-   "https://climbing-cyprus.com/pics/Galerry/506063081_10238094923733485_799602026524901628_n.webp",
-   "https://climbing-cyprus.com/pics/Galerry/rapelling.webp",
-   "https://climbing-cyprus.com/pics/Galerry/rapell2.webp"
-  ],
-  "links": [
-   "https://wa.me/972504443328?text=Hi%2C%20I%E2%80%99m%20interested%20in%20climbing%20activities%20in%20Cyprus"
-  ],
-  "chars": 3336
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/club-house\", waiting until \"networkidle\"\n"
  },
- "render:https://adventuremountainpark.com/en/pages/page/climb-hike-cyprus": {
-  "url": "https://adventuremountainpark.com/en/pages/page/climb-hike-cyprus",
-  "file": "text/1bd8cd5c4fc0.txt",
+ "render:https://www.vikla4golf.com/contact-us": {
+  "url": "https://www.vikla4golf.com/contact-us",
+  "file": "text/bfacb14e93c3.txt",
   "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://adventuremountainpark.com/assets/themes/monolit/images/logo.svg",
-   "https://adventuremountainpark.com/files/eea244ec-4914-42bb-a66e-3900e8e777c7-andreas-rossidis-jenny-schauroth-madari-mountain.jpg"
-  ],
-  "links": [
-   "tel:+35797772177",
-   "tel:+35799674126",
-   "mailto:info@adventuremountainpark.com"
-  ],
-  "chars": 2101
- },
- "render:https://www.adventuremountainpark.com/": {
-  "url": "https://www.adventuremountainpark.com/",
-  "file": "text/305dc7f3247d.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.adventuremountainpark.com/assets/themes/monolit/images/logo.svg",
-   "https://www.adventuremountainpark.com/files/200cb1b0-7ae3-43d1-8b2c-572d52debd06-home-slider-photo-01.jpg",
-   "https://www.adventuremountainpark.com/files/9293c2cd-f30e-4a10-946f-536358bf17f5-home-slider-photo-02.jpg",
-   "https://www.adventuremountainpark.com/files/11a49532-0f56-49b6-aaa3-b5bb3ff1708c-home-slider-photo-03.jpg",
-   "https://www.adventuremountainpark.com/files/7fb92812-5210-4c97-8332-d071bf76b6cf-outdoor.jpg",
-   "https://www.adventuremountainpark.com/files/059fde8c-b95f-47d2-b6fd-f386ecf8fcf1-adventure_mountain_park-corporate-events-main.jpg",
-   "https://www.adventuremountainpark.com/files/d533258f-969c-42a0-b886-13cefab67ac8-camp.jpg",
-   "https://www.adventuremountainpark.com/files/b234d2cc-833d-4a16-8a1b-4ca612a0944a-restaurant.jpg",
-   "https://www.adventuremountainpark.com/files/5dac52ee-73f5-45b8-885e-2f0e6c2a1c74-george.jpg",
-   "https://www.adventuremountainpark.com/files/d3d2be58-1438-4d45-889f-c50b32fb808d-giota-bw.jpg",
-   "https://www.adventuremountainpark.com/files/e762a333-1c2e-4ca5-979d-04edd3478153-andreas-bw.jpg",
-   "https://www.adventuremountainpark.com/files/e7114e24-769e-4cf9-ac3e-f15297091083-kyriakos-bw.jpg",
-   "https://www.adventuremountainpark.com/files/902e58ce-18f9-4927-b7c9-20dfbb06810d-jenny.jpg",
-   "https://www.adventuremountainpark.com/files/85b5f384-377e-4acc-9e14-0765cecc5f5c-activity-paintball.jpg",
-   "https://www.adventuremountainpark.com/files/c2bcf374-90d3-4009-81d3-b94cfea344b8-rock-climbing.jpg",
-   "https://www.adventuremountainpark.com/files/1279a86e-bd61-4e30-aedd-a6518138d286-archery.jpg",
-   "https://c.basemaps.cartocdn.com/dark_all/10/605/405.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/606/405.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/605/404.png",
-   "https://c.basemaps.cartocdn.com/dark_all/10/606/404.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/605/406.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/606/406.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/604/405.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/607/405.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/604/404.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/607/404.png",
-   "https://c.basemaps.cartocdn.com/dark_all/10/604/406.png",
-   "https://c.basemaps.cartocdn.com/dark_all/10/607/406.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/603/405.png",
-   "https://c.basemaps.cartocdn.com/dark_all/10/608/405.png",
-   "https://c.basemaps.cartocdn.com/dark_all/10/603/404.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/608/404.png",
-   "https://b.basemaps.cartocdn.com/dark_all/10/603/406.png",
-   "https://a.basemaps.cartocdn.com/dark_all/10/608/406.png",
-   "https://www.adventuremountainpark.com/assets/themes/monolit/images/marker.png",
-   "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/intuit-mc-rewards-text-dark.svg"
-  ],
-  "links": [
-   "tel:+35797772177",
-   "tel:+35799674126",
-   "mailto:info@adventuremountainpark.com"
-  ],
-  "chars": 7019
- },
- "render:https://www.themakersspace.eu/": {
-  "url": "https://www.themakersspace.eu/",
-  "file": "text/065d3a965504.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/TMS-Logo-Simple.jpg",
-   "https://i0.wp.com/egr.usg.mybluehost.me/website_9af2acac/wp-content/uploads/2025/05/Chandelier-Light-with-hand-5.jpg?fit=602%2C802&ssl=1",
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/Logo-Simple-1.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/Gallery-Entrance.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/Gallery-Door.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/IMG_20240501_111437-768x346.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2025/05/TMS-The-Journey-to-Fame-1024x227.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/Glaye-Test-Tiles.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/Handbuilding-Reveal-3.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/WIP-in-Studio.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/Handbuilding-Students-Reveal.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/Glaye-Brushes-Top-Shot.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/Studio-Potters.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2024/11/IMG_20240611_195153-edited-1024x576.jpg",
-   "https://www.themakersspace.eu//wp-content/uploads/2025/05/Gallery-Exhibition-General.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/wpconsent/thumbnails/google-maps-e983e4a27131cfe2c7cb754367f04d81.jpg"
-  ],
-  "links": [
-   "https://wa.me/35796894368?text=Hi! I'd like some more information on your Pottery Activities please....",
-   "https://wa.me/35796894368?text=Hi! I'd like some information on your Pottery Courses please...",
-   "https://wa.me/35796894368?text=Hi! I'd like some more information on Studio Memberships please..",
-   "https://wa.me/35796894368?text=Hi! I'd like to visit The Makers Space....",
-   "mailto:info@themakersspace.eu",
-   "https://wa.me/35796894367?text=Hello!%20I%20would%20like%20more%20info%20about%20The%20Makers%20Space"
-  ],
-  "chars": 5524
+  "status": 404,
+  "imgs": [],
+  "links": [],
+  "chars": 67
  },
  "render:https://www.lembapottery.com/": {
   "url": "https://www.lembapottery.com/",
   "file": "text/bbae3e3f7e9c.txt",
   "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.lembapottery.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://diatehnon.com/ceramics/": {
-  "url": "https://diatehnon.com/ceramics/",
-  "file": "text/8e286ad62467.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://diatehnon.com/ceramics/\nCall log:\n  - navigating to \"https://diatehnon.com/ceramics/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.avgoustinospottery.com/": {
-  "url": "https://www.avgoustinospottery.com/",
-  "file": "text/e4ee64aa0a8a.txt",
-  "rendered": true,
-  "status": 401,
-  "imgs": [],
-  "links": [],
-  "chars": 83
- },
- "render:https://tastecyprus.com/en/place/savvas-pottery-workshop-yeroskipou-paphos": {
-  "url": "https://tastecyprus.com/en/place/savvas-pottery-workshop-yeroskipou-paphos",
-  "file": "text/f97987efcf96.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://tastecyprus.com/en/place/savvas-pottery-workshop-yeroskipou-paphos\nCall log:\n  - navigating to \"https://tastecyprus.com/en/place/savvas-pottery-"
- },
- "render:https://www.cyprustours.eu/location/culture-tours": {
-  "url": "https://www.cyprustours.eu/location/culture-tours",
-  "file": "text/60e711f84650.txt",
-  "rendered": true,
   "status": 200,
   "imgs": [
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce62154dc88b1f94_arrowhead-right-icon-dark-light.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce621561718b1fa8_arrowhead-right-icon-dark001.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce62157d538b1f9b_Dark-instagram.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce6215a9d28b1f85_dark-facebook-f.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce6215c2588b1f96_map-pin-icon-dark.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/640f2620a48caf0580ca07a0_811ee184d5c508b4c8e71cc0f867bb7c-scaled.webp",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce621539588b1f8c_covilla-facebook-f.svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce6215d7e68b1f7e_arrow-left(24x24)%402x%20(1).svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/60819295ce62153de18b1f7d_arrow-right(24x24)%402x%20(1).svg",
-   "https://cdn.prod.website-files.com/60819294ce621529e98b1f2e/67efdce65108ff164410fa99_visitcyprus-logo.png"
+   "https://static.wixstatic.com/media/442933_cd373b60e78d49f8ac7f933c52f1b897~mv2.png/v1/fill/w_106,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lembapottery-logo.png",
+   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+   "https://static.wixstatic.com/media/390db90c2cec42d58bd3203fc21fe12e.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/390db90c2cec42d58bd3203fc21fe12e.png",
+   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+   "https://static.wixstatic.com/media/11062b_2649d5ef183d4a339e75861c7bad8214f000.jpg/v1/fill/w_1280,h_592,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_2649d5ef183d4a339e75861c7bad8214f000.jpg",
+   "https://static.wixstatic.com/media/831b81_3bb5e46348704f278a8ba9f30ab3465b~mv2.jpg/v1/fill/w_490,h_431,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/831b81_3bb5e46348704f278a8ba9f30ab3465b~mv2.jpg",
+   "https://static.wixstatic.com/media/442933_a34f93467efb4765a288da952d7c668d~mv2.jpg/v1/fill/w_490,h_431,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/442933_a34f93467efb4765a288da952d7c668d~mv2.jpg",
+   "https://static.wixstatic.com/media/831b81_93ffe5d445bf426095a4568838f0405c~mv2.jpg/v1/fill/w_441,h_418,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/831b81_93ffe5d445bf426095a4568838f0405c~mv2.jpg",
+   "https://static.wixstatic.com/media/831b81_4bdc55239dee4505a9cda17fe8dc9f85~mv2.jpg/v1/fill/w_48,h_50,al_c,q_80,usm_0.66_1.00_0.01,blur_3,enc_auto/831b81_4bdc55239dee4505a9cda17fe8dc9f85~mv2.jpg",
+   "https://static.wixstatic.com/media/831b81_41ae16da9a364806b2e2e41f9432c1be~mv2.jpg/v1/fill/w_50,h_43,al_c,q_80,usm_0.66_1.00_0.01,blur_3,enc_auto/831b81_41ae16da9a364806b2e2e41f9432c1be~mv2.jpg",
+   "https://static.wixstatic.com/media/442933_cd373b60e78d49f8ac7f933c52f1b897~mv2.png/v1/fill/w_171,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lembapottery-logo.png",
+   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+   "https://static.wixstatic.com/media/390db90c2cec42d58bd3203fc21fe12e.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/390db90c2cec42d58bd3203fc21fe12e.png",
+   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png"
   ],
   "links": [
-   "mailto:info@cyprustours.eu?subject=Hey!",
-   "tel:+35799603743"
+   "mailto:info@lembapottery.com",
+   "tel:+35726270822",
+   "tel:+35799683605"
   ],
-  "chars": 1005
+  "chars": 2114
  },
- "render:https://www.aperantiagrotourism.com/experiences": {
-  "url": "https://www.aperantiagrotourism.com/experiences",
-  "file": "text/09b2dffc1596.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/382f2c1c-6e8e-4240-9373-e8ad4763798d/experience+hero1.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/2d69e48a-1a60-4574-abab-2459cbbdf9ed/halloumi+4x4.png?format=500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/47567d35-4912-414c-9bc0-bcb92c10671c/cooking+4x4.png?format=500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/aff78c22-04a8-4cac-81ea-49772aa68f77/olive+harvest+4+x4.png?format=500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/8c43c55b-8616-4265-b064-97e1cd1a808f/foraging+4+x4.png?format=500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/fc3a9d22-1bd0-46c7-9b46-320d04149eb5/machairas2+4x4.png?format=500w",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/8cf9bf47-42e2-4923-8439-b05b811fb02e/ebike+4x4.png",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/48fea46a-4018-46fa-a038-b5b5d18ad26b/bird+4x4.png",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/03abfbc1-0d2a-420e-8be8-411e50d44760/horse+4x4.png",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/b876d12d-6f59-4245-9b46-9a4a41d77801/paint+4x4.png",
-   "https://images.squarespace-cdn.com/content/v1/6a0d655d879ab2272670936a/67fbb0c3-dca1-48f2-984b-316d0eb9e8ed/Aperanti+Logo+-+White+Transparent.png",
-   "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-  ],
-  "links": [
-   "mailto:info@aperantiagrotourism.com?",
-   "https://wa.me/35796730699"
-  ],
-  "chars": 7767
- },
- "render:https://www.joyofculture.com/experiences/4-halloumi-making-workshop": {
-  "url": "https://www.joyofculture.com/experiences/4-halloumi-making-workshop",
-  "file": "text/f1f1b7c2630b.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.joyofculture.com/build/retail/assets/logo-zli9kDd5.png",
-   "https://d11z6w0qxyzrgq.cloudfront.net/experiences/g6SdXaHaHNPLbFWw1pjH3EunnzzPCIhqiFXGGkX9.webp",
-   "https://d11z6w0qxyzrgq.cloudfront.net/experiences/ljxA2JvdFEelVQB7uAxC2A5SMfGD2noAG5Wdqox3.webp",
-   "https://d11z6w0qxyzrgq.cloudfront.net/experiences/ZsY3TaOrkl7KhBXZDJaX01B5g5zUG1sLbmKYDox8.webp",
-   "https://d11z6w0qxyzrgq.cloudfront.net/experiences/JgPmNjBBAWo2pEbFmo3xljkbRpwhEugL2VSpYgOK.webp",
-   "https://d11z6w0qxyzrgq.cloudfront.net/experiences/SpYEBMCK8epbKftQjnpjNsqShVHGuKAEaKnVxcvr.webp",
-   "https://d11z6w0qxyzrgq.cloudfront.net/company-logos/c5XO8srP3ThbN6Qe3mSxi658Fk2sgr1rtJpNQitR.webp",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9707!3i6499!4i256!2m3!1e0!2sm!3i805572840!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9707!3i6500!4i256!2m3!1e0!2sm!3i805573038!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9709!3i6499!4i256!2m3!1e0!2sm!3i805573038!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9708!3i6499!4i256!2m3!1e0!2sm!3i805573038!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9709!3i6500!4i256!2m3!1e0!2sm!3i805573038!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://mapsresources-pa.googleapis.com/v1/tiles?map_id=1d76b3a6f09e14f7&version=sdk-674833371291168018&pb=!1m5!1m4!1i14!2i9708!3i6500!4i256!2m3!1e0!2sm!3i805573038!2m6!1e2!2smaps_api!5i1!9m2!1e3!2b1!3m13!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502!23i56565656",
-   "https://maps.gstatic.com/mapfiles/undo_poly.png"
-  ],
-  "links": [],
-  "chars": 4259
- },
- "render:https://cyprustastetours.com/halloumi-heaven/": {
-  "url": "https://cyprustastetours.com/halloumi-heaven/",
-  "file": "text/56dafc4f69cf.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cyprustastetours.com/assets/ctt-logo-long-DZXesLjq.png",
-   "https://www.google.com/images/cleardot.gif",
-   "https://imgcdn.bokun.tools/dccbb2e8-e2b4-4b17-99c0-67d9281754fe.png",
-   "https://imgcdn.bokun.tools/b14a9c41-9632-4141-9a26-bfa95b455026.png",
-   "https://imgcdn.bokun.tools/87f95820-2daf-4c43-b246-5c0d9bd6d96a.png",
-   "https://imgcdn.bokun.tools/dc67fb18-c908-4104-b906-93fdc7e84705.png",
-   "https://imgcdn.bokun.tools/9dfc5e65-1946-4de2-bbad-bd458e62b6c1.png",
-   "https://imgcdn.bokun.tools/5e5472f7-7093-4848-b292-50e9358c7fbb.png",
-   "https://imgcdn.bokun.tools/34765855-7374-4311-812a-ee61d7e8fdca.png",
-   "https://imgcdn.bokun.tools/0002bf4f-791a-41c2-84f0-a7501f1f83c8.png",
-   "https://imgcdn.bokun.tools/5b1a4a3c-c8c4-4b54-90fa-660bfaf58501.png",
-   "https://imgcdn.bokun.tools/5839dfac-f018-4ef1-bd45-8889d090c8b6.png",
-   "https://imgcdn.bokun.tools/6a405579-bcb6-4be5-85e4-1444e1266f81.png",
-   "https://imgcdn.bokun.tools/8bbe4ad3-10dd-42aa-944b-767a433ad097.png",
-   "https://imgcdn.bokun.tools/07f30382-1600-43fa-a643-27699be579f1.png",
-   "https://imgcdn.bokun.tools/7269bd3f-9df3-4115-848a-d6fd06cd4479.png",
-   "https://imgcdn.bokun.tools/4803f6dd-c4af-4a21-b3cd-ce4875b56fcb.png",
-   "https://imgcdn.bokun.tools/e2244c61-82d9-4c7a-bda5-ea089991f0c4.png",
-   "https://imgcdn.bokun.tools/05a7178b-4c0e-4760-bdec-e23023b0eb80.jpeg",
-   "https://imgcdn.bokun.tools/3ee5314b-1022-40fd-a635-984c3c122ba8.png",
-   "https://imgcdn.bokun.tools/15a9f409-c91f-4cd4-a4a7-de5b5f3bb881.png",
-   "https://imgcdn.bokun.tools/bc7e265c-2378-4f5a-a0a5-b50e20f1c587.png",
-   "https://imgcdn.bokun.tools/acdf31b6-01f5-40eb-8f9b-1703aa545b9b.png",
-   "https://imgcdn.bokun.tools/1a3968bc-a8f6-47ce-b150-4f4b48e75ba1.png",
-   "https://imgcdn.bokun.tools/a257e91e-db65-41cc-9393-e21109fa9f0e.png",
-   "https://imgcdn.bokun.tools/a94115e4-add9-4c33-b982-2a083c1bad6c.png",
-   "https://imgcdn.bokun.tools/8503fae7-3b2b-4f6f-88aa-2a3e6eae7b50.png",
-   "https://imgcdn.bokun.tools/2c1cda87-5bb0-4005-b1c0-8b1057baea2b.png",
-   "https://imgcdn.bokun.tools/ca7715c3-37ce-42c7-b6ed-b2436b5881cb.png",
-   "https://imgcdn.bokun.tools/8d02db96-2066-43c8-b73e-a99dea7b48ab.png",
-   "https://imgcdn.bokun.tools/d9c601cb-59f9-4123-a873-a87c7c738d9c.png",
-   "https://imgcdn.bokun.tools/b78ff61b-4825-4508-8493-73b77139b222.png",
-   "https://imgcdn.bokun.tools/23a23dcb-87ca-4f4e-b2c8-997da0bd3349.png",
-   "https://imgcdn.bokun.tools/9fb92cb7-18b3-48ea-bd16-a81665bdfed4.png",
-   "https://imgcdn.bokun.tools/5367d4d5-8fb7-4a82-8864-9f6f5e5233ee.png",
-   "https://imgcdn.bokun.tools/de44cdde-2ba6-473c-b7e4-69c2a389c7df.png",
-   "https://imgcdn.bokun.tools/f75d08af-0dfe-4cd2-9a51-60a4b41a1680.png",
-   "https://imgcdn.bokun.tools/73288135-5974-41f0-a829-7db1a82f639a.png",
-   "https://imgcdn.bokun.tools/873e56c7-cc79-4d5a-8bbb-d7dd2400d575.png",
-   "https://imgcdn.bokun.tools/a96934a0-0d1d-432a-b181-10641e81b57b.png"
-  ],
-  "links": [],
-  "chars": 3917
- },
- "render:https://www.wandercyprus.com/experiences/traditional-revivals-anogyra-culinary-tour": {
-  "url": "https://www.wandercyprus.com/experiences/traditional-revivals-anogyra-culinary-tour",
-  "file": "text/506604d1891f.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.wandercyprus.com/_next/static/media/WanderCyprus_Logo%20IconPNG_1761780556846.0u6sfq_k-2eco.png",
-   "https://www.wandercyprus.com/_next/static/media/WanderCyprus_Logo%20Text%20IconPNG_1761780556849.3z-b45efd81s9.png",
-   "https://oafbjtqthcnwjzmpzvke.supabase.co/storage/v1/object/public/Images/operators/61c9f797-2064-4eea-8b11-e0acb683cb3c.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/32/03/ee/89/caption.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0f/c1/e2.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0f/c1/fa.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0f/c1/e7.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0f/c2/03.jpg",
-   "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/10/19/13.jpg",
-   "https://www.wandercyprus.com/_next/static/media/WanderCyprus_Logo%202PNG_1760110222691.2fcfri-t14b8a.png"
-  ],
-  "links": [],
-  "chars": 2378
- },
- "render:https://emirapottery.com.cy/workshop/": {
-  "url": "https://emirapottery.com.cy/workshop/",
-  "file": "text/8e806a00c6cc.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://emirapottery.com.cy/wp-content/uploads/2018/05/emira-pottery-text-logo2.png",
-   "https://bridge155.qodeinteractive.com/wp-content/uploads/2018/02/about-title-image-1.jpg"
-  ],
-  "links": [],
-  "chars": 968
- },
- "render:https://www.yurtsincyprus.com/pottery-workshops": {
-  "url": "https://www.yurtsincyprus.com/pottery-workshops",
-  "file": "text/091b51885bf4.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://static.wixstatic.com/media/3dd754_2cd03f21233e4548bae83a6323c53627~mv2.png/v1/fill/w_94,h_94,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20tr.png",
-   "https://static.wixstatic.com/media/17cf82e0d3fc4c11a370a8eedfefa0fb.png/v1/fill/w_31,h_31,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/17cf82e0d3fc4c11a370a8eedfefa0fb.png",
-   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_31,h_31,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
-   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_31,h_31,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
-   "https://static.wixstatic.com/media/3dd754_e1f5eb79614c4770ace0fb486e3b0825~mv2.jpg/v1/fill/w_208,h_330,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202025-03-19%20at%2022_25_edite.jpg",
-   "https://static.wixstatic.com/media/3dd754_4ad0bd687dca4605a678cb957fc16499f000.jpg/v1/fill/w_447,h_251,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/3dd754_4ad0bd687dca4605a678cb957fc16499f000.jpg"
-  ],
-  "links": [
-   "mailto:info@yurtsincyprus.com"
-  ],
-  "chars": 2391
- },
- "render:https://cywatersports.com/larnaca-watersports/": {
-  "url": "https://cywatersports.com/larnaca-watersports/",
-  "file": "text/52b3f459167a.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/uploads/2016/12/watersports-marker.png",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1216!3i812!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=101884",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1215!3i812!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=10556",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1216!3i811!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=80218",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1216!3i810!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=58552",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1215!3i810!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=98295",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1213!3i811!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=68376",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1214!3i810!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=6967",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1215!3i811!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=119961",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1214!3i811!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=28633",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1214!3i812!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=50299",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1213!3i812!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=90042",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i11!2i1213!3i810!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=46710",
-   "https://maps.gstatic.com/mapfiles/transparent.png",
-   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
-   "https://cywatersports.com/wp-content/uploads/2021/10/ALFA-ACTION-logo.jpg",
-   "https://cywatersports.com/wp-content/uploads/2018/12/3BEFB342-3B8B-4DB6-950A-0215BEF24075.jpeg",
-   "https://cywatersports.com/wp-content/uploads/2021/09/mackrnzie.jpg",
-   "https://cywatersports.com/wp-content/uploads/2021/10/faros.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
-  ],
-  "links": [],
-  "chars": 1504
- },
- "render:https://www.limassoltourism.com/watersprots/": {
-  "url": "https://www.limassoltourism.com/watersprots/",
-  "file": "text/fca2ca738c4a.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/cb/logo-cb26d9d3.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/09/Tourist-Information-Office.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/12/2211024-0.agros-christmas.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/11/Lofou.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/11/Kyperounda.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/12/Havouzas.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/11/marina-festival.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/12/1611024-0.christmasmarket2-VOUNI.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/11/Merry-Christmas.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/12/Havouzas-1.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/12/Louvras.png",
-   "https://www.limassoltourism.com/wp-content/uploads/2026/11/Kolla.png",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/7c/menu-Lemesos-City-7ca3f986.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/5d/menu-City-Center-5d759801.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/95/menu-Lemesos-Marina-95f9d043.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/8c/menu-Prokymea-Molos-Sculptu-8c9053c4.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/b4/menu-Old-Port-b4bbd89c.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/b2/menu-Beaches-b28f0111.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/8b/menu-Villages-Wine-Villages-8ba8a9e9.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/46/menu-Troodos-Mountains-Area-467aa549.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/6b/menu-MUSEUMS-6b945d9c.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/db/chapels-menyu-limassol-dbfefb46.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/b8/Archaeological-Sites-b8ef2d0b.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/2025/11/s_360_points_interest.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/7f/limassol-route-menu-7f006fb8.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/0d/AKROTIRI-MENU-0d9b7533.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/76/winieries-menu-766bf2d0.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/17/menu-Camping-178d0746.webp",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/35/menu-CYCLINGCycling-Routes-35838493.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/ea/menu-Nature-Trails-ea1460da.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/93/menu-Diving-931668a5.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/00/menu-Sailing-Yachiting-002859cf.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/33/menu-Waterpark-33037d9a.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/58/menu-Watersprots-58885611.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/e1/menu-Fishing-Angling-e1c7c5bd.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/27/menu-Air-Sports-27c20f49.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/f9/menu-Snow-Skiing-f9ee2f04.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/73/menu-Food-Drink-7381968a.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/bb/menu-Health-Wellness-bb475110.jpg",
-   "https://www.limassoltourism.com/wp-content/uploads/yootheme/cache/93/menu-Nature-Weddings-Honeym-9366dd55.jpg"
-  ],
-  "links": [
-   "tel:+35725635101",
-   "tel:+35799302077",
-   "tel:+35725372667",
-   "tel:+35725634775",
-   "tel:+35799662780",
-   "tel:+35799072014",
-   "tel:+35725313208",
-   "tel:+35799066895",
-   "tel:+35725311600",
-   "tel:+35725634076",
-   "tel:+35799346633",
-   "tel:+35725635522",
-   "tel:+35799604204",
-   "mailto:buddydiv@spidernet.com.cy "
-  ],
-  "chars": 2570
- },
- "render:https://www.seaadventureactivities.com/scubadiving": {
-  "url": "https://www.seaadventureactivities.com/scubadiving",
-  "file": "text/08ecb14c77e4.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.seaadventureactivities.com/media/logo-lockup-64.webp",
-   "https://www.seaadventureactivities.com/media/scuba-divers-960.webp",
-   "https://www.seaadventureactivities.com/media/scuba-turtle-448.webp",
-   "https://www.seaadventureactivities.com/media/scuba-ok-480.webp",
-   "https://www.seaadventureactivities.com/media/scuba-bubbles-480.webp",
-   "https://www.seaadventureactivities.com/media/scuba-seabed-turtle-480.webp",
-   "https://www.seaadventureactivities.com/media/scuba-diver-line-480.webp",
-   "https://www.seaadventureactivities.com/media/logo-480.webp"
-  ],
-  "links": [
-   "tel:+35794009593",
-   "https://wa.me/35794009593",
-   "mailto:info@seaadventureactivities.com"
-  ],
-  "chars": 3896
- },
- "render:https://www.cydive.com/product/beginner-discover-scuba-diving/": {
-  "url": "https://www.cydive.com/product/beginner-discover-scuba-diving/",
-  "file": "text/3d7373cb54ee.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.cydive.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 262
- },
- "render:https://www.cydive.com/product/guided-snorkeling-beach/": {
-  "url": "https://www.cydive.com/product/guided-snorkeling-beach/",
-  "file": "text/4bb45b63ae49.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.cydive.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 262
- },
- "render:https://dive-in.com.cy/dive-with-us/discover-scuba-diving/": {
-  "url": "https://dive-in.com.cy/dive-with-us/discover-scuba-diving/",
-  "file": "text/7096d0c48035.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://dive-in.com.cy/favicon.ico"
-  ],
-  "links": [],
-  "chars": 262
- },
- "render:https://www.minthisresort.com/resort/golf-club/": {
-  "url": "https://www.minthisresort.com/resort/golf-club/",
-  "file": "text/4ffdd1d72a54.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/stayDesktop.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/stayMobile.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/book-2-d.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/book-2-m.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Minthis-Golf-Resort-Package-1.png",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Minthis-Golf-Resort-Package-2.png",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/deskmobile.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/11/300x160.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Book-Amaracus-Restaurant-1.png",
-   "https://www.minthisresort.com/wp-content/uploads/2024/01/Book-Amaracus-Restaurant-2.png",
-   "https://www.minthisresort.com/wp-content/uploads/2025/03/clubhouse.png",
-   "https://www.minthisresort.com/wp-content/uploads/2025/03/clubhouse-mob.png",
-   "https://www.minthisresort.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png",
-   "https://www.minthisresort.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/ru.png",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/20170425_Minthis_STILLS_CARD-09_382_V1c-1-2400x1600-copy-e1617788533658-1200x480.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/Minthis-Golf-Course-Map-from-March-2021-copy-1200x849.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/EX818D1-1_edited.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2021/02/Resort-and-golf-course-2-copy-e1613484130811.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/club_house-1024x655-1.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/ARC_5039-1-1024x683-1.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/stockfresh_5116265_kids-at-a-golf-field-holding-golf-clubs-sunset_sizeL_edited-1.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/12/aMG_8071-copy.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2020/06/20170425_Minthis_STILLS_CARD-03_091_400DPI-1.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2026/03/Untitled-design-34.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2022/03/Minthis-8th-hole.jpg",
-   "https://www.minthisresort.com/wp-content/uploads/2021/12/MIF6EC1_edited.jpg",
-   "https://www.minthisresort.com/wp-content/themes/minthis/assets/img/back-to-top.svg",
-   "https://www.minthisresort.com/wp-content/uploads/2024/09/MINTHIS-PAFILIA-WHITE-1.png",
-   "https://match.adsrvr.org/track/cmf/generic?gdpr=0&ttd_passthrough=sjrn_id%3D223a844f-72fd-4a13-971f-2073b7ea2d9a%26sjrn_lbid%3Db47a21263d10f6ddf4690c2c0c9b4237%26sjrn_src%3D1%26sjrn_ts%3D1796668870&ttd_pid=90g73w4&ttd_tpi=1",
-   "https://ad.doubleclick.net/ddm/activity/src=14049682;type=track0;cat=minth0;qty=1;cost=0;u1=;u16=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;npa=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ord=UNKNOWN",
-   "https://insight.adsrvr.org/track/pxl/?adv=bdy2h32&ct=0%3Aayw0eqj&fmt=3",
-   "https://ib.adnxs.com/px?consent=1&id=1747018&t=1",
-   "https://ib.adnxs.com/seg?add=35715572&consent=1&t=1"
-  ],
-  "links": [
-   "mailto:?&subject=Minthis Hills&body=https://www.minthisresort.com/wp-content/uploads/2020/06/Golf-Club_Minthis_1min12sec_v10_HighRes.mp4",
-   "tel:+35726842000",
-   "tel:+35726842200",
-   "tel:+35726842215",
-   "tel:+35726842273",
-   "tel:+35726842244",
-   "tel:+35726842299",
-   "tel:77778011",
-   "mailto:golf@minthisresort.com",
-   "mailto:?subject=Trackman%20Christmas%20Tournament&body=Event Name: Trackman%20Christmas%20Tournament%0AEvent Date: 17.12.2026 15:00 - 18:00%0ALink: https%3A%2F%2Fwww.minthisresort.com%2Fevents%2Ftrackman-christmas-tournament%2F%0A",
-   "mailto:?&subject=Minthis Hills&body=https://www.minthisresort.com/wp-content/uploads/2020/06/Minthis-20s-Cut-003-Clean_Trim.mp4"
-  ],
-  "chars": 6183
- },
- "render:https://www.aphroditehills.com/golf/academy/": {
-  "url": "https://www.aphroditehills.com/golf/academy/",
-  "file": "text/deaad48056d3.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.aphroditehills.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 270
- },
- "render:https://www.aphroditehills.com/golf/programmes-academy/": {
-  "url": "https://www.aphroditehills.com/golf/programmes-academy/",
-  "file": "text/2c59f0161cc0.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://openweathermap.org/img/w/03n.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/12/AH-Christmas-Meta-Ads-Post-1080x1080px-2026-1.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/11/AH-Cyber-Monday-Meta-Ads-Post-1080x1080px-2026_2.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/11/AH-Cyber-Monday-Meta-Ads-Post-1080x1080px-2026.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/10/Untitled-Design-58.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/08/01_Zimi_restaurant_Cam_03_2026-01-13-1-1920x1280.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/12/AH-Christmas-Meta-Ads-Post-1080x1080px-2026-2.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2026/12/AH-Cyber-Monday-Newsletter-2026.jpg",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/Untitled-4.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/Untitled-5.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/Untitled-6.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/Untitled-7.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/Untitled-8.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/award-1.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/award-2.png",
-   "https://www.aphroditehills.com/wp-content/uploads/2017/12/award-3.png"
-  ],
-  "links": [
-   "tel:+26 828 203",
-   "mailto:E.golfacademy@aphroditehills.com",
-   "tel:+357828219",
-   "tel:0035726828000",
-   "mailto:info@aphroditehills.com",
-   "tel:+357 26 828000"
-  ],
-  "chars": 4560
- },
- "render:https://www.vikla4golf.com/lessons": {
-  "url": "https://www.vikla4golf.com/lessons",
-  "file": "text/aced315b065d.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://static.wixstatic.com/media/27dcb9_6d45e3d264a440b2909bf835bc43f2d7~mv2.png/v1/fill/w_79,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/vikla_logo_01_edited.png",
-   "https://static.wixstatic.com/media/27dcb9_a61ce178e7f249e798306f5498c96a62~mv2.jpeg/v1/fill/w_396,h_380,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_a61ce178e7f249e798306f5498c96a62~mv2.jpeg",
-   "https://static.wixstatic.com/media/27dcb9_6a9eb5e3870545dfbd793888065d9607~mv2.png/v1/fill/w_36,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_6a9eb5e3870545dfbd793888065d9607~mv2.png",
-   "https://static.wixstatic.com/media/27dcb9_8d3a94a166554cb7b2d3c099856e74dc~mv2.jpg/v1/fill/w_290,h_380,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_8d3a94a166554cb7b2d3c099856e74dc~mv2.jpg",
-   "https://static.wixstatic.com/media/27dcb9_6a9eb5e3870545dfbd793888065d9607~mv2.png/v1/fill/w_39,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_6a9eb5e3870545dfbd793888065d9607~mv2.png",
-   "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
-   "https://static.wixstatic.com/media/aa15b518717141db9d0fb129b9d51e39.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aa15b518717141db9d0fb129b9d51e39.png"
-  ],
-  "links": [
-   "https://wa.me/35799312798",
-   "mailto:viklagolfcc@gmail.com"
-  ],
-  "chars": 1596
- },
- "render:https://www.vikla4golf.com/": {
-  "url": "https://www.vikla4golf.com/",
-  "file": "text/09a38bace695.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.vikla4golf.com/contact": {
-  "url": "https://www.vikla4golf.com/contact",
-  "file": "text/ecbea263053e.txt",
+ "render:https://www.themakersspace.eu/activities/": {
+  "url": "https://www.themakersspace.eu/activities/",
+  "file": "text/3e12c18261be.txt",
   "rendered": true,
   "status": 404,
-  "imgs": [],
-  "links": [],
-  "chars": 67
- },
- "render:https://www.paphosseacruises.com/": {
-  "url": "https://www.paphosseacruises.com/",
-  "file": "text/d96ab2e16915.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.paphosseacruises.com/\nCall log:\n  - navigating to \"https://www.paphosseacruises.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.aphroditehills.com/golf/academy-facilities": {
-  "url": "https://www.aphroditehills.com/golf/academy-facilities",
-  "file": "text/f6fc738287fc.txt",
-  "rendered": true,
-  "status": 403,
   "imgs": [
-   "https://www.aphroditehills.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 270
- },
- "render:https://www.aphroditehills.com/?p=1260": {
-  "url": "https://www.aphroditehills.com/?p=1260",
-  "file": "text/b8e1794392d6.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.aphroditehills.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 270
- },
- "render:https://www.aphroditehills.com/?p=66463": {
-  "url": "https://www.aphroditehills.com/?p=66463",
-  "file": "text/91f9bda7507d.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://www.aphroditehills.com/favicon.ico"
-  ],
-  "links": [],
-  "chars": 270
- },
- "render:https://www.capstgeorges.com/spa/signature-experiences": {
-  "url": "https://www.capstgeorges.com/spa/signature-experiences",
-  "file": "text/894a40389311.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.capstgeorges.com/wp-content/uploads/2022/10/spa_3-1440x961.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/04/cstg-spa-018.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/04/cstg-spa-014-1.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2022/09/cleopatra-spa-lifestyle-11.jpg.webp",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-28.png",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/vir_logo_preferred_int_color_rgb.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/05/untitled-design-2.svg",
-   "https://www.capstgeorges.com/wp-content/uploads/2026/10/img-20261005-wa0004.jpg",
-   "https://ad.doubleclick.net/ddm/activity/src=12680455;type=track0;cat=capst0;qty=1;cost=0;u1=;u4=;u5=;u10=;u11=;u12=;u13=;u14=;u16=;u19=;u20=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;npa=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ord=UNKNOWN",
-   "https://insight.adsrvr.org/track/pxl/?adv=dc0argc&ct=0%3A5i3hpj0&fmt=3",
-   "https://ib.adnxs.com/px?consent=1&id=1757422&t=1",
-   "https://ib.adnxs.com/seg?add=36493525&consent=1&t=1",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=900b6885-1502-4f6d-a2fa-f5d5262841f2&bo=1&sid=47b130e0f26d11f1b144895e57e8daa5&vid=47b141b0f26d11f19373870206889d0d&vids=0&msclkid=N&pi=0&lg=en-US@posix&sw=1280&sh=900&sc=24&nwd=1&tl=Signature%20Experiences%20%7C%20Cap%20St%20Georges&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa%2Fsignature-experiences%2F&r=&lt=2509&evt=pageLoad&sv=2&cdb=AQAQ&rn=199504",
-   "https://bat.bing.com/action/0?ti=187223533&Ver=2&mid=900b6885-1502-4f6d-a2fa-f5d5262841f2&bo=2&sid=47b130e0f26d11f1b144895e57e8daa5&vid=47b141b0f26d11f19373870206889d0d&vids=0&msclkid=N&ec=TRACKING&ea=TRACKING&p=https%3A%2F%2Fwww.capstgeorges.com%2Fspa%2Fsignature-experiences%2F&sw=1280&sh=900&sc=24&nwd=1&evt=custom&cdb=AQAQ&rn=405064"
+   "https://www.themakersspace.eu/wp-content/uploads/2024/11/TMS-Logo-Simple.jpg",
+   "https://www.themakersspace.eu/wp-content/uploads/wpconsent/thumbnails/google-maps-e983e4a27131cfe2c7cb754367f04d81.jpg"
   ],
   "links": [
-   "tel:+357 2600 0000",
-   "mailto:enquiries@capstgeorges.com"
+   "mailto:info@themakersspace.eu",
+   "https://wa.me/35796894367?text=Hello!%20I%20would%20like%20more%20info%20about%20The%20Makers%20Space"
   ],
-  "chars": 2835
+  "chars": 845
  },
- "render:https://earthspa.com.cy/": {
-  "url": "https://earthspa.com.cy/",
-  "file": "text/b3a1d95ed671.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://earthspa.com.cy/wp-content/uploads/2019/07/earth-spa-logo.png",
-   "https://earthspa.com.cy/wp-content/uploads/2019/07/earth-spa-logo-inline-1024x354.png"
-  ],
-  "links": [],
-  "chars": 814
- },
- "render:https://www.lembapottery.com/workshops": {
-  "url": "https://www.lembapottery.com/workshops",
-  "file": "text/dc2fcc8f0879.txt",
-  "rendered": true,
-  "status": 404,
-  "imgs": [],
-  "links": [],
-  "chars": 67
- },
- "render:https://www.themakersspace.eu/workshops": {
-  "url": "https://www.themakersspace.eu/workshops",
-  "file": "text/4517884818a8.txt",
+ "render:https://www.themakersspace.eu/kids-clay-club/": {
+  "url": "https://www.themakersspace.eu/kids-clay-club/",
+  "file": "text/661a2299a90b.txt",
   "rendered": true,
   "status": 404,
   "imgs": [
