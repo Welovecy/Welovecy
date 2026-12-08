@@ -22,7 +22,7 @@ export function parseHours(text: string | undefined | null): Hours | null {
   let s = text.toLowerCase().replace(/\s*\([^)]*\)\s*$/, "");
   for (const [re, d] of GREEK) s = s.replace(re, d);
   s = s.replace(/[–—]/g, "-").replace(/\s+to\s+/g, "-").replace(/(operating|opening) hours:?/g, " ").replace(/tel\.?\s*[\d\s]+/g, " ");
-  s = s.replace(/monday|tuesday|wednesday|thursday|friday|saturday|sunday/g, (m) => m.slice(0, 3));
+  s = s.replace(/(monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?\b/g, (m) => m.slice(0, 3)); // "Sundays" is Sunday
   s = s.replace(/january|february|march|april|june|july|august|september|october|november|december/g, (m) => m.slice(0, 3));
   // the schedule is the first sentence; later sentences only matter when they close named days
   const [first, ...rest] = s.split(/\.\s+|\.$/);
@@ -94,6 +94,17 @@ function spansFor(h: Hours, md: number, day: number): Span[] | null {
   if (mine.some((r) => !r.spans.length)) return [];
   return mine.flatMap((r) => r.spans).sort((a, b) => a[0] - b[0]);
 }
+
+/** Today's opening spans in Cyprus: [] when closed all day, null when we cannot say (a holiday, or a day the text leaves out). */
+export function todayHours(h: Hours | null | undefined, at: Date, strict = false): Span[] | null {
+  if (!h) return null;
+  const { md, day } = cyprusParts(at);
+  if (HOLIDAYS.has(md)) return null;
+  const t = spansFor(h, md, day);
+  // strict, for planning a visit: a day the season's hours leave out counts as closed ("Wednesday and Saturday 09:00 to 12:00")
+  return t === null && strict && h.some((r) => inSeason(r, md)) ? [] : t;
+}
+export const spanText = (t: Span[]) => t.map(([a, b]) => `${hhmm(a)} to ${hhmm(b)}`).join(" and ");
 
 export function openState(h: Hours | null, at: Date): OpenState | null {
   if (!h) return null;

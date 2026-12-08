@@ -276,6 +276,25 @@ A = [
 
 # Facts added to records we already have (attractions), from their own pages.
 PATCH = [
+    # Opening hours and free entry as Visit Cyprus and the places' own pages give them (checked 8 Dec 2026). Never prices.
+    {"i": "att-geroskipou-museum", "free": True,
+     "srcs": [S("Visit Cyprus: Folk Art Museum, Geroskipou", "https://www.visitcyprus.com/?p=471646")]},
+    {"i": "att-paphos-ethnographic", "hrs": "Monday to Saturday 10:00 to 17:00, Sunday 10:00 to 14:00. In summer Monday to Saturday until 18:00. Closed on public holidays (Visit Cyprus)",
+     "srcs": [S("Visit Cyprus: Ethnographical Museum, Paphos", "https://www.visitcyprus.com/?p=468768")]},
+    {"i": "att-marion-arsinoe-museum", "free": True,
+     "srcs": [S("Visit Cyprus: Local Archaeological Museum of Marion-Arsinoe", "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/local-archaeological-museum-of-marion-arsinoe-polis-chrysochous/")]},
+    {"i": "att-idalion-museum", "free": True,
+     "srcs": [S("Visit Cyprus: Local Museum of Ancient Idalion", "https://www.visitcyprus.com/?p=471731")]},
+    {"i": "att-fikardou", "hrs": "1 Nov to 14 Apr Tuesday to Sunday 08:30 to 16:00, 15 Apr to 30 Oct Tuesday to Sunday 09:30 to 17:00. Closed Monday and public holidays (Visit Cyprus)", "free": True,
+     "srcs": [S("Visit Cyprus: Fikardou Rural Museum", "https://visitcyprus.com/?p=471677")]},
+    {"i": "att-limassol-archaeological-museum", "hrs": "Monday to Friday 08:00 to 15:30, closed weekends and public holidays (Visit Cyprus)", "free": True,
+     "srcs": [S("Visit Cyprus: Archaeological Museum of the Limassol District", "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-lemesos-limassol-district/")]},
+    {"i": "att-thalassa-museum", "hrs": "Monday 09:00 to 13:00, Tuesday to Saturday 09:00 to 17:00. Sunday closed from October to May, 15:00 to 19:00 from June to September. Closed on public holidays (Visit Cyprus)",
+     "srcs": [S("Visit Cyprus: Thalassa Municipal Museum", "https://visitcyprus.com/?p=471707")]},
+    {"i": "att-athalassa", "hrs": "Visitor centre Monday to Friday 07:30 to 15:30, closed weekends and public holidays. The park itself is open ground (Visit Cyprus)",
+     "srcs": [S("Visit Cyprus: Athalassa National Forest Park", "https://www.visitcyprus.com/?p=469499")]},
+    {"i": "att-kyriazis-museum", "free": True,
+     "srcs": [S("Visit Cyprus: Medical Museum Kyriazis", "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/medical-museum-kyriazi-larnaka-larnaca/")]},
     {"i": "att-cyprus-planetarium", "th": "stars", "ph": "22278700", "a": "Stavrou Stylianidi, Episkopio, Nicosia",
      "chips": ["Dome shows", "Stargazing", "VR hall"], "hrsNote": "Book seats for dome shows and observing evenings on their website.",
      "offers": [{"n": "Dome shows", "line": "Space journeys in an immersive dome theatre"}, {"n": "Observatory", "line": "Guided stargazing evenings and private sessions"},

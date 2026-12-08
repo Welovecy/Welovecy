@@ -27,3 +27,10 @@ Not live. Design B from the prototype (https://claude.ai/artifact/MNaXzbvhNdSiwX
 - Paphos Aphrodite Waterpark: closed for 2026; season hours April to October.
 - NiMAC: two sets of hours on the page (office and exhibitions); read again before using.
 - Did not load: the Department of Antiquities pages (old culture.gov.cy addresses), wine museum, motor museum, fairy tale museum, CVAR, Thalassa museum.
+
+## Opening hours and free entry, 8 Dec (second pass)
+- The pool already held hours for 114 of 383 places once `data/research.json` is counted; 72 are readable by `parseHours`.
+- Added from Visit Cyprus (checked 8 Dec 2026): hours for the Ethnographical Museum of Paphos, Fikardou Rural Museum, the Limassol District Archaeological Museum, Thalassa Museum and the Athalassa visitor centre; free entry for Geroskipou Folk Art Museum, Marion-Arsinoe, Idalion, Fikardou, the Limassol District Archaeological Museum and the Kyriazis Medical Museum.
+- Still without hours (about 30): Camel Park, Limassol Zoo, CyHerbia, the motor and motorcycle museums, Fairy Tale Museum, Pancyprian Gymnasium museums, Zampelas, Paphos District Archaeological Museum, Makarios family home, Kato Drys rural museum, Salt and Pepper Museum, Troodos Geopark centre, Technopolis 20, Play4Kidz, Paphos Playland, Toy Town, and the monasteries at Omodos, Trikoukkia and Agia Moni. Their home pages loaded but carry no hours; the visit pages need listing one by one.
+- Hours held but not machine-readable (so no "Open today"): Pafos Zoo, CVAR, NiMAC, Lefkara museum, Geroskipou ("winter/summer"), Tamassos, Agios Georgios, Machairas, Trooditissa, Famagusta Gate, Ayia Napa Monastery.
+- Thalassa Museum is in the pool twice (p35 and att-thalassa-museum).

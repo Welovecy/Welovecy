@@ -100,6 +100,8 @@ export interface Poi {
   i: string; k: PoiKind; n: string; d: DestId; tw?: string; a?: string; ph?: string | number;
   ll?: LL; pr?: "exact" | "source" | "osm" | "approx"; src?: "osm";
   su?: string; sd?: string; reg?: string | number; ed?: string; ch?: string; ft?: string; hrs?: string;
+  /** entry is free, as an official source says (never a guess) */
+  free?: boolean;
   bf?: boolean; sf?: string; fac?: string[]; acc?: string; alt?: string; info?: string; bw?: string; bwid?: string;
   ls?: "ov";
   /** attractions (data/attractions.json): category label, line, official site, sources, entrance pin, pin note */

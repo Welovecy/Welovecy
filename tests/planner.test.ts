@@ -1,10 +1,12 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { GET } from "@/app/planner.json/route";
+import { todayHours } from "@/lib/openNow";
 import { BUDGET, DEFAULT_CHOICE, MOOD, TIME, TOWNS, WHO, eligible, makePlan, seasonOf, timeline, type Choice, type PlanPlace } from "@/lib/planner";
 
 const all = (await GET().json()) as PlanPlace[];
 const winter = seasonOf(12), summer = seasonOf(7);
+const pool = all;
 
 describe("day planner", () => {
   it("has a real pool to choose from, every place with a pin and a page", () => {
@@ -65,5 +67,34 @@ describe("where a day starts", () => {
     expect(savedStart({ town: "Paralimni" })).toBeNull();
     expect(savedStart({ town: "Paralimni", at: { n: "Sotira", d: "protaras", ll: [35.03, 33.95] } })).toBeNull();
     expect(savedStart(null)).toBeNull();
+  });
+});
+
+describe("opening days", () => {
+  it("never plans a place on a day its own hours say it is closed", () => {
+    const withHours = pool.filter((p) => p.ho);
+    expect(withHours.length).toBeGreaterThan(40);
+    const kourionMuseum = pool.find((p) => p.i === "pl-kourion-museum")!; // Monday to Friday
+    expect(kourionMuseum.ho).toBeTruthy();
+    const sat = new Date("2026-12-12T09:00:00Z"), tue = new Date("2026-12-15T09:00:00Z");
+    expect(eligible(kourionMuseum, DEFAULT_CHOICE, { ...winter, at: sat })).toBe(false);
+    expect(eligible(kourionMuseum, DEFAULT_CHOICE, { ...winter, at: tue })).toBe(true);
+    for (const seed of [1, 2, 3, 4, 5]) for (const t of TOWNS) {
+      const plan = makePlan(pool, { ...DEFAULT_CHOICE, time: "Full day" }, { ...winter, at: sat }, t.ll, seed, new Set());
+      for (const p of plan?.stops ?? []) if (p.ho) expect(todayHours(p.ho, sat, true)).not.toEqual([]);
+    }
+  });
+  it("treats a day the hours leave out as closed, and stays out of the way on a public holiday", () => {
+    const kyriazis = pool.find((p) => p.i === "att-kyriazis-museum")!; // Wednesday and Saturday mornings
+    expect(eligible(kyriazis, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-10T09:00:00Z") })).toBe(false); // a Thursday
+    expect(eligible(kyriazis, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-12T09:00:00Z") })).toBe(true); // a Saturday
+    expect(eligible(kyriazis, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-25T09:00:00Z") })).toBe(true); // we cannot say: the card tells them to check
+    expect(kyriazis.free).toBe(1);
+  });
+  it("says free only from a confirmed Admission row or open ground", () => {
+    expect(pool.find((p) => p.i === "pl-kourion-museum")!.free).toBe(1); // Admission: Free.
+    expect(pool.find((p) => p.i === "pl-kourion")!.free).toBeUndefined(); // ticketed
+    expect(pool.find((p) => p.i === "pl-paphos-castle")!.free).toBeUndefined(); // the harbour is open, the castle has a ticket
+    expect(pool.find((p) => p.i === "pl-kykkos")!.free).toBeUndefined(); // "Monastery free. Museum €5": not a plain free
   });
 });

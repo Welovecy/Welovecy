@@ -1,51 +1,83 @@
 {
-  "about": "Island-wide pump prices from the Consumer Protection Service's Fuel Retail Price Observatory, as published weekly by the Cyprus News Agency. Add the newest week at the top of weeks. Station-by-station prices are not public yet.",
-  "weeks": [
+ "about": "Island-wide pump prices from the Consumer Protection Service's Fuel Retail Price Observatory, as published weekly by the Cyprus News Agency. Add the newest week at the top of weeks. Station-by-station prices are not public yet.",
+ "weeks": [
+  {
+   "date": "2026-12-08",
+   "fuels": {
+    "u95": {
+     "avg": 1.506,
+     "min": 1.435,
+     "max": 1.679,
+     "prev": 1.617,
+     "prevDate": "2026-11-20"
+    },
+    "diesel": {
+     "avg": 1.912,
+     "min": 1.835,
+     "max": 2.009,
+     "prev": 1.979,
+     "prevDate": "2026-11-20"
+    },
+    "heating": {
+     "avg": 1.413,
+     "min": 1.368,
+     "max": 1.623,
+     "prev": 1.511,
+     "prevDate": "2026-11-20"
+    }
+   },
+   "src": [
     {
-      "date": "2026-11-20",
-      "fuels": {
-        "u95": {
-          "avg": 1.617,
-          "min": 1.525,
-          "max": 1.782,
-          "prev": 1.76,
-          "prevDate": "2026-10-15"
-        },
-        "diesel": {
-          "avg": 1.979,
-          "min": 1.885,
-          "max": 2.066,
-          "prev": 2.028,
-          "prevDate": "2026-10-06"
-        },
-        "heating": {
-          "avg": 1.511,
-          "min": 1.399,
-          "max": 1.688,
-          "prev": 1.679,
-          "prevDate": "2026-10-19"
-        }
-      },
-      "src": [
-        {
-          "t": "Consumer Protection Service, Fuel Retail Price Observatory, via Cyprus News Agency (Nomisma, 20 November 2026)",
-          "u": "https://nomisma.com.cy/economy/%CE%B1%CE%BD%CE%AC%CF%83%CE%B1-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CF%85%CF%82-%CE%BA%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AD%CF%82-%CE%BC%CE%B5%CE%B9%CF%8E%CE%B8%CE%B7%CE%BA%CE%B1%CE%BD/"
-        },
-        {
-          "t": "The same figures in Balla (20 November 2026)",
-          "u": "https://balla.com.cy/2026/11/peftoun-oi-times-sta-kafsima-eos-kai-168-sent-to-litro-fthinoteri-kata-143-sent-i-venzini-erchontai-nees-meioseis/"
-        }
-      ]
+     "t": "Consumer Protection Service, Fuel Retail Price Observatory, via Cyprus News Agency (Sigmalive, 8 December 2026)",
+     "u": "https://www.sigmalive.com/news/oikonomia/1340850/kausima-sinekhizetai-i-ptwsi-stis-times-paramenei-psila-to-diesel"
     }
-  ],
-  "areas": {
-    "t": "Over the past four years Paphos had the highest average prices for petrol, diesel and heating oil, and Nicosia the lowest in every year except 2024. Nicosia also had the widest gap between its cheapest and dearest stations.",
-    "src": {
-      "t": "Cyprus Consumers Association, reported by Politis (9 September 2026)",
-      "u": "https://en.politis.com.cy/news/economy/1031595/fuel-price-gaps-across-cyprus-highlighted-as-paphos-records-highest-costs"
-    }
+   ]
   },
-  "check": {
-    "u": "https://petroleumprices.meci.gov.cy/"
+  {
+   "date": "2026-11-20",
+   "fuels": {
+    "u95": {
+     "avg": 1.617,
+     "min": 1.525,
+     "max": 1.782,
+     "prev": 1.76,
+     "prevDate": "2026-10-15"
+    },
+    "diesel": {
+     "avg": 1.979,
+     "min": 1.885,
+     "max": 2.066,
+     "prev": 2.028,
+     "prevDate": "2026-10-06"
+    },
+    "heating": {
+     "avg": 1.511,
+     "min": 1.399,
+     "max": 1.688,
+     "prev": 1.679,
+     "prevDate": "2026-10-19"
+    }
+   },
+   "src": [
+    {
+     "t": "Consumer Protection Service, Fuel Retail Price Observatory, via Cyprus News Agency (Nomisma, 20 November 2026)",
+     "u": "https://nomisma.com.cy/economy/%CE%B1%CE%BD%CE%AC%CF%83%CE%B1-%CE%B3%CE%B9%CE%B1-%CF%84%CE%BF%CF%85%CF%82-%CE%BA%CE%B1%CF%84%CE%B1%CE%BD%CE%B1%CE%BB%CF%89%CF%84%CE%AD%CF%82-%CE%BC%CE%B5%CE%B9%CF%8E%CE%B8%CE%B7%CE%BA%CE%B1%CE%BD/"
+    },
+    {
+     "t": "The same figures in Balla (20 November 2026)",
+     "u": "https://balla.com.cy/2026/11/peftoun-oi-times-sta-kafsima-eos-kai-168-sent-to-litro-fthinoteri-kata-143-sent-i-venzini-erchontai-nees-meioseis/"
+    }
+   ]
   }
+ ],
+ "areas": {
+  "t": "Over the past four years Paphos had the highest average prices for petrol, diesel and heating oil, and Nicosia the lowest in every year except 2024. Nicosia also had the widest gap between its cheapest and dearest stations.",
+  "src": {
+   "t": "Cyprus Consumers Association, reported by Politis (9 September 2026)",
+   "u": "https://en.politis.com.cy/news/economy/1031595/fuel-price-gaps-across-cyprus-highlighted-as-paphos-records-highest-costs"
+  }
+ },
+ "check": {
+  "u": "https://petroleumprices.meci.gov.cy/"
+ }
 }

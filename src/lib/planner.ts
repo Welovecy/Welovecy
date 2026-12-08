@@ -6,6 +6,7 @@
  * estimates and say so; a seasonal place that is shut is never offered; and Protaras and Ayia Napa, which mostly
  * close for the winter, only offer what is open-air there until they reopen in April.
  */
+import { todayHours, type Hours } from "./openNow";
 import { driveMinutes, km } from "@/lib/geo";
 import type { LL } from "@/lib/types";
 
@@ -16,6 +17,8 @@ export interface PlanPlace {
   /** typical visit in minutes (an estimate by kind of place; trails use their own time) */
   m: number;
   free?: 1; indoor?: 1; kids?: 1; adult?: 1; acc?: 1; lg?: 1; food?: 1; call?: 1; hrs?: 1;
+  /** opening hours we could read with confidence, so a day never includes a place that is closed today */
+  ho?: Hours;
   /** only runs in the warm months: boats, waterparks, summer shows */
   season?: 1; grade?: number; len?: string;
 }
@@ -32,7 +35,7 @@ const WHOFIT: Record<Choice["who"], PlanKind[]> = { Family: ["beach", "family", 
 
 /** The two resorts that mostly shut for the winter. Open-air places (beaches, trails, open sights) stay on offer. */
 export const RESORTS = new Set(["protaras", "ayianapa"]);
-export interface Season { winter: boolean; resortsOpen: boolean }
+export interface Season { winter: boolean; resortsOpen: boolean; /** the moment the day is planned for; without it opening days are not checked */ at?: Date }
 /** Winter is November to March. The resorts run from April to October. */
 export function seasonOf(month: number): Season {
   return { winter: month >= 11 || month <= 3, resortsOpen: month >= 4 && month <= 10 };
@@ -46,10 +49,12 @@ export const visit = (p: PlanPlace, s: Season) => (s.winter && p.g === "beach" ?
 /** The guardrails: who may be in the pool at all. */
 export function eligible(p: PlanPlace, c: Choice, s: Season): boolean {
   if (s.winter && p.season) return false;
+  if (p.ho && s.at && todayHours(p.ho, s.at, true)?.length === 0) return false; // closed today
   if (!s.resortsOpen && RESORTS.has(p.d) && !(OPEN_AIR.has(p.g) || (p.free && !p.indoor))) return false;
   if ((c.rain || c.mood === "Indoors") && !p.indoor) return false;
   if (c.free && !p.free) return false;
   if (c.who === "Family" && (p.adult || p.grade === 3)) return false;
+  if (c.who !== "Family" && p.g === "family" && p.indoor && /play|trampoline|soft/i.test(p.c)) return false; // soft play is for children
   return true;
 }
 export function score(p: PlanPlace, c: Choice, s: Season, from: LL, rand: () => number): number {

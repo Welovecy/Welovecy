@@ -35,7 +35,7 @@ export function PlanCard({ where }: { where: string }) {
   }, [base, saved]);
   const out = useMemo(() => {
     if (!all || !saved || !from) return null;
-    const season = seasonOf(cyMonth());
+    const season = { ...seasonOf(cyMonth()), at: new Date() };
     const plan = makePlan(all, saved.c, season, from.ll, 7, new Set());
     return plan ? { plan, total: timeline(plan, season, from.ll, from.n).total } : null;
   }, [all, saved, from]);

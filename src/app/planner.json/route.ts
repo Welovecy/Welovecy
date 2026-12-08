@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { PLACES, PLACE_BEACH, POIS, listingHref, placeHref } from "@/lib/data";
 import { isIndoor } from "@/lib/indoor";
+import { parseHours } from "@/lib/openNow";
 import type { PlanKind, PlanPlace } from "@/lib/planner";
 import type { Poi } from "@/lib/types";
 
@@ -19,7 +20,8 @@ function fromPoi(r: Poi): PlanPlace | null {
   const f = (g: PlanKind, c: string, m: number, flags: Partial<PlanPlace> = {}): PlanPlace => {
     const out: PlanPlace = { ...base, g, c, m };
     for (const [k, v] of Object.entries(flags)) if (v) (out as unknown as Record<string, unknown>)[k] = v;
-    if (r.hrs) out.hrs = 1;
+    if (r.free) out.free = 1;
+    if (r.hrs) { out.hrs = 1; const ho = parseHours(r.hrs); if (ho) out.ho = ho; }
     return out;
   };
   const fac = r.fac ?? [], cat = r.cat ?? "";
@@ -52,6 +54,13 @@ export function GET() {
     if (g === "winery") { x.food = 1; x.adult = 1; }
     // open ground with no gate: a park, a bay, a gorge, a harbour
     if (/forest park|^bay$|gorge|harbour|nature/i.test(p.cat)) x.free = 1;
+    // what the place page already says, from its sources: confirmed rows only, never a guess
+    const row = (re: RegExp) => p.practical.find(([k, , unconfirmed]) => re.test(k) && !unconfirmed)?.[1];
+    const hours = row(/^opening hours/i), entry = row(/^(admission|entry)/i);
+    if (hours && /^open (area|village)/i.test(hours)) x.free = 1;
+    else if (hours) { x.hrs = 1; const ho = parseHours(hours); if (ho) x.ho = ho; }
+    if (entry && /^free\b/i.test(entry)) x.free = 1;
+    else if (entry && /€/.test(entry)) delete x.free; // a ticket at the gate, whatever the ground around it
     out.push(x);
   }
   return NextResponse.json(out);

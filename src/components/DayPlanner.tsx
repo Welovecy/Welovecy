@@ -7,6 +7,7 @@ import { useBase } from "@/lib/store";
 import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, savedStart, seasonOf, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
 import { loadHere, locate, saveHere, whereIs } from "@/lib/here";
 import { km } from "@/lib/geo";
+import { spanText, todayHours } from "@/lib/openNow";
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const KEY = "wlc-plan-v1";
@@ -19,6 +20,7 @@ const loadTowns = () => (townsP ??= fetch("/plan-towns.json").then((r) => (r.ok 
 const load = () => (dataP ??= fetch("/planner.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))).catch((e) => { dataP = null; throw e; }));
 
 function Stop({ p, c, season, driveMin, at, onSwap }: { p: PlanPlace; c: Choice; season: ReturnType<typeof seasonOf>; driveMin: number; at: number; onSwap: () => void }) {
+  const open = season.at ? todayHours(p.ho, season.at) : null;
   return (
     <li>
       <time>{hhmm(at)}</time>
@@ -28,7 +30,7 @@ function Stop({ p, c, season, driveMin, at, onSwap }: { p: PlanPlace; c: Choice;
         <p className="dp-sub">{why(p, c, season)}</p>
         <div className="dp-tags">
           {p.free ? <span className="dp-tag is-ok">Free to enter</span> : <span className="dp-tag is-ask">Entry: check their page</span>}
-          {p.hrs ? <span className="dp-tag is-ok">Opening hours on its page</span> : !p.free && p.g !== "village" ? <span className="dp-tag is-ask">Check it&apos;s open</span> : null}
+          {open?.length ? <span className="dp-tag is-ok">Open today {spanText(open)}</span> : p.hrs ? <span className="dp-tag is-ok">Opening hours on its page</span> : !p.free && p.g !== "village" ? <span className="dp-tag is-ask">Check it&apos;s open</span> : null}
           {p.call ? <span className="dp-tag">Call ahead</span> : null}
         </div>
         <button type="button" className="dp-swap" onClick={onSwap}>Swap this stop</button>
@@ -70,7 +72,7 @@ export function DayPlanner() {
     if (base) return { n: base.n, ll: base.ll, d: base.area };
     return null;
   }, [base, town, at, more, spot]);
-  const season = useMemo(() => seasonOf(month ?? 6), [month]);
+  const season = useMemo(() => ({ ...seasonOf(month ?? 6), at: month === null ? undefined : new Date() }), [month]);
 
   const plans = useMemo(() => {
     if (!all || all === "off" || !from || month === null) return [];
