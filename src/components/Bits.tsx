@@ -62,7 +62,7 @@ export function PageHead({ title, lead, crumbs, children }: { title: React.React
 }
 
 /** App-style page top: a compact title, no visible breadcrumbs (search engines still get them as data), and at most one short line. */
-export function AppHead({ title, sub, crumbs, action, children }: { title: string; sub?: string; crumbs: [string, string?][]; action?: React.ReactNode; children?: React.ReactNode }) {
+export function AppHead({ title, sub, crumbs, action, children }: { title: React.ReactNode; sub?: string; crumbs: [string, string?][]; action?: React.ReactNode; children?: React.ReactNode }) {
   const ld = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

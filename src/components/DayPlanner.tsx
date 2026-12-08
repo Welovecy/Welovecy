@@ -74,6 +74,7 @@ export function DayPlanner() {
   const rainTouched = useRef(false);
   /** a day out, or this evening: the evening leads from four o'clock, and either is one tap away */
   const [mode, setMode] = useState<"day" | "tonight" | null>(null);
+  useEffect(() => { if (mode) window.dispatchEvent(new CustomEvent("wlc-plan-mode", { detail: mode })); }, [mode]);
 
   useEffect(() => { load().then(setAll).catch(() => setAll("off")); loadTowns().then(setMore).catch(() => {}); setMonth(cyMonth()); }, []);
   // remember the choices on this phone, so tomorrow starts where today left off

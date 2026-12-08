@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AppHead } from "@/components/Bits";
 import { DayPlanner } from "@/components/DayPlanner";
+import { PlanTitle } from "@/components/PlanTitle";
 import { ogMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default function Today() {
   return (
     <>
-      <AppHead title="What shall we do today?" sub="A day, planned from where you are" crumbs={[["Home", "/"], ["Today", "/today"]]} />
+      <AppHead title={<PlanTitle />} sub="Planned from where you are" crumbs={[["Home", "/"], ["Today", "/today"]]} />
       <div className="wrap ios ios-col">
         <DayPlanner />
       </div>
