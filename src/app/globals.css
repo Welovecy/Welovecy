@@ -2292,6 +2292,7 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .dp-mode button[aria-pressed="true"]{background:var(--card);color:var(--fg);box-shadow:0 0 0 1px var(--line)}
 .dp-hold{min-height:166px}
 .tn-h{margin:2px 0 -4px;font-size:15px;font-weight:700}
+.tn-head .tn-h{margin:0 0 2px}
 .tn-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .tn-list .dp-tags{margin-top:4px}
 .tn-tl>li::before{display:none}

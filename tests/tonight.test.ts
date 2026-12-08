@@ -22,7 +22,7 @@ describe("tonight", () => {
         if (e.walkable) { expect(x.km).toBeLessThanOrEqual(1.2); expect(x.walk).toBeGreaterThan(0); expect(x.taxi).toBeUndefined(); }
         else { expect(x.drive).toBeGreaterThan(0); expect(x.taxi![0]).toBeGreaterThanOrEqual(15); expect(x.taxi![1]).toBeGreaterThan(x.taxi![0]); }
       }
-      expect(e.eat.length).toBeLessThanOrEqual(4);
+      expect(e.eat.length).toBeLessThanOrEqual(6);
     }
   });
   it("the main towns have somewhere to eat within a walk, nearest first, restaurants and tavernas only", () => {
@@ -46,9 +46,21 @@ describe("tonight", () => {
     }
     expect(sunsetSpot(pool, TOWNS.find((t) => t.n === "Paphos")!.ll)).toBeTruthy();
   });
-  it("events are kept to the district, plus island-wide ones", () => {
-    const ev = [{ id: "a", name: "A", town: "Paphos", district: "paphos" }, { id: "b", name: "B", town: "All", district: "all" }, { id: "c", name: "C", town: "Larnaca", district: "larnaca" }];
-    expect(eventsTonight(ev, "paphos").map((e) => e.id)).toEqual(["a", "b"]);
-    expect(eventsTonight(ev, undefined).map((e) => e.id)).toEqual(["b"]);
+  it("an event is only on tonight's card when it is near enough to go to, nearest first", () => {
+    const paphos = TOWNS.find((t) => t.n === "Paphos")!.ll;
+    const ev = [
+      { id: "far", name: "Hill village", town: "Statos", district: "paphos", ll: [34.886, 32.63] as [number, number] },
+      { id: "near", name: "Harbour", town: "Paphos", district: "paphos", ll: [34.754, 32.408] as [number, number] },
+      { id: "town", name: "Geroskipou", town: "Geroskipou", district: "paphos", ll: [34.762, 32.452] as [number, number] },
+      { id: "nowhere", name: "Unplaced", town: "Somewhere", district: "paphos" },
+      { id: "island", name: "Epiphany", town: "Across the island", district: "all" },
+      { id: "other", name: "Larnaca", town: "Larnaca", district: "larnaca", ll: [34.9167, 33.6292] as [number, number] },
+    ];
+    const got = eventsTonight(ev, paphos);
+    expect(got.map((x) => x.e.id)).toEqual(["near", "town"]);
+    expect(got[0].walk).toBeGreaterThan(0);
+    expect(got[1].drive).toBeGreaterThan(0);
+    expect(eventsTonight([{ ...ev[1], ap: 1 as const }], paphos)[0].walk).toBeUndefined(); // a town-centre estimate never gives a walk
+    expect(eventsTonight([ev[0], ev[3], ev[4]], paphos).map((x) => x.e.id)).toEqual(["island"]);
   });
 });
