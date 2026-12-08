@@ -91,6 +91,14 @@ describe("opening days", () => {
     expect(eligible(kyriazis, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-25T09:00:00Z") })).toBe(true); // we cannot say: the card tells them to check
     expect(kyriazis.free).toBe(1);
   });
+  it("keeps a resort place that its own hours say is open today, even in winter", () => {
+    const thalassa = pool.find((p) => p.i === "att-thalassa-museum")!;
+    expect(thalassa.d).toBe("ayianapa");
+    expect(pool.filter((p) => /Thalassa.*Museum/.test(p.n)).length).toBe(1);
+    expect(eligible(thalassa, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-09T09:00:00Z") })).toBe(true); // Wednesday
+    expect(eligible(thalassa, DEFAULT_CHOICE, { ...winter, at: new Date("2026-12-13T09:00:00Z") })).toBe(false); // Sunday, closed October to May
+    expect(eligible(thalassa, DEFAULT_CHOICE, winter)).toBe(false); // no date, no promise
+  });
   it("says free only from a confirmed Admission row or open ground", () => {
     expect(pool.find((p) => p.i === "pl-kourion-museum")!.free).toBe(1); // Admission: Free.
     expect(pool.find((p) => p.i === "pl-kourion")!.free).toBeUndefined(); // ticketed

@@ -46,7 +46,8 @@ function fromPoi(r: Poi): PlanPlace | null {
 
 export function GET() {
   const out: PlanPlace[] = [];
-  for (const r of POIS) { const p = fromPoi(r); if (p) out.push(p); }
+  // p35 is the Thalassa Museum a second time; the attraction record carries its hours
+  for (const r of POIS) { if (r.i === "p35") continue; const p = fromPoi(r); if (p) out.push(p); }
   for (const p of PLACES) {
     if (!p.ll || PLACE_BEACH.has(p.slug) || p.cat === "Beach" || p.cat === "Waterpark") continue;
     const g: PlanKind = /winer/i.test(p.cat) ? "winery" : /village/i.test(p.cat) ? "village" : "sight";

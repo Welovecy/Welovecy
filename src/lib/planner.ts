@@ -50,7 +50,9 @@ export const visit = (p: PlanPlace, s: Season) => (s.winter && p.g === "beach" ?
 export function eligible(p: PlanPlace, c: Choice, s: Season): boolean {
   if (s.winter && p.season) return false;
   if (p.ho && s.at && todayHours(p.ho, s.at, true)?.length === 0) return false; // closed today
-  if (!s.resortsOpen && RESORTS.has(p.d) && !(OPEN_AIR.has(p.g) || (p.free && !p.indoor))) return false;
+  // the resorts are mostly shut until April: open-air places, and the few whose own hours say they are open today
+  const openToday = !!p.ho && !!s.at && (todayHours(p.ho, s.at, true)?.length ?? 0) > 0;
+  if (!s.resortsOpen && RESORTS.has(p.d) && !(OPEN_AIR.has(p.g) || (p.free && !p.indoor) || openToday)) return false;
   if ((c.rain || c.mood === "Indoors") && !p.indoor) return false;
   if (c.free && !p.free) return false;
   if (c.who === "Family" && (p.adult || p.grade === 3)) return false;

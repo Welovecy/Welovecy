@@ -161,7 +161,7 @@ export function DayPlanner() {
             <p className="dp-eye">Today, from {from.n}</p>
             <h2 className="dp-title">{title}</h2>
             <p className="dp-meta"><span><b>{dur(tl.total)}</b> door to door</span><span><b>{dur(tl.travel)}</b> of it driving</span><span>{lead.stops.every((p) => p.free) ? <><b>Free</b> to enter. Parking, sunbeds and food can cost</> : <><b>Entry</b> to check</>}</span></p>
-            {resortBase ? <p className="dp-note is-season">Most places in Protaras and Ayia Napa are closed until April. Until then we only suggest what is open-air there: beaches, trails and open sights. For museums and days out, try a full day and we look further afield.</p> : null}
+            {resortBase ? <p className="dp-note is-season">Most places in Protaras and Ayia Napa are closed until April. Until then we suggest what is open-air there (beaches, trails, open sights) and the few places whose own hours say they are open today, such as Thalassa Museum in Ayia Napa. For more museums and days out, try a full day and we look further afield.</p> : null}
             <ol className="dp-tl">
               {tl.rows.map((r, n) => r.p
                 ? <Stop key={r.p.i} p={r.p} c={c} season={season} driveMin={r.drive ?? 0} at={r.at} onSwap={() => swap(r.i ?? 0)} />
