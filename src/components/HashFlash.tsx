@@ -12,6 +12,8 @@ export function HashFlash() {
       if (!id || !/^[\w-]{1,80}$/.test(id)) return;
       const el = document.getElementById(id);
       if (!el) return;
+      // a link to something inside a closed fold-out opens it first
+      for (let d = el.closest("details"); d; d = d.parentElement?.closest("details") ?? null) d.open = true;
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const top = el.getBoundingClientRect().top + window.scrollY - 96;
       window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });

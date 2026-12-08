@@ -74,6 +74,8 @@ export function DayPlanner() {
   const rainTouched = useRef(false);
   /** a day out, or this evening: the evening leads from four o'clock, and either is one tap away */
   const [mode, setMode] = useState<"day" | "tonight" | null>(null);
+  /** the choices stay on one line until asked for, so the day itself is the first thing on the screen */
+  const [tune, setTune] = useState(false);
   useEffect(() => { if (mode) window.dispatchEvent(new CustomEvent("wlc-plan-mode", { detail: mode })); }, [mode]);
 
   useEffect(() => { load().then(setAll).catch(() => setAll("off")); loadTowns().then(setMore).catch(() => {}); setMonth(cyMonth()); }, []);
@@ -232,6 +234,11 @@ export function DayPlanner() {
           : !all || month === null ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
           : <TonightCard key={`${from.ll[0]},${from.ll[1]}`} from={from} pool={all} season={season} onShare={shareNight} shareMsg={shareMsg} />
       ) : <>
+      <button type="button" className="dp-tune" aria-expanded={tune} onClick={() => { setTune((x) => !x); t("Day plan", { change: tune ? "choices:close" : "choices:open" }); }}>
+        <span>{[c.who, c.mood, c.time, c.free ? "Free only" : "", c.rain ? "Indoors" : "", c.bus ? "By bus" : ""].filter(Boolean).join(" · ")}</span>
+        <b>{tune ? "Done" : "Change"}</b>
+      </button>
+      {tune ? <>
       <div className="dp-row">{chips(WHO, c.who, (v) => set("who", v))}</div>
       <div className="dp-row">{chips(MOOD, c.mood, (v) => set("mood", v))}</div>
       <div className="dp-row">
@@ -240,6 +247,7 @@ export function DayPlanner() {
         <button type="button" className="dp-chip" aria-pressed={c.rain} onClick={() => set("rain", !c.rain)}>It&apos;s raining</button>
         <button type="button" className="dp-chip" aria-pressed={!!c.bus} onClick={() => set("bus", !c.bus)}>By bus</button>
       </div>
+      </> : null}
       <p className="dp-wx" role="status">
         {wx && wx.d === from?.d ? (autoRain && c.rain
           ? <>Rain is forecast today, so this is an indoor day. <button type="button" onClick={() => set("rain", false)}>Plan outdoors anyway</button> <span className="dp-wxsrc">MET Norway</span></>

@@ -1014,7 +1014,7 @@ html{-webkit-tap-highlight-color:transparent}
 /* ---------- Detail pages: hero, actions, details, around, about ---------- */
 .kicon{flex:none;display:inline-grid;place-items:center;border-radius:50%;color:var(--kc);background:color-mix(in srgb,var(--kc) 14%,transparent)}
 .dh{position:relative;margin:0 0 4px}
-.dh-photo{height:min(74svh,560px);min-height:380px;overflow:hidden;background:#1b2530;color:#fff}
+.dh-photo{height:min(54svh,460px);min-height:320px;overflow:hidden;background:#1b2530;color:#fff}
 .dh-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:dhzoom 1.6s cubic-bezier(.2,.7,.2,1) both}
 @keyframes dhzoom{from{transform:scale(1.06)}to{transform:scale(1)}}
 .dh-over{position:absolute;inset:auto 0 0 0;padding:90px 0 22px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.18) 30%,rgba(0,0,0,.66))}
@@ -1022,8 +1022,8 @@ html{-webkit-tap-highlight-color:transparent}
 .dh-eye{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.92}
 .dh-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .dh-chips span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22)}
-.dh-map{background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 22%,var(--bg)),var(--bg));overflow:hidden;padding-top:170px}
-.dh-mapsvg{position:absolute;inset:0;width:100%;height:210px;opacity:.95;mask-image:linear-gradient(180deg,#000 55%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.dh-map{background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 22%,var(--bg)),var(--bg));overflow:hidden;padding-top:104px}
+.dh-mapsvg{position:absolute;inset:0;width:100%;height:140px;opacity:.95;mask-image:linear-gradient(180deg,#000 55%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent)}
 .dh-land{fill:color-mix(in srgb,var(--tint) 10%,var(--card));stroke:color-mix(in srgb,var(--tint) 55%,transparent);stroke-width:.25}
 .dh-pin{fill:var(--accent);stroke:var(--card);stroke-width:.45}
 .dh-pulse{fill:var(--accent);opacity:.18;transform-box:fill-box;transform-origin:center;animation:dhpulse 2.4s ease-out infinite}
@@ -1032,11 +1032,12 @@ html{-webkit-tap-highlight-color:transparent}
 .dh-map .dh-eye{color:var(--muted)}
 .dh-map .dh-chips span{background:var(--card);border-color:var(--line);backdrop-filter:none}
 .dwrap{max-width:760px;display:grid;gap:18px;padding-block:14px 8px}
-.dwrap>.crumbs{margin:0;font-size:13px}
+.dwrap>.crumbs{margin:0;font-size:13px;order:99;padding-top:8px}
 .dlead{font-size:clamp(18px,2.4vw,21px);line-height:1.5;color:var(--fg);margin:0}
 .dlead a{color:var(--accent)}
 .actbar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:4px 0}
 .act{display:grid;justify-items:center;gap:6px;padding:12px 4px 10px;border-radius:16px;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent);text-decoration:none;font:inherit;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:transform var(--fast) var(--ease-smooth-out),background var(--fast) var(--ease-smooth-out),box-shadow var(--fast) var(--ease-smooth-out)}
+.act:not(:first-child):not([aria-pressed="true"]){background:var(--surface);border-color:transparent;color:var(--fg)}
 .act:first-child{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 35%,transparent)}
 .act:active{transform:scale(.94)}
 .act:hover{box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 25%,transparent)}
@@ -2290,7 +2291,10 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .dp-mode{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:999px;background:var(--surface)}
 .dp-mode button{min-height:40px;border:0;border-radius:999px;background:none;color:var(--muted);font-size:15px;font-weight:600;cursor:pointer;transition:background var(--duration-quick) var(--ease-smooth-out),color var(--duration-quick) var(--ease-smooth-out)}
 .dp-mode button[aria-pressed="true"]{background:var(--card);color:var(--fg);box-shadow:0 0 0 1px var(--line)}
-.dp-hold{min-height:166px}
+.dp-hold{min-height:70px}
+.dp-tune{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 4px;border:0;background:none;color:var(--muted);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.dp-tune span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg);font-weight:600}
+.dp-tune b{flex:none;color:var(--accent);font-weight:600}
 .tn-h{margin:2px 0 -4px;font-size:15px;font-weight:700}
 .tn-head .tn-h{margin:0 0 2px}
 .tn-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -2364,3 +2368,20 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .pc-ghost span{display:block;height:22px;border-radius:8px;background:var(--surface)}
 .pc-ghost span:last-child{width:60%;height:14px}
 .ans+.pc,.picker>.pc{margin-top:12px}
+
+/* Area guides: reference sections as closed rows ("Good to know") */
+.dfolds>.h-sub{margin-bottom:8px}
+.dfold{border-top:1px solid var(--line)}
+.dfold:last-child{border-bottom:1px solid var(--line)}
+.dfold>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:10px 0;cursor:pointer}
+.dfold>summary::-webkit-details-marker{display:none}
+.dfold>summary span{display:grid;gap:2px;min-width:0}
+.dfold>summary b{font-size:17px;font-weight:600}
+.dfold>summary small{font-size:14px;color:var(--muted)}
+.dfold>summary svg{flex:none;color:var(--muted);transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.dfold[open]>summary svg{transform:rotate(180deg)}
+.dfold-in{padding:4px 0 24px}
+.dfold-in .wrap{padding-inline:0;max-width:none}
+.dfold-in .sec-head{margin-bottom:12px}
+.dfold-in .sec-head h2,.dfold-in>section>h2.h-sub{display:none}
+@media (prefers-reduced-motion:reduce){.dfold>summary svg{transition:none}}
