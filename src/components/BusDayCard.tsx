@@ -2,12 +2,11 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { cyClock, type StopTimes } from "@/lib/busTimes";
-import { anyReach, busDay, busDayTwo, spread, walkable, type BusDay, type ReachIndex } from "@/lib/busDay";
-import { stopsNear } from "@/lib/direct";
+import { busCandidates, busClock, busDaysFrom, busStopIds, type BusDay, type ReachIndex } from "@/lib/busDay";
 import { km, taxiRange, walkMinutes } from "@/lib/geo";
 import { loadStops } from "@/lib/here";
 import { spanText, todayHours } from "@/lib/openNow";
-import { BUDGET, dur, eligible, hhmm, rng, score, visit, why, type Choice, type PlanPlace, type Season } from "@/lib/planner";
+import { dur, hhmm, why, type Choice, type PlanPlace, type Season } from "@/lib/planner";
 import type { LL } from "@/lib/types";
 
 const files = new Map<string, Promise<StopTimes | null>>();
@@ -19,8 +18,6 @@ let reachP: Promise<ReachIndex> | null = null;
 const loadReach = () => (reachP ??= fetch("/bus-reach.json").then((r) => (r.ok ? (r.json() as Promise<ReachIndex>) : Promise.reject(new Error(String(r.status))))).catch((e) => { reachP = null; throw e; }));
 
 export type BusState = { s: "busy" } | { s: "off" } | { s: "nostop" } | { s: "none"; tomorrow: boolean } | { s: "ok"; days: BusDay[]; tomorrow: boolean; season: Season };
-/** After mid-afternoon a day out by bus is tomorrow's plan. */
-const LATE = 15 * 60;
 
 /**
  * Days out with one direct bus each way, for the planner's "By bus" switch. Places are ranked by the same
@@ -36,37 +33,13 @@ export function useBusDays(on: boolean, all: PlanPlace[] | null, c: Choice, seas
     (async () => {
       try {
         const [stops, ix] = await Promise.all([loadStops(), loadReach()]);
-        const home = { out: spread(ix, stopsNear(from.ll, stops, 1.0, 60, true)), in: spread(ix, stopsNear(from.ll, stops, 1.0, 60, false)) };
-        if (!home.out.length) { if (!dead) setSt({ s: "nostop" }); return; }
-        const now = cyClock(), tomorrow = now.mins >= LATE;
-        const date = tomorrow ? new Date(Date.parse(`${now.date}T12:00:00Z`) + 86400000).toISOString().slice(0, 10) : now.date;
-        const mins = tomorrow ? 9 * 60 : Math.max(now.mins, 7 * 60);
+        const { date, mins, tomorrow } = busClock(cyClock());
         const s: Season = { ...season, at: new Date(`${date}T07:00:00Z`) };
-        const rand = rng(seed * 11 + 3);
-        const ranked = all.filter((p) => eligible(p, c, s) && !seen.has(p.i)).map((p) => [km(from.ll, p.ll), p] as const).filter(([d]) => d >= 0.8 && d <= 70)
-          // a bus day leads with somewhere you can simply turn up: places that need booking only when the mood asks for them
-          .map(([, p]) => [p.i === pin ? 99 : score(p, c, s, from.ll, rand) - (NEEDS_BOOKING.has(p.g) && !(c.mood === "Relax" && p.g === "spa") ? 3 : p.call ? 1.5 : 0), p] as const).sort((a, b) => b[0] - a[0]);
-        const cands: { p: PlanPlace; place: { in: ReturnType<typeof stopsNear>; out: ReturnType<typeof stopsNear> } }[] = [];
-        for (const [, p] of ranked) {
-          const place = { in: stopsNear(p.ll, stops, 0.7, 3, false), out: stopsNear(p.ll, stops, 0.7, 3, true) };
-          if (!anyReach(ix, home.out, place.in) || !anyReach(ix, place.out, home.in)) continue;
-          cands.push({ p, place });
-          if (cands.length >= 10) break;
-        }
+        const x = busCandidates(all, c, s, from.ll, stops, ix, seed, seen, pin);
+        if (!x) { if (!dead) setSt({ s: "nostop" }); return; }
         const data: Record<string, StopTimes> = {};
-        const ids = new Set([...home.out, ...home.in, ...cands.flatMap((x) => [...x.place.in, ...x.place.out])].map((x) => x.id));
-        await Promise.all([...ids].map(async (id) => { const f = await stopFile(id); if (f) data[id] = f; }));
-        // with half a day or more, a second place on foot from the first, when the buses still work
-        const pool = all.filter((p) => eligible(p, c, s) && !seen.has(p.i) && !NEEDS_BOOKING.has(p.g));
-        const days = cands.map((x) => {
-          const one = busDay(x.p, visit(x.p, s), home, x.place, data, date, mins);
-          if (!one || BUDGET[c.time][1] < 2) return one;
-          for (const q of walkable(x.p, pool).slice(0, 3)) { const two = busDayTwo(x.p, visit(x.p, s), q, visit(q, s), home, x.place, data, date, mins); if (two && two.home - two.leave <= BUDGET[c.time][0] + 60) return two; }
-          return one;
-        }).filter((d): d is BusDay => !!d);
-        const limit = BUDGET[c.time][0] + 60;
-        const fit = days.filter((d) => d.home - d.leave <= limit);
-        const list = (fit.length ? fit : [...days].sort((a, b) => a.home - a.leave - (b.home - b.leave))).slice(0, 3);
+        await Promise.all(busStopIds(x).map(async (id) => { const f = await stopFile(id); if (f) data[id] = f; }));
+        const list = busDaysFrom(x, all, c, s, seen, data, date, mins);
         if (!dead) setSt(list.length ? { s: "ok", days: list, tomorrow, season: s } : { s: "none", tomorrow });
       } catch { if (!dead) setSt({ s: "off" }); }
     })();
@@ -75,7 +48,6 @@ export function useBusDays(on: boolean, all: PlanPlace[] | null, c: Choice, seas
   return st;
 }
 
-const NEEDS_BOOKING = new Set<PlanPlace["g"]>(["spa", "golf", "boat", "adventure", "stars"]);
 const rideOf = (d: BusDay["out"]) => d.ride ?? Math.round(km(d.from.ll, d.off.ll) * 2.5);
 
 export function BusDayCard({ st, c, from, eye, onAgain, onShare, shareMsg, children }: { st: Extract<BusState, { s: "ok" }>; c: Choice; from: { n: string; ll: LL }; eye?: string; onAgain: () => void; onShare: () => void; shareMsg: string; children?: React.ReactNode }) {

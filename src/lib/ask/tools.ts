@@ -33,6 +33,12 @@ import { getBeachHotels } from "../hotelsNear";
 import { getGoing } from "../going";
 import { getContributor } from "../contributors";
 import { CATEGORY_LABEL, STATUS_LABEL, updateHref } from "../updatesMeta";
+import { planPool } from "../plannerPool";
+import { planTowns } from "../planTowns";
+import { MOOD as PLAN_MOOD, RESORTS, TIME as PLAN_TIME, TOWNS as PLAN_TOWNS, WHO as PLAN_WHO, dur as planDur, hhmm as planClock, makePlan, seasonOf, shareQuery, timeline as planTimeline, visit as planVisit, why as planWhy, type Choice as PlanChoice, type PlanPlace, type Season as PlanSeason } from "../planner";
+import { busCandidates, busClock, busDaysFrom, busStopIds, type ReachIndex } from "../busDay";
+import { reachIndex } from "../stopDir";
+import { spanText, todayHours } from "../openNow";
 import { KNOW_CHECKED, KNOW_HREF, KNOW_SECTIONS, searchFacts } from "../knowledge";
 import { ACTIVE as ACTIVE_PARTNERS, PARTNERS, PARTNER_LABEL, covers, offersFor, partnerFor, partnerForGuide, partnerHref, type PartnerService, type Stay } from "../partners";
 
@@ -110,6 +116,23 @@ export const TOOLS = [
         airport: { type: "boolean", description: "True for airport bus services." },
         when: { type: "string", description: "Optional time they want to travel, in words: 'tomorrow', 'tomorrow 9am', 'saturday 14:30', '21:15'. Leave out for now." },
       },
+    },
+  },
+  {
+    name: "day_plan",
+    description: "A day out planned by the same rules as our day planner page (welovecy.com/today): one, two or three places in order from where they are staying, with times, drive or bus details, what is free to enter and what is open today. Use for 'what shall we do today', 'plan our day', 'ideas for today', 'a day out', 'things to do today', 'we have a few hours'. With by_bus it is one direct bus each way and always a bus home. Never build a day yourself from other tools when this one can answer.",
+    input_schema: {
+      type: "object",
+      properties: {
+        place: { type: "string", description: "Where the day starts: their hotel, town or village, 'my base' for their saved hotel, or 'near me' when they shared where they are." },
+        who: { type: "string", enum: ["Family", "Couple", "Friends", "Solo"], description: "Family when children are coming. Default Couple." },
+        mood: { type: "string", enum: ["Relax", "Explore", "Adventure", "Food", "Indoors", "Surprise me"] },
+        time: { type: "string", enum: ["2 hours", "Half day", "Full day"] },
+        free: { type: "boolean", description: "True when they want things that cost nothing to enter." },
+        indoor: { type: "boolean", description: "True when it is raining, too hot, or they ask for indoors." },
+        by_bus: { type: "boolean", description: "True when they have no car or ask for a day by bus." },
+      },
+      required: ["place"],
     },
   },
   {
@@ -616,6 +639,75 @@ async function flightsTool(a: Args) {
   return out;
 }
 
+let REACH: ReachIndex | null = null;
+const cyMonthNow = (at: Date) => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Nicosia", month: "numeric" }).format(at));
+/** How one stop of a plan is described to the assistant: only what the planner page itself would show. */
+function planStop(p: PlanPlace, c: PlanChoice, s: PlanSeason, day: string) {
+  const open = s.at ? todayHours(p.ho, s.at) : null;
+  return {
+    n: p.n, link: url(p.h), about: p.c, town: p.t || undefined, why: planWhy(p, c, s),
+    entry: p.free ? "Free to enter" : "Not confirmed by us: say to check entry on its page. Never call it free and never give a price.",
+    open: open?.length ? `Open ${day} ${spanText(open)}` : p.hrs ? "Opening hours are on its page" : p.free || p.g === "village" ? undefined : "Not confirmed: say to check it is open before going",
+    call_ahead: p.call ? true : undefined,
+  };
+}
+/**
+ * "What shall we do today?", answered by the planner's own rules (src/lib/planner.ts and busDay.ts), so
+ * Aphrodite and the planner page give the same day for the same choices.
+ */
+function dayPlan(a: Args, ctx: Ctx) {
+  const asked = S(a.place);
+  // no place named, or "my base" with none saved: where they shared, else their hotel, else we ask
+  const at = (asked && !/^(my )?(base|hotel)$/i.test(asked) ? resolve(asked, ctx) : null) ?? (NORTH.test(norm(asked)) ? null : ctx.here ?? ctx.base ?? null);
+  if (!at) return { error: northNote(S(a.place)) ?? "Ask which hotel, town or village they are staying in, then call day_plan again.", link: url("/today") };
+  const pick = <T extends string>(list: readonly T[], v: unknown, d: T) => list.find((x) => norm(x) === norm(S(v))) ?? d;
+  const c: PlanChoice = { who: pick(PLAN_WHO, a.who, "Couple"), mood: pick(PLAN_MOOD, a.mood, "Surprise me"), time: pick(PLAN_TIME, a.time, "Half day"), free: a.free === true, rain: a.indoor === true, bus: a.by_bus === true };
+  const pool = planPool(), now = new Date();
+  // the link opens the planner on this same day: it carries a town name, never the hotel or a position
+  const town = [...PLAN_TOWNS, ...planTowns()].map((t) => [km(at.ll, t.ll), t] as const).sort((x, y) => x[0] - y[0])[0][1];
+  const open = (ids: string[]) => url(`/today?${shareQuery(ids, town.n, c)}`);
+  const base = { from: at.n, for: `${c.who}, ${c.mood === "Surprise me" ? "any mood" : c.mood.toLowerCase()}, ${c.time.toLowerCase()}${c.free ? ", free only" : ""}${c.rain ? ", indoors" : ""}`, planner: url("/today") };
+  const season0 = seasonOf(cyMonthNow(now));
+  const resort = RESORTS.has(town.d) && !season0.resortsOpen ? "Most places in Protaras and Ayia Napa are closed until April, so only open-air places and the few with confirmed winter hours are offered there. Say this in one short line." : undefined;
+  const rules = "Give this day in order as a short plan with the times, one line per stop, and nothing that is not in it: no extra stops, no prices, no opening times beyond those given. Say once that drives, walks and visit lengths are estimates. Use each stop's `entry` and `open` words as they are. End with the link [Open this day in the planner](" ;
+  if (c.bus) {
+    const stops = BUS.stops.map((x) => [x.i, x.ll[0], x.ll[1], x.n, towards(x.i)] as [string, number, number, string, string]);
+    const clock = busClock(cyClock()), day = clock.tomorrow ? "tomorrow" : "today";
+    const s: PlanSeason = { ...season0, at: new Date(`${clock.date}T07:00:00Z`) };
+    const x = busCandidates(pool, c, s, at.ll, stops, (REACH ??= reachIndex()), 1, new Set());
+    if (!x) return { ...base, by_bus: true, none: `There is no bus stop within about a kilometre of ${at.n}. Offer the day by car or a taxi instead.` };
+    const data: Record<string, StopTimes> = {};
+    for (const id of busStopIds(x)) { const f = stopTimes(id); if (f) data[id] = f; }
+    const d = busDaysFrom(x, pool, c, s, new Set(), data, clock.date, clock.mins)[0];
+    if (!d) return { ...base, by_bus: true, none: `Nothing that fits has a direct bus there and back from ${at.n} ${day}. Say so plainly and offer a different mood, more time, or the day by car.` };
+    const [lo, hi] = taxiRange(km(at.ll, d.p.ll));
+    const ride = (b: typeof d.out) => b.ride ?? Math.round(km(b.from.ll, b.off.ll) * 2.5);
+    const ids = [d.p.i, ...(d.extra ? [d.extra.p.i] : [])];
+    return {
+      ...base, by_bus: true, day, season_note: resort,
+      leave_at: planClock(d.leave),
+      bus_out: { route: d.out.route, towards: d.out.to, from_stop: d.out.from.n, walk_to_stop_min: walkMinutes(d.out.from.d), leaves: planClock(d.out.at), ride_min: ride(d.out), get_off: d.out.off.n, stop_link: url(`/buses/stop/${d.out.from.id}`) },
+      stops: [{ ...planStop(d.p, c, s, day), arrive: planClock(d.arrive), stay: planDur(d.extra ? d.extra.at - d.extra.walk - d.arrive : d.stay) },
+        ...(d.extra ? [{ ...planStop(d.extra.p, c, s, day), arrive: planClock(d.extra.at), stay: planDur(d.extra.stay), on_foot_from_first_min: d.extra.walk }] : [])],
+      bus_back: { route: d.ret.route, towards: d.ret.to, from_stop: d.ret.from.n, leaves: planClock(d.ret.at), get_off: d.ret.off.n, home_at: planClock(d.home) },
+      last_bus_back: { leaves: planClock(d.last.at), route: d.last.route, from_stop: d.last.from.n, first_next_morning: d.next ? planClock(d.next.at) : undefined },
+      taxi_if_missed: `about €${lo}–${hi} (estimate)`,
+      total: planDur(d.home - d.leave),
+      how_to_answer: `${rules}${open(ids)}). Give the bus number, the stop, when it leaves and where to get off, both ways. Always give the last direct bus back and the taxi range as the fallback. Times are from the official timetable and buses can run late: tell them to open the stop page for live times. ${clock.tomorrow ? "It is too late in the day for a bus day out, so this is tomorrow's: say so first." : ""}`,
+    };
+  }
+  const s: PlanSeason = { ...season0, at: now };
+  const plan = makePlan(pool, c, s, at.ll, 7, new Set());
+  if (!plan) return { ...base, none: `Nothing fits all of that from ${at.n}. Say so and suggest more time or dropping one condition.` };
+  const tl = planTimeline(plan, s, at.ll, at.n);
+  return {
+    ...base, day: "today", season_note: resort,
+    stops: tl.rows.filter((r) => r.p).map((r) => ({ ...planStop(r.p!, c, s, "today"), arrive: planClock(r.at), drive_before: `about ${planDur(r.drive ?? 0)} by car (estimate)`, stay: `about ${planDur(planVisit(r.p!, s))}` })),
+    leave_at: planClock(tl.rows[0].at), total: planDur(tl.total), driving: planDur(tl.travel),
+    how_to_answer: `${rules}${open(plan.stops.map((p) => p.i))}). The times assume leaving at ${planClock(tl.rows[0].at)}; say they can shift the whole day later. If they have no car, call day_plan again with by_bus true.`,
+  };
+}
+
 export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unknown> {
   switch (name) {
     case "find_places": return findPlaces(args);
@@ -630,6 +722,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "site_pages": return sitePages(args);
     case "island_updates": return islandUpdates(args);
     case "events": return events(args);
+    case "day_plan": return dayPlan(args, ctx);
     case "fuel_prices": return fuelPrices();
     case "flights": return flightsTool(args);
     case "transfer_partner": return transferPartner(args, ctx);
@@ -888,6 +981,8 @@ export function cardsFrom(name: string, out: unknown): Card[] {
       const p = o.partner as Record<string, string> | null;
       return p ? [{ k: "partner", n: p.name, sub: p.covers, meta: p.label, href: own(p.page), book: p.book, tel: p.phone, pid: own(p.page)?.replace("/partners/", "") }] : [];
     }
+    case "day_plan":
+      return list("stops").map((x) => placeCard(x, `Arrive ${x.arrive}`));
     case "boat_trips": {
       const ops = list("operators").map((r) => placeCard(r));
       const p = o.partner as Record<string, string> | null;
