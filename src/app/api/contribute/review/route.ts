@@ -6,17 +6,19 @@ import { LIMITS } from "@/lib/contributorLimits";
  * Submissions waiting for review, for the team only. It answers only on our *.vercel.app addresses,
  * which Vercel keeps behind team sign-in (deployment protection); on welovecy.com it is a 404.
  * ?file=submissions/<sid>/<n>.jpg returns one photo, base64 in JSON when &b64=1.
+ * ?kind=business lists what business owners sent from /list-your-business (stored under business/); &sheet=<sid> works there too.
  */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const OK_HOST = /\.vercel\.app$/i;
-const FILE = /^submissions\/[0-9a-f-]{36}\/(avatar|\d{1,2})\.jpg$/;
+const FILE = /^(submissions|business)\/[0-9a-f-]{36}\/(avatar|\d{1,2})\.jpg$/;
 
 export async function GET(req: Request) {
   const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(":")[0];
   if (!OK_HOST.test(host)) return new Response("Not found", { status: 404 });
   const u = new URL(req.url);
+  const root = u.searchParams.get("kind") === "business" ? "business" : "submissions";
   // one contact sheet of a submission's photos, numbered, small enough to look at; plus each photo's size
   const sheet = u.searchParams.get("sheet");
   if (sheet) {
@@ -25,7 +27,7 @@ export async function GET(req: Request) {
     const cell = 240, cols = 4;
     const tiles: { name: string; buf: Buffer; w: number; h: number }[] = [];
     for (const name of names) {
-      const r = await get(`submissions/${sheet}/${name}.jpg`, { access: "private" }).catch(() => null);
+      const r = await get(`${root}/${sheet}/${name}.jpg`, { access: "private" }).catch(() => null);
       if (!r?.stream) continue;
       const raw = Buffer.from(await new Response(r.stream).arrayBuffer());
       const meta = await sharp(raw).rotate().metadata();
@@ -51,7 +53,7 @@ export async function GET(req: Request) {
   let cursor: string | undefined;
   const all: { pathname: string; size: number }[] = [];
   do {
-    const page = await list({ prefix: "submissions/", cursor, limit: 1000 });
+    const page = await list({ prefix: `${root}/`, cursor, limit: 1000 });
     all.push(...page.blobs.map((b) => ({ pathname: b.pathname, size: b.size })));
     cursor = page.hasMore ? page.cursor : undefined;
   } while (cursor);

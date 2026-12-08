@@ -2267,3 +2267,14 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 :root[data-theme="dark"] .ans-state.is-delayed,:root[data-theme="dark"] .ans-state.is-cancelled{color:#FF8A80}
 :root[data-theme="dark"] .ans-state.is-ontime,:root[data-theme="dark"] .ans-state.is-landed{color:#7BD6A3}
 @media (prefers-reduced-motion:reduce){.ans-tab{transition:none}}
+
+/* Business form: the contributor form's steps and fields, plus a select, a text box and the "This is mine" rows */
+.bf .cf2-field select,.bf .cf2-field textarea{width:100%;min-width:0;border:0;background:transparent;font:inherit;font-size:16px;color:var(--fg);padding:14px 0;outline:0}
+.bf .cf2-field select{appearance:none;-webkit-appearance:none;cursor:pointer}
+.bf .cf2-field textarea{resize:vertical;line-height:1.4}
+.bf .cf2-field.bf-area{align-items:start}
+.bf .cf2-field.bf-area>span{padding-top:14px}
+.bf-hit{width:100%;border:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.bf-mine{flex:none;padding:6px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:700;white-space:nowrap}
+.bf-new{margin-top:10px;width:100%}
+.bf .ios-sec{padding:0}

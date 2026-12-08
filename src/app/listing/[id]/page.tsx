@@ -109,7 +109,7 @@ export default async function ListingPage({ params }: P) {
       <div className="wrap dwrap"><AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} /></div>
       {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
       <AboutInfo sources={src.list} reviewed={src.reviewed} reportHref={reportMail(b.n, href)} name={b.n}
-        more={<p className="ai-note">Run this business? <Link href="/list-your-business#update">Suggest an update</Link>.</p>} />
+        more={<p className="ai-note">Run this business? <Link href={`/list-your-business?id=${encodeURIComponent(b.i)}`}>Update your page</Link>.</p>} />
     </>
   );
 }
