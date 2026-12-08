@@ -1,48 +1,24 @@
 {
- "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf",
-  "file": "text/a8d799724677.txt",
+ "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf",
+  "file": "text/efc618e126cd.txt",
   "status": 200,
   "type": "application/pdf",
   "pages": [
-   "a8d799724677-01.jpg",
-   "a8d799724677-02.jpg",
-   "a8d799724677-03.jpg",
-   "a8d799724677-04.jpg",
-   "a8d799724677-05.jpg",
-   "a8d799724677-06.jpg",
-   "a8d799724677-07.jpg",
-   "a8d799724677-08.jpg",
-   "a8d799724677-09.jpg",
-   "a8d799724677-10.jpg",
-   "a8d799724677-11.jpg",
-   "a8d799724677-12.jpg",
-   "a8d799724677-13.jpg"
+   "efc618e126cd-01.jpg",
+   "efc618e126cd-02.jpg",
+   "efc618e126cd-03.jpg",
+   "efc618e126cd-04.jpg",
+   "efc618e126cd-05.jpg",
+   "efc618e126cd-06.jpg",
+   "efc618e126cd-07.jpg",
+   "efc618e126cd-08.jpg",
+   "efc618e126cd-09.jpg",
+   "efc618e126cd-10.jpg",
+   "efc618e126cd-11.jpg",
+   "efc618e126cd-12.jpg",
+   "efc618e126cd-13.jpg"
   ],
-  "chars": 39062
- },
- "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf",
-  "file": "text/c2260d57b23d.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "c2260d57b23d-1.jpg",
-   "c2260d57b23d-2.jpg",
-   "c2260d57b23d-3.jpg",
-   "c2260d57b23d-4.jpg",
-   "c2260d57b23d-5.jpg",
-   "c2260d57b23d-6.jpg",
-   "c2260d57b23d-7.jpg",
-   "c2260d57b23d-8.jpg"
-  ],
-  "chars": 40877
- },
- "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf",
-  "file": "text/adf8aa238487.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 49621
+  "chars": 13
  }
 }
