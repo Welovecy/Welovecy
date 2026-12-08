@@ -34,7 +34,7 @@ export function PlanCard({ where }: { where: string }) {
     return tw ?? (base ? { n: base.n, ll: base.ll } : null);
   }, [base, saved]);
   const out = useMemo(() => {
-    if (!all || !saved || !from) return null;
+    if (!all || !saved || !from || saved.c.bus) return null; // a day by bus needs the timetables: the planner page works it out
     const season = { ...seasonOf(cyMonth()), at: new Date() };
     const plan = makePlan(all, saved.c, season, from.ll, 7, new Set());
     return plan ? { plan, total: timeline(plan, season, from.ll, from.n).total } : null;
@@ -57,7 +57,7 @@ export function PlanCard({ where }: { where: string }) {
         ) : !out ? (
           <>
             <h2 id="h-pc" className="pc-title">Plan a day from {from.n}</h2>
-            <p className="pc-sub">Tell us who&apos;s coming and how long you have.</p>
+            <p className="pc-sub">{saved?.c.bus ? "By bus, with the bus there and the last one back." : "Tell us who\u2019s coming and how long you have."}</p>
             <Link href="/today" className="btn btn-primary pc-go" onClick={go}>Plan my day</Link>
           </>
         ) : (

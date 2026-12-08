@@ -55,3 +55,21 @@ export function towards(stopId: string, max = 2): string {
   const h = headsFor(stopId).slice(0, max);
   return !h.length ? "" : `Towards ${h.length > 1 ? `${h.slice(0, -1).join(", ")} and ${h.at(-1)}` : h[0]}`;
 }
+
+/**
+ * Which routes call where, without any times: enough to tell on the phone whether one stop has a direct
+ * bus to another before any timetable file is fetched. k = "route|final stop"; s[stop] = [k index, position
+ * along the trip, …]; e[stop] = k indexes of trips that end there.
+ */
+export function reachIndex(): { k: string[]; s: Record<string, number[]>; e: Record<string, number[]> } {
+  const d = read(), k: string[] = [], ki = new Map<string, number>();
+  const key = (x: string) => { if (!ki.has(x)) { ki.set(x, k.length); k.push(x); } return ki.get(x)!; };
+  const s: Record<string, number[]> = {}, e: Record<string, number[]> = {};
+  for (const [stop, rows] of Object.entries(d.stops)) {
+    const out: number[] = [];
+    for (const [route, to, , , , pos] of rows) if (pos !== undefined) out.push(key(`${route}|${to}`), pos);
+    if (out.length) s[stop] = out;
+  }
+  for (const [stop, ends] of Object.entries(d.ends ?? {})) e[stop] = ends.map(key);
+  return { k, s, e };
+}

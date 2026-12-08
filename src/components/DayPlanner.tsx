@@ -4,10 +4,14 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
 import { openAphrodite } from "./Ask";
 import { useBase } from "@/lib/store";
-import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, savedStart, seasonOf, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
+import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, readShare, savedStart, seasonOf, shareQuery, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
 import { loadHere, locate, saveHere, whereIs } from "@/lib/here";
 import { km } from "@/lib/geo";
 import { spanText, todayHours } from "@/lib/openNow";
+import { shareUrl } from "@/lib/share";
+import { symbolInfo, type Now } from "@/lib/weather";
+import { cyClock } from "@/lib/busTimes";
+import { BusDayCard, useBusDays } from "./BusDayCard";
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const KEY = "wlc-plan-v1";
@@ -59,11 +63,22 @@ export function DayPlanner() {
   const [edits, setEdits] = useState<Record<number, PlanPlace>>({});
   const [month, setMonth] = useState<number | null>(null);
   const first = useRef(true);
+  /** a day someone sent as a link: shown as it was sent until the first change */
+  const [shared, setShared] = useState<string[] | null>(null);
+  const [shareMsg, setShareMsg] = useState("");
+  /** today's forecast for the area the day starts from */
+  const [wx, setWx] = useState<{ d: string; label: string; hi: number; wet: boolean } | null>(null);
+  const [autoRain, setAutoRain] = useState(false);
+  const rainTouched = useRef(false);
 
   useEffect(() => { load().then(setAll).catch(() => setAll("off")); loadTowns().then(setMore).catch(() => {}); setMonth(cyMonth()); }, []);
   // remember the choices on this phone, so tomorrow starts where today left off
-  useEffect(() => { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s?.c) setC({ ...DEFAULT_CHOICE, ...s.c, rain: false }); if (s?.town) { setTown(s.town); setAt(savedStart(s)); } } catch {} }, []);
-  useEffect(() => { if (first.current) { first.current = false; return; } try { localStorage.setItem(KEY, JSON.stringify(at && at.n === town ? { c, town, at } : { c, town })); } catch {} }, [c, town, at]);
+  useEffect(() => { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s?.c) setC({ ...DEFAULT_CHOICE, ...s.c, rain: false }); if (s?.town) { setTown(s.town); setAt(savedStart(s)); } } catch {}
+    // a shared day wins over what this phone remembers, and is not saved over it
+    const sh = readShare(window.location.search);
+    if (sh) { setShared(sh.ids); setC((x) => ({ ...x, ...sh.c, free: false, rain: false })); if (sh.town) { setTown(sh.town); setAt(null); } rainTouched.current = true; t("Day plan", { change: "opened link" }); }
+  }, []);
+  useEffect(() => { if (first.current) { first.current = false; return; } if (shared) return; try { localStorage.setItem(KEY, JSON.stringify(at && at.n === town ? { c, town, at } : { c, town })); } catch {} }, [c, town, at, shared]);
 
   const from: { n: string; ll: PlanTown["ll"]; d?: string } | null = useMemo(() => {
     if (spot) return spot;
@@ -83,9 +98,50 @@ export function DayPlanner() {
   // "Another idea" never repeats a place; when nothing is left, the round starts again
   useEffect(() => { if (all && all !== "off" && from && !plans.length && seen.size) setSeen(new Set()); }, [all, from, plans, seen]);
 
-  const lead: Plan | null = plans[0] ? { stops: plans[0].stops.map((p, i) => edits[i] ?? p) } : null;
-  const set = <K extends keyof Choice>(k: K, v: Choice[K]) => { setC((x) => ({ ...x, [k]: v })); setSeed(1); setSeen(new Set()); setEdits({}); t("Day plan", { change: `${k}:${String(v)}` }); };
-  const again = () => { if (lead) setSeen((s) => new Set([...s, ...lead.stops.map((x) => x.i)])); setSeed((n) => n + 1); setEdits({}); t("Day plan", { change: "another" }); };
+  const sent = useMemo(() => (shared && all && all !== "off" ? shared.map((id) => all.find((p) => p.i === id)).filter((p): p is PlanPlace => !!p) : []), [shared, all]);
+  const base0: Plan | null = sent.length && !c.bus ? { stops: sent } : plans[0] ?? null;
+  const lead: Plan | null = base0 ? { stops: base0.stops.map((p, i) => edits[i] ?? p) } : null;
+  const bus = useBusDays(!!c.bus && month !== null, all && all !== "off" ? all : null, c, season, from, seed, seen, shared?.[0]);
+  const set = <K extends keyof Choice>(k: K, v: Choice[K]) => { if (k === "rain") { rainTouched.current = true; setAutoRain(false); } setShared(null); setC((x) => ({ ...x, [k]: v })); setSeed(1); setSeen(new Set()); setEdits({}); t("Day plan", { change: `${k}:${String(v)}` }); };
+  const again = () => {
+    const now = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i] : []) : lead ? lead.stops.map((x) => x.i) : [];
+    setShared(null); setSeen((s) => new Set([...s, ...now])); setSeed((n) => n + 1); setEdits({}); t("Day plan", { change: "another" });
+  };
+  // by bus, when every idea has been seen, the round starts again
+  useEffect(() => { if (c.bus && bus.s === "none" && seen.size) setSeen(new Set()); }, [c.bus, bus, seen]);
+
+  // today's forecast for the area: a wet day plans itself indoors, unless they have already chosen
+  useEffect(() => {
+    const d = from?.d;
+    if (!d) { setWx(null); return; }
+    let dead = false;
+    fetch(`/api/weather/${d}`).then((r) => (r.ok ? (r.json() as Promise<Now>) : null)).then((w) => {
+      const day = w?.days?.find((x) => x.date === cyClock().date);
+      if (dead || !day) return;
+      const wet = day.rain >= 3 && /rain|sleet|snow|thunder/.test(day.sym);
+      setWx({ d, label: symbolInfo(day.sym.replace(/_night$/, "_day")).label, hi: Math.round(day.hi), wet });
+      if (wet && !rainTouched.current) { setC((x) => (x.rain ? x : { ...x, rain: true })); setAutoRain(true); setSeed(1); setSeen(new Set()); setEdits({}); t("Day plan", { change: "rain:forecast" }); }
+    }).catch(() => {});
+    return () => { dead = true; };
+  }, [from?.d]);
+
+  /** Send the day as a link: the places, the town it starts from and the choices. Never a position or a hotel. */
+  const share = async () => {
+    const ids = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i] : []) : lead ? lead.stops.map((x) => x.i) : [];
+    if (!ids.length || !from) return;
+    const list = [...TOWNS, ...more];
+    const start = list.find((x) => x.n === town)?.n ?? list.map((x) => [km(from.ll, x.ll), x.n] as const).sort((a, b) => a[0] - b[0])[0]?.[1] ?? "";
+    const url = shareUrl(`${window.location.origin}/today?${shareQuery(ids, start, c)}`, "plan");
+    const names = ids.map((id) => (all && all !== "off" ? all.find((p) => p.i === id)?.n : "") ?? "").filter(Boolean);
+    const text = `A day in Cyprus: ${names.join(", then ")}${c.bus ? ", by bus" : ""}.`;
+    try {
+      t("Day plan", { change: `share:${"share" in navigator ? "sheet" : "copy"}` });
+      if (navigator.share) { await navigator.share({ title: "What shall we do today?", text, url }); return; }
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      setShareMsg("Link copied");
+    } catch { setShareMsg(""); }
+    setTimeout(() => setShareMsg(""), 1800);
+  };
   const swap = (i: number) => {
     if (!lead || !all || all === "off" || !from) return;
     const used = new Set([...seen, ...plans.flatMap((p) => p.stops.map((x) => x.i)), ...Object.values(edits).map((x) => x.i)]);
@@ -93,7 +149,7 @@ export function DayPlanner() {
     if (next) { setEdits((e) => ({ ...e, [i]: next })); t("Day plan", { change: "swap" }); }
   };
 
-  const fresh = () => { setSeed(1); setSeen(new Set()); setEdits({}); };
+  const fresh = () => { setShared(null); setSeed(1); setSeen(new Set()); setEdits({}); };
   const choose = (n: string) => { setSpot(null); setFinding(""); setTown(n); setAt(more.find((x) => x.n === n) ?? null); fresh(); if (n) t("Day plan", { change: "town" }); };
   /** Plan from where the phone is. Worked out here from our own index; only the town's name and centre are remembered. */
   const useHere = async () => {
@@ -150,15 +206,34 @@ export function DayPlanner() {
         {chips(TIME, c.time, (v) => set("time", v))}
         <button type="button" className="dp-chip" aria-pressed={c.free} onClick={() => set("free", !c.free)}>Free only</button>
         <button type="button" className="dp-chip" aria-pressed={c.rain} onClick={() => set("rain", !c.rain)}>It&apos;s raining</button>
+        <button type="button" className="dp-chip" aria-pressed={!!c.bus} onClick={() => set("bus", !c.bus)}>By bus</button>
       </div>
+      <p className="dp-wx" role="status">
+        {wx && wx.d === from?.d ? (autoRain && c.rain
+          ? <>Rain is forecast today, so this is an indoor day. <button type="button" onClick={() => set("rain", false)}>Plan outdoors anyway</button> <span className="dp-wxsrc">MET Norway</span></>
+          : <>{wx.label} today, up to {wx.hi}°.{wx.wet && !c.rain ? <> <button type="button" onClick={() => set("rain", true)}>Plan it indoors</button></> : null} <span className="dp-wxsrc">MET Norway</span></>) : "\u00a0"}
+      </p>
 
       {all === "off" ? <p className="dp-empty">The planner isn&apos;t loading right now. Check your connection and try again.</p>
         : !from ? <p className="dp-empty">Use your location, choose a town or set your hotel, and a day appears here.</p>
         : !all || month === null ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
+        : c.bus ? (
+          bus.s === "busy" ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
+          : bus.s === "off" ? <p className="dp-empty">The bus timetables aren&apos;t loading right now. Check your connection, or switch By bus off.</p>
+          : bus.s === "nostop" ? <p className="dp-empty">There is no bus stop within about a kilometre of {from.n}. Try Use my location, or switch By bus off.</p>
+          : bus.s === "none" ? <p className="dp-empty">Nothing that fits has a direct bus there and back from {from.n} {bus.tomorrow ? "tomorrow" : "today"}. Try a different mood or more time, or switch By bus off.</p>
+          : <BusDayCard st={bus} c={c} from={from} eye={shared && bus.days[0].p.i === shared[0] ? `A day by bus from ${from.n}, sent to you` : undefined} onAgain={again} onShare={share} shareMsg={shareMsg}>
+              <button type="button" className="ans-ask" onClick={() => openAphrodite(`I'm thinking of going to ${bus.days[0].p.n} by bus from ${from.n}. What should I know?`)}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/aphrodite-96.webp" alt="" width={22} height={22} />
+                Ask Aphrodite about this day
+              </button>
+            </BusDayCard>
+        )
         : !lead || !tl ? <p className="dp-empty">Nothing fits all of that from {from.n}{c.free ? ", free" : ""}{c.rain ? ", indoors" : ""}. Try more time, or switch one choice off.</p>
         : (
           <section className="dp-card" aria-live="polite" aria-label="Your day">
-            <p className="dp-eye">Today, from {from.n}</p>
+            <p className="dp-eye">{sent.length ? `A day from ${from.n}, sent to you` : `Today, from ${from.n}`}</p>
             <h2 className="dp-title">{title}</h2>
             <p className="dp-meta"><span><b>{dur(tl.total)}</b> door to door</span><span><b>{dur(tl.travel)}</b> of it driving</span><span>{lead.stops.every((p) => p.free) ? <><b>Free</b> to enter. Parking, sunbeds and food can cost</> : <><b>Entry</b> to check</>}</span></p>
             {resortBase ? <p className="dp-note is-season">Most places in Protaras and Ayia Napa are closed until April. Until then we suggest what is open-air there (beaches, trails, open sights) and the few places whose own hours say they are open today, such as Thalassa Museum in Ayia Napa. For more museums and days out, try a full day and we look further afield.</p> : null}
@@ -169,9 +244,10 @@ export function DayPlanner() {
             </ol>
             <div className="dp-acts">
               <button type="button" className="btn btn-primary" onClick={again}>Another idea</button>
-              {c.time !== "2 hours" ? <button type="button" className="btn btn-ghost" onClick={() => set("time", c.time === "Full day" ? "Half day" : "2 hours")}>Make it shorter</button> : null}
+              {c.time !== "2 hours" && !sent.length ? <button type="button" className="btn btn-ghost" onClick={() => set("time", c.time === "Full day" ? "Half day" : "2 hours")}>Make it shorter</button> : null}
+              <button type="button" className="btn btn-ghost" onClick={share}>{shareMsg || "Send this day"}</button>
             </div>
-            {plans.slice(1).map((p, k) => (
+            {(sent.length ? [] : plans.slice(1)).map((p, k) => (
               <details key={k} className="dp-alt">
                 <summary><b>Or: {p.stops.map((x) => x.n).join(", then ")}</b><span>{dur(timeline(p, season, from.ll, from.n).total)}</span></summary>
                 <ul>{p.stops.map((x) => <li key={x.i}><Link prefetch={false} href={x.h}>{x.n}</Link><span> · {why(x, c, season)}</span></li>)}</ul>

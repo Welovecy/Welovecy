@@ -25,7 +25,7 @@ export interface PlanPlace {
 export const WHO = ["Family", "Couple", "Friends", "Solo"] as const;
 export const MOOD = ["Relax", "Explore", "Adventure", "Food", "Indoors", "Surprise me"] as const;
 export const TIME = ["2 hours", "Half day", "Full day"] as const;
-export interface Choice { who: (typeof WHO)[number]; mood: (typeof MOOD)[number]; time: (typeof TIME)[number]; free: boolean; rain: boolean }
+export interface Choice { who: (typeof WHO)[number]; mood: (typeof MOOD)[number]; time: (typeof TIME)[number]; free: boolean; rain: boolean; /** get there by bus, not by car */ bus?: boolean }
 export const DEFAULT_CHOICE: Choice = { who: "Couple", mood: "Surprise me", time: "Half day", free: false, rain: false };
 
 /** minutes door to door, how many stops, and the longest first drive worth making */
@@ -138,4 +138,22 @@ export function savedStart(s: { town?: string; at?: PlanTown } | null): PlanTown
   if (main) return main;
   const a = s?.at;
   return a && a.n === s?.town && Array.isArray(a.ll) && a.ll.length === 2 && a.ll.every((v) => typeof v === "number") ? { n: a.n, d: String(a.d ?? ""), ll: a.ll } : null;
+}
+
+/** A plan as a link: place ids, the town it starts from (never a position) and the choices. Read back by `readShare`. */
+export function shareQuery(ids: string[], town: string, c: Choice): string {
+  const q = new URLSearchParams({ p: ids.join(","), f: town, w: c.who, m: c.mood, t: c.time });
+  if (c.bus) q.set("bus", "1");
+  return q.toString();
+}
+export function readShare(search: string): { ids: string[]; town: string; c: Partial<Choice> } | null {
+  const q = new URLSearchParams(search);
+  const ids = (q.get("p") ?? "").split(",").filter((x) => /^[a-z0-9-]{2,60}$/i.test(x)).slice(0, 3);
+  if (!ids.length) return null;
+  const pick = <T extends string>(list: readonly T[], v: string | null) => list.find((x) => x === v);
+  const c: Partial<Choice> = {};
+  const who = pick(WHO, q.get("w")), mood = pick(MOOD, q.get("m")), time = pick(TIME, q.get("t"));
+  if (who) c.who = who; if (mood) c.mood = mood; if (time) c.time = time;
+  if (q.get("bus") === "1") c.bus = true;
+  return { ids, town: (q.get("f") ?? "").slice(0, 60), c };
 }
