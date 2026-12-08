@@ -1,181 +1,42 @@
 {
- "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_BROCHURE_NOV2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_BROCHURE_NOV2026.pdf",
-  "file": "text/cfd6333a27cd.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 3618
- },
- "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_MENU_NOV2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_MENU_NOV2026.pdf",
-  "file": "text/94cd2c99350f.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 2415
- },
- "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf",
-  "file": "text/efc618e126cd.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "efc618e126cd-01.jpg",
-   "efc618e126cd-02.jpg",
-   "efc618e126cd-03.jpg",
-   "efc618e126cd-04.jpg",
-   "efc618e126cd-05.jpg",
-   "efc618e126cd-06.jpg",
-   "efc618e126cd-07.jpg",
-   "efc618e126cd-08.jpg"
-  ],
-  "chars": 13
- },
- "https://pasyxe.com/christmasoffers/Pendeli%20Christmas_November.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Pendeli%20Christmas_November.pdf",
-  "file": "text/4895c2f7228d.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "4895c2f7228d-1.jpg"
-  ],
-  "chars": 1
- },
- "https://pasyxe.com/christmasoffers/Pendeli_New%20Year_November.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Pendeli_New%20Year_November.pdf",
-  "file": "text/0cd6f89f8c90.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "0cd6f89f8c90-1.jpg"
-  ],
-  "chars": 1
- },
- "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_Christmas_November.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_Christmas_November.pdf",
-  "file": "text/be6447085838.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "be6447085838-1.jpg"
-  ],
-  "chars": 1
- },
- "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_New%20Year_November.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_New%20Year_November.pdf",
-  "file": "text/8493ae6119db.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "8493ae6119db-1.jpg"
-  ],
-  "chars": 1
- },
- "https://pasyxe.com/christmasoffers/Adams%20-%20Festive%20Programme%202026%20-%20Adams%20Beach%20Hotel.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Adams%20-%20Festive%20Programme%202026%20-%20Adams%20Beach%20Hotel.pdf",
-  "file": "text/e9e75cda6701.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 40043
- },
- "https://pasyxe.com/christmasoffers/Adams%20Beach%20-%20A4%20Festive%20Season%20new%20design.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Adams%20Beach%20-%20A4%20Festive%20Season%20new%20design.pdf",
-  "file": "text/d4a8125ddb05.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 40036
- },
- "https://pasyxe.com/christmasoffers/Cavo%20Zoe%20-%2026%2027%20XMAS%20NYE%20BROCHURE.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Cavo%20Zoe%20-%2026%2027%20XMAS%20NYE%20BROCHURE.pdf",
-  "file": "text/6e828e83dc3c.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 28267
- },
- "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_BROCHURE_NOV2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_BROCHURE_NOV2026.pdf",
-  "file": "text/f8efbb498d6c.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 4443
- },
- "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_MENUS_BROCHURE_NOV2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_MENUS_BROCHURE_NOV2026.pdf",
-  "file": "text/07425b5310ac.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 10998
- },
- "https://pasyxe.com/christmasoffers/ANNABELLE_XMAS_BROCHURE_2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/ANNABELLE_XMAS_BROCHURE_2026.pdf",
-  "file": "text/f2bf30e39cc4.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 7383
- },
- "https://pasyxe.com/christmasoffers/Annabelle_Festive_Menus_2026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Annabelle_Festive_Menus_2026.pdf",
-  "file": "text/4eacd6bafe9c.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "4eacd6bafe9c-1.jpg",
-   "4eacd6bafe9c-2.jpg",
-   "4eacd6bafe9c-3.jpg",
-   "4eacd6bafe9c-4.jpg",
-   "4eacd6bafe9c-5.jpg",
-   "4eacd6bafe9c-6.jpg",
-   "4eacd6bafe9c-7.jpg",
-   "4eacd6bafe9c-8.jpg"
-  ],
-  "chars": 8
- },
- "https://pasyxe.com/christmasoffers/Aphrodite%20Hills%20Resort%20-%20AHR-Christmas%20Accommodation%20Packages%202026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Aphrodite%20Hills%20Resort%20-%20AHR-Christmas%20Accommodation%20Packages%202026.pdf",
-  "file": "text/95eccf75f301.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "95eccf75f301-1.jpg",
-   "95eccf75f301-2.jpg",
-   "95eccf75f301-3.jpg",
-   "95eccf75f301-4.jpg"
-  ],
-  "chars": 4
- },
  "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf": {
   "url": "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf",
   "file": "text/a8d799724677.txt",
   "status": 200,
   "type": "application/pdf",
+  "pages": [
+   "a8d799724677-01.jpg",
+   "a8d799724677-02.jpg",
+   "a8d799724677-03.jpg",
+   "a8d799724677-04.jpg",
+   "a8d799724677-05.jpg",
+   "a8d799724677-06.jpg",
+   "a8d799724677-07.jpg",
+   "a8d799724677-08.jpg",
+   "a8d799724677-09.jpg",
+   "a8d799724677-10.jpg",
+   "a8d799724677-11.jpg",
+   "a8d799724677-12.jpg",
+   "a8d799724677-13.jpg"
+  ],
   "chars": 39062
- },
- "https://pasyxe.com/christmasoffers/King%20Jason%20Paphos%20Festive%20Menu.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/King%20Jason%20Paphos%20Festive%20Menu.pdf",
-  "file": "text/9244625b0c0e.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 15202
  },
  "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf": {
   "url": "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf",
   "file": "text/c2260d57b23d.txt",
   "status": 200,
   "type": "application/pdf",
+  "pages": [
+   "c2260d57b23d-1.jpg",
+   "c2260d57b23d-2.jpg",
+   "c2260d57b23d-3.jpg",
+   "c2260d57b23d-4.jpg",
+   "c2260d57b23d-5.jpg",
+   "c2260d57b23d-6.jpg",
+   "c2260d57b23d-7.jpg",
+   "c2260d57b23d-8.jpg"
+  ],
   "chars": 40877
- },
- "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026.pdf",
-  "file": "text/4d3ae6318bae.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 13961
- },
- "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026%20Kids.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026%20Kids.pdf",
-  "file": "text/128103bf77d7.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "chars": 3862
  },
  "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf": {
   "url": "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf",
