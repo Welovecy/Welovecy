@@ -1,6 +1,6 @@
 {
  "note": "Built by scripts/data/build_makers.py from the Larnaka Tourism Board's lists and makers' own pages.",
- "checked": "2026-12-03",
+ "checked": "2026-12-07",
  "items": [
   {
    "i": "mk-eleni-mini-dairy",
@@ -741,6 +741,231 @@
    ],
    "pinNote": "From OpenStreetMap.",
    "place": "lefkara"
+  },
+  {
+   "i": "mk-the-makers-space",
+   "k": "activity",
+   "maker": true,
+   "cat": "Pottery studio",
+   "n": "The Makers Space",
+   "tw": "Tala",
+   "ll": [
+    34.84241,
+    32.442868
+   ],
+   "pr": "source",
+   "ls": "ov",
+   "ph": "96894367",
+   "desc": "An open pottery studio, gallery and gift shop in Tala, near Agios Neophytos Monastery, open since 2019. Come for a one-off activity, a course, or studio time if you already pot.",
+   "web": "https://www.themakersspace.eu/",
+   "srcs": [
+    {
+     "t": "The Makers Space",
+     "u": "https://www.themakersspace.eu/"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched to the maker's own address or phone.",
+   "offers": [
+    {
+     "n": "Pottery activities",
+     "line": "Paint pottery or make your own breakfast set with a tutor. For every level, with friends or family"
+    },
+    {
+     "n": "Courses",
+     "line": "Hand building or wheel throwing, with a glazing course to follow if you like",
+     "len": "Six 2-hour sessions"
+    },
+    {
+     "n": "Kids Clay Club",
+     "line": "Saturdays at 09:00, 11:00 and 13:00, for ages 5 to 15"
+    },
+    {
+     "n": "Visiting potters",
+     "line": "Studio time for a few hours, a day, a week or a month"
+    },
+    {
+     "n": "Gallery and gift shop",
+     "line": "Exhibitions through the year, and handmade work by Paphos artists"
+    }
+   ],
+   "a": "Agios Neophytos Avenue",
+   "hrs": "Tuesday to Friday. Kids Clay Club on Saturday. Sunday and Monday by appointment"
+  },
+  {
+   "i": "mk-lemba-pottery",
+   "k": "activity",
+   "maker": true,
+   "cat": "Pottery",
+   "n": "Lemba Pottery",
+   "tw": "Lemba",
+   "ll": [
+    34.810988,
+    32.409011
+   ],
+   "pr": "source",
+   "ls": "ov",
+   "ph": "26270822",
+   "desc": "A working pottery in Lemba, near Paphos, making tableware for everyday use and decorative pieces, no two the same. You can book a lesson at the wheel.",
+   "web": "https://www.lembapottery.com/",
+   "srcs": [
+    {
+     "t": "Lemba Pottery",
+     "u": "https://www.lembapottery.com/"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched to the maker's own address or phone.",
+   "offers": [
+    {
+     "n": "Private lesson",
+     "line": "Wheel throwing, one to one. Book ahead"
+    }
+   ],
+   "a": "18 Eleftherias Street",
+   "hrsNote": "Hours vary, so call before you go."
+  },
+  {
+   "i": "mk-emira-pottery",
+   "k": "activity",
+   "maker": true,
+   "cat": "Pottery",
+   "n": "Emira Pottery",
+   "tw": "Larnaca",
+   "ll": [
+    34.908109,
+    33.635779
+   ],
+   "pr": "source",
+   "ls": "ov",
+   "ph": "24623952",
+   "desc": "A pottery workshop and showroom near St Lazarus church in Larnaca. Watch the potters at work, and try the clay yourself.",
+   "web": "https://emirapottery.com.cy/workshop/",
+   "srcs": [
+    {
+     "t": "Emira Pottery: workshop",
+     "u": "https://emirapottery.com.cy/workshop/"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched to the maker's own address or phone.",
+   "offers": [
+    {
+     "n": "Try the clay",
+     "line": "Have a go with the potters. Book ahead for the best time"
+    },
+    {
+     "n": "The showroom",
+     "line": "Replicas of ancient Cypriot pottery, tableware and souvenirs"
+    }
+   ],
+   "a": "13 Mehmet Ali Street",
+   "hrs": "April to November: Monday to Friday 08:00 to 20:00, Saturday 09:00 to 15:00. December to March: Monday to Friday 08:00 to 19:00, Saturday 09:00 to 15:00"
+  },
+  {
+   "i": "mk-yurts-ceramics",
+   "k": "activity",
+   "maker": true,
+   "cat": "Ceramics workshop",
+   "n": "Ceramics at Yurts in Cyprus",
+   "tw": "Sarama",
+   "ll": [
+    34.958166,
+    32.517198
+   ],
+   "pr": "source",
+   "ls": "ov",
+   "ph": "97629148",
+   "desc": "Ceramics with Justyna at the Yurts in Cyprus retreat at Sarama, in Paphos district. It runs over two visits about two weeks apart, so plan it for a longer stay.",
+   "web": "https://www.yurtsincyprus.com/pottery-workshops",
+   "srcs": [
+    {
+     "t": "Yurts in Cyprus: pottery workshops",
+     "u": "https://www.yurtsincyprus.com/pottery-workshops"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched to the maker's own address or phone.",
+   "offers": [
+    {
+     "n": "The workshop",
+     "line": "Hand building with clay first, then glazing about two weeks later, once your pieces are fired",
+     "len": "Two sessions of about 4 hours"
+    },
+    {
+     "n": "Small groups",
+     "line": "Alone, as a pair or a small group. Children can join"
+    },
+    {
+     "n": "Yours to keep",
+     "line": "Your pieces are fired and ready to take home"
+    }
+   ],
+   "hrsNote": "By booking. Email or call them."
+  },
+  {
+   "i": "mk-aperanti",
+   "k": "activity",
+   "maker": true,
+   "cat": "Halloumi and cooking workshops",
+   "n": "Aperanti Agrotourism",
+   "tw": "Pera Orinis",
+   "ll": [
+    35.032441,
+    33.253275
+   ],
+   "pr": "source",
+   "ls": "ov",
+   "ph": "22622991",
+   "desc": "A village guesthouse at Pera Orinis, by the Machairas mountains, that runs hands-on food workshops through the year.",
+   "web": "https://www.aperantiagrotourism.com/experiences",
+   "srcs": [
+    {
+     "t": "Aperanti Agrotourism: experiences",
+     "u": "https://www.aperantiagrotourism.com/experiences"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched to the maker's own address or phone.",
+   "offers": [
+    {
+     "n": "Halloumi making",
+     "line": "Hands-on from the fresh milk, to a family recipe. Friday to Sunday for most of the year, but not in winter",
+     "len": "3 hours, mornings"
+    },
+    {
+     "n": "Cypriot cooking class",
+     "line": "Cook a traditional dish, then eat it with a village salad and local wine. All year",
+     "len": "2 to 3 hours"
+    },
+    {
+     "n": "Olive harvest",
+     "line": "Pick the olives, see them pressed and taste the new oil. November and December",
+     "len": "2 to 3 hours"
+    },
+    {
+     "n": "Foraging and cooking",
+     "line": "Walk the valley for wild plants and herbs, then cook with them. February to April",
+     "len": "4 hours"
+    }
+   ],
+   "a": "4 Kosta S. Sottou",
+   "hrsNote": "By booking. Ask them which days are running."
   }
  ]
 }

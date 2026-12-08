@@ -187,6 +187,10 @@
      "line": "In the forest around the park"
     },
     {
+     "n": "Guided climbing and hiking",
+     "line": "With Climb Hike Cyprus: first climbs, climbing courses, guided hikes, scrambling and abseiling around Madari"
+    },
+    {
      "n": "Mountain restaurant",
      "line": "Traditional and modern Cypriot food"
     }
@@ -203,11 +207,17 @@
      "u": "https://www.adventuremountainpark.com/"
     },
     {
+     "t": "Adventure Mountain Park: Climb Hike Cyprus",
+     "u": "https://adventuremountainpark.com/en/pages/page/climb-hike-cyprus"
+    },
+    {
      "t": "Location: OpenStreetMap contributors",
      "u": "https://www.openstreetmap.org/node/2765689901"
     }
    ],
    "pinNote": "From OpenStreetMap.",
+   "ph": "97772177",
+   "hrs": "April to October: Tuesday to Sunday 08:00 to 19:00. November to March: Wednesday to Sunday 08:30 to 17:00; closed in February",
    "hrsNote": "All activities are by advance booking only."
   },
   {
@@ -744,12 +754,20 @@
      "len": "2 hours"
     },
     {
-     "n": "Spa days",
-     "line": "Thermal access with a massage or facial"
+     "n": "Thermal Balance Ritual",
+     "line": "Spa access with a relaxation full-body massage"
     },
     {
-     "n": "For two",
-     "line": "A couples spa day"
+     "n": "Thermal & Relax Ritual",
+     "line": "Spa access, a back, neck and shoulders massage and a Spirulina marine facial"
+    },
+    {
+     "n": "Together in Serenity",
+     "line": "For two: spa access, full-body massages and an Instant Glow facial"
+    },
+    {
+     "n": "Good to know",
+     "line": "For guests aged 16 and over. Arrive 15 minutes early, and give 24 hours' notice to cancel"
     }
    ],
    "chips": [
@@ -765,6 +783,8 @@
     }
    ],
    "pinNote": "The Anemi Hotel's position.",
+   "a": "Iasonos 1, Kato Paphos",
+   "ph": "99005436",
    "biz": "cy-02967",
    "hrsNote": "Book ahead on their website."
   },
@@ -867,7 +887,19 @@
    "offers": [
     {
      "n": "Day pass",
-     "line": "Swim, relax and dine, with unlimited use of the facilities"
+     "line": "The outdoor and indoor pools, gym, sauna and steam room, with a sunbed, towel, locker and free parking"
+    },
+    {
+     "n": "Spa day pass",
+     "line": "The day pass with a 50-minute Relax or Thai fusion massage and a credit for food and drink"
+    },
+    {
+     "n": "Breakfast day pass",
+     "line": "The buffet breakfast with a sea view, then the facilities for the day"
+    },
+    {
+     "n": "For families and for two",
+     "line": "A family pass for two adults and two children, or a pass for two, each with a credit for lunch"
     },
     {
      "n": "Indoor pool",
@@ -892,6 +924,10 @@
     {
      "t": "Crowne Plaza Limassol: spa and wellness",
      "u": "https://limassol.crowneplaza.com/experience/spa-wellness/"
+    },
+    {
+     "t": "Crowne Plaza Limassol: offers",
+     "u": "https://limassol.crowneplaza.com/offers/"
     }
    ],
    "pinNote": "The hotel's position.",

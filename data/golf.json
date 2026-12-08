@@ -27,6 +27,10 @@
     {
      "n": "PGA National Golf Academy",
      "line": "Lessons from resident professionals, with three academy holes"
+    },
+    {
+     "n": "Academy programmes",
+     "line": "Start Playing Golf for beginners, two and three-day performance programmes, a putting programme and a week pass. Ask the academy for the brochure"
     }
    ],
    "chips": [
@@ -43,6 +47,10 @@
     {
      "t": "Aphrodite Hills: PGA National Golf Academy",
      "u": "https://www.aphroditehills.com/golf/academy/"
+    },
+    {
+     "t": "Aphrodite Hills: PGA Golf Academy programmes",
+     "u": "https://www.aphroditehills.com/golf/programmes-academy/"
     },
     {
      "t": "Location: OpenStreetMap contributors",
@@ -231,7 +239,20 @@
     },
     {
      "n": "Golf Academy",
-     "line": "One-to-one or group lessons with a PGA professional"
+     "line": "One-to-one or group lessons with a PGA professional. Book through the pro shop"
+    },
+    {
+     "n": "Three-hole academy course",
+     "line": "For adults and children from 5, by the hour. Clubs can be hired"
+    },
+    {
+     "n": "Junior Golf Academy",
+     "line": "Ages 5 to 18, January to June and September to November, with a PGA professional"
+    },
+    {
+     "n": "Beginners clinic",
+     "line": "Two to eight people, with clubs and range balls provided",
+     "len": "Five 2-hour sessions"
     }
    ],
    "chips": [
@@ -296,6 +317,54 @@
    "pinNote": "The pin is the Cap St Georges resort; the range is on site.",
    "hrsNote": "Book a tee time or bay ahead on their website.",
    "ph": "26844200"
+  },
+  {
+   "i": "golf-vikla",
+   "k": "activity",
+   "golf": true,
+   "cat": "Golf club",
+   "n": "Vikla Golf and Country Club",
+   "tw": "Vikla",
+   "ll": [
+    34.825435,
+    33.19242
+   ],
+   "pr": "source",
+   "desc": "A golf and country club by the village of Vikla in Limassol district. Non-members can book tee times and lessons.",
+   "offers": [
+    {
+     "n": "Lessons",
+     "line": "For adults and children at every level, beginners included, alone or in pairs, in English or Russian",
+     "len": "1 hour"
+    },
+    {
+     "n": "Lesson packages",
+     "line": "Sets of six or ten lessons"
+    },
+    {
+     "n": "Booking",
+     "line": "Call or WhatsApp at least 24 hours ahead, for tee times and lessons"
+    }
+   ],
+   "chips": [
+    "Lessons",
+    "English and Russian",
+    "Book a day ahead"
+   ],
+   "web": "https://www.vikla4golf.com/",
+   "srcs": [
+    {
+     "t": "Vikla Golf and Country Club: lessons",
+     "u": "https://www.vikla4golf.com/lessons"
+    },
+    {
+     "t": "Location: Overture Maps Foundation",
+     "u": "https://overturemaps.org/"
+    }
+   ],
+   "pinNote": "From Overture Maps, matched by the club's phone number.",
+   "hrsNote": "Book tee times and lessons by phone, WhatsApp or email, at least 24 hours ahead.",
+   "ph": "99312798"
   }
  ]
 }

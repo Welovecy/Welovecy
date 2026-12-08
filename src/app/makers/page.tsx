@@ -7,13 +7,14 @@ import { ogMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Made in the village: Cyprus makers",
-  description: "Halloumi makers, potters, lace makers, beekeepers and icon painters in the villages of Larnaka, from the official tourism board list. Who to call and when they're open.",
+  description: "Halloumi makers, potters, lace makers, beekeepers and icon painters in the villages of Larnaka, and pottery and food workshops around Paphos and Nicosia. Who to call and when they're open.",
   alternates: { canonical: "/makers" },
   openGraph: ogMeta("/makers"),
 };
 
 // Villages in the order you'd drive them from Larnaca: the hill villages, then the lower ones.
-const ORDER = ["Lefkara", "Kato Drys", "Vavla", "Kornos", "Agioi Vavatsinias", "Melini", "Choirokoitia", "Skarinou", "Agios Theodoros (Larnaca)", "Maroni", "Athienou"];
+const ORDER = ["Lefkara", "Kato Drys", "Vavla", "Kornos", "Agioi Vavatsinias", "Melini", "Choirokoitia", "Skarinou", "Agios Theodoros (Larnaca)", "Maroni", "Athienou",
+  "Larnaca", "Pera Orinis", "Lemba", "Tala", "Sarama"];
 
 export default function Makers() {
   const by = new Map<string, typeof MAKERS_LIST>();
@@ -21,7 +22,7 @@ export default function Makers() {
   const villages = [...by.keys()].sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99);
   return (
     <>
-      <AppHead title="Made in the village" sub="Makers of rural Larnaka" crumbs={[["Home", "/"], ["Made in the village", "/makers"]]} />
+      <AppHead title="Made in the village" sub="Makers and hands-on workshops" crumbs={[["Home", "/"], ["Made in the village", "/makers"]]} />
       <div className="wrap ios ios-col">
         <p className="ios-lead">Halloumi made by hand, red clay pots, Lefkara lace, honey and icons. These are the people still doing it, in the villages where it&apos;s always been done. Most work by request, so call before you drive up.</p>
         {villages.map((v) => {
@@ -45,7 +46,7 @@ export default function Makers() {
             </section>
           );
         })}
-        <p className="ios-foot">From the Larnaka Tourism Board&apos;s list of traditional local experiences, checked 3 December 2026. Hours and phone numbers are as the board publishes them and can change.</p>
+        <p className="ios-foot">The Larnaka villages are from the Larnaka Tourism Board&apos;s list of traditional local experiences, checked 3 December 2026, with hours and phone numbers as the board publishes them. Larnaca town, Pera Orinis, Lemba, Tala and Sarama are from each maker&apos;s own website, checked 7 December 2026. We don&apos;t list prices, so ask when you book.</p>
       </div>
     </>
   );
