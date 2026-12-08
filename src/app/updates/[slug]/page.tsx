@@ -8,6 +8,8 @@ import { UPDATES, card, getUpdate, liveUpdates } from "@/lib/updates";
 import { CATEGORY_LABEL, REGION_LABEL, STATUS_NOTE, isExpired, stamp, updateHref } from "@/lib/updatesMeta";
 import { ogImage, ogMeta } from "@/lib/og";
 import { absolute, SITE_NAME } from "@/lib/site";
+import { FestiveGuide } from "@/components/Festive";
+import { FESTIVE, cyDate } from "@/lib/festive";
 
 export const revalidate = 600;
 export function generateStaticParams() { return UPDATES.map((u) => ({ slug: u.slug })); }
@@ -55,10 +57,11 @@ export default async function UpdatePage({ params }: { params: Promise<{ slug: s
         </div>
       ) : null}
       <div className="wrap up-body">
-        {ended ? <div className="notice" role="status"><strong>This has ended</strong><p>Kept for reference. It no longer shows on our pages or in Aphrodite&apos;s answers.</p></div> : null}
+        {ended && u.slug !== FESTIVE.slug ? <div className="notice" role="status"><strong>This has ended</strong><p>Kept for reference. It no longer shows on our pages or in Aphrodite&apos;s answers.</p></div> : null}
         <p className="up-status-note"><b>Status:</b> {STATUS_NOTE[u.status]}</p>
         {u.who ? <p className="up-who">{u.who}</p> : null}
-        <div className="prose g-prose" dangerouslySetInnerHTML={{ __html: u.html }} />
+        {u.slug === FESTIVE.slug ? <FestiveGuide built={cyDate()} /> : null}
+        {u.slug === FESTIVE.slug && ended ? null : <div className="prose g-prose" dangerouslySetInnerHTML={{ __html: u.html }} />}
         {u.related.length ? (
           <div className="up-related">
             <p className="eyebrow">On our site</p>

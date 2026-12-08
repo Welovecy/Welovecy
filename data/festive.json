@@ -1,0 +1,756 @@
+{
+ "note": "Christmas 2026 and New Year 2027 hotel offers. Editorial, not advertising: the 14 hotels on the Cyprus Hotel Association's festive listing, every line read from the hotel's own brochure. `on` is the day an offer happens (or the last day worth arriving for a stay); `to` ends a run of days. An offer stops showing when that day is over in Cyprus.",
+ "slug": "christmas-new-year-hotel-offers-2026",
+ "until": "2027-01-07",
+ "checked": "2026-12-08",
+ "source": {
+  "t": "Cyprus Hotel Association: festive packages, Christmas 2026 and New Year",
+  "u": "https://www.cyprushotelassociation.org/christmas-new-year-packages"
+ },
+ "hotels": [
+  {
+   "id": "cy-00011",
+   "name": "Adams Beach Hotel",
+   "town": "Ayia Napa",
+   "area": "Ayia Napa and Protaras",
+   "phone": "23840000",
+   "links": [
+    {
+     "t": "Festive programme, menus and rates",
+     "u": "https://pasyxe.com/christmasoffers/Adams%20-%20Festive%20Programme%202026%20-%20Adams%20Beach%20Hotel.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.adams.com.cy/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-19",
+     "t": "Christmas movie nights",
+     "k": "family",
+     "to": "2027-01-02",
+     "time": "Daily, 15:00 for children and 19:00 for families",
+     "price": "Free entrance",
+     "note": "Victory Hall"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve buffet dinner",
+     "k": "meal",
+     "time": "20:00",
+     "price": "€55 adult, €27.50 child",
+     "note": "Le Jardin Restaurant, live music"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day buffet lunch",
+     "k": "meal",
+     "time": "13:00 to 15:30",
+     "price": "€59 adult, €29.50 child up to 12",
+     "note": "Le Jardin Restaurant, live music"
+    },
+    {
+     "on": "2026-12-26",
+     "t": "Boxing Day buffet lunch",
+     "k": "meal",
+     "time": "13:00 to 15:30",
+     "price": "€59 adult, €29.50 child up to 12",
+     "note": "Le Jardin Restaurant"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas stay, three nights",
+     "k": "stay",
+     "price": "From €339 per person, €678 per double room",
+     "note": "Breakfast and festive meals included. Ask for one or two nights and children's supplements"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala buffet",
+     "k": "meal",
+     "time": "20:00",
+     "price": "€125 adult, €62.50 child up to 12",
+     "note": "Socrates Ballroom, live band and DJ"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve at Glasshouse Lounge",
+     "k": "meal",
+     "time": "20:30",
+     "price": "Minimum charge €150 per adult, €75 per child",
+     "note": "DJ"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year stay, three nights",
+     "k": "stay",
+     "price": "From €350 per person, €700 per double room",
+     "note": "Breakfast and festive meals included"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day champagne breakfast",
+     "k": "meal",
+     "time": "07:00 to 11:00",
+     "price": "€25 adult, €12.50 child up to 11 for non-residents"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day buffet lunch",
+     "k": "meal",
+     "time": "13:00 to 15:30",
+     "price": "€35 adult, €17.50 child up to 12"
+    }
+   ]
+  },
+  {
+   "id": "cy-00319",
+   "name": "Cavo Zoe Seaside Hotel",
+   "town": "Protaras",
+   "area": "Ayia Napa and Protaras",
+   "note": "Children are half price on the buffets. Each price includes a small bottle of wine or a beer, and soft drinks.",
+   "links": [
+    {
+     "t": "Christmas and New Year brochure",
+     "u": "https://pasyxe.com/christmasoffers/Cavo%20Zoe%20-%2026%2027%20XMAS%20NYE%20BROCHURE.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.cavozoe.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve festive buffet",
+     "k": "meal",
+     "time": "20:00",
+     "price": "€60 per person",
+     "note": "Greek and international live music"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas lunch buffet",
+     "k": "meal",
+     "time": "13:00",
+     "price": "€45 per person",
+     "note": "Live jazz"
+    },
+    {
+     "on": "2026-12-26",
+     "t": "Boxing Day early buffet",
+     "k": "meal",
+     "time": "18:00",
+     "price": "€35 per person"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve buffet dinner and party",
+     "k": "meal",
+     "time": "20:00",
+     "price": "€75 per person; premium drinks upgrade €35 more",
+     "note": "Live music"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day lunch buffet",
+     "k": "meal",
+     "time": "13:00",
+     "price": "€45 per person",
+     "note": "Live jazz"
+    }
+   ]
+  },
+  {
+   "id": "cy-03784",
+   "name": "Pendeli Resort",
+   "town": "Platres",
+   "area": "Troodos mountains",
+   "note": "A children's animator is on the programme.",
+   "links": [
+    {
+     "t": "Christmas packages",
+     "u": "https://pasyxe.com/christmasoffers/Pendeli%20Christmas_November.pdf"
+    },
+    {
+     "t": "New Year packages",
+     "u": "https://pasyxe.com/christmasoffers/Pendeli_New%20Year_November.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://pendeliresort.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve dinner, without a stay",
+     "k": "meal",
+     "price": "€95 adult, €40 child",
+     "note": "Ilios Restaurant"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day lunch, without a stay",
+     "k": "meal",
+     "price": "€95 adult, €40 child"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas stay, 24 to 26 December",
+     "k": "stay",
+     "price": "Two nights from €950 for two; one night from €570",
+     "note": "Comfort inland view room. Two breakfasts and two festive meals with the two nights"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve dinner, without a stay",
+     "k": "meal",
+     "price": "€95 adult, €40 child"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day lunch, without a stay",
+     "k": "meal",
+     "price": "€95 adult, €40 child"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year stay, 31 December to 2 January",
+     "k": "stay",
+     "price": "Two nights from €1,050 for two; one night from €630",
+     "note": "Comfort inland view room. Two breakfasts and two festive meals with the two nights"
+    }
+   ]
+  },
+  {
+   "id": "cy-03785",
+   "name": "Petit Palais Platres Boutique Hotel",
+   "town": "Platres",
+   "area": "Troodos mountains",
+   "phone": "25421723",
+   "links": [
+    {
+     "t": "Christmas packages",
+     "u": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_Christmas_November.pdf"
+    },
+    {
+     "t": "New Year packages",
+     "u": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_New%20Year_November.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.petitpalais.com.cy/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Eve gala dinner or Christmas Day buffet lunch, without a stay",
+     "k": "meal",
+     "price": "€90 adult, €40 child aged 3 to 12",
+     "note": "Ask the hotel whether the price is for each meal"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas stay, 24 to 26 December",
+     "k": "stay",
+     "price": "Two nights from €790 for two; one night from €474",
+     "note": "Standard room. Two breakfasts and two festive meals with the two nights"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Eve gala dinner or New Year's Day lunch, without a stay",
+     "k": "meal",
+     "price": "€90 adult, €40 child aged 3 to 12",
+     "note": "Ask the hotel whether the price is for each meal"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year stay, 31 December to 2 January",
+     "k": "stay",
+     "price": "One night from €534 for two; two-night rates are on the brochure",
+     "note": "Standard room"
+    }
+   ]
+  },
+  {
+   "id": "cy-02251",
+   "name": "Amyth of Nicosia",
+   "town": "Nicosia",
+   "area": "Nicosia",
+   "phone": "22888400",
+   "links": [
+    {
+     "t": "Festive brochure",
+     "u": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_BROCHURE_NOV2026.pdf"
+    },
+    {
+     "t": "Menus",
+     "u": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_MENU_NOV2026.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.amythhotels.com/nicosia/contact"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-17",
+     "t": "Festive daily specials",
+     "k": "meal",
+     "to": "2027-01-03",
+     "time": "Lunch and dinner, daily",
+     "note": "Alongside the usual menu at Amyth Kouzina"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve set lunch with a live DJ",
+     "k": "meal",
+     "time": "13:00 to 18:00",
+     "price": "€120 per person, paid when you book"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day specials with live harp",
+     "k": "meal",
+     "time": "13:30 to 16:30"
+    },
+    {
+     "on": "2026-12-26",
+     "t": "Boxing Day live music",
+     "k": "meal",
+     "time": "13:30 to 16:30 and 20:30 to 23:30"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve set dinner with a live DJ",
+     "k": "meal",
+     "time": "21:00 to 02:00",
+     "price": "€180 per person, paid when you book"
+    }
+   ]
+  },
+  {
+   "id": "cy-02085",
+   "name": "Hilton Nicosia",
+   "town": "Engomi",
+   "area": "Nicosia",
+   "phone": "22695111",
+   "note": "Children under 4 eat free. Alcoholic drinks are not included.",
+   "links": [
+    {
+     "t": "Festive brochure",
+     "u": "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.hilton.com/en/hotels/niclehi-hilton-nicosia/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-10",
+     "t": "Children's Christmas cookie workshop",
+     "k": "family",
+     "time": "11:00",
+     "price": "Free",
+     "note": "In the lobby"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day buffet lunch",
+     "k": "meal",
+     "time": "13:00 to 15:30",
+     "price": "€110 adult, €45 child aged 4 to 12",
+     "note": "Ledra Ballroom, live music"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala buffet",
+     "k": "meal",
+     "time": "From 21:00",
+     "price": "€130 adult, €65 child aged 4 to 12",
+     "note": "Ledra Ballroom, live music and a DJ"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day lunch",
+     "k": "meal",
+     "time": "12:30 to 15:30",
+     "price": "€65 adult, €40 child aged 4 to 12",
+     "note": "Olympia Restaurant"
+    }
+   ]
+  },
+  {
+   "id": "cy-02966",
+   "name": "Almyra Hotel",
+   "town": "Paphos",
+   "area": "Paphos",
+   "phone": "26888700",
+   "note": "Children's menus are for ages up to 12. The kids' club runs festive activities on 25, 26 and 31 December and 1 January.",
+   "links": [
+    {
+     "t": "Festive brochure",
+     "u": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_BROCHURE_NOV2026.pdf"
+    },
+    {
+     "t": "Menus",
+     "u": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_MENUS_BROCHURE_NOV2026.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.almyra.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve gala dinner at Mosaics",
+     "k": "meal",
+     "time": "Reception 18:00, dinner 19:00",
+     "price": "€100 per person; children's menu €50",
+     "note": "Live music"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day buffet dinner",
+     "k": "meal",
+     "time": "18:00 to 21:00",
+     "price": "€65 per person, €32.50 child"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala dinner at Mosaics",
+     "k": "meal",
+     "time": "Reception 19:00, dinner 20:00",
+     "price": "€120 per person; children's menu €60",
+     "note": "DJ until 02:00"
+    }
+   ]
+  },
+  {
+   "id": "cy-02968",
+   "name": "Annabelle Hotel",
+   "town": "Paphos",
+   "area": "Paphos",
+   "phone": "26885000",
+   "note": "Festive afternoon tea is €30 per person; ask Guest Services for the days.",
+   "links": [
+    {
+     "t": "Festive brochure",
+     "u": "https://pasyxe.com/christmasoffers/ANNABELLE_XMAS_BROCHURE_2026.pdf"
+    },
+    {
+     "t": "Menus and prices",
+     "u": "https://pasyxe.com/christmasoffers/Annabelle_Festive_Menus_2026.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.annabelle.com.cy/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve dinner",
+     "k": "meal",
+     "price": "€110 per person"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day lunch",
+     "k": "meal",
+     "price": "€96 per person"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala dinner",
+     "k": "meal",
+     "price": "€145 per person"
+    }
+   ]
+  },
+  {
+   "id": "cy-02905",
+   "name": "Aphrodite Hills Resort",
+   "town": "Kouklia",
+   "area": "Paphos",
+   "links": [
+    {
+     "t": "Accommodation packages",
+     "u": "https://pasyxe.com/christmasoffers/Aphrodite%20Hills%20Resort%20-%20AHR-Christmas%20Accommodation%20Packages%202026.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.aphroditehills.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve stay, one night with dinner for two",
+     "k": "stay",
+     "price": "From €390 at the hotel, from €370 in a resort rental"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day lunch",
+     "k": "meal",
+     "price": "Morpheas Ballroom €80 adult, €40 child. Golf Clubhouse €80 adult, €56 child",
+     "note": "Drinks not included"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve stay, one night with gala dinner for two",
+     "k": "stay",
+     "price": "From €570 at the hotel, from €540 in a resort rental"
+    }
+   ]
+  },
+  {
+   "id": "cy-02986",
+   "name": "The Ivi Mare",
+   "town": "Paphos",
+   "area": "Paphos",
+   "note": "An adults' hotel.",
+   "links": [
+    {
+     "t": "Festive programme",
+     "u": "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://ivimarepaphos.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-23",
+     "t": "Afternoon tea and prosecco",
+     "k": "meal",
+     "to": "2027-01-02",
+     "time": "Daily, 14:30 to 16:00",
+     "price": "€24 per person",
+     "note": "Mirrors Bar"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve gala buffet dinner",
+     "k": "meal",
+     "time": "19:00 to 22:30",
+     "price": "€89 per person",
+     "note": "Dress code: elegant formal"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day buffet dinner",
+     "k": "meal",
+     "time": "19:00 to 22:30",
+     "price": "€48 per person"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve grand gala dinner",
+     "k": "meal",
+     "time": "19:00 to 22:30",
+     "price": "€94 per person",
+     "note": "Live band and dancing to 01:00"
+    }
+   ]
+  },
+  {
+   "id": "cy-03012",
+   "name": "King Jason Paphos",
+   "town": "Paphos",
+   "area": "Paphos",
+   "phone": "26947750",
+   "links": [
+    {
+     "t": "Festive programme and menus",
+     "u": "https://pasyxe.com/christmasoffers/King%20Jason%20Paphos%20Festive%20Menu.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.kingjasonpaphos.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve gala dinner buffet",
+     "k": "meal",
+     "time": "18:30 to 21:30",
+     "price": "€120 per person, drinks included",
+     "note": "Live music"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Christmas Day gala buffet lunch",
+     "k": "meal",
+     "time": "12:30 to 15:00",
+     "price": "€120 per person, drinks included"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala dinner buffet",
+     "k": "meal",
+     "time": "18:30 to 21:30",
+     "price": "€120 per person, drinks included",
+     "note": "Live music into the new year"
+    },
+    {
+     "on": "2027-01-01",
+     "t": "New Year's Day gala buffet lunch",
+     "k": "meal",
+     "time": "12:30 to 15:00",
+     "price": "€120 per person, drinks included"
+    }
+   ]
+  },
+  {
+   "id": "cy-02857",
+   "name": "Louis Phaethon Beach",
+   "town": "Geroskipou",
+   "area": "Paphos",
+   "phone": "26964600",
+   "note": "The brochure gives no prices. Call the hotel to ask what is open to visitors.",
+   "links": [
+    {
+     "t": "Festive programme",
+     "u": "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.louishotels.com/hotels/louisphaethonbeach/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-20",
+     "t": "Daily festive programme",
+     "k": "family",
+     "to": "2027-01-02",
+     "note": "Activities, kids' club, shows and live music through the day"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve gala dinner with live music",
+     "k": "meal",
+     "time": "18:30"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Santa in the lobby, with gifts for children under 12",
+     "k": "family",
+     "time": "12:00"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve gala dinner with live music",
+     "k": "meal",
+     "time": "18:30"
+    }
+   ]
+  },
+  {
+   "id": "cy-02988",
+   "name": "Mayfair Hotel",
+   "town": "Paphos",
+   "area": "Paphos",
+   "note": "The brochure gives no prices. Ask the hotel what is open to visitors.",
+   "links": [
+    {
+     "t": "Main programme",
+     "u": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026.pdf"
+    },
+    {
+     "t": "Children's programme",
+     "u": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026%20Kids.pdf"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.mayfairhotelgardens.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-23",
+     "t": "Children's festive programme",
+     "k": "family",
+     "to": "2027-01-01",
+     "time": "Kids' club daily, 10:00 to 12:30 and 13:30 to 16:00",
+     "note": "A film at 14:30 and a mini disco at 20:00"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve gala",
+     "k": "meal",
+     "time": "19:00"
+    },
+    {
+     "on": "2026-12-25",
+     "t": "Champagne breakfast and Christmas buffet lunch",
+     "k": "meal",
+     "time": "Breakfast 07:00 to 10:30, lunch 12:30 to 14:30"
+    }
+   ]
+  },
+  {
+   "id": "cy-03458",
+   "name": "Minthis Resort",
+   "town": "Tsada",
+   "area": "Paphos",
+   "note": "Children under 4 eat free at the Clubhouse dinners.",
+   "links": [
+    {
+     "t": "Winter Forest brochure",
+     "u": "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf"
+    },
+    {
+     "t": "Cyprus Mail: tree lighting moves to 13 December",
+     "u": "https://cyprus-mail.com/2026/12/04/light-the-night-at-minthis-moves-to-sunday-13-december"
+    },
+    {
+     "t": "Hotel website",
+     "u": "https://www.minthisresort.com/"
+    }
+   ],
+   "offers": [
+    {
+     "on": "2026-12-13",
+     "t": "Tree lighting at the Plateia",
+     "k": "family",
+     "time": "16:00 to 18:00",
+     "note": "Moved from 6 December because of the weather. Music, children's crafts and photos with Santa"
+    },
+    {
+     "on": "2026-12-24",
+     "t": "Christmas Eve four-course dinner at the Clubhouse",
+     "k": "meal",
+     "time": "19:30 to 23:30",
+     "price": "€100 adult, €25 child aged 4 to 12",
+     "note": "Live music and children's entertainment. Booking needed"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve buffet dinner at the Clubhouse",
+     "k": "meal",
+     "time": "19:30 to 23:30",
+     "price": "€180 adult, €70 child aged 4 to 12",
+     "note": "Live music and children's entertainment. Booking needed"
+    },
+    {
+     "on": "2026-12-31",
+     "t": "New Year's Eve eight-course dinner at Amaracus",
+     "k": "meal",
+     "time": "19:30 to 23:30",
+     "price": "€180 per person",
+     "note": "Live music. Booking needed"
+    }
+   ]
+  }
+ ]
+}
