@@ -140,3 +140,18 @@ fw=$([ -n "$fd" ] && date -u -d "$fd $(date -u +%Y)" +%Y-%m-%d 2>/dev/null)
 [[ -n "$fw" && "$fw" > "$(date -u +%Y-%m-%d)" ]] && fw=$(date -u -d "$fd $(( $(date -u +%Y) - 1 ))" +%Y-%m-%d)
 old=$(date -u -d "-16 days" +%Y-%m-%d)
 if [ -z "$fw" ]; then no "fuel week not found on /petrol"; elif [[ "$fw" > "$old" ]]; then ok "fuel figures are from $fw"; else no "fuel figures from $fw are over 16 days old"; fi
+
+# --- day planner: the page, and enough places near each main town for a day by car and by bus
+page /today | grep -q "What shall we do today?" && ok "day planner page loads" || no "day planner page missing"
+pl=$(curl -s --max-time 30 "$B/planner.json" | python3 -c '
+import json, math, sys
+try: P = json.load(sys.stdin)
+except Exception: print("unreadable"); sys.exit()
+T = {"Paphos": (34.7557, 32.4161), "Polis and Latchi": (35.0367, 32.4264), "Limassol": (34.6786, 33.0413), "Troodos": (34.9226, 32.8776), "Nicosia": (35.1725, 33.365), "Larnaca": (34.9167, 33.6292), "Ayia Napa": (34.9887, 33.9997), "Protaras": (35.0125, 34.0583)}
+def km(a, b):
+    x = math.radians(b[1] - a[1]) * math.cos(math.radians((a[0] + b[0]) / 2)); y = math.radians(b[0] - a[0]); return 6371 * math.hypot(x, y)
+thin = [n for n, c in T.items() if len({p["g"] for p in P if p.get("ll") and km(c, p["ll"]) <= 30}) < 3 or sum(1 for p in P if p.get("ll") and km(c, p["ll"]) <= 30) < 8]
+print("few places near " + ", ".join(thin) if thin else "fine" if len(P) >= 300 else "only %d places" % len(P))')
+[ "$pl" = fine ] && ok "day planner has places for all eight towns" || no "day planner: $pl"
+n=$(curl -s --max-time 30 "$B/bus-reach.json" | jq -r '.k | length' 2>/dev/null); [ "${n:-0}" -ge 400 ] && ok "bus day index has $n route stops" || no "bus day index has only ${n:-0} route stops"
+n=$(curl -s --max-time 30 "$B/plan-towns.json" | jq -r 'length' 2>/dev/null); [ "${n:-0}" -ge 60 ] && ok "planner offers $n more towns" || no "planner offers only ${n:-0} more towns"
