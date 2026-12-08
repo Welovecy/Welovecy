@@ -11,7 +11,7 @@ const EXAMPLES = [
   "Which pharmacy is open tonight in Paphos?",
   "Next bus from Larnaca airport to Ayia Napa?",
   "A quiet beach near Protaras?",
-  "Where can I eat near Fig Tree Bay?",
+  "Where can I eat near me?",
   "What's on this weekend?",
 ];
 
@@ -23,7 +23,8 @@ const CHIPS: [string, string, boolean?][] = [
   ["Pharmacies tonight", "/search?q=Pharmacy%20tonight"],
   ["On this weekend", "/search?q=On%20this%20weekend"],
   ["Fuel this week", "/search?q=Fuel%20this%20week"],
-  ["Food near me", "Where can I eat near me?"],
+  // the day planner: a day already planned from where they are staying, by car or by bus, no AI call
+  ["Plan my day", "/today"],
 ];
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
