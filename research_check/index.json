@@ -39,7 +39,7 @@
   "file": "text/46e4faed0940.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 4394
+  "chars": 4388
  },
  "https://latchicharters.com/": {
   "url": "https://latchicharters.com/",
@@ -184,7 +184,7 @@
   "file": "text/c1bc5ed4958c.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8332
+  "chars": 8325
  },
  "https://www.astronomycyprus.eu/": {
   "url": "https://www.astronomycyprus.eu/",
@@ -231,7 +231,7 @@
   "file": "text/acfdfadb0314.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 2024
+  "chars": 2018
  },
  "https://charter.cy/charters/catamaran": {
   "url": "https://charter.cy/charters/catamaran",
@@ -280,7 +280,7 @@
   "file": "text/fe1d0d1aee7b.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3700
+  "chars": 3722
  },
  "https://limassolgreens.com/golf": {
   "url": "https://limassolgreens.com/golf",
@@ -404,9 +404,7 @@
  "https://www.zipline.cy/": {
   "url": "https://www.zipline.cy/",
   "file": "text/0f564f5f75d8.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 1316
+  "error": "<HTTPError 403: 'Forbidden'>"
  },
  "https://cvar.severis.org/en/visit/": {
   "url": "https://cvar.severis.org/en/visit/",
@@ -427,7 +425,7 @@
   "file": "text/79f188d782f2.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3446
+  "chars": 3376
  },
  "https://hamamomerye.com/packages/": {
   "url": "https://hamamomerye.com/packages/",
@@ -481,7 +479,7 @@
   "file": "text/866a9f0fdb09.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 18491
+  "chars": 18492
  },
  "https://www.aphroditehills.com/golf/academy/": {
   "url": "https://www.aphroditehills.com/golf/academy/",
@@ -520,7 +518,7 @@
   "url": "https://cosmicbowlingpaphos.com/",
   "file": "text/7e25256ee1dc.txt",
   "status": 200,
-  "type": "text/html;charset=utf-8",
+  "type": "text/html; charset=utf-8",
   "chars": 5967
  },
  "https://www.cydive.com/": {
@@ -626,7 +624,7 @@
   "file": "text/3c2e690bb135.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8359
+  "chars": 8365
  },
  "https://paphosplayland.com/": {
   "url": "https://paphosplayland.com/",
@@ -765,7 +763,7 @@
  "https://www.culture.gov.cy/": {
   "url": "https://www.culture.gov.cy/",
   "file": "text/839172537b04.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
+  "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
  },
  "https://www.ekfraseis.com/en/visits": {
   "url": "https://www.ekfraseis.com/en/visits",
@@ -840,7 +838,7 @@
   "file": "text/3c8f5df14793.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3940
+  "chars": 3939
  },
  "https://www.visitcyprus.com/": {
   "url": "https://www.visitcyprus.com/",
@@ -912,133 +910,297 @@
   "type": "text/html;charset=utf-8",
   "chars": 1926
  },
- "render:https://www.vikla4golf.com": {
-  "url": "https://www.vikla4golf.com",
-  "file": "text/c5a0502ad684.txt",
+ "render:https://cywatersports.com/": {
+  "url": "https://cywatersports.com/",
+  "file": "text/bfdfa89dd424.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://static.wixstatic.com/media/27dcb9_52aeb00664194c9f8c61188bb09ca920~mv2.jpg/v1/fill/w_1011,h_853,al_t,q_85,enc_avif,quality_auto/27dcb9_52aeb00664194c9f8c61188bb09ca920~mv2.jpg",
-   "https://static.wixstatic.com/media/27dcb9_6d45e3d264a440b2909bf835bc43f2d7~mv2.png/v1/fill/w_79,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/vikla_logo_01_edited.png",
-   "https://static.wixstatic.com/media/27dcb9_617ffc4653f541ffafd4f3005441ab6f~mv2_d_1752_2138_s_2.png/v1/fill/w_81,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/27dcb9_617ffc4653f541ffafd4f3005441ab6f~mv2_d_1752_2138_s_2.png",
-   "https://static.wixstatic.com/media/7daeb9be305f4ffcc3916acaaf5b60d1.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7daeb9be305f4ffcc3916acaaf5b60d1.png",
-   "https://static.wixstatic.com/media/7ed6601248f3e7a786c9917e0f1f1837.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7ed6601248f3e7a786c9917e0f1f1837.png",
-   "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
-   "https://static.wixstatic.com/media/aa15b518717141db9d0fb129b9d51e39.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aa15b518717141db9d0fb129b9d51e39.png"
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/uploads/2016/12/watersports-marker.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i607!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=66994",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i607!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=23662",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=33486",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i606!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=106737",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i607!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=45328",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=103148",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=124814",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=55152",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=15409",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i606!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=85071",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i606!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=63405",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=11820",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i608!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=114990",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i608!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=5585",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=94895",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i608!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=27251",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=73229",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=51563",
+   "https://maps.gstatic.com/mapfiles/transparent.png",
+   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/protaras-watersports-cover-1-352x198.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/ayia-napa-cover-352x198.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/larnaca-cover-352x198.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/limassol-cover-352x198.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/paphos-cover-1-352x198.jpg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
   ],
-  "links": [
-   "mailto:viklagolfcc@gmail.com",
-   "https://wa.me/35799312798"
+  "links": [],
+  "chars": 1702
+ },
+ "render:https://cywatersports.com/famagusta-watersports/": {
+  "url": "https://cywatersports.com/famagusta-watersports/",
+  "file": "text/de5d2c6d9ce3.txt",
+  "rendered": true,
+  "status": 404,
+  "imgs": [
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
   ],
-  "chars": 226
+  "links": [],
+  "chars": 310
  },
- "render:https://www.vikla4golf.com/the-course": {
-  "url": "https://www.vikla4golf.com/the-course",
-  "file": "text/16791dc03c71.txt",
+ "render:https://cywatersports.com/ammochostos-watersports/": {
+  "url": "https://cywatersports.com/ammochostos-watersports/",
+  "file": "text/c7590252b0ff.txt",
   "rendered": true,
   "status": 404,
-  "imgs": [],
+  "imgs": [
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+  ],
   "links": [],
-  "chars": 67
+  "chars": 310
  },
- "render:https://www.vikla4golf.com/about-us": {
-  "url": "https://www.vikla4golf.com/about-us",
-  "file": "text/6dca262f3a55.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/about-us\", waiting until \"networkidle\"\n"
- },
- "render:https://www.vikla4golf.com/about": {
-  "url": "https://www.vikla4golf.com/about",
-  "file": "text/a42a2ea30432.txt",
-  "rendered": true,
-  "status": 404,
-  "imgs": [],
-  "links": [],
-  "chars": 67
- },
- "render:https://www.vikla4golf.com/to-find-us": {
-  "url": "https://www.vikla4golf.com/to-find-us",
-  "file": "text/bd971d982ea9.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/to-find-us\", waiting until \"networkidle\"\n"
- },
- "render:https://www.vikla4golf.com/green-fees": {
-  "url": "https://www.vikla4golf.com/green-fees",
-  "file": "text/f86c8ba3fa98.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/green-fees\", waiting until \"networkidle\"\n"
- },
- "render:https://www.vikla4golf.com/club-house": {
-  "url": "https://www.vikla4golf.com/club-house",
-  "file": "text/1029d750a573.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vikla4golf.com/club-house\", waiting until \"networkidle\"\n"
- },
- "render:https://www.vikla4golf.com/contact-us": {
-  "url": "https://www.vikla4golf.com/contact-us",
-  "file": "text/bfacb14e93c3.txt",
-  "rendered": true,
-  "status": 404,
-  "imgs": [],
-  "links": [],
-  "chars": 67
- },
- "render:https://www.lembapottery.com/": {
-  "url": "https://www.lembapottery.com/",
-  "file": "text/bbae3e3f7e9c.txt",
+ "render:https://cywatersports.com/paphos-watersports/": {
+  "url": "https://cywatersports.com/paphos-watersports/",
+  "file": "text/e4d22c0cd01d.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://static.wixstatic.com/media/442933_cd373b60e78d49f8ac7f933c52f1b897~mv2.png/v1/fill/w_106,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lembapottery-logo.png",
-   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
-   "https://static.wixstatic.com/media/390db90c2cec42d58bd3203fc21fe12e.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/390db90c2cec42d58bd3203fc21fe12e.png",
-   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
-   "https://static.wixstatic.com/media/11062b_2649d5ef183d4a339e75861c7bad8214f000.jpg/v1/fill/w_1280,h_592,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_2649d5ef183d4a339e75861c7bad8214f000.jpg",
-   "https://static.wixstatic.com/media/831b81_3bb5e46348704f278a8ba9f30ab3465b~mv2.jpg/v1/fill/w_490,h_431,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/831b81_3bb5e46348704f278a8ba9f30ab3465b~mv2.jpg",
-   "https://static.wixstatic.com/media/442933_a34f93467efb4765a288da952d7c668d~mv2.jpg/v1/fill/w_490,h_431,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/442933_a34f93467efb4765a288da952d7c668d~mv2.jpg",
-   "https://static.wixstatic.com/media/831b81_93ffe5d445bf426095a4568838f0405c~mv2.jpg/v1/fill/w_441,h_418,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/831b81_93ffe5d445bf426095a4568838f0405c~mv2.jpg",
-   "https://static.wixstatic.com/media/831b81_4bdc55239dee4505a9cda17fe8dc9f85~mv2.jpg/v1/fill/w_48,h_50,al_c,q_80,usm_0.66_1.00_0.01,blur_3,enc_auto/831b81_4bdc55239dee4505a9cda17fe8dc9f85~mv2.jpg",
-   "https://static.wixstatic.com/media/831b81_41ae16da9a364806b2e2e41f9432c1be~mv2.jpg/v1/fill/w_50,h_43,al_c,q_80,usm_0.66_1.00_0.01,blur_3,enc_auto/831b81_41ae16da9a364806b2e2e41f9432c1be~mv2.jpg",
-   "https://static.wixstatic.com/media/442933_cd373b60e78d49f8ac7f933c52f1b897~mv2.png/v1/fill/w_171,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lembapottery-logo.png",
-   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
-   "https://static.wixstatic.com/media/390db90c2cec42d58bd3203fc21fe12e.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/390db90c2cec42d58bd3203fc21fe12e.png",
-   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png"
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/uploads/2016/12/watersports-marker.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=33486",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=73229",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=51563",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=11820",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=103148",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=124814",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i605!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=15409",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i604!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=55152",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i603!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=94895",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i602!3i406!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=112972",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i602!3i405!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=91306",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i10!2i602!3i407!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=3567",
+   "https://maps.gstatic.com/mapfiles/transparent.png",
+   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
+   "https://cywatersports.com/wp-content/uploads/2021/09/tas.jpg",
+   "https://cywatersports.com/wp-content/uploads/2019/01/42858325_1417250921741642_8054423548250292224_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2019/01/13102630_497536253772198_2503230389882816790_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2018/07/12821426_1682662591982616_1264760379560363207_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2018/07/27750880_682022425255077_3830630134448263265_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/cwsa-nophoto.jpg",
+   "https://cywatersports.com/wp-content/uploads/2018/07/35644628_984226271757157_5117225569204830208_n.jpg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
   ],
-  "links": [
-   "mailto:info@lembapottery.com",
-   "tel:+35726270822",
-   "tel:+35799683605"
-  ],
-  "chars": 2114
+  "links": [],
+  "chars": 2057
  },
- "render:https://www.themakersspace.eu/activities/": {
-  "url": "https://www.themakersspace.eu/activities/",
-  "file": "text/3e12c18261be.txt",
+ "render:https://cywatersports.com/limassol-watersports/": {
+  "url": "https://cywatersports.com/limassol-watersports/",
+  "file": "text/0b74da853746.txt",
   "rendered": true,
   "status": 404,
   "imgs": [
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/TMS-Logo-Simple.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/wpconsent/thumbnails/google-maps-e983e4a27131cfe2c7cb754367f04d81.jpg"
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
   ],
-  "links": [
-   "mailto:info@themakersspace.eu",
-   "https://wa.me/35796894367?text=Hello!%20I%20would%20like%20more%20info%20about%20The%20Makers%20Space"
-  ],
-  "chars": 845
+  "links": [],
+  "chars": 310
  },
- "render:https://www.themakersspace.eu/kids-clay-club/": {
-  "url": "https://www.themakersspace.eu/kids-clay-club/",
-  "file": "text/661a2299a90b.txt",
+ "render:https://cywatersports.com/ayia-napa-watersports/": {
+  "url": "https://cywatersports.com/ayia-napa-watersports/",
+  "file": "text/0518f0599be5.txt",
   "rendered": true,
   "status": 404,
   "imgs": [
-   "https://www.themakersspace.eu/wp-content/uploads/2024/11/TMS-Logo-Simple.jpg",
-   "https://www.themakersspace.eu/wp-content/uploads/wpconsent/thumbnails/google-maps-e983e4a27131cfe2c7cb754367f04d81.jpg"
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+  ],
+  "links": [],
+  "chars": 310
+ },
+ "render:https://cywatersports.com/protaras-watersports/": {
+  "url": "https://cywatersports.com/protaras-watersports/",
+  "file": "text/437b23308349.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/uploads/2016/12/watersports-marker.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4870!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=126630",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4868!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=27870",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4871!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=92187",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4870!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=104964",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4871!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=70521",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4869!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=124498",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4869!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=102832",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4868!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=6204",
+   "https://maps.gstatic.com/mapfiles/transparent.png",
+   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/977467_520599837975157_5922200_o.jpg",
+   "https://cywatersports.com/wp-content/uploads/2021/09/wetwild.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/10246399_580702268712470_2344016830764253118_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2021/09/Power-Watersports_31941_gallery_305.jpeg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/10408990_777141155693040_8098408199092637285_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2021/09/xs.jpg",
+   "https://cywatersports.com/wp-content/uploads/2021/09/IMG-0975185ab0cb0faa1b8b80d35e967ecf-V.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/10502167_746151545443515_5746049143353204567_n.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/cwsa-nophoto.jpg",
+   "https://cywatersports.com/wp-content/uploads/2016/12/13248474_627863677377362_6351068898459362188_o.jpg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+  ],
+  "links": [],
+  "chars": 2179
+ },
+ "render:https://cywatersports.com/polis-watersports/": {
+  "url": "https://cywatersports.com/polis-watersports/",
+  "file": "text/626c3c10fd70.txt",
+  "rendered": true,
+  "status": 404,
+  "imgs": [
+   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
+   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+  ],
+  "links": [],
+  "chars": 310
+ },
+ "render:https://www.larnacawatersports.com/": {
+  "url": "https://www.larnacawatersports.com/",
+  "file": "text/332649cd8af3.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [],
+  "links": [],
+  "chars": 5551
+ },
+ "render:https://mackenziebeachwatersports.com/": {
+  "url": "https://mackenziebeachwatersports.com/",
+  "file": "text/ae45c994f6b3.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_4_new-1536x861.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_1_new-1536x864.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_2_new-1536x864.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_3_new-1536x864.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Watersports_1.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_18-scaled.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_9.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_10-rotated.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_11-rotated.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_12.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_13.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_14.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_15.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_16.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_19.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_2.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_3.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_4.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_5.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_6.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_7.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_8.jpg",
+   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2024/10/cyriciot-e1727896033133.png"
   ],
   "links": [
-   "mailto:info@themakersspace.eu",
-   "https://wa.me/35796894367?text=Hello!%20I%20would%20like%20more%20info%20about%20The%20Makers%20Space"
+   "tel:+357-97-867555"
   ],
-  "chars": 845
+  "chars": 2381
+ },
+ "render:https://www.latchiwatersportscentre.com/": {
+  "url": "https://www.latchiwatersportscentre.com/",
+  "file": "text/87359cbeb0bd.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.latchiwatersportscentre.com/\nCall log:\n  - navigating to \"https://www.latchiwatersportscentre.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://www.crestwatersports.com/": {
+  "url": "https://www.crestwatersports.com/",
+  "file": "text/a0781f4beb21.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.crestwatersports.com/\nCall log:\n  - navigating to \"https://www.crestwatersports.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://windsurfcity.com/": {
+  "url": "https://windsurfcity.com/",
+  "file": "text/e28a8721f5ce.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://windsurfcity.com/\nCall log:\n  - navigating to \"https://windsurfcity.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://kahunasurfhouse.com/": {
+  "url": "https://kahunasurfhouse.com/",
+  "file": "text/9dd2bb44fe1c.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://kahunasurfhouse.eu/site/themes/kahuna/images/icon--en.png",
+   "https://kahunasurfhouse.eu/site/themes/kahuna/images/icon--de.png",
+   "https://kahunasurfhouse.eu/site/themes/kahuna/images/icon--ru.png",
+   "https://kahunasurfhouse.eu/site/themes/kahuna/images/img--redbull.png",
+   "https://kahunasurfhouse.eu/img/containers/main/untitled-design-%284%29.png/502b2a696c0b48850abd80ea5513b2a1/untitled-design-%284%29.png",
+   "https://kahunasurfhouse.eu/",
+   "https://kahunasurfhouse.eu/assets/notsotypicalagency-kahunasurfhouse-logoforwebsite-final-06.png",
+   "https://kahunasurfhouse.eu/kok_gallery/dsc02659.JPG",
+   "https://kahunasurfhouse.eu/img/containers/main/elias_kahuna.jpg/d436684907baa7aa45c1075aa1f22674/elias_kahuna.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/dsc08828.jpg/a29dc830eb09f05310193e8737ad4323/dsc08828.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/29_july-259.jpg/b2d7e8b9682ed5602c4fc10f7b87424e/29_july-259.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/picfair-017809756-1707403236.jpg/935a12ba898a21665e34a99f8ad897ec/picfair-017809756-1707403236.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/29_july-74.jpg/4e36f8b98c4edebf9e508397e279d8dd/29_july-74.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/dsc00402.JPG/da9940407b93a7f1a99bd3484e0292c5/dsc00402.JPG",
+   "https://kahunasurfhouse.eu/img/containers/main/29_july-228.jpg/94110ef73ae07e76073f4ae4c532ab54/29_july-228.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/30_july-182.jpg/b4b27e89c2b31fb585b7e89a70dda318/30_july-182.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/29_july-227.jpg/02692e47ee20e99f8c9d0bf4d78a1328/29_july-227.jpg",
+   "https://kahunasurfhouse.eu/img/containers/main/dsc00681.JPG/e597fbc66a8631599e022ef3e09cccb2/dsc00681.JPG"
+  ],
+  "links": [
+   "https://wa.me/35799953800"
+  ],
+  "chars": 1874
+ },
+ "render:https://kitemed.com/": {
+  "url": "https://kitemed.com/",
+  "file": "text/d6d28483df77.txt",
+  "rendered": true,
+  "status": 403,
+  "imgs": [
+   "https://kitemed.com/favicon.ico"
+  ],
+  "links": [],
+  "chars": 259
+ },
+ "render:https://www.wavebandits.com/": {
+  "url": "https://www.wavebandits.com/",
+  "file": "text/05c51571ade8.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.wavebandits.com/\nCall log:\n  - navigating to \"https://www.wavebandits.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://vulcansurfclub.com/": {
+  "url": "https://vulcansurfclub.com/",
+  "file": "text/8d460fa0581e.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://vulcansurfclub.com/\nCall log:\n  - navigating to \"https://vulcansurfclub.com/\", waiting until \"networkidle\"\n"
  }
 }
