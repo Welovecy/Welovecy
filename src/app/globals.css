@@ -2385,3 +2385,29 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .dfold-in .sec-head{margin-bottom:12px}
 .dfold-in .sec-head h2,.dfold-in>section>h2.h-sub{display:none}
 @media (prefers-reduced-motion:reduce){.dfold>summary svg{transition:none}}
+
+/* Christmas and New Year hotel offers: closed rows that open to dated offers (the guide and the hotel pages share them) */
+.fx{display:grid;gap:8px}
+.fx section{padding:0;margin:0}
+.fx-area{margin:18px 0 4px;font-size:20px}
+.fx-hotel{border-top:1px solid var(--line)}
+.fx section .fx-hotel:last-child,.fx-row{border-bottom:1px solid var(--line)}
+.fx-hotel>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:10px 0;cursor:pointer}
+.fx-hotel>summary::-webkit-details-marker{display:none}
+.fx-hotel>summary span{display:grid;gap:2px;min-width:0}
+.fx-hotel>summary b{font-size:17px;font-weight:600}
+.fx-hotel>summary small{font-size:14px;color:var(--muted)}
+.fx-hotel>summary svg{flex:none;color:var(--muted);transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.fx-hotel[open]>summary svg{transform:rotate(180deg)}
+.fx-offers{list-style:none;margin:0;padding:0 0 6px;display:grid;gap:14px}
+.fx-offers li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px}
+.fx-offers time{padding-top:1px;font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.fx-offers div{display:grid;gap:2px}
+.fx-offers b{font-size:16px;font-weight:600;line-height:1.3}
+.fx-offers span{font-size:14px;line-height:1.4;color:var(--muted)}
+.fx-offers .fx-price{color:var(--fg)}
+.fx-note{margin:8px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
+.fx-links{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:600}
+.fx-hotel>.fx-links:last-child,.fx-hotel>.fx-note:last-child{padding-bottom:16px}
+.fx-foot{margin:14px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.fx-hotel>summary svg{transition:none}}

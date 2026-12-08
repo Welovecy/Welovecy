@@ -27,6 +27,8 @@ import { hotelsNearFor, hotelsNearHref } from "@/lib/hotelsNear";
 import { InHotel } from "@/components/InHotel";
 import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
+import { FestiveRow } from "@/components/Festive";
+import { cyDate, festiveFor } from "@/lib/festive";
 import { iconV } from "@/components/KindIcon";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { ContribPhotos } from "@/components/ContribCredit";
@@ -97,6 +99,7 @@ export default async function ListingPage({ params }: P) {
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
+        {festiveFor(b.i) ? <FestiveRow id={b.i} built={cyDate()} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
         {!stay && b.ll && !b.pr && stopNear(b.ll) ? <LeaveBy ll={b.ll} name={b.n} /> : null}
         {!stay && b.ll && !b.pr ? <WayBack ll={b.ll} name={b.n} /> : null}
