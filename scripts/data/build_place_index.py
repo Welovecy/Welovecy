@@ -46,17 +46,26 @@ SPELLINGS = {
 # Popular names that are not official units, and the official place each lies in. `sure` False = the commonly
 # stated answer, waiting for an official source (research task 2, 8 Dec 2026). Never shown as fact until sure.
 POPULAR = [
-    ("Protaras", "Paralimni", "Famagusta", "resort", False), ("Pernera", "Paralimni", "Famagusta", "resort", False),
-    ("Kapparis", "Paralimni", "Famagusta", "resort", False), ("Coral Bay", "Pegeia", "Paphos", "resort", False),
-    ("Kolpos Ton Korallion", "Pegeia", "Paphos", "resort", False), ("Kato Paphos", "Pafos", "Paphos", "quarter", True),
-    ("Latchi", "Neo Chorio", "Paphos", "resort", False), ("Potamos Germasogeias", "Germasogeia", "Limassol", "resort", False),
-    ("Zakaki", "Lemesos", "Limassol", "quarter", True), ("Anavargos", "Pafos", "Paphos", "quarter", True),
-    ("Larnaca Airport", "Dromolaxia - Meneou", "Larnaca", "airport", False), ("Dasaki Achnas", "Achna", "Famagusta", "settlement", False),
+    # confirmed by the Statistical Service's own list of localities (the Toponyms sheet of the code workbook)
+    ("Protaras", "Paralimni", "Famagusta", "resort", True), ("Coral Bay", "Pegeia", "Paphos", "resort", True),
+    ("Kolpos Ton Korallion", "Pegeia", "Paphos", "resort", True), ("Latchi", "Poli Chrysochous", "Paphos", "resort", True),
+    ("Latsi", "Poli Chrysochous", "Paphos", "resort", True), ("Baths of Aphrodite", "Neo Chorio", "Paphos", "landmark", True),
+    ("Vrysoulles", "Acheritou", "Famagusta", "settlement", True), ("Dasaki Achnas", "Achna", "Famagusta", "settlement", True),
+    ("Amathous", "Agios Tychonas", "Limassol", "landmark", True), ("Governor's Beach", "Pentakomo", "Limassol", "beach area", True),
+    ("Saittas", "Moniatis", "Limassol", "locality", True), ("Filagra", "Moniatis", "Limassol", "locality", True),
+    ("Moni Kykkou", "Tsakistra", "Nicosia", "landmark", True), ("Agios Neophytos", "Tala", "Paphos", "landmark", True),
+    ("Dekeleia", "Xylotymvou", "Larnaca", "locality", True), ("Fasouri", "Asomatos", "Limassol", "locality", True),
+    # official quarters of their town
+    ("Kato Paphos", "Pafos", "Paphos", "quarter", True), ("Zakaki", "Lemesos", "Limassol", "quarter", True), ("Anavargos", "Pafos", "Paphos", "quarter", True),
+    # the commonly stated answer, waiting for an official source
+    ("Pernera", "Paralimni", "Famagusta", "resort", False), ("Kapparis", "Paralimni", "Famagusta", "resort", False),
+    ("Potamos Germasogeias", "Germasogeia", "Limassol", "resort", False), ("Larnaca Airport", "Dromolaxia - Meneou", "Larnaca", "airport", False),
 ]
 
 def fold(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z ]", " ", s)).strip()
+    """A name as the index keys it: no accents, case or punctuation, in Latin or Greek letters."""
+    s = "".join(ch for ch in unicodedata.normalize("NFD", s) if not unicodedata.combining(ch)).lower().replace("ς", "σ")
+    return re.sub(r"\s+", " ", re.sub(r"[^a-zα-ω ]", " ", s)).strip()
 
 def main():
     rows = list(csv.DictReader(open(GEO / "towns_villages.csv", encoding="utf-8-sig")))
@@ -65,7 +74,7 @@ def main():
     # there. Included, with the note. The other 26 held exceptions stay out until each has an official source.
     held = list(csv.DictReader(open(GEO / "exceptions_held.csv", encoding="utf-8-sig")))
     kal = next(h for h in held if h["name_en"] == "Kalopanagiotis")
-    rows.append({"id": "R407", "name_en": "Kalopanagiotis", "name_el": "", "other_names": "Kalopanayiotis", "district": "Nicosia", "type": "community",
+    rows.append({"id": "R407", "name_en": "Kalopanagiotis", "name_el": "Καλοπαναγιώτης", "other_names": "Kalopanayiotis", "district": "Nicosia", "type": "community",
                  "governed_by": "", "municipal_district": "", "cluster": "", "cystat_code": kal["cystat_code"], "flag": "",
                  "notes": "Marked partly occupied in the CYSTAT workbook; licensed tourist village in the official register. Included 8 Dec 2026."})
     by_name = collections.defaultdict(list)
@@ -95,7 +104,12 @@ def main():
         popular.append({"n": n, "in": c, "k": kind, **({} if sure else {"unsure": True})})
         names[fold(n)].add(c)
     for row in csv.DictReader(open(GEO / "quarters.csv", encoding="utf-8")):
-        if fold(row["name_en"]) not in names: names[fold(row["name_en"])].add(row["parent_code"])  # an official quarter is its municipal district
+        for nm in (row["name_en"], row["name_el"]):  # an official quarter is its municipal district
+            if nm and fold(nm) not in names: names[fold(nm)].add(row["parent_code"])
+    # the Statistical Service's own localities (Protaras, Latsi, monasteries, settlements), in Greek, each under its place
+    for row in csv.DictReader(open(GEO / "toponyms.csv", encoding="utf-8")):
+        k = fold(re.sub(r"\s*\(.*\)$", "", row["toponym_el"]))
+        if k and k not in names and row["parent_code"] in {p["c"] for p in places}: names[k].add(row["parent_code"])
     # a centre for distance sums only, from our own pins: an estimate, never drawn as the village's position
     biz = json.load(open(ROOT / "data" / "businesses.json", encoding="utf-8"))
     AREA = {"limassol": "Limassol", "nicosia": "Nicosia", "paphos": "Paphos", "akamas": "Paphos", "larnaca": "Larnaca", "protaras": "Famagusta", "ayianapa": "Famagusta"}

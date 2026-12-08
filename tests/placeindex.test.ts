@@ -27,6 +27,15 @@ describe("the place index", () => {
   it("understands the spellings on our own records", () => {
     for (const [a, b] of [["Yermasoyia", "Germasogeia"], ["Oroklini", "Voroklini"], ["Strovoos", "Strovolos"], ["Lythrodondas", "Lythrodontas"], ["Kato Paphos", "Paphos"], ["Coral Bay", "Peyia"], ["K. Lakatamia", "Lakatamia"], ["Vasa Koilaniou", "Vasa (Koilaniou)"], ["Eba", "Empa"]]) expect(placeFor(a)?.c, a).toBe(placeFor(b)!.c);
   });
+  it("understands Greek, with or without accents, and the official localities", () => {
+    expect(INDEX_PLACES.every((p) => p.el)).toBe(true);
+    for (const [el, en] of [["Γερμασόγεια", "Germasogeia"], ["ΛΕΜΕΣΟΣ", "Limassol"], ["Παραλίμνι", "Paralimni"], ["Αγια Ναπα", "Ayia Napa"], ["Πρωταράς", "Protaras"], ["Λατσί", "Polis"], ["Κάτω Πάφος", "Paphos"]]) expect(placeFor(el)?.c, el).toBe(placeFor(en)!.c);
+    for (const p of INDEX_PLACES) expect(p.el, p.o).not.toMatch(/[A-Za-z]/); // the workbook has three names with a Latin letter in them
+    // confirmed by the Statistical Service's localities list: these are no longer "unsure"
+    for (const n of ["Protaras", "Coral Bay", "Latchi"]) expect(INDEX_POPULAR.find((x) => x.n === n)!.unsure).toBeUndefined();
+    expect(placeFor("Latchi")!.o).toBe("Poli Chrysochous");
+    for (const n of ["Pernera", "Kapparis"]) expect(INDEX_POPULAR.find((x) => x.n === n)!.unsure).toBe(true);
+  });
   it("never guesses between two villages with one name", () => {
     expect(placeFor("Sotira")).toBeNull();
     expect(placeFor("Sotira", "protaras")!.d).toBe("Famagusta");
@@ -50,6 +59,6 @@ describe("the place index", () => {
     expect(withCentre.length).toBeGreaterThan(70);
     for (const p of withCentre) { expect(p.e![0]).toBeGreaterThan(34.5); expect(p.e![0]).toBeLessThan(35.25); expect(p.e![1]).toBeGreaterThan(32.2); expect(p.e![1]).toBeLessThan(34.1); }
     expect(placeByCode(placeFor("Lefkara")!.c)!.m).toBe("Lefkara");
-    expect(foldName("Γερμασόγεια")).toBe("");
+    expect(foldName("Γερμασόγεια")).toBe("γερμασογεια");
   });
 });

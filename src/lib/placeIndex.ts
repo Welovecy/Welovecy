@@ -34,8 +34,8 @@ export const INDEX_SOURCE = IDX.source;
 const BY_CODE = new Map(IDX.places.map((p) => [p.c, p]));
 export const placeByCode = (code: string) => BY_CODE.get(code);
 
-/** A name as the index keys it: no accents, case or punctuation. */
-export const foldName = (s: string) => s.normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
+/** A name as the index keys it: no accents, case or punctuation, in Latin or Greek letters. */
+export const foldName = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/g, "σ").replace(/[^a-zα-ω ]/g, " ").replace(/\s+/g, " ").trim();
 /** Our eight destination areas, as districts, to tell apart villages that share a name. */
 const AREA: Record<string, string> = { limassol: "Limassol", nicosia: "Nicosia", paphos: "Paphos", akamas: "Paphos", larnaca: "Larnaca", protaras: "Famagusta", ayianapa: "Famagusta" };
 
