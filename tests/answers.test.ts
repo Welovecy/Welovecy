@@ -15,6 +15,10 @@ describe("Ask anywhere: which questions the search box answers itself", () => {
     expect(intentOf("bus to Protaras")).toEqual({ k: "bus", to: "protaras" });
     expect(intentOf("Next bus from Larnaca airport to Ayia Napa?")).toEqual({ k: "bus", to: "ayia napa" });
   });
+  it("opens the day planner for 'what shall we do'", () => {
+    for (const q of ["Plan my day", "what shall we do today", "What can we do?", "things to do", "a day out"]) expect(intentOf(q), q).toEqual({ k: "plan" });
+    expect(intentOf("plan a rainy day")).toEqual({ k: "ask" });
+  });
   it("reads a flight number or a city", () => {
     expect(intentOf("FR2212")).toEqual({ k: "flight", q: "fr2212" });
     expect(intentOf("a3 903")).toEqual({ k: "flight", q: "a3 903" });

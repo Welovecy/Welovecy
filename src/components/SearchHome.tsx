@@ -13,7 +13,7 @@ const NEARBY: [AroundKind, string, string][] = [
 ];
 const ASK = ["Quiet beach near Protaras", "Where to eat tonight", "Plan a rainy day"];
 /** Typed for you: each one is answered on the spot from our own data, without the AI. */
-const INSTANT = ["Next bus", "Pharmacy tonight", "Fuel this week", "On this weekend"];
+const INSTANT = ["Plan my day", "Next bus", "Pharmacy tonight", "Fuel this week", "On this weekend"];
 
 export function SearchHome() {
   const [recent, setRecent] = useState<Recent[]>([]);

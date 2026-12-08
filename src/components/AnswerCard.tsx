@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
 import { track } from "@vercel/analytics";
 import { BusesNearMe } from "./BusesNearMe";
+import { PlanCard } from "./PlanCard";
 import { openAphrodite } from "./Ask";
 import { useBase } from "@/lib/store";
 import { BUS_TOWNS, districtOf, type Answers, type Intent } from "@/lib/answers";
@@ -180,6 +181,7 @@ export function AnswerCard({ intent, q, lookup }: { intent: Intent; q: string; l
         <Link className="ans-more ans-lead" href="/weather">Today and the week ahead, area by area ›</Link>
       </Shell>
     );
+    case "plan": return <PlanCard where="search" />;
     case "ask": return (
       <section className="ans ans-q" aria-label="Ask Aphrodite">
         <button type="button" className="btn btn-primary" onClick={() => openAphrodite(q)}>

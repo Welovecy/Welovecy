@@ -7,6 +7,7 @@ import { ExploreTabs, ThisWeekend, Tiles } from "@/components/Explore";
 import { featuresOn } from "@/lib/explore";
 import { FeatureSlides } from "@/components/FeatureSlides";
 import { ThingsRow } from "@/components/ThingsRow";
+import { PlanCard } from "@/components/PlanCard";
 import { overlaps, upcoming, weekend } from "@/lib/events";
 import { addDays, cyToday } from "@/lib/duty";
 
@@ -27,6 +28,8 @@ export default function Explore() {
     <div className="wrap ex">
       <h1 className="ex-h1">Explore Cyprus</h1>
       <ExploreTabs on="places" />
+
+      <PlanCard where="explore" />
 
       <FeatureSlides slides={featuresOn(today)} />
 

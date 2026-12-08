@@ -2324,3 +2324,17 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 :root[data-theme="dark"] .dp-tag.is-ok{color:#7BD6A3}
 :root[data-theme="dark"] .dp-tag.is-ask{color:#F0C674}
 @media (prefers-reduced-motion:reduce){.dp-chip{transition:none}}
+
+/* The day planner's front door: one card, one height in every state */
+.pc{display:grid;align-content:start;gap:8px;min-height:214px;margin:14px 0 6px;padding:16px;border-radius:20px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.06);min-width:0}
+.pc-eye{margin:0;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.pc-title{margin:0;font-size:21px;line-height:1.2;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-sub{margin:0;font-size:14px;line-height:1.4;color:var(--muted)}
+.pc-go{justify-self:start;min-height:44px;margin-top:4px;padding:0 18px;font-size:15px}
+.pc-towns{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:2px -16px 0;padding:0 16px}
+.pc-towns::-webkit-scrollbar{display:none}
+.pc-town{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.pc-ghost{display:grid;gap:10px;padding-top:4px}
+.pc-ghost span{display:block;height:22px;border-radius:8px;background:var(--surface)}
+.pc-ghost span:last-child{width:60%;height:14px}
+.ans+.pc,.picker>.pc{margin-top:12px}

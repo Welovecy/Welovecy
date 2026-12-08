@@ -10,6 +10,7 @@ export type Intent =
   | { k: "flight"; q: string }
   | { k: "weekend" }
   | { k: "weather" }
+  | { k: "plan" }
   | { k: "ask" };
 
 const clean = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9?' ]+/g, " ").replace(/\s+/g, " ").trim();
@@ -32,6 +33,7 @@ export function intentOf(raw: string): Intent | null {
   }
   if (/\b(this weekend|weekend|whats on|what's on|what is on|events?|things on)\b/.test(bare)) return { k: "weekend" };
   if (/\b(weather|forecast)\b/.test(bare)) return { k: "weather" };
+  if (/\bplan (my|a|the|our) day\b|\bwhat (shall|should|can|to) (we |i )?do\b|\bthings to do\b|\bday out\b|\bideas for today\b/.test(bare)) return { k: "plan" };
   if (q.includes("?") || (QUESTION.test(bare) && bare.split(" ").length >= 3)) return { k: "ask" };
   return null;
 }
