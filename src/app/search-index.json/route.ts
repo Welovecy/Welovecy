@@ -5,12 +5,29 @@ import { datesTbc, upcoming } from "@/lib/events";
 import { liveUpdates } from "@/lib/updates";
 import { updateHref } from "@/lib/updatesMeta";
 import aliasJson from "@data/aliases.json";
+import { nameGroup } from "@/lib/placeIndex";
 
 const ALIAS = (aliasJson as { aliases: Record<string, string[]> }).aliases;
 const VT: Record<string, string> = { restaurant: "Restaurant", taverna: "Taverna", cafe: "Café", snack: "Snack bar", bar: "Bar", pub: "Pub", club: "Club", beachbar: "Beach bar" };
 import type { IndexEntry } from "@/components/WhereSearch";
 
 export const dynamic = "force-static";
+
+/**
+ * Every other way a record's town is written (official, popular, Greek), as search words, so "Yermasoyia",
+ * "Γερμασόγεια" and "Germasogeia" all find the same hotel. A resort keeps its own spellings: a Protaras
+ * hotel gains "Πρωταράς", never "Paralimni".
+ */
+const townWords = (() => {
+  const memo = new Map<string, string>();
+  return (tw: string | undefined, d: string | undefined, have: string) => {
+    if (!tw || tw === "Not specified") return "";
+    const key = `${tw}|${d ?? ""}`;
+    if (!memo.has(key)) { const g = nameGroup(tw, d); memo.set(key, g ? [...new Set(g.words.flatMap((w) => norm(w).split(" ")))].join(" ") : ""); }
+    const extra = memo.get(key)!.split(" ").filter((w) => w.length > 2 && !have.includes(w));
+    return extra.length ? " " + extra.join(" ") : "";
+  };
+})();
 
 export function GET() {
   const out: IndexEntry[] = [];
@@ -99,5 +116,14 @@ export function GET() {
   for (const u of liveUpdates()) out.push({ t: "g", n: u.title, s: "Island Update", h: updateHref(u.slug), q: norm(`${u.title} news update`) });
   // Drop q when the browser can rebuild it from the name and subtitle: keeps the file small on phones.
   for (const e of out) if (e.q === norm(`${e.n} ${e.s}`)) delete (e as Partial<IndexEntry>).q;
+  // every listing also answers to the other spellings of its town
+  const townOf = new Map<string, { tw?: string; d?: string }>();
+  for (const r of [...BUSINESSES, ...POIS] as { i: string; tw?: string; d?: string }[]) townOf.set(listingHref(r.i), r);
+  for (const e of out) {
+    const r = townOf.get(e.h.replace(/\/around$/, ""));
+    if (!r) continue;
+    const have = e.q || norm(`${e.n} ${e.s}`), extra = townWords(r.tw, r.d, have); // an entry with no q is searched by its name and line
+    if (extra) e.q = have + extra;
+  }
   return Response.json(out, { headers: { "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400" } });
 }

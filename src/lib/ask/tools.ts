@@ -34,6 +34,7 @@ import { getGoing } from "../going";
 import { getContributor } from "../contributors";
 import { CATEGORY_LABEL, STATUS_LABEL, updateHref } from "../updatesMeta";
 import { planPool } from "../plannerPool";
+import { INDEX_PLACES, INDEX_SOURCE, muniShown, nameGroup, placeLine } from "../placeIndex";
 import { planTowns } from "../planTowns";
 import { MOOD as PLAN_MOOD, RESORTS, TIME as PLAN_TIME, TOWNS as PLAN_TOWNS, WHO as PLAN_WHO, dur as planDur, hhmm as planClock, makePlan, seasonOf, shareQuery, timeline as planTimeline, visit as planVisit, why as planWhy, type Choice as PlanChoice, type PlanPlace, type Season as PlanSeason } from "../planner";
 import { busCandidates, busClock, busDaysFrom, busStopIds, type ReachIndex } from "../busDay";
@@ -117,6 +118,11 @@ export const TOOLS = [
         when: { type: "string", description: "Optional time they want to travel, in words: 'tomorrow', 'tomorrow 9am', 'saturday 14:30', '21:15'. Leave out for now." },
       },
     },
+  },
+  {
+    name: "place_info",
+    description: "Where a town, village, resort or quarter is and what it belongs to: its district, its municipality (after the 2024 reform) or the official place a resort lies in, its Greek name and other spellings, and how much we list there. Understands any spelling in English or Greek (Yermasoyia, Γερμασόγεια, Pegeia, Peyia, Latsi). Use for 'where is X', 'which municipality or district is X in', 'is X part of Y', 'what is the Greek name of X', and to check a village name before using another tool. Republic of Cyprus only.",
+    input_schema: { type: "object", properties: { name: { type: "string", description: "The town, village, resort or quarter as the visitor wrote it." }, area: { type: "string", description: "Optional: the area or district they mean, when two villages share the name (Sotira, Episkopi, Mandria)." } }, required: ["name"] },
   },
   {
     name: "day_plan",
@@ -316,6 +322,10 @@ function resolve(name: string, ctx: Ctx): { n: string; ll: LL; href: string; key
     if (sc > bs) { bs = sc; best = s; }
   }
   if (best && bs >= 40) return { n: best.n, ll: best.ll, href: best.href, key: best.key };
+  // any other spelling of a town or village we can place (Yermasoyia, Γερμασόγεια, Pegeia): its centre, an estimate for distance sums
+  const g = nameGroup(name.replace(/\b(town|centre|center|city|village|area|resort)\b/gi, " ").trim());
+  if (g && !g.popular && g.place.e) return { n: g.n, ll: g.place.e as LL, href: `/search?q=${encodeURIComponent(g.n)}` };
+  if (g?.popular) { const t = TOWN_CENTRE.get(norm(g.n)); if (t) return { n: g.n, ll: t.ll, href: `/search?q=${encodeURIComponent(g.n)}` }; }
   const near = DESTINATIONS.find((d) => score(d.name, q) >= 60);
   if (near) return { n: near.name, ll: DEST_CENTRE[near.id], href: `/destinations/${near.id}` };
   return null;
@@ -639,6 +649,35 @@ async function flightsTool(a: Args) {
   return out;
 }
 
+/** "Which municipality is Pernera in?", "where is Vavla?": from the place index, facts only, any spelling. */
+function placeInfo(a: Args) {
+  const name = S(a.name).replace(/\b(village|town|resort|area)\b/gi, " ").trim();
+  if (!name) return { error: "Which town or village?" };
+  if (NORTH.test(norm(name))) return { error: northNote(name) };
+  const DIST: Record<string, string> = { nicosia: "nicosia", lefkosia: "nicosia", limassol: "limassol", lemesos: "limassol", larnaca: "larnaca", larnaka: "larnaca", paphos: "paphos", pafos: "paphos", famagusta: "protaras", ammochostos: "protaras" };
+  const area = asArea(a.area) ?? DIST[norm(S(a.area))];
+  const g = nameGroup(name, area);
+  if (!g) {
+    const same = INDEX_PLACES.filter((p) => norm(p.n) === norm(name) || norm(p.o.replace(/\s*\(.*\)$/, "")) === norm(name));
+    if (same.length > 1) return { ask: `There is more than one ${same[0].n}: ${same.map((p) => `${p.o} in ${p.d} district`).join("; ")}. Ask which one they mean, then call place_info again with area.` };
+    return { not_found: `We don't have "${name}" as a town or village in the Republic of Cyprus. It may be a street, a hotel or a beach: try find_places. Never guess where it is.` };
+  }
+  const p = g.place;
+  const listed = [...BUSINESSES, ...POIS].filter((r) => { const x = nameGroup((r as { tw?: string }).tw, (r as { d?: string }).d); return x && x.n === g.n && x.place.c === p.c; }).length;
+  return {
+    name: g.n, greek: g.el, also_written: g.words.filter((w) => w !== g.n && w !== g.el).slice(0, 6),
+    where: placeLine(g),
+    district: p.d,
+    ...(g.popular
+      ? (g.popular.unsure ? { note: `${g.n} is a name people use, not an official unit. We have not confirmed from an official source which community it lies in, so do not say.` } : { part_of: p.n, part_of_official_name: p.o, note: `${g.n} is the name everyone uses; officially it lies in ${p.n}. Keep calling it ${g.n}.` })
+      : { kind: p.t === "community" ? "community with its own council" : p.t === "seat" ? "seat of its municipality" : "municipal district", municipality: p.m ? `${muniShown(p.m)} municipality` : undefined, official_name: p.o !== g.n ? p.o : undefined }),
+    flag: p.f === "partly_occupied" ? "Part of this community's land is north of the line; we cover only the part in the Republic." : p.f === "buffer_zone" ? "In the UN buffer zone." : p.f === "SBA" ? "Inside the British Sovereign Base Area." : undefined,
+    listed_with_us: listed, see: url(`/search?q=${encodeURIComponent(g.n)}`),
+    source: INDEX_SOURCE.t,
+    how_to_answer: "Answer in one or two sentences with the name they used. Say the district, and the municipality or the place it is part of when given. Do not add population, history or anything not here. If listed_with_us is 0, say we list nothing there yet rather than describing the village.",
+  };
+}
+
 let REACH: ReachIndex | null = null;
 const cyMonthNow = (at: Date) => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Nicosia", month: "numeric" }).format(at));
 /** How one stop of a plan is described to the assistant: only what the planner page itself would show. */
@@ -722,6 +761,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "site_pages": return sitePages(args);
     case "island_updates": return islandUpdates(args);
     case "events": return events(args);
+    case "place_info": return placeInfo(args);
     case "day_plan": return dayPlan(args, ctx);
     case "fuel_prices": return fuelPrices();
     case "flights": return flightsTool(args);

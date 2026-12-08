@@ -62,6 +62,16 @@ POPULAR = [
     ("Potamos Germasogeias", "Germasogeia", "Limassol", "resort", False), ("Larnaca Airport", "Dromolaxia - Meneou", "Larnaca", "airport", False),
 ]
 
+# How people write the popular names, in Latin and Greek letters.
+POPULAR_SPELL = {
+    "Protaras": ["Πρωταράς", "Protara"], "Coral Bay": ["Κόλπος Κοραλλίων", "Kolpos Ton Korallion", "Coral Beach"], "Latchi": ["Latsi", "Lachi", "Λατσί", "Λατχί"],
+    "Pernera": ["Περνέρα"], "Kapparis": ["Κάππαρης", "Kaparis"], "Kato Paphos": ["Kato Pafos", "Κάτω Πάφος"], "Baths of Aphrodite": ["Λουτρά της Αφροδίτης", "Loutra Afroditis"],
+    "Governor's Beach": ["Governors Beach", "Ακτή του Κυβερνήτη"], "Potamos Germasogeias": ["Potamos Yermasoyias", "Ποταμός Γερμασόγειας"],
+    "Larnaca Airport": ["Larnaka Airport", "Αεροδρόμιο Λάρνακας"], "Vrysoulles": ["Βρυσούλλες"], "Dasaki Achnas": ["Δασάκι Άχνας"], "Amathous": ["Amathus", "Αμαθούς"],
+    "Saittas": ["Σαϊττάς"], "Zakaki": ["Ζακάκι"], "Dekeleia": ["Dhekelia", "Δεκέλεια"],
+}
+SKIP_POPULAR = {"Kolpos Ton Korallion", "Latsi"}  # spellings of another popular name, not names of their own
+
 def fold(s):
     """A name as the index keys it: no accents, case or punctuation, in Latin or Greek letters."""
     s = "".join(ch for ch in unicodedata.normalize("NFD", s) if not unicodedata.combining(ch)).lower().replace("ς", "σ")
@@ -101,8 +111,9 @@ def main():
     popular = []
     for n, inside, district, kind, sure in POPULAR:
         c = next(p["c"] for p in places if p["o"] == inside and p["d"] == district)
-        popular.append({"n": n, "in": c, "k": kind, **({} if sure else {"unsure": True})})
-        names[fold(n)].add(c)
+        for sp in [n] + POPULAR_SPELL.get(n, []): names[fold(sp)].add(c)
+        if n in SKIP_POPULAR: continue
+        popular.append({"n": n, "in": c, "k": kind, "d": district, "a": POPULAR_SPELL.get(n, []), **({} if sure else {"unsure": True})})
     for row in csv.DictReader(open(GEO / "quarters.csv", encoding="utf-8")):
         for nm in (row["name_en"], row["name_el"]):  # an official quarter is its municipal district
             if nm and fold(nm) not in names: names[fold(nm)].add(row["parent_code"])

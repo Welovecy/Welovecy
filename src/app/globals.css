@@ -2289,6 +2289,9 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .dp-here:disabled{opacity:.6}
 .dp-fromnote{margin:-4px 0 0;min-height:20px;font-size:13px;line-height:20px;color:var(--muted)}
 .pc-town.is-here,.pc-town.is-more{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.ws-place{display:grid;gap:6px;margin:10px 0 2px;padding:10px 14px;border-radius:14px;background:var(--accent-soft);font-size:14px;line-height:1.4;color:var(--fg)}
+.ws-place>span{display:block}
+.ws-place-l{display:block;color:var(--muted);font-size:13px}
 .dp-wx{margin:-4px 0 0;min-height:20px;font-size:13px;line-height:20px;color:var(--muted)}
 .dp-wxsrc{opacity:.7}
 .dp-wxsrc::before{content:"· "}

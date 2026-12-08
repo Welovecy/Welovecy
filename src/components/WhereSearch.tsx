@@ -23,6 +23,14 @@ function loadIndex(): Promise<IndexEntry[]> {
   return indexPromise;
 }
 /** Bus stops come in a second, smaller file once the main index is in, so the first results never wait for them. */
+/** [name, Greek name, where it is, search keys] for every town, village and resort we can place. */
+type PlaceName = [string, string, string, string[]];
+let placesPromise: Promise<Map<string, PlaceName[]>> | null = null;
+function loadPlaceNames() {
+  return (placesPromise ??= fetch("/place-names.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((list: PlaceName[]) => { const m = new Map<string, PlaceName[]>(); for (const p of list) for (const k of p[3]) m.set(k, [...(m.get(k) ?? []).filter((x) => x !== p), p]); return m; })
+    .catch((e) => { placesPromise = null; throw e; }));
+}
 let stopsPromise: Promise<IndexEntry[]> | null = null;
 function loadStopEntries(): Promise<IndexEntry[]> {
   return (stopsPromise ??= fetch("/stops-index.json")
@@ -77,6 +85,7 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
   const [q, setQ] = useState(initial ?? "");
   const [index, setIndex] = useState<IndexEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
+  const [places, setPlaces] = useState<Map<string, PlaceName[]> | null>(null);
   const started = useRef(false);
 
   const start = useCallback(() => {
@@ -86,7 +95,8 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
       setIndex(main);
       if (scope === "all") loadStopEntries().then((st) => setIndex([...main, ...st])).catch(() => {});
     }).catch(() => { started.current = false; setFailed(true); });
-  }, [scope]);
+    if (answers) loadPlaceNames().then(setPlaces).catch(() => {});
+  }, [scope, answers]);
   useEffect(() => { if (autoFocus || initial) start(); }, [autoFocus, initial, start]);
   // a search that arrives in the link shows its answer straight away, so the keyboard stays down
   useEffect(() => { if (initial) { setQ(initial); (document.activeElement as HTMLElement | null)?.blur?.(); } }, [initial]);
@@ -104,6 +114,8 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
   }, [index, nq, scope, dest]);
 
   const intent = useMemo(() => (answers ? intentOf(q) : null), [answers, q]);
+  // a town, village or resort typed in full, in any spelling: one line saying where it is
+  const placed = useMemo(() => (places && nq.length > 2 ? places.get(nq.replace(/\b(village|town)\b/g, "").trim()) ?? null : null), [places, nq]);
   /** the place or area a few words most likely mean ("bus to fig tree bay") */
   const lookup = useCallback((name: string) => {
     const n = norm(name);
@@ -122,6 +134,11 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
         />
       </form>
       {intent ? <AnswerCard intent={intent} q={q.trim()} lookup={lookup} /> : null}
+      {placed && !intent ? (
+        <p className="ws-place">
+          {placed.slice(0, 2).map(([n, el, line], k) => <span key={k}><b>{n}</b>{el ? <span lang="el"> · {el}</span> : null}<span className="ws-place-l">{line}</span></span>)}
+        </p>
+      ) : null}
       <div aria-live="polite">
         {failed ? <p className="hint">Search isn&apos;t available right now. Check your connection and try again.</p>
           : !results && idle ? idle
