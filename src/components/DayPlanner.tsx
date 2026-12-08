@@ -104,7 +104,7 @@ export function DayPlanner() {
   const bus = useBusDays(!!c.bus && month !== null, all && all !== "off" ? all : null, c, season, from, seed, seen, shared?.[0]);
   const set = <K extends keyof Choice>(k: K, v: Choice[K]) => { if (k === "rain") { rainTouched.current = true; setAutoRain(false); } setShared(null); setC((x) => ({ ...x, [k]: v })); setSeed(1); setSeen(new Set()); setEdits({}); t("Day plan", { change: `${k}:${String(v)}` }); };
   const again = () => {
-    const now = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i] : []) : lead ? lead.stops.map((x) => x.i) : [];
+    const now = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i, ...(bus.days[0].extra ? [bus.days[0].extra.p.i] : [])] : []) : lead ? lead.stops.map((x) => x.i) : [];
     setShared(null); setSeen((s) => new Set([...s, ...now])); setSeed((n) => n + 1); setEdits({}); t("Day plan", { change: "another" });
   };
   // by bus, when every idea has been seen, the round starts again
@@ -127,7 +127,7 @@ export function DayPlanner() {
 
   /** Send the day as a link: the places, the town it starts from and the choices. Never a position or a hotel. */
   const share = async () => {
-    const ids = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i] : []) : lead ? lead.stops.map((x) => x.i) : [];
+    const ids = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i, ...(bus.days[0].extra ? [bus.days[0].extra.p.i] : [])] : []) : lead ? lead.stops.map((x) => x.i) : [];
     if (!ids.length || !from) return;
     const list = [...TOWNS, ...more];
     const start = list.find((x) => x.n === town)?.n ?? list.map((x) => [km(from.ll, x.ll), x.n] as const).sort((a, b) => a[0] - b[0])[0]?.[1] ?? "";
@@ -223,7 +223,7 @@ export function DayPlanner() {
           : bus.s === "nostop" ? <p className="dp-empty">There is no bus stop within about a kilometre of {from.n}. Try Use my location, or switch By bus off.</p>
           : bus.s === "none" ? <p className="dp-empty">Nothing that fits has a direct bus there and back from {from.n} {bus.tomorrow ? "tomorrow" : "today"}. Try a different mood or more time, or switch By bus off.</p>
           : <BusDayCard st={bus} c={c} from={from} eye={shared && bus.days[0].p.i === shared[0] ? `A day by bus from ${from.n}, sent to you` : undefined} onAgain={again} onShare={share} shareMsg={shareMsg}>
-              <button type="button" className="ans-ask" onClick={() => openAphrodite(`I'm thinking of going to ${bus.days[0].p.n} by bus from ${from.n}. What should I know?`)}>
+              <button type="button" className="ans-ask" onClick={() => openAphrodite(`I'm thinking of going to ${bus.days[0].p.n}${bus.days[0].extra ? ` and ${bus.days[0].extra.p.n}` : ""} by bus from ${from.n}. What should I know?`)}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/aphrodite-96.webp" alt="" width={22} height={22} />
                 Ask Aphrodite about this day

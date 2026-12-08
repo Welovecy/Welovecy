@@ -3,7 +3,7 @@ vi.mock("server-only", () => ({}));
 import { GET as poolGET } from "@/app/planner.json/route";
 import { GET as stopsGET } from "@/app/stops-index.json/route";
 import { reachIndex, stopTimes } from "@/lib/stopDir";
-import { anyReach, busDay, reaches, spread, type BusDay } from "@/lib/busDay";
+import { anyReach, busDay, busDayTwo, reaches, spread, walkable, type BusDay } from "@/lib/busDay";
 import { stopsNear } from "@/lib/direct";
 import { DEFAULT_CHOICE, TOWNS, eligible, seasonOf, visit, readShare, shareQuery, type PlanPlace } from "@/lib/planner";
 import type { StopTimes } from "@/lib/busTimes";
@@ -57,6 +57,34 @@ describe("a day out by bus", () => {
   });
   it("offers nothing late at night rather than a trip with no way back", () => {
     for (const t of TOWNS) for (const d of days(t.ll, 22 * 60 + 30)) expect(d.ret.at).toBeLessThanOrEqual(d.last.at);
+  });
+});
+
+describe("a second place on foot", () => {
+  it("fits both visits and the walk there and back between the same two buses", () => {
+    const t = TOWNS.find((x) => x.n === "Larnaca")!;
+    const home = { out: spread(ix, stopsNear(t.ll, stops, 1.0, 60, true)), in: spread(ix, stopsNear(t.ll, stops, 1.0, 60, false)) };
+    let made = 0;
+    for (const p of pool) {
+      if (!eligible(p, DEFAULT_CHOICE, season) || km(t.ll, p.ll) < 0.8) continue;
+      const place = { in: stopsNear(p.ll, stops, 0.7, 3, false), out: stopsNear(p.ll, stops, 0.7, 3, true) };
+      if (!anyReach(ix, home.out, place.in) || !anyReach(ix, place.out, home.in)) continue;
+      const data: Record<string, StopTimes> = {};
+      for (const s of [...home.out, ...home.in, ...place.in, ...place.out]) { const f = stopTimes(s.id); if (f) data[s.id] = f; }
+      for (const q of walkable(p, pool.filter((x) => eligible(x, DEFAULT_CHOICE, season))).slice(0, 2)) {
+        expect(q.g).not.toBe(p.g);
+        expect(km(p.ll, q.ll)).toBeLessThanOrEqual(1.2);
+        const d = busDayTwo(p, visit(p, season), q, visit(q, season), home, place, data, DATE, 9 * 60);
+        if (!d) continue;
+        made++;
+        const x = d.extra!;
+        expect(x.at).toBeGreaterThan(d.arrive);
+        expect(x.at + x.stay + x.walk).toBeLessThanOrEqual(d.walkBack);
+        expect(x.stay).toBeGreaterThanOrEqual(20);
+        expect(d.ret.at).toBeLessThanOrEqual(d.last.at);
+      }
+    }
+    expect(made).toBeGreaterThan(0);
   });
 });
 

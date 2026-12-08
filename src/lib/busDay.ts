@@ -41,6 +41,24 @@ export interface BusDay {
   home: number;
   /** the last direct bus back of the day, and the first one tomorrow */
   last: Back; next: Back | null;
+  /** a second place a short walk from the first, on the same pair of buses */
+  extra?: { p: PlanPlace; walk: number; at: number; stay: number };
+}
+
+/** Places a short walk from the first stop that could share its buses: another kind of place, nearest first. */
+export function walkable(first: PlanPlace, pool: PlanPlace[], within = 1.2): PlanPlace[] {
+  return pool.filter((q) => q.i !== first.i && q.g !== first.g && km(first.ll, q.ll) <= within).sort((a, b) => km(first.ll, a.ll) - km(first.ll, b.ll));
+}
+/**
+ * The same day with a second place on foot. The buses are worked out for both visits and the walk between
+ * them, there and back, so the stop for the bus home is still the one by the first place.
+ */
+export function busDayTwo(p: PlanPlace, visit1: number, q: PlanPlace, visit2: number, home: Ends, place: Ends, data: Record<string, StopTimes>, date: string, mins: number): BusDay | null {
+  const walk = walkMinutes(km(p.ll, q.ll));
+  const d = busDay(p, visit1 + visit2 + walk * 2, home, place, data, date, mins);
+  if (!d || d.stay < visit1 * 0.6 + visit2 * 0.6 + walk * 2) return null;
+  const spare = d.stay - walk * 2, s1 = Math.round((spare * visit1) / (visit1 + visit2));
+  return { ...d, extra: { p: q, walk, at: d.arrive + s1 + walk, stay: spare - s1 } };
 }
 const ride = (d: Direct) => d.ride ?? Math.round(km(d.from.ll, d.off.ll) * 2.5);
 
