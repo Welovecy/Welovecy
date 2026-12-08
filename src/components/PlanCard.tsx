@@ -5,6 +5,9 @@ import { track } from "@vercel/analytics";
 import { useBase } from "@/lib/store";
 import { DEFAULT_CHOICE, TOWNS, dur, makePlan, savedStart, seasonOf, timeline, type Choice, type PlanPlace, type PlanTown } from "@/lib/planner";
 import type { LL } from "@/lib/types";
+import { cyClock } from "@/lib/busTimes";
+import { isEvening } from "@/lib/tonight";
+import { cyTime, sunTimes } from "@/lib/weather";
 
 const KEY = "wlc-plan-v1";
 const cyMonth = () => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Nicosia", month: "numeric" }).format(new Date()));
@@ -21,10 +24,13 @@ export function PlanCard({ where }: { where: string }) {
   const [all, setAll] = useState<PlanPlace[] | null>(null);
   const [saved, setSaved] = useState<{ c: Choice; town: string; at?: PlanTown } | null>(null);
   const [ready, setReady] = useState(false);
+  /** from four o'clock the card is about this evening */
+  const [night, setNight] = useState(false);
   useEffect(() => {
     let s: { c?: Partial<Choice>; town?: string; at?: PlanTown } | null = null;
     try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch {}
     setSaved({ c: { ...DEFAULT_CHOICE, ...(s?.c ?? {}), rain: false }, town: s?.town ?? "", at: savedStart(s) ?? undefined });
+    setNight(isEvening(cyClock().mins));
     setReady(true);
     load().then(setAll).catch(() => setAll([]));
   }, []);
@@ -46,13 +52,19 @@ export function PlanCard({ where }: { where: string }) {
   const title = names.length === 1 ? names[0] : names.length === 2 ? `${names[0]}, then ${names[1]}` : names.length === 3 ? `${names[0]}, ${names[1]} and ${names[2]}` : "";
   return (
     <section className="pc" aria-labelledby="h-pc">
-      <p className="pc-eye">What shall we do today?</p>
+      <p className="pc-eye">{night ? "What shall we do tonight?" : "What shall we do today?"}</p>
       {!ready || (from && !all) ? <div className="pc-ghost" aria-busy="true"><span /><span /></div>
         : !from ? (
           <>
             <h2 id="h-pc" className="pc-title">Where are you staying?</h2>
             <p className="pc-sub">Pick a town and a day is planned for you, with the drives and what&apos;s free.</p>
             <div className="pc-towns"><Link href="/today?from=here" className="pc-town is-here" onClick={go}>Use my location</Link>{TOWNS.map((x) => <Link key={x.n} href="/today" className="pc-town" onClick={() => pick(x.n)}>{x.n}</Link>)}<Link href="/today" className="pc-town is-more" onClick={go}>More towns</Link></div>
+          </>
+        ) : night ? (
+          <>
+            <h2 id="h-pc" className="pc-title">Tonight from {from.n}</h2>
+            <p className="pc-sub">Sunset at {cyTime(sunTimes(new Date(), from.ll).set)} · somewhere to eat nearby and the way home.</p>
+            <Link href="/today?when=tonight" className="btn btn-primary pc-go" onClick={go}>See tonight</Link>
           </>
         ) : !out ? (
           <>
