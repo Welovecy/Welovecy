@@ -11,9 +11,9 @@ for u in [l.strip() for l in open("scripts/research/urls.txt") if l.strip()]:
         b = resp.read(); r["status"] = resp.status; r["type"] = resp.headers.get("content-type", "")
         if b[:4] == b"%PDF" or "pdf" in r["type"]:
             open("/tmp/x.pdf", "wb").write(b); t = subprocess.run(["pdftotext", "-layout", "/tmp/x.pdf", "-"], capture_output=True, text=True).stdout
-            if len(t.strip()) < 400:  # a brochure made of pictures: keep its first pages as images to read by eye
+            if len(t.strip()) < 400 or "\u20ac" not in t:  # a brochure made of pictures: keep its first pages as images to read by eye
                 os.makedirs("research_check/pdf", exist_ok=True)
-                subprocess.run(["pdftoppm", "-jpeg", "-r", "70", "-l", "8", "/tmp/x.pdf", f"research_check/pdf/{k}"], capture_output=True)
+                subprocess.run(["pdftoppm", "-jpeg", "-r", "80", "-l", "14", "/tmp/x.pdf", f"research_check/pdf/{k}"], capture_output=True)
                 r["pages"] = sorted(f for f in os.listdir("research_check/pdf") if f.startswith(k))
         else:
             h = b.decode("utf-8", "ignore")
