@@ -2,6 +2,7 @@ import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
 import { LeaveBy } from "@/components/LeaveBy";
+import { WsOnBeach } from "@/components/WsOnBeach";
 import { WayBack } from "@/components/WayBack";
 import type { LL } from "@/lib/types";
 import { BusesNear } from "@/components/Buses";
@@ -167,6 +168,7 @@ function PoiView({ id }: { id: string }) {
         {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <>{stopNear(r.ll) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></> : null}
         {isBeach ? <BeachNotes r={r} area={getDest(r.d)?.name} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
+        {isBeach ? <WsOnBeach id={r.i} /> : null}
         {r.offers?.length ? (
           <section className="doffers" aria-labelledby="h-offers">
             <h2 id="h-offers" className="dsec-h">What you can do here</h2>

@@ -1,0 +1,857 @@
+{
+ "note": "Built by scripts/data/build_watersports.py. Members as published by the Cyprus Water Sports Association; details from each centre's own website.",
+ "checked": "2026-12-08",
+ "areas": [
+  {
+   "id": "protaras",
+   "name": "Protaras and Kapparis",
+   "line": "Ten centres, from Kapparis down to Green Bay"
+  },
+  {
+   "id": "ayianapa",
+   "name": "Ayia Napa",
+   "line": "From Konnos Bay to Makronissos"
+  },
+  {
+   "id": "larnaca",
+   "name": "Larnaca",
+   "line": "Mackenzie, Finikoudes and the Pervolia coast"
+  },
+  {
+   "id": "limassol",
+   "name": "Limassol",
+   "line": "Mostly on the hotel beaches east of town, plus Pissouri Bay"
+  },
+  {
+   "id": "paphos",
+   "name": "Paphos",
+   "line": "Geroskipou, Kato Paphos, Chloraka and Coral Bay"
+  },
+  {
+   "id": "latchi",
+   "name": "Latchi",
+   "line": "The bay beside the Akamas"
+  }
+ ],
+ "tips": [
+  {
+   "t": "Jet ski and speedboat drivers must be 18 or over, and get a safety briefing first.",
+   "src": {
+    "t": "Larnaka Tourism Board: water sports operators",
+    "u": "https://larnakaregion.com/lifetime-experiences/thrilling-watersports"
+   }
+  },
+  {
+   "t": "Wind for kites and sails is steady through the year and strongest from May to October.",
+   "src": {
+    "t": "Visit Cyprus: kite and wind surfing",
+    "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/kite-wind-surfing/"
+   }
+  }
+ ],
+ "items": [
+  {
+   "i": "ws-kapparis-waterfun",
+   "area": "protaras",
+   "n": "Kapparis Waterfun",
+   "at": "Kapparis, below Malama Holiday Village",
+   "ph": "99658921",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Kapparis Waterfun",
+     "u": "https://www.kappariswaterfun.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "acts": [
+    "Self-drive boats",
+    "Jet skis",
+    "Jet ski safari",
+    "Paddleboards",
+    "Kayaks",
+    "Wakeboarding",
+    "Water skiing",
+    "Towables"
+   ],
+   "note": "Family-run since 1993. Their self-drive boats need no boat licence; drivers must be 25 or over with a car licence.",
+   "web": "https://www.kappariswaterfun.com/"
+  },
+  {
+   "i": "ws-wet-and-wild-watersports",
+   "area": "protaras",
+   "n": "Wet & Wild Watersports",
+   "at": "Pernera",
+   "ph": "99625243",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "beach": "bea-01045"
+  },
+  {
+   "i": "ws-frixos-watersport",
+   "area": "protaras",
+   "n": "Frixos Watersport",
+   "at": "Pernera",
+   "ph": "99729245",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "beach": "bea-01045"
+  },
+  {
+   "i": "ws-xs-watersports",
+   "area": "protaras",
+   "n": "XS Watersports",
+   "at": "Sunrise Beach",
+   "ph": "99612229",
+   "member": true,
+   "srcs": [
+    {
+     "t": "XS Watersports",
+     "u": "https://www.xswatersports.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "acts": [
+    "Parasailing",
+    "Jet skis",
+    "Speed boats",
+    "Towables",
+    "Water skiing",
+    "Wakeboarding"
+   ],
+   "note": "Open daily 09:00 to 17:00, by their own website.",
+   "web": "https://www.xswatersports.com/"
+  },
+  {
+   "i": "ws-stephanos-watersports",
+   "area": "protaras",
+   "n": "Stephanos Watersports",
+   "at": "Main beach, below the Silver Sands Beach Hotel",
+   "ph": "99567375",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Stephanos Watersports",
+     "u": "https://www.stephanoswatersports.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "acts": [
+    "Parasailing",
+    "Jet skis",
+    "Speedboats",
+    "Fun rides",
+    "Water skiing",
+    "Wakeboarding",
+    "Pedal boats",
+    "Kayaks",
+    "Paddleboards",
+    "Kitesurfing"
+   ],
+   "note": "Now working together with XS Watersports.",
+   "web": "https://www.stephanoswatersports.com/"
+  },
+  {
+   "i": "ws-power-watersports",
+   "area": "protaras",
+   "n": "Power Watersports",
+   "at": "Protaras",
+   "ph": "99236681",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-stavros-watersports",
+   "area": "protaras",
+   "n": "Stavros Watersports",
+   "at": "Fig Tree Bay",
+   "ph": "99431745",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Stavros Watersports",
+     "u": "https://www.stavroswatersports.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "beach": "bea-00985",
+   "acts": [
+    "Parasailing",
+    "Wakesurfing",
+    "Speed boats"
+   ],
+   "note": "On Fig Tree Bay since 1975.",
+   "web": "https://www.stavroswatersports.com/"
+  },
+  {
+   "i": "ws-ftb-watersports",
+   "area": "protaras",
+   "n": "FTB Watersports",
+   "at": "Protaras",
+   "ph": "99637791",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-wave-motion-watersports",
+   "area": "protaras",
+   "n": "Wave Motion Watersports",
+   "at": "Vyzakia",
+   "ph": "99437430",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "beach": "bea-01074"
+  },
+  {
+   "i": "ws-greenbay-watersports",
+   "area": "protaras",
+   "n": "Greenbay Watersports",
+   "at": "Green Bay",
+   "ph": "99658271",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Protaras members",
+     "u": "https://cywatersports.com/protaras-watersports/"
+    }
+   ],
+   "beach": "bea-00991"
+  },
+  {
+   "i": "ws-mike-watersports",
+   "area": "ayianapa",
+   "n": "Mike Watersports",
+   "at": "Konnos Bay",
+   "ph": "99605833",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ],
+   "beach": "bea-01003",
+   "acts": [
+    "Jet skis",
+    "Wakesurfing"
+   ]
+  },
+  {
+   "i": "ws-andreas-charalambous-watersports",
+   "area": "ayianapa",
+   "n": "Andreas Charalambous Watersports",
+   "at": "Loukkos tou Mandi Beach",
+   "ph": "99684735",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ],
+   "beach": "bea-01013"
+  },
+  {
+   "i": "ws-nissi-watersports",
+   "area": "ayianapa",
+   "n": "Nissi Watersports",
+   "at": "Nissi Beach",
+   "ph": "99684390",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ],
+   "beach": "bea-01027",
+   "acts": [
+    "Parasailing",
+    "Jet skis",
+    "Paddleboards"
+   ],
+   "note": "Open Monday to Sunday 09:30 to 18:00, by their own website."
+  },
+  {
+   "i": "ws-sandy-bay-watersports",
+   "area": "ayianapa",
+   "n": "Sandy Bay Watersports",
+   "at": "Sandy Bay",
+   "ph": "99684121",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ]
+  },
+  {
+   "i": "ws-makronissos-watersports",
+   "area": "ayianapa",
+   "n": "Makronissos Watersports",
+   "at": "Makronissos Beach",
+   "ph": "99048150",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ],
+   "beach": "bea-01017",
+   "acts": [
+    "Parasailing",
+    "Jet skis",
+    "Towables",
+    "Water skiing",
+    "Wakeboarding",
+    "Kayaks",
+    "Pedal boats"
+   ],
+   "note": "Running since 1981."
+  },
+  {
+   "i": "ws-blue-waves-watersports",
+   "area": "ayianapa",
+   "n": "Blue Waves Watersports",
+   "at": "Ayia Napa",
+   "ph": "99660144",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ]
+  },
+  {
+   "i": "ws-ac-watersports",
+   "area": "ayianapa",
+   "n": "AC Watersports",
+   "at": "Ayia Napa",
+   "ph": "97644302",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ]
+  },
+  {
+   "i": "ws-tasos-watersports",
+   "area": "ayianapa",
+   "n": "Tasos Watersports",
+   "at": "Ayia Napa",
+   "ph": "99637900",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Ayia Napa members",
+     "u": "https://cywatersports.com/ayia-napa/"
+    }
+   ]
+  },
+  {
+   "i": "ws-mackenzie-beach-water-sports",
+   "area": "larnaca",
+   "n": "Mackenzie Beach Water Sports",
+   "at": "Mackenzie Beach",
+   "ph": "99628587",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Mackenzie Beach Water Sports",
+     "u": "https://mackenziebeachwatersports.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Larnaca members",
+     "u": "https://cywatersports.com/larnaca-watersports/"
+    }
+   ],
+   "acts": [
+    "Water skiing",
+    "Wakeboarding",
+    "Wakesurfing",
+    "Jet skis",
+    "Paddleboards",
+    "Towables",
+    "Pedal boats",
+    "Canoes",
+    "Windsurfing",
+    "Catamaran",
+    "Wing foil"
+   ],
+   "note": "Since 1993. The season runs from April to the end of October, and beginners are welcome.",
+   "web": "https://mackenziebeachwatersports.com/"
+  },
+  {
+   "i": "ws-kandl-finikoudes-watersports",
+   "area": "larnaca",
+   "n": "K&L Finikoudes Watersports",
+   "at": "Finikoudes Beach",
+   "ph": "99475684",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Larnaca members",
+     "u": "https://cywatersports.com/larnaca-watersports/"
+    }
+   ],
+   "beach": "bea-00986"
+  },
+  {
+   "i": "ws-anemos-watersports",
+   "area": "larnaca",
+   "n": "Anemos Watersports",
+   "at": "Lordos Beach Hotel",
+   "ph": "99432121",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Larnaca members",
+     "u": "https://cywatersports.com/larnaca-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-panikkos-nikolaides-watersports",
+   "area": "larnaca",
+   "n": "Panikkos Nikolaides Watersports",
+   "at": "Faros Beach, Pervolia",
+   "ph": "99659755",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Larnaca members",
+     "u": "https://cywatersports.com/larnaca-watersports/"
+    }
+   ],
+   "beach": "bea-00983"
+  },
+  {
+   "i": "ws-crest-watersports-centre",
+   "area": "limassol",
+   "n": "Crest Watersports Centre",
+   "at": "St Raphael, Grand Resort and Elias Beach hotels, Pyrgos and Parekklisia",
+   "ph": "99302077",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-andreas-hadjisterkotis",
+   "area": "limassol",
+   "n": "Andreas Hadjisterkotis",
+   "at": "Harmony Bay Hotel",
+   "ph": "99415444",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-baywatch-watersports",
+   "area": "limassol",
+   "n": "Baywatch Watersports",
+   "at": "The Royal Apollonia hotel",
+   "ph": "99550123",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-fly-me-watersports",
+   "area": "limassol",
+   "n": "Fly Me Watersports",
+   "at": "Atlantica Miramare Beach hotel",
+   "ph": "99100555",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-windsurfers-on-tour",
+   "area": "limassol",
+   "n": "Windsurfers on Tour",
+   "at": "Atlantica Bay Hotel, Agios Tychonas",
+   "ph": "99436343",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-west-water-sports",
+   "area": "limassol",
+   "n": "West Water Sports",
+   "at": "Four Seasons Hotel, Agios Tychonas",
+   "ph": "99662780",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-more-watersports",
+   "area": "limassol",
+   "n": "More Watersports",
+   "at": "Parklane resort beachfront",
+   "ph": "99810818",
+   "member": true,
+   "srcs": [
+    {
+     "t": "More Watersports",
+     "u": "https://www.morewatersport.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ],
+   "note": "Since 1999.",
+   "web": "https://www.morewatersport.com/"
+  },
+  {
+   "i": "ws-seawolf-watersports",
+   "area": "limassol",
+   "n": "Seawolf Watersports",
+   "at": "Onisilos Beach, between the Poseidonia hotel and La Isla beach bar",
+   "ph": "99999925",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Seawolf Watersports",
+     "u": "https://seawolfwatersports.com/"
+    },
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ],
+   "beach": "bea-01031",
+   "acts": [
+    "Jet ski tours",
+    "Windsurfing",
+    "Wakesurfing",
+    "Wakeboarding",
+    "Paddleboards and SUP yoga",
+    "Water skiing",
+    "Kayaks",
+    "E-foil",
+    "Fun rides"
+   ],
+   "web": "https://seawolfwatersports.com/"
+  },
+  {
+   "i": "ws-theofilos-theofilou",
+   "area": "limassol",
+   "n": "Theofilos Theofilou",
+   "at": "Dasoudi Beach",
+   "ph": "99665980",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ],
+   "beach": "bea-00980"
+  },
+  {
+   "i": "ws-enaerios-watersports",
+   "area": "limassol",
+   "n": "Enaerios Watersports",
+   "at": "Akti Olympion B, Limassol seafront",
+   "ph": "99679423",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ]
+  },
+  {
+   "i": "ws-columbia-watersports",
+   "area": "limassol",
+   "n": "Columbia Watersports",
+   "at": "Pissouri Bay, by the Columbia resort",
+   "ph": "99612262",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Limassol members",
+     "u": "https://cywatersports.com/limassol/"
+    }
+   ],
+   "beach": "bea-01048"
+  },
+  {
+   "i": "ws-t-a-s-watersports",
+   "area": "paphos",
+   "n": "T.A.S. Watersports",
+   "at": "Geroskipou",
+   "ph": "99007749",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-san-antonio-watersports",
+   "area": "paphos",
+   "n": "San Antonio Watersports",
+   "at": "Sentido Cypria Bay and Athena Royal Beach hotels, Geroskipou",
+   "ph": "99909838",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-octopus-watersports",
+   "area": "paphos",
+   "n": "Octopus Watersports",
+   "at": "Pachyammos 2 Beach, Geroskipou",
+   "ph": "96835544",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ],
+   "beach": "bea-01034"
+  },
+  {
+   "i": "ws-nick-s-watersports-center",
+   "area": "paphos",
+   "n": "Nick's Watersports Center",
+   "at": "Olympic Lagoon Resort, Poseidonos Avenue, Kato Paphos",
+   "ph": "99809719",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-pafos-watersports",
+   "area": "paphos",
+   "n": "Pafos Watersports",
+   "at": "Annabelle, Almyra and Alexander the Great hotels, Kato Paphos",
+   "ph": "99739344",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-marinos-and-michalis-georgiou-watersports",
+   "area": "paphos",
+   "n": "Marinos and Michalis Georgiou Watersports",
+   "at": "St George Hotel and Laura Beach, Chloraka",
+   "ph": "99419003",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ]
+  },
+  {
+   "i": "ws-coral-bay-water-sports",
+   "area": "paphos",
+   "n": "Coral Bay Water Sports",
+   "at": "Coral Bay",
+   "ph": "99675565",
+   "member": true,
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Paphos members",
+     "u": "https://cywatersports.com/paphos-watersports/"
+    }
+   ],
+   "beach": "bea-00977",
+   "note": "Also known as Papa Seasports."
+  },
+  {
+   "i": "ws-latchi",
+   "area": "latchi",
+   "n": "Latchi Watersports Centre",
+   "at": "Latchi municipal beach, and Chalavro opposite the Anassa hotel",
+   "listing": "att-latchi-watersports",
+   "acts": [
+    "Speed boats",
+    "Jet skis",
+    "Water skiing",
+    "Towables",
+    "Pedal boats",
+    "Canoes",
+    "Windsurfing"
+   ],
+   "srcs": [
+    {
+     "t": "Cyprus Water Sports Association: Latchi licence",
+     "u": "https://cywatersports.com/latchi/"
+    }
+   ],
+   "member": true
+  }
+ ],
+ "kite": [
+  {
+   "i": "ws-kahuna",
+   "n": "Kahuna Surfhouse",
+   "at": "Softades Beach, Kiti",
+   "ph": "99953800",
+   "web": "https://kahunasurfhouse.eu/",
+   "acts": [
+    "Kitesurfing",
+    "Surf",
+    "Wing foil",
+    "E-foil",
+    "Paddleboards"
+   ],
+   "note": "A kite school on Softades Beach since 2008, open all year, 10 to 15 minutes from Larnaca airport by their own count.",
+   "srcs": [
+    {
+     "t": "Kahuna Surfhouse",
+     "u": "https://kahunasurfhouse.eu/"
+    },
+    {
+     "t": "Visit Cyprus: kite and wind surfing",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/kite-wind-surfing/"
+    },
+    {
+     "t": "Larnaka Tourism Board: water sports operators",
+     "u": "https://larnakaregion.com/lifetime-experiences/thrilling-watersports"
+    }
+   ],
+   "area": "kite"
+  },
+  {
+   "i": "ws-kitemed",
+   "n": "KiteMed",
+   "at": "Softades, near Kiti",
+   "web": "https://kitemed.com/",
+   "acts": [
+    "Kitesurfing courses",
+    "Paddleboards"
+   ],
+   "note": "Run by the Lefkosia Kitesurfing Club, with IKO instructors for beginners to advanced riders.",
+   "srcs": [
+    {
+     "t": "Larnaka Tourism Board: water sports operators",
+     "u": "https://larnakaregion.com/lifetime-experiences/thrilling-watersports"
+    },
+    {
+     "t": "Visit Cyprus: kite and wind surfing",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/kite-wind-surfing/"
+    }
+   ],
+   "area": "kite"
+  },
+  {
+   "i": "ws-windsurf-city",
+   "n": "Windsurf City Cyprus",
+   "at": "Mackenzie Beach, Larnaca",
+   "web": "https://windsurfcitycyprus.com/",
+   "acts": [
+    "Windsurfing",
+    "Wing foil",
+    "E-foil",
+    "Paddleboards",
+    "Catamaran"
+   ],
+   "note": "Lessons for beginners, and kit to rent if you already sail.",
+   "srcs": [
+    {
+     "t": "Windsurf City Cyprus",
+     "u": "https://windsurfcitycyprus.com/"
+    },
+    {
+     "t": "Visit Cyprus: kite and wind surfing",
+     "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/kite-wind-surfing/"
+    },
+    {
+     "t": "Larnaka Tourism Board: water sports operators",
+     "u": "https://larnakaregion.com/lifetime-experiences/thrilling-watersports"
+    }
+   ],
+   "area": "kite"
+  }
+ ]
+}

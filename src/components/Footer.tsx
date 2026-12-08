@@ -35,6 +35,7 @@ export function Footer() {
           <Link href="/unesco">UNESCO World Heritage</Link>
           <Link href="/wine">Wine routes</Link>
           <Link href="/boat-trips">Boat trips</Link>
+          <Link href="/water-sports">Water sports</Link>
           <Link href="/spa-days">Spa days</Link>
           <Link href="/weather">Weather</Link>
           <Link href="/quiz">Cyprus quiz</Link>
