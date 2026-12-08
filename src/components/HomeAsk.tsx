@@ -2,7 +2,9 @@
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { track } from "@vercel/analytics";
+import { useRouter } from "next/navigation";
 import { Orb, openAphrodite } from "./Ask";
+import { intentOf } from "@/lib/answers";
 
 /** Real questions she answers well, shown one at a time in the empty box. */
 const EXAMPLES = [
@@ -13,13 +15,14 @@ const EXAMPLES = [
   "What's on this weekend?",
 ];
 
-/** One tap asks the full question. An entry that starts with "/" opens that page instead (the live bus and flight boards answer better than a sentence can); `true` marks it live. */
+/** One tap asks the full question. An entry that starts with "/" opens that page instead (the live bus and flight boards, and the answer cards in search, answer better than a sentence can); `true` marks it live. */
 const CHIPS: [string, string, boolean?][] = [
   ["Next bus near me", "/buses", true],
   ["Flight on time?", "/flights", true],
-  ["Pharmacies tonight", "Which pharmacies are open tonight?"],
-  ["On this weekend", "What's on this weekend?"],
-  ["Fuel this week", "What are fuel prices this week?"],
+  // these three open the answer card in search: straight from our data, the same every time, no AI call
+  ["Pharmacies tonight", "/search?q=Pharmacy%20tonight"],
+  ["On this weekend", "/search?q=On%20this%20weekend"],
+  ["Fuel this week", "/search?q=Fuel%20this%20week"],
   ["Food near me", "Where can I eat near me?"],
 ];
 
@@ -38,8 +41,12 @@ export function HomeAsk() {
   // the outgoing example leaves as the next one arrives (transitions.dev "text states swap")
   useEffect(() => { if (prev === null) return; const id = setTimeout(() => setPrev(null), 200); return () => clearTimeout(id); }, [prev]);
 
+  const router = useRouter();
   const ask = (text: string, how: string) => {
     const s = text.trim();
+    // an everyday question we can answer ourselves (a bus, tonight's pharmacies, fuel, a flight) goes to its answer card
+    const it = how === "typed" ? intentOf(s) : null;
+    if (it && it.k !== "ask") { t("Home ask", { how: `card:${it.k}` }); router.push(`/search?q=${encodeURIComponent(s.slice(0, 80))}`); return; }
     t("Home ask", { how });
     openAphrodite(s || undefined);
   };

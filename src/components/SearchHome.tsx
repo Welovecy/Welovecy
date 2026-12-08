@@ -11,7 +11,9 @@ const NEARBY: [AroundKind, string, string][] = [
   ["beach", "Beaches", "/beaches"], ["eat", "Eat & drink", "/eat-drink"], ["sight", "Must-see", "/must-see"], ["pharmacy", "Pharmacies", "/pharmacies-on-duty"],
   ["market", "Shops", "/essentials"], ["bus", "Buses", "/buses"], ["fuel", "Petrol", "/petrol"], ["stay", "Hotels", "/stay"],
 ];
-const ASK = ["Quiet beach near Protaras", "Pharmacy open tonight", "Plan a rainy day"];
+const ASK = ["Quiet beach near Protaras", "Where to eat tonight", "Plan a rainy day"];
+/** Typed for you: each one is answered on the spot from our own data, without the AI. */
+const INSTANT = ["Next bus", "Pharmacy tonight", "Fuel this week", "On this weekend"];
 
 export function SearchHome() {
   const [recent, setRecent] = useState<Recent[]>([]);
@@ -39,6 +41,12 @@ export function SearchHome() {
               <Link className="btn btn-ghost" href="/around#h-where">Start from a town</Link>
             </>
           )}
+        </div>
+      </section>
+      <section aria-labelledby="h-instant">
+        <h2 id="h-instant" className="sheet-h">Answered on the spot</h2>
+        <div className="chips">
+          {INSTANT.map((x) => <button key={x} type="button" className="chip" onClick={() => setInitial(x)}>{x}</button>)}
         </div>
       </section>
       <section aria-labelledby="h-nearby">
@@ -71,5 +79,5 @@ export function SearchHome() {
       ) : null}
     </div>
   );
-  return <WhereSearch autoFocus placeholder="Beaches, places, hotels" label="Search places, beaches, hotels, restaurants and bars" hint="Understands local spellings: Larnaka, Lefkosia, Lemesos, Pafos, Agia Napa." idle={idle} initial={initial} onAsk={(v) => openAphrodite(v)} />;
+  return <WhereSearch autoFocus answers placeholder="Search, or ask: bus, pharmacy, fuel" label="Search places, beaches, hotels, restaurants and bars, or ask a question" hint="Understands local spellings: Larnaka, Lefkosia, Lemesos, Pafos, Agia Napa." idle={idle} initial={initial} onAsk={(v) => openAphrodite(v)} />;
 }

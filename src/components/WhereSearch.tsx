@@ -4,6 +4,8 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNod
 import { KindIcon } from "./KindIcon";
 import type { AroundKind } from "@/lib/types";
 import { norm } from "@/lib/text";
+import { intentOf } from "@/lib/answers";
+import { AnswerCard } from "./AnswerCard";
 
 /** One entry of /search-index.json. t: a = area, p = place or beach, h = hotel or apartment, v = restaurant, café, bar or club,
  * e = everyday place (supermarket, pharmacy, clinic, petrol, car hire), s = bus stop (from /stops-index.json),
@@ -43,6 +45,8 @@ interface Props {
   initial?: string;
   /** when nothing is found, offer to ask Aphrodite the same thing */
   onAsk?: (q: string) => void;
+  /** "Ask anywhere": answer everyday questions (bus, pharmacy tonight, fuel, a flight, this weekend) above the results */
+  answers?: boolean;
 }
 
 const GROUPS: [IndexEntry["t"], string, number][] = [["g", "Guides, what's on and help", 4], ["a", "Areas", 3], ["p", "Places and beaches", 5], ["e", "Shops, pharmacies and everyday", 5], ["v", "Eat, drink and nightlife", 6], ["h", "Hotels and apartments", 8], ["s", "Bus stops", 4]];
@@ -68,7 +72,7 @@ function remember(r: IndexEntry) {
   } catch {}
 }
 
-export function WhereSearch({ scope = "all", dest, placeholder = "Where are you staying or going?", label, hint, autoFocus, idle, initial, onAsk }: Props) {
+export function WhereSearch({ scope = "all", dest, placeholder = "Where are you staying or going?", label, hint, autoFocus, idle, initial, onAsk, answers }: Props) {
   const id = useId();
   const [q, setQ] = useState(initial ?? "");
   const [index, setIndex] = useState<IndexEntry[] | null>(null);
@@ -84,7 +88,8 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
     }).catch(() => { started.current = false; setFailed(true); });
   }, [scope]);
   useEffect(() => { if (autoFocus || initial) start(); }, [autoFocus, initial, start]);
-  useEffect(() => { if (initial) setQ(initial); }, [initial]);
+  // a search that arrives in the link shows its answer straight away, so the keyboard stays down
+  useEffect(() => { if (initial) { setQ(initial); (document.activeElement as HTMLElement | null)?.blur?.(); } }, [initial]);
 
   const nq = norm(q);
   const results = useMemo(() => {
@@ -98,22 +103,31 @@ export function WhereSearch({ scope = "all", dest, placeholder = "Where are you 
     return hits;
   }, [index, nq, scope, dest]);
 
+  const intent = useMemo(() => (answers ? intentOf(q) : null), [answers, q]);
+  /** the place or area a few words most likely mean ("bus to fig tree bay") */
+  const lookup = useCallback((name: string) => {
+    const n = norm(name);
+    if (!index || n.length < 3) return null;
+    const hit = index.filter((e) => (e.t === "p" || e.t === "a") && e.q.includes(n)).sort((a, b) => (a.q.startsWith(n) ? 0 : 1) - (b.q.startsWith(n) ? 0 : 1) || a.n.length - b.n.length)[0];
+    return hit ? { n: hit.n, h: hit.h } : null;
+  }, [index]);
   const fieldLabel = label || placeholder;
   return (
     <div className="picker">
-      <form className="search" role="search" onSubmit={(e) => e.preventDefault()}>
+      <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); if (intent?.k === "ask" && onAsk) onAsk(q.trim()); else (document.activeElement as HTMLElement | null)?.blur?.(); }}>
         <label className="sr" htmlFor={id}>{fieldLabel}</label>
         <input
           id={id} type="search" autoComplete="off" placeholder={placeholder} value={q} autoFocus={autoFocus}
           onFocus={start} onChange={(e) => { start(); setQ(e.target.value); }}
         />
       </form>
+      {intent ? <AnswerCard intent={intent} q={q.trim()} lookup={lookup} /> : null}
       <div aria-live="polite">
         {failed ? <p className="hint">Search isn&apos;t available right now. Check your connection and try again.</p>
           : !results && idle ? idle
           : !results ? <p className="hint">{hint || (scope === "stay" ? "Start typing, for example Nissi Beach or Sunrise." : "Type a hotel, a town or a place. For example Protaras, Nissi Beach or Paphos.")}</p>
           : !results.length ? (
-            onAsk ? (
+            intent ? null : onAsk ? (
               <div className="hint">
                 <p style={{ margin: "0 0 10px" }}>Nothing on the site by that name.</p>
                 <button type="button" className="btn btn-primary" onClick={() => onAsk(q.trim())}>Ask Aphrodite: &ldquo;{q.trim().slice(0, 60)}&rdquo;</button>
