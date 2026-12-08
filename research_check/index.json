@@ -1,1499 +1,187 @@
 {
- "https://blackpearlyacht.cy/": {
-  "url": "https://blackpearlyacht.cy/",
-  "file": "text/d8f5b8310077.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7752
- },
- "https://www.bluediamondlatchi.com/": {
-  "url": "https://www.bluediamondlatchi.com/",
-  "file": "text/e87c3b36613b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8611
- },
- "https://www.bluelagooncharters.com/": {
-  "url": "https://www.bluelagooncharters.com/",
-  "file": "text/abed4abd231f.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7922
- },
- "https://crystalsealatchi.com/": {
-  "url": "https://crystalsealatchi.com/",
-  "file": "text/b2e1f510481e.txt",
-  "status": 200,
-  "type": "text/html",
-  "chars": 3
- },
- "https://cyprusminicruises.com/": {
-  "url": "https://cyprusminicruises.com/",
-  "file": "text/00ff938bdc47.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6944
- },
- "https://www.cyprusnaturehikes.com/": {
-  "url": "https://www.cyprusnaturehikes.com/",
-  "file": "text/46e4faed0940.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4388
- },
- "https://latchicharters.com/": {
-  "url": "https://latchicharters.com/",
-  "file": "text/46908661efdc.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6339
- },
- "https://latchibluelagooncharters.com/": {
-  "url": "https://latchibluelagooncharters.com/",
-  "file": "text/e633c67a321a.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3446
- },
- "https://www.latchiwatersportscentre.com/": {
-  "url": "https://www.latchiwatersportscentre.com/",
-  "file": "text/61c2b50be605.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6624
- },
- "https://divecypria.cy/faq/": {
-  "url": "https://divecypria.cy/faq/",
-  "file": "text/238210fca6ce.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3357
- },
- "https://birdlifecyprus.org/tours/": {
-  "url": "https://birdlifecyprus.org/tours/",
-  "file": "text/fc076ed84aa8.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 11031
- },
- "https://cyprustastetours.com/shared-tours?location=nicosia": {
-  "url": "https://cyprustastetours.com/shared-tours?location=nicosia",
-  "file": "text/422d6938822b.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6831
- },
- "https://www.cypruswalksetc.com/book-online": {
-  "url": "https://www.cypruswalksetc.com/book-online",
-  "file": "text/c34ea65fb90a.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5350
- },
- "https://alluredreamstables.cy/": {
-  "url": "https://alluredreamstables.cy/",
-  "file": "text/fa35c243c1b7.txt",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- "https://www.larnakaregion.com/things-do/traditional-local-experiences": {
-  "url": "https://www.larnakaregion.com/things-do/traditional-local-experiences",
-  "file": "text/1b8acb314523.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6926
- },
- "https://larnakaregion.com/en/things-do/traditional-local-experiences": {
-  "url": "https://larnakaregion.com/en/things-do/traditional-local-experiences",
-  "file": "text/a20607f81de8.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6926
- },
- "https://larnakaregion.com/family-entertainment": {
-  "url": "https://larnakaregion.com/family-entertainment",
-  "file": "text/d4a5c88413f9.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1638
- },
- "https://www.bookmyculture.com/workshops": {
-  "url": "https://www.bookmyculture.com/workshops",
-  "file": "text/ac33aeccf781.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 22244
- },
- "https://larnacanapacruises.com/private-boat-charters/": {
-  "url": "https://larnacanapacruises.com/private-boat-charters/",
-  "file": "text/d8920a2fd64f.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2262
- },
- "https://www.christoudia.com/visit-us/wine-tours-tastings/": {
-  "url": "https://www.christoudia.com/visit-us/wine-tours-tastings/",
-  "file": "text/d8257b59dd54.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3822
- },
- "https://costasargyroumuseum.org/": {
-  "url": "https://costasargyroumuseum.org/",
-  "file": "text/968b24c908ad.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 839
- },
- "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/": {
-  "url": "https://www.cyprusvillages.com.cy/fr/vacances-de-yoga/",
-  "file": "text/fceab4d892ee.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 14211
- },
- "https://deltacy.com/boat-trips/": {
-  "url": "https://deltacy.com/boat-trips/",
-  "file": "text/3d6270923211.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 11216
- },
- "https://earthspa.com.cy/packages/": {
-  "url": "https://earthspa.com.cy/packages/",
-  "file": "text/9aa0d859bdc9.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1861
- },
- "https://ecophysiscy.com/index.php/en/activities": {
-  "url": "https://ecophysiscy.com/index.php/en/activities",
-  "file": "text/2655a0634135.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1475
- },
- "https://emirapottery.com.cy/workshop/": {
-  "url": "https://emirapottery.com.cy/workshop/",
-  "file": "text/c98268862864.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1356
- },
- "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/": {
-  "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/",
-  "file": "text/c1bc5ed4958c.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8345
- },
- "https://www.astronomycyprus.eu/": {
-  "url": "https://www.astronomycyprus.eu/",
-  "file": "text/58a0d7c024bb.txt",
-  "status": 200,
-  "type": "text/html",
-  "chars": 9644
- },
- "https://www.cypruscruises.online/": {
-  "url": "https://www.cypruscruises.online/",
-  "file": "text/a5a461d2db82.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 8621
- },
- "https://www.larnakaregion.com/food-tours-cooking-demonstrations": {
-  "url": "https://www.larnakaregion.com/food-tours-cooking-demonstrations",
-  "file": "text/ae11ac58a3c8.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4446
- },
- "https://larnakaregion.com/en/art-workshops-retreats": {
-  "url": "https://larnakaregion.com/en/art-workshops-retreats",
-  "file": "text/177c4796ca8b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2925
- },
- "https://www.logiccastle.com/": {
-  "url": "https://www.logiccastle.com/",
-  "file": "text/7af5723eedaa.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5761
- },
- "https://www.cyprusfoodmuseum.com/en/experiences/other-museums/olive-museum": {
-  "url": "https://www.cyprusfoodmuseum.com/en/experiences/other-museums/olive-museum",
-  "file": "text/bb30f7b75c9c.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- "https://www.yellowsemisubmarinelarnaca.com/": {
-  "url": "https://www.yellowsemisubmarinelarnaca.com/",
-  "file": "text/acfdfadb0314.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2024
- },
- "https://charter.cy/charters/catamaran": {
-  "url": "https://charter.cy/charters/catamaran",
-  "file": "text/6bd7ee81f33a.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5030
- },
- "https://carnivalmuseum.org.cy/en/": {
-  "url": "https://carnivalmuseum.org.cy/en/",
-  "file": "text/35d7fc7ffeff.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2034
- },
- "https://charter.cy/": {
-  "url": "https://charter.cy/",
-  "file": "text/f04aaa343f6c.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1923
- },
- "https://www.cityofdreamsmed.com.cy/assets/public/2025-12/FAQ_AdventurePark_0_0.pdf": {
-  "url": "https://www.cityofdreamsmed.com.cy/assets/public/2025-12/FAQ_AdventurePark_0_0.pdf",
-  "file": "text/b28e15846188.txt",
+ "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_BROCHURE_NOV2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_BROCHURE_NOV2026.pdf",
+  "file": "text/cfd6333a27cd.txt",
   "status": 200,
   "type": "application/pdf",
-  "chars": 6907
+  "chars": 3618
  },
- "https://www.cityofdreamsmed.com.cy/": {
-  "url": "https://www.cityofdreamsmed.com.cy/",
-  "file": "text/5794094d49fa.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 3636
- },
- "https://limassol.crowneplaza.com/experience/spa-wellness/": {
-  "url": "https://limassol.crowneplaza.com/experience/spa-wellness/",
-  "file": "text/37cd79ef7b42.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7120
- },
- "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-theatre-museum/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-theatre-museum/",
-  "file": "text/fe1d0d1aee7b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3702
- },
- "https://limassolgreens.com/golf": {
-  "url": "https://limassolgreens.com/golf",
-  "file": "text/b95833889a56.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6435
- },
- "https://lydiayachts.com/index.php/en/": {
-  "url": "https://lydiayachts.com/index.php/en/",
-  "file": "text/2dc498359b7a.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 3582
- },
- "https://www.matziosluxurycruises.com/en": {
-  "url": "https://www.matziosluxurycruises.com/en",
-  "file": "text/a500f3d3f7c8.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2547
- },
- "https://www.medbeach.com/offers/mediterranean-spa/": {
-  "url": "https://www.medbeach.com/offers/mediterranean-spa/",
-  "file": "text/4eb1010e93c6.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8643
- },
- "https://oenouyiwine.com/contact/": {
-  "url": "https://oenouyiwine.com/contact/",
-  "file": "text/3529bf31adf6.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1082
- },
- "https://paphosadventures.com/yacht/": {
-  "url": "https://paphosadventures.com/yacht/",
-  "file": "text/3bd546275d71.txt",
-  "status": 200,
-  "type": "text/html",
-  "chars": 6723
- },
- "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/": {
-  "url": "https://www.paradoxmuseumlimassol.com/en/plan-your-visit/",
-  "file": "text/af8d21a7f0a0.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 9191
- },
- "https://parklanecyprus.skchase.com/vouchers/a42a93d3-0c54-04e2-6b04-330a60512ebe/resort-day-pass-adult": {
-  "url": "https://parklanecyprus.skchase.com/vouchers/a42a93d3-0c54-04e2-6b04-330a60512ebe/resort-day-pass-adult",
-  "file": "text/6be7d205f92f.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 2186
- },
- "https://parklanecyprus.skchase.com/vouchers/0b613d62-2ef5-7177-f1ef-4506c681ab79/resort-day-pass-child": {
-  "url": "https://parklanecyprus.skchase.com/vouchers/0b613d62-2ef5-7177-f1ef-4506c681ab79/resort-day-pass-child",
-  "file": "text/a0adbd554364.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 2361
- },
- "https://realityboat.com/": {
-  "url": "https://realityboat.com/",
-  "file": "text/3bc48e1a776b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 9118
- },
- "https://www.seapassionyachting.com/": {
-  "url": "https://www.seapassionyachting.com/",
-  "file": "text/e55eddaf7fa0.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5959
- },
- "https://promo.smart-yacht.com.cy/yacht-rental-limassol/": {
-  "url": "https://promo.smart-yacht.com.cy/yacht-rental-limassol/",
-  "file": "text/8ddf910e5523.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5794
- },
- "https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch": {
-  "url": "https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch",
-  "file": "text/54ee5266c0d0.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 2400
- },
- "https://www.straphael.com/": {
-  "url": "https://www.straphael.com/",
-  "file": "text/f0387432ce89.txt",
-  "status": 200,
-  "type": "text/html;charset=UTF-8",
-  "chars": 6724
- },
- "https://shop.straphael.com/hotel-services/p/day-pass": {
-  "url": "https://shop.straphael.com/hotel-services/p/day-pass",
-  "file": "text/286f3f00c18d.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 1885
- },
- "https://agrotourism.com.cy/experiences/wineries/vlassides-winery/": {
-  "url": "https://agrotourism.com.cy/experiences/wineries/vlassides-winery/",
-  "file": "text/69f7cecd2015.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7226
- },
- "https://zambartaswineries.com/visit-us/": {
-  "url": "https://zambartaswineries.com/visit-us/",
-  "file": "text/55cdbd212067.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4975
- },
- "https://www.zipline.cy/": {
-  "url": "https://www.zipline.cy/",
-  "file": "text/0f564f5f75d8.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 1316
- },
- "https://cvar.severis.org/en/visit/": {
-  "url": "https://cvar.severis.org/en/visit/",
-  "file": "text/c63092d7bd8c.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 4171
- },
- "https://thecyprusplanetarium.com/": {
-  "url": "https://thecyprusplanetarium.com/",
-  "file": "text/410b766c028b.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1624
- },
- "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/fairytale-museum/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/fairytale-museum/",
-  "file": "text/79f188d782f2.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3407
- },
- "https://hamamomerye.com/packages/": {
-  "url": "https://hamamomerye.com/packages/",
-  "file": "text/6af72be9c475.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2845
- },
- "https://hamamomerye.com/": {
-  "url": "https://hamamomerye.com/",
-  "file": "text/fa22fe35dc5e.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6270
- },
- "https://lapatsaridingschool.com/": {
-  "url": "https://lapatsaridingschool.com/",
-  "file": "text/0faab124a391.txt",
-  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
- },
- "https://www.casalepanayiotis.com/m/spa": {
-  "url": "https://www.casalepanayiotis.com/m/spa",
-  "file": "text/6ea939a087a7.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 11126
- },
- "https://www.casalepanayiotis.com/": {
-  "url": "https://www.casalepanayiotis.com/",
-  "file": "text/98267a4e14ff.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6393
- },
- "https://pittakourisridingclub.com/": {
-  "url": "https://pittakourisridingclub.com/",
-  "file": "text/61a72b09ef16.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4297
- },
- "https://althaea.paphosspa.com/": {
-  "url": "https://althaea.paphosspa.com/",
-  "file": "text/67a15191dfbd.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6373
- },
- "https://www.aphroditehills.com/riding-club/": {
-  "url": "https://www.aphroditehills.com/riding-club/",
-  "file": "text/866a9f0fdb09.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 18481
- },
- "https://www.aphroditehills.com/golf/academy/": {
-  "url": "https://www.aphroditehills.com/golf/academy/",
-  "file": "text/e4ba4f03c008.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 20896
- },
- "https://www.aphroditehills.com/golf/academy/pga-national-academy-course/": {
-  "url": "https://www.aphroditehills.com/golf/academy/pga-national-academy-course/",
-  "file": "text/b9a04d2f625b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 21331
- },
- "https://www.capstgeorges.com/spa-day-and-packages/": {
-  "url": "https://www.capstgeorges.com/spa-day-and-packages/",
-  "file": "text/b27dd24018c7.txt",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- "https://www.capstgeorges.com/golf/": {
-  "url": "https://www.capstgeorges.com/golf/",
-  "file": "text/da5f55aed3f6.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8944
- },
- "https://copperfox.cy/": {
-  "url": "https://copperfox.cy/",
-  "file": "text/48895fb1de8d.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 2646
- },
- "https://cosmicbowlingpaphos.com/": {
-  "url": "https://cosmicbowlingpaphos.com/",
-  "file": "text/7e25256ee1dc.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5967
- },
- "https://www.cydive.com/": {
-  "url": "https://www.cydive.com/",
-  "file": "text/c71cf617b6d4.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7005
- },
- "https://www.horseridingpaphos.com/": {
-  "url": "https://www.horseridingpaphos.com/",
-  "file": "text/f686757ba9e9.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2231
- },
- "https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/": {
-  "url": "https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/",
-  "file": "text/b2d9458f587d.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 3718
- },
- "https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/": {
-  "url": "https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/",
-  "file": "text/fd7aeb4ab5e8.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 3953
- },
- "https://eleaestate.com/": {
-  "url": "https://eleaestate.com/",
-  "file": "text/376ef5a9bc2e.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 9331
- },
- "https://www.fikardoswines.com.cy/bookings/": {
-  "url": "https://www.fikardoswines.com.cy/bookings/",
-  "file": "text/143a448ccba5.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 9131
- },
- "https://georgesranchcyprus.com/": {
-  "url": "https://georgesranchcyprus.com/",
-  "file": "text/3adb98d6435e.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2783
- },
- "https://georgesranchcyprus.com/ponyclub": {
-  "url": "https://georgesranchcyprus.com/ponyclub",
-  "file": "text/085d51562b8b.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1631
- },
- "https://georgesranchcyprus.com/riding_lessons": {
-  "url": "https://georgesranchcyprus.com/riding_lessons",
-  "file": "text/c48b699a047d.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1821
- },
- "https://littleden.cy/": {
-  "url": "https://littleden.cy/",
-  "file": "text/df1875e6a1d4.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1131
- },
- "https://www.makarounaswinery.com/visit-2/": {
-  "url": "https://www.makarounaswinery.com/visit-2/",
-  "file": "text/1fcd14c2fcdc.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1556
- },
- "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/": {
-  "url": "https://www.visitcyprus.com/activities-for-families-cat/activities-for-families/",
-  "file": "text/921003196d81.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 28811
- },
- "https://www.minthisresort.com/resort/golf-club/": {
-  "url": "https://www.minthisresort.com/resort/golf-club/",
-  "file": "text/c9348dea2400.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 16944
- },
- "https://www.minthisresort.com/wellness/": {
-  "url": "https://www.minthisresort.com/wellness/",
-  "file": "text/755002006d91.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 10996
- },
- "https://www.nelionwinery.com/": {
-  "url": "https://www.nelionwinery.com/",
-  "file": "text/3c2e690bb135.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8359
- },
- "https://paphosplayland.com/": {
-  "url": "https://paphosplayland.com/",
-  "file": "text/018beba0b562.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 1539
- },
- "https://www.paphosyachting.com/": {
-  "url": "https://www.paphosyachting.com/",
-  "file": "text/b0cd4397304a.txt",
-  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
- },
- "https://secretfo.rest/en/the-spa/": {
-  "url": "https://secretfo.rest/en/the-spa/",
-  "file": "text/481afc78909c.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3042
- },
- "https://secretfo.rest/en/": {
-  "url": "https://secretfo.rest/en/",
-  "file": "text/aabffe642f98.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 13332
- },
- "https://csvgolf.com/the-course/": {
-  "url": "https://csvgolf.com/the-course/",
-  "file": "text/d68147d577ea.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3673
- },
- "https://sterna-winery.com/": {
-  "url": "https://sterna-winery.com/",
-  "file": "text/a8ee9d3e19c7.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3691
- },
- "https://paphosglassbottomboat.com/": {
-  "url": "https://paphosglassbottomboat.com/",
-  "file": "text/f7e955e4b3de.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4284
- },
- "https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf": {
-  "url": "https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf",
-  "file": "text/d2c7736185c0.txt",
+ "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_MENU_NOV2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/AMYTH_NICOSIA_FESTIVE_MENU_NOV2026.pdf",
+  "file": "text/94cd2c99350f.txt",
   "status": 200,
   "type": "application/pdf",
-  "chars": 2477
+  "chars": 2415
  },
- "https://thalassa.com.cy/": {
-  "url": "https://thalassa.com.cy/",
-  "file": "text/430dc58bd75a.txt",
+ "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf",
+  "file": "text/efc618e126cd.txt",
   "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3222
- },
- "https://www.themakersspace.eu/": {
-  "url": "https://www.themakersspace.eu/",
-  "file": "text/56defd3ff611.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 7293
- },
- "https://toytowncyprus.com/": {
-  "url": "https://toytowncyprus.com/",
-  "file": "text/3e18d2731f1e.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2399
- },
- "https://tsangarideswinery.com/": {
-  "url": "https://tsangarideswinery.com/",
-  "file": "text/70fffc82f153.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 2840
- },
- "https://vasilikon.com/winery/": {
-  "url": "https://vasilikon.com/winery/",
-  "file": "text/ce0462df4ca3.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2767
- },
- "https://www.tripadvisor.com/Attraction_Review-g5508475-d4267898-Reviews-or180-Vouni_Panayia_Winery-Pano_Panayia_Paphos_District.html": {
-  "url": "https://www.tripadvisor.com/Attraction_Review-g5508475-d4267898-Reviews-or180-Vouni_Panayia_Winery-Pano_Panayia_Paphos_District.html",
-  "file": "text/c705ab2880b6.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- "https://www.wavedancercyprus.com/fireworks-night-cruise/": {
-  "url": "https://www.wavedancercyprus.com/fireworks-night-cruise/",
-  "file": "text/01a56af25fd6.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2839
- },
- "https://www.wavedancercyprus.com/bbq-half-day-cruise/": {
-  "url": "https://www.wavedancercyprus.com/bbq-half-day-cruise/",
-  "file": "text/0343a044de79.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1901
- },
- "https://www.wavedancercyprus.com/sunset-fireworks-cruise/": {
-  "url": "https://www.wavedancercyprus.com/sunset-fireworks-cruise/",
-  "file": "text/f56a289a6bbc.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1508
- },
- "https://www.birdingtourscyprus-bitw.com/about.html": {
-  "url": "https://www.birdingtourscyprus-bitw.com/about.html",
-  "file": "text/5a8edf2f86f4.txt",
-  "error": "URLError(gaierror(-2, 'Name or service not known'))"
- },
- "https://www.poseidoncyprus.com/faq/": {
-  "url": "https://www.poseidoncyprus.com/faq/",
-  "file": "text/219cb782a898.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 4337
- },
- "https://www.adventuremountainpark.com/": {
-  "url": "https://www.adventuremountainpark.com/",
-  "file": "text/5ef1b4c00060.txt",
-  "status": 200,
-  "type": "text/html;charset=UTF-8",
-  "chars": 6599
- },
- "https://www.culture.gov.cy/": {
-  "url": "https://www.culture.gov.cy/",
-  "file": "text/839172537b04.txt",
-  "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
- },
- "https://www.ekfraseis.com/en/visits": {
-  "url": "https://www.ekfraseis.com/en/visits",
-  "file": "text/302f1fa81a14.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 2255
- },
- "https://www.ekfraseis.com/": {
-  "url": "https://www.ekfraseis.com/",
-  "file": "text/68753b1b3657.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 3256
- },
- "https://lionspirit.eu/": {
-  "url": "https://lionspirit.eu/",
-  "file": "text/0f751a09fa5d.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5342
- },
- "https://www.pendeliresort.com/": {
-  "url": "https://www.pendeliresort.com/",
-  "file": "text/72f3edc202f4.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 6087
- },
- "https://spartipark.com/en/": {
-  "url": "https://spartipark.com/en/",
-  "file": "text/ec2062369182.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 6224
- },
- "https://www.troodosobservatory.com/book-your-ticket/": {
-  "url": "https://www.troodosobservatory.com/book-your-ticket/",
-  "file": "text/980656f50335.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- "https://tsiakkaswinery.com/experiences/": {
-  "url": "https://tsiakkaswinery.com/experiences/",
-  "file": "text/50151bcf594b.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 8559
- },
- "https://vlassideswinery.com/visits/": {
-  "url": "https://vlassideswinery.com/visits/",
-  "file": "text/00e81bb6130f.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8337
- },
- "https://vlassideswinery.com/": {
-  "url": "https://vlassideswinery.com/",
-  "file": "text/0982363acc71.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1830
- },
- "https://www.visitcyprus.com/events/month/2027-01/": {
-  "url": "https://www.visitcyprus.com/events/month/2027-01/",
-  "file": "text/4806fca32403.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8360
- },
- "https://www.nicosiamarathon.com/": {
-  "url": "https://www.nicosiamarathon.com/",
-  "file": "text/3c8f5df14793.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3955
- },
- "https://www.visitcyprus.com/": {
-  "url": "https://www.visitcyprus.com/",
-  "file": "text/1e576ffa511d.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 3699
- },
- "https://cyprusmarathon.com/schedule/": {
-  "url": "https://cyprusmarathon.com/schedule/",
-  "file": "text/2ae4f93bbf85.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2155
- },
- "https://www.visitcyprus.com/events/": {
-  "url": "https://www.visitcyprus.com/events/",
-  "file": "text/c0fcb935fa9f.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 8317
- },
- "https://weddingincyprusveniz.com/": {
-  "url": "https://weddingincyprusveniz.com/",
-  "file": "text/4457216961be.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5206
- },
- "https://paphosweddingsmadeeasy.com/services/": {
-  "url": "https://paphosweddingsmadeeasy.com/services/",
-  "file": "text/f470ec3fc58d.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 2730
- },
- "https://www.marrymecyprus.co.uk/": {
-  "url": "https://www.marrymecyprus.co.uk/",
-  "file": "text/b383c0720ecb.txt",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "chars": 5617
- },
- "https://www.bookmyweddingincyprus.com/": {
-  "url": "https://www.bookmyweddingincyprus.com/",
-  "file": "text/614d4da1ca2d.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 1955
- },
- "https://www.cyprusweddingsltd.com/": {
-  "url": "https://www.cyprusweddingsltd.com/",
-  "file": "text/114503915338.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 3235
- },
- "https://splendid.com.cy/": {
-  "url": "https://splendid.com.cy/",
-  "file": "text/09f3fb9c4fbd.txt",
-  "status": 200,
-  "type": "text/html; charset=UTF-8",
-  "chars": 5441
- },
- "https://www.bestofcyprusweddings.com/make-an-enquiry": {
-  "url": "https://www.bestofcyprusweddings.com/make-an-enquiry",
-  "file": "text/25bd18913e1a.txt",
-  "status": 200,
-  "type": "text/html;charset=utf-8",
-  "chars": 1926
- },
- "render:https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmuseums_en/DMLmuseums_en?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmuseums_en/DMLmuseums_en?OpenDocument",
-  "file": "text/b7d1c54c4dbb.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_CONNECTION_RESET at https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmuseums_en/DMLmuseums_en?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmuseum"
- },
- "render:https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLsites_en/DMLsites_en?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLsites_en/DMLsites_en?OpenDocument",
-  "file": "text/796c04d8523a.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLsites_en/DMLsites_en?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLsites_en/DMLsites"
- },
- "render:https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmonuments_en/DMLmonuments_en?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmonuments_en/DMLmonuments_en?OpenDocument",
-  "file": "text/f77596088d68.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_CONNECTION_RESET at https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmonuments_en/DMLmonuments_en?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLmo"
- },
- "render:https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLindex_en/DMLindex_en?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLindex_en/DMLindex_en?OpenDocument",
-  "file": "text/5590bf63ef9c.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_CONNECTION_RESET at https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLindex_en/DMLindex_en?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/DA/DA.nsf/DMLindex_en/D"
- },
- "render:https://www.protarasaquarium.com/": {
-  "url": "https://www.protarasaquarium.com/",
-  "file": "text/071425131146.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://protarasaquarium.com/wp-content/uploads/2019/02/logo-aquarium.svg",
-   "https://protarasaquarium.com/wp-content/uploads/2019/02/penguin-cool.svg"
+  "type": "application/pdf",
+  "pages": [
+   "efc618e126cd-01.jpg",
+   "efc618e126cd-02.jpg",
+   "efc618e126cd-03.jpg",
+   "efc618e126cd-04.jpg",
+   "efc618e126cd-05.jpg",
+   "efc618e126cd-06.jpg",
+   "efc618e126cd-07.jpg",
+   "efc618e126cd-08.jpg"
   ],
-  "links": [],
-  "chars": 631
+  "chars": 13
  },
- "render:https://camel-park.com/": {
-  "url": "https://camel-park.com/",
-  "file": "text/4860b47b581f.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Pendeli%20Christmas_November.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Pendeli%20Christmas_November.pdf",
+  "file": "text/4895c2f7228d.txt",
   "status": 200,
-  "imgs": [
-   "https://camel-park.com/wp-content/uploads/2020/08/logo.png",
-   "https://camel-park.com/wp-content/uploads/2018/03/banner-line.jpg",
-   "https://camel-park.com/wp-content/uploads/2018/02/Separator-Image-White.png",
-   "https://camel-park.com/wp-content/uploads/2020/09/CamelPark.30-e1527775738273-1-600x344.jpg",
-   "https://camel-park.com/wp-content/uploads/2020/09/new-600x400.jpg",
-   "https://camel-park.com/wp-content/uploads/2020/09/DSC_0055-1-600x400.jpg",
-   "https://camel-park.com/wp-content/uploads/2020/09/DSC_0055-600x400.jpg"
+  "type": "application/pdf",
+  "pages": [
+   "4895c2f7228d-1.jpg"
   ],
-  "links": [],
-  "chars": 1194
+  "chars": 1
  },
- "render:https://pafoszoo.com/": {
-  "url": "https://pafoszoo.com/",
-  "file": "text/e13438dabdc4.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Pendeli_New%20Year_November.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Pendeli_New%20Year_November.pdf",
+  "file": "text/0cd6f89f8c90.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn.prod.website-files.com/60636fe700061c5e4e550560/60636fe700061c16c2550590_Arrow%402x.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622e26ce5fadbf7ad10a6b03_lemur-shape.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622e26ce4de6f8567a99feab_elephant-side-view.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62237afb5702cb784c8bc1f0_Logo-Pafos-White-Nobackground.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62238193c6cbd12be3d2604e_lemur-background-p-1600.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6246c2de79f3f3633bc45205_Pafos%20Zoo%20Logo%20No%20Background%5B517%5D.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b7c1dcc4ee5b3d579fd05_tiger.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6224b54da41bd47c14a6eba1_arrowhead-right-icon-dark-light.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6223789236f18b4c45cfb5ce_covilla-instagram.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6223789236f18b781dcfb5cd_covilla-facebook-f.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6244088b6b83a7d52b38d5a3_leaf.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6234b560f5197a3ab93574d1_pawprint.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62440849c134647da544beb3_rating.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62ad74f12da639f686ea8748_Flamingo%5B1037%5D.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/644a18092cdf8301125d1e1b_tickets1.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622876acb71c19e24240202f_zoo-bus.webp",
-   "https://cdn.prod.website-files.com/60636fe700061c5e4e550560/60636fe700061c6b2055058f_arrow-dark%402x.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a525752753f144a2db_Elephant.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4c8a4436fa02caaaf_65120752_334317470827619_7240298454676578187_n.avif",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5f78ad2e9cb07ebd9_20210810_184947.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4fb8c939785256607_82853416_102345204834581_5130821749231232196_n.avif",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5f49e42b6cfbaa4b0_IMG-20200730-WA0049.jpg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4ee8e7b85028607e8_47120023_467647697096077_8187903695541919418_n.avif",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a45aa45e8d7492f1a8_227636350_525459542124117_2158982863617960390_n.avif",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a43b18802d544c87c4_201635560_353091322900279_2263071455998180818_n.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a46736b51dbcfb6a3b_194337399_935287773958421_4526798339489628193_n.avif",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5c8a4431dd22caab0_Hanny%26Danny-ZooShoot-KellyPhoto-177.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d21aea2b2785488a8_review3.webp",
-   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd366e1708b4de445b60a2e_quote.svg",
-   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34e55740f6130cc7be66d_arrow_light.svg",
-   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34dd258fd7f8a8fcb6c5f_left-arrow.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d87fdd8b5727ad568_review2.webp",
-   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34fac58fd7fd3eacb7937_arrow_blue_left.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d9281122b3dc416e5_review1.webp",
-   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd350a4e192cd7993b77973_arrow_light_right.svg",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63eeb73fd93e7f5d49f4_fxtm.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63efc1f7050f39caa711_360.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63ef906c7ad7603ef9ba_paaza.webp",
-   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63ef7ddcc427268c6e0d_easybrain.webp"
+  "type": "application/pdf",
+  "pages": [
+   "0cd6f89f8c90-1.jpg"
   ],
-  "links": [
-   "tel:(+357)26813852"
-  ],
-  "chars": 4665
+  "chars": 1
  },
- "render:https://limassolzoo.com/": {
-  "url": "https://limassolzoo.com/",
-  "file": "text/572b74237fda.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_Christmas_November.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_Christmas_November.pdf",
+  "file": "text/be6447085838.txt",
   "status": 200,
-  "imgs": [
-   "https://limassolzoo.com/images/banner/topbanner.png",
-   "https://limassolzoo.com/media/rokgallery/f/f8293a3d-b6bc-40d2-823f-8f876b09c787/f0148318-b033-4845-bfd0-50760387cbc6.jpg",
-   "https://limassolzoo.com/media/rokgallery/7/7f5becb3-605b-4c13-9a5f-0b99133c50f5/87084f06-8422-488d-ce7d-33cf226c8ad6.jpg",
-   "https://limassolzoo.com/media/rokgallery/2/2f8c4d4d-2e00-4f83-b5e1-92613865e0e5/cb8ae53f-0f21-44da-e7b7-ced106c09e00.jpg",
-   "https://limassolzoo.com/media/rokgallery/a/a1591e9c-e699-419e-c91b-a8bf1574e959/72ee39f8-a7ad-40f7-ee03-3dd8cb5eb256.jpg",
-   "https://limassolzoo.com/media/rokgallery/0/02c76bed-48ea-4ff4-95c3-aecb1b06d59c/bc23470b-e465-4084-8137-1da1fab87efd.jpg",
-   "https://limassolzoo.com/media/rokgallery/7/7f667aaa-1c82-4a25-aec5-903b0411b393/11095727-d27e-4e13-8326-2236f3279b32.jpg",
-   "https://limassolzoo.com/media/rokgallery/2/2d93c3ff-a41b-4224-8b3d-2cbc9f8b6506/21976f7e-1316-4d16-d8e4-d94197b1918b.jpg",
-   "https://limassolzoo.com/media/rokgallery/7/71c78205-b804-4e6f-8b60-209524b128d3/e48f3434-dcb7-4352-dad2-c2224ddeb213.jpg",
-   "https://limassolzoo.com/media/rokgallery/d/d67220f7-c9f6-440e-eaed-21184736ef42/2aa9fe02-e58c-42f5-d181-16b66bf9f5d6.jpg",
-   "https://limassolzoo.com/media/rokgallery/6/602a523a-6781-424e-dd2a-07cdc0092101/628a687d-bb9b-48f3-dc3e-917eda0163b1.jpg",
-   "https://limassolzoo.com/media/system/images/printButton.png",
-   "https://limassolzoo.com/images/zoo/img01.jpg",
-   "https://limassolzoo.com/images/zoo/img02.jpg",
-   "https://limassolzoo.com/images/zoo/img03.jpg",
-   "https://limassolzoo.com/images/taismata_small.jpg",
-   "https://limassolzoo.com/images/adopt.png"
+  "type": "application/pdf",
+  "pages": [
+   "be6447085838-1.jpg"
   ],
-  "links": [
-   "mailto:info@limassolzoo.com"
-  ],
-  "chars": 3551
+  "chars": 1
  },
- "render:https://goldendonkeys.com/": {
-  "url": "https://goldendonkeys.com/",
-  "file": "text/83385d967314.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_New%20Year_November.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Petit%20Palais%20Hotel%20-%20PPP_New%20Year_November.pdf",
+  "file": "text/8493ae6119db.txt",
   "status": 200,
-  "imgs": [
-   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2023/02/IMG_0656-removebg-preview-e1676571474790.png?w=457&ssl=1",
-   "https://goldendonkeys.com/wp-content/uploads/2023/02/IMG_0656-removebg-preview-2-e1676572155546.png",
-   "https://goldendonkeys.com/wp-content/uploads/2023/02/cropped-IMG_0656-removebg-preview-1-270x270.png",
-   "https://goldendonkeys.com/wp-content/uploads/2023/10/Cream-Popup-Notification-Event-Details-New-Product-Instagram-Post2.png",
-   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num1.png?fit=24%2C24&ssl=1",
-   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num2.png?fit=24%2C24&ssl=1",
-   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num3.png?fit=24%2C24&ssl=1",
-   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2023/03/imageedit_5_5336022699.png?w=641&ssl=1",
-   "https://goldendonkeys.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png"
+  "type": "application/pdf",
+  "pages": [
+   "8493ae6119db-1.jpg"
   ],
-  "links": [
-   "mailto:info@goldendonkeys.com"
-  ],
-  "chars": 4983
+  "chars": 1
  },
- "render:https://cypruswinemuseum.com/": {
-  "url": "https://cypruswinemuseum.com/",
-  "file": "text/95e4a53e633f.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cypruswinemuseum.com/\nCall log:\n  - navigating to \"https://cypruswinemuseum.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://cyprusmotormuseum.com.cy/": {
-  "url": "https://cyprusmotormuseum.com.cy/",
-  "file": "text/ebde2d35ae13.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cyprusmotormuseum.com.cy/\nCall log:\n  - navigating to \"https://cyprusmotormuseum.com.cy/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.boccf.org/el-gr/boccf/museums-collections/mouseio-pieride/": {
-  "url": "https://www.boccf.org/el-gr/boccf/museums-collections/mouseio-pieride/",
-  "file": "text/761242b0f9f7.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Adams%20-%20Festive%20Programme%202026%20-%20Adams%20Beach%20Hotel.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Adams%20-%20Festive%20Programme%202026%20-%20Adams%20Beach%20Hotel.pdf",
+  "file": "text/e9e75cda6701.txt",
   "status": 200,
-  "imgs": [
-   "https://www.boccf.org/Assets/Content/Files/flags/el-GR.png",
-   "https://www.boccf.org/Assets/Content/Files/flags/en-GB.png",
-   "https://www.boccf.org/globalassets/boccf/logos/boccf-gr-transpnew-300-x-80-px.png",
-   "https://www.boccf.org/globalassets/boccf/logos/boccf-red.png",
-   "https://www.boccf.org/globalassets/boccf/photos-museum/pieridesexh2.jpg",
-   "https://www.boccf.org/globalassets/boccf/photos-museum/pieridesexh1.jpg",
-   "https://www.boccf.org/util/LiveMonitor/Tracking/Index?contentId=102214&languageId=el-GR&r=0.1422995182930431&referrer="
-  ],
-  "links": [
-   "tel:+35722128157"
-  ],
-  "chars": 3079
+  "type": "application/pdf",
+  "chars": 40043
  },
- "render:https://leventismuseum.org.cy/": {
-  "url": "https://leventismuseum.org.cy/",
-  "file": "text/7f7a3555fee8.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Adams%20Beach%20-%20A4%20Festive%20Season%20new%20design.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Adams%20Beach%20-%20A4%20Festive%20Season%20new%20design.pdf",
+  "file": "text/d4a8125ddb05.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://leventismuseum.org.cy/wp-content/uploads/elementor/thumbs/2Language_Leventeio_Logo-qp7xuyyylt3ztqou95i4x2jt2o1z5d7ujvxbgmgkzq.png",
-   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg",
-   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg"
-  ],
-  "links": [
-   "mailto:info@leventismuseum.org.cy%20?subject=Contact%20from%20website"
-  ],
-  "chars": 2588
+  "type": "application/pdf",
+  "chars": 40036
  },
- "render:https://cvar.severis.org/en/": {
-  "url": "https://cvar.severis.org/en/",
-  "file": "text/73786b8944eb.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [
-   "https://cvar.severis.org/favicon.ico"
-  ],
-  "links": [],
-  "chars": 264
- },
- "render:https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument": {
-  "url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument",
-  "file": "text/14ac02424bce.txt",
-  "rendered": true,
-  "status": 403,
-  "imgs": [],
-  "links": [],
-  "chars": 135
- },
- "render:https://www.visitcyprus.com/?p=469499": {
-  "url": "https://www.visitcyprus.com/?p=469499",
-  "file": "text/9660aebfb4a9.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Cavo%20Zoe%20-%2026%2027%20XMAS%20NYE%20BROCHURE.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Cavo%20Zoe%20-%2026%2027%20XMAS%20NYE%20BROCHURE.pdf",
+  "file": "text/6e828e83dc3c.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/600eb6612b31632f6c618c9c012d873d.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3331
+  "type": "application/pdf",
+  "chars": 28267
  },
- "render:https://thecyprusplanetarium.com/": {
-  "url": "https://thecyprusplanetarium.com/",
-  "file": "text/959f57ffaf6f.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_BROCHURE_NOV2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_BROCHURE_NOV2026.pdf",
+  "file": "text/f8efbb498d6c.txt",
   "status": 200,
-  "imgs": [
-   "https://thecyprusplanetarium.com/assets/tcp-logo-inverted-Bc1Nw76g.png",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1793614313499-PL_DAY_PASS_WEB.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442060310-PL_DECEMBER_ADAPTATIONS_4_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1796371003634-PL_genesis_Web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442054661-PL_DECEMBER_ADAPTATIONS_3_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442045980-PL_DECEMBER_ADAPTATIONS_1_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442050105-PL_DECEMBER_ADAPTATIONS_2_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442064499-PL_DECEMBER_ADAPTATIONS_5_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442068094-PL_DECEMBER_ADAPTATIONS_6_web.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/a352b8d2-b139-4ce0-88d3-bec4ac43c0d9/planetarium-observatory-experience.jpg?v=mx8oxcr3",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/3cef6ace-8314-418e-854d-2b459019217c/dome-shows.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/0c89f0ae-a059-453c-a464-515feb6a0edb/gift-shop.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/f83917cb-58d7-44c6-9b69-b7a4fbbbcaa4/virtual-reality.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/deba30fb-a5ca-4307-8747-6a7878c02b4c/planet-cafe.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/13891397-b196-4b4f-8ba0-2a36852f7ae5/helioscope.jpg",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/fc595d8c-099e-4a48-aed4-476af01d090b/gyroscope.jpg",
-   "https://thecyprusplanetarium.com/api/public/media/show-images/frozen-in-time-2026/1795867685273.png",
-   "https://thecyprusplanetarium.com/__l5e/assets-v1/409bd3e3-bcfc-4e59-bc2e-3f84e52f54dc/planetarium-drn.jpg"
-  ],
-  "links": [
-   "tel:+35722278700",
-   "mailto:info@planetariumcyprus.com"
-  ],
-  "chars": 3233
+  "type": "application/pdf",
+  "chars": 4443
  },
- "render:https://www.technopolis20.com/": {
-  "url": "https://www.technopolis20.com/",
-  "file": "text/88929ea3e72c.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_MENUS_BROCHURE_NOV2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/ALMYRA_FESTIVE_MENUS_BROCHURE_NOV2026.pdf",
+  "file": "text/07425b5310ac.txt",
   "status": 200,
-  "imgs": [
-   "https://static.wixstatic.com/media/a44b24_061dde1b11bf4473ac78747730d10e96~mv2.jpg/v1/fill/w_80,h_80,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled.jpg",
-   "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Facebook.png",
-   "https://static.wixstatic.com/media/390db90c2cec42d58bd3203fc21fe12e.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Google%20Places.png",
-   "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Instagram.png",
-   "https://static.wixstatic.com/media/a44b24_6338bf49090e45d5aac54fc7a6c9094f~mv2.jpg/v1/crop/x_0,y_0,w_1414,h_1533/fill/w_424,h_460,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/887198041_1786555093475995_4713338494424642709_n.jpg",
-   "https://static.wixstatic.com/media/a44b24_682a371c35e24af79b17fe86d91014a7~mv2.jpg/v1/fill/w_302,h_240,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20776675_2023589394536423_57564304950278.jpg",
-   "https://static.wixstatic.com/media/a44b24_c11751b3660f4b57bbadd2e5ad025878~mv2.jpg/v1/fill/w_302,h_240,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/98979149_2717883221773700_23063871472103.jpg",
-   "https://static.wixstatic.com/media/a44b24_10165cbc1e0b4b99921f025a01546a5a~mv2.jpg/v1/crop/x_73,y_108,w_452,h_362/fill/w_301,h_240,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/technopolis20%20(13).jpg",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/871122408_29157271093907796_5551640114399221207_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAxODgzMTA2OTI1NTUzOTg1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=6yNGdX7Vw-AQ7kNvwEvbiax&_nc_oc=Ado0xipfq6w-pmp_0c7CV1nDI77FRW0DJfX8ClONlF8K4EXEuAqQ_L-3G-dL9G0K0I0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQI5I56gjFXJRmDVLB3iDeENkglYzwXudOocr_nt1StwtggbtHn4ZpKtR5dWYcMoe_j62vsjELej&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUeEhSfXfxhtTFucn1E-q48RPHeBSwEmQWQP1KjWStXrg&oe=6B1CCA4A",
-   "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/844630232_18597068719067311_7973544952372099969_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNTcyMDM5NzQxMDU2Nzg1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=3xjSSHwYGJAQ7kNvwGuZlvG&_nc_oc=Ado6krwe_Syllssc4O4F-8JTbXolOZQfZo-6SNhtvh-GdH0FcY1R8R0q7nm_rHEVPAs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQLSX9DbbcNcej08KNKGPVGZPOt0N6ZWLPlSs-lQ6rHb7vbwtcgYRDW1PGIbbkPLVK8-hiJZstpZ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWzt7hAc__pGvMz0f_ve7-oeiiUjAa6J94c2pWQxMKr4g&oe=6B1CD4EF",
-   "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/840205489_18596122474067311_1136482904921498526_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMzYwNTEwNzg5MDg3OTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=4fiInfxIjuIQ7kNvwEPgd7g&_nc_oc=AdqaMNFs0S5za_X_W9HCAiRmi75eCgnucsjl_SVEgG18j7bEra9AtlqGdBjQeEhc41M&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQLp1LkUI3SAmI8NPYLZxhywjYkf7eC0DSK6HPgfypRDTCZM89BLk7nEtY71tysICsERk9nwelqN&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV1zq-TdeyKI3M7LPEv8FZZEDyNgh_v73PH3kvLwiIbMg&oe=6B1CF0E3",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/836896942_18594944977067311_1474734336613136505_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMDY3MjEwODU4MDg0MjQ0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=cY0kcDB0PHUQ7kNvwFTPnzu&_nc_oc=Ado95-dkOeQAD09UAJpfiWPy6yt-E_Q5GTw6KhLYZnW11KjLzpmuvfPpsCK4ljy2YkY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQI_mxl8EKm_4HaKioskOF6DBS5bQRzSOpJjjD73xbp0qQ4D0AosuO0AkngRqaxdz_QrFlLLNTzF&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW5zLqUAqA3fmL44QVIu4Ur4FWx7mGBqWe6sz0pXBj7KQ&oe=6B1CEC77",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/834601109_18594466972067311_2344893691301743864_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5OTY2MDcxODc2NzExNjYyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=3vUMC47NIs4Q7kNvwFYNnbA&_nc_oc=AdqrV4AxuKxp7dtdnAyJgAgZf4KkWt4ZwkppZbdb4ubY60cyLmTNmmlp7rNF-vnzjnQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQIov9ax5Sw8S2f5fHBJ9ff04krsH98rp2AWBuezeBB8e4lO8de2rcT7UkGj1spCPeB_RHb2xDXP&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWl4z9K_QKwax1AD6QYqdMC8A0TQLG5ZgIe7gYDyAzZ7A&oe=6B1CE76E",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/793639985_18591217378067311_7045240255852283090_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MTY2MzIxNTkzMzIyMzAzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=Az-LLAW1TA4Q7kNvwHMdJoa&_nc_oc=Adp7c3r4pKwkMdwRObYJ0toqCmJk94h8M6Aonw5J2JlU2d4DIGaY8WTfzDKmebc55dk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQK92iowhL3Wj3bfNjAgpWICvCCsqZq97OIZ-8Zd3DPlZlByaJU3z60Cw-ulOtvbsYHMNAYBzZ2j&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVf2CIU5g8dk9G_kxc6Uf1HiQ0Tq9wD10eNhBDxs8ohTQ&oe=6B1CF872",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/778660282_18581789062067311_3377201356251423013_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=Mzk2NzI3ODc2NDUyMDM3OTI1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=hQg5yVsdDPQQ7kNvwFppYAf&_nc_oc=Adr94QE4S75NqmDNx-6Nq6olTRDeQjMJUnQY1aGLy14GEjr33dNBUpI4Sb-sSoUOwmA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQILn-qe3noZNzhJeiX5ic18CD2yT495fY98D23HJ0ykNblTxkSL96HUTUQPTBrCko5ScYUiOhqm&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUaBiBo9RGWFQ3S6bHtkl4-9JdsH-1TTP1IOebmyVHbxw&oe=6B1CC657",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/730748712_18565778632067311_5294702616948616679_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzkyODExMzE3NDMwMDA3MTY1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=qmtCWytYKzIQ7kNvwF354BT&_nc_oc=Adq1FQwKkf6rZ4HobvQ-eOIKVINy0bOY7THlQbTa6TPel-QIK1N0I94NkmAnnhhcD_4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQIpYOdWVUdUkFB2ctzDCV-UVHf7iDb83hRxTztT2aM4zQfzD3nDxKwyq4qHh3wnXA9btON16dTS&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVXLbwrMnrsmf8Ahcn_eOw9l8415UtNRec5pxr3Jmb5oQ&oe=6B1CCCE3",
-   "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/650715858_951524587575961_522489355472674883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzg1MzUxODg1ODY5MTAzMDU4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=oTs52d_YqREQ7kNvwEG6PMW&_nc_oc=Ado1l6MbJmqxo2I7H5mAuXrIQAZxRrvuKcRdC3Q9tFlb43PHKWokxKb03VncqLF2Uwg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQLj9-U-xxpLXhzTXw5Z-NPht84dTri2jIE3nAB9MgHFxVmotF-GlI2rAaelRxtfb2DrVfNgz5mB&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVhwrgDifa9CwgDWqOYxLTi6ASv4R_fOxGySQK54-e1gg&oe=6B1CF04F",
-   "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/649974393_18539114155067311_7783647211139175168_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzg1MTM0NzEyMzQyNjMyODc3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=uT0_fykoRV8Q7kNvwFUBPJc&_nc_oc=AdoESPoJfnxyAAGeqnUSTZlWgXNUHhOUnXi8dqd5GC4PjqlUCxyV1KGD3um_eqkhh54&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQL-mcdIcxeW49TqLOJUExrHPPOX5q2mO2kPLicppze6AcmshBQPAxUU3chdS1F07iqYcNP-mwNW&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVY3VOBJfLVoBe60hy8c9eVClbVPXFbhoF82W0l1rgjbw&oe=6B1CD54D",
-   "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/649235772_18538638886067311_7708178876148485883_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0OTU5MjM5NTYyOTY1NTU1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=Xq-gkYBgL7sQ7kNvwENSOrS&_nc_oc=Ado8R6ztMpWggx32WZXXnUTxmkiIvNezhfUjaAeJJ6V7hACeIqmcaQ8QmBVO9P7G3to&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQJ_6JGXbVyKMeCVqdTzlalwvzUHnu381tA7H3Fpr4bN_dHe5GXB_OaRrefWaCkfv9eFHedJr1em&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWApFgwnEeWu69hswVITAWXB9fjGET_t7-WffAq7vhEGg&oe=6B1CF12A",
-   "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/606997062_18522203077067311_503904624788051368_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzc5NzcyNzQzMzA2NDIyMDY4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=KS-mTTGsgX4Q7kNvwEOnTb2&_nc_oc=Adrxz8wd1P32r7PTVbVCZHAEkm_5gnt7qCIcSwN_47xYYx3h2aKwHJeAHEZx76AkW5c&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=H0YG_utBH5M_afkud1nQbw&_nc_tpa=Q5bMBQImFLc7TCn4GW4maHnR-p8_dAmHNjsVgrcrxlDeKCK5jR3o0Z0cB-3MGPqg3wbPlCmCP29YRKoG&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXm2t0YyhkKlRBwWJ1n0re4DB6fC9D4ckwsNhEIyDy9pw&oe=6B1CCBC1"
-  ],
-  "links": [
-   "mailto:info@technopolis20.com"
-  ],
-  "chars": 1368
+  "type": "application/pdf",
+  "chars": 10998
  },
- "render:https://www.visitcyprus.com/?p=472688": {
-  "url": "https://www.visitcyprus.com/?p=472688",
-  "file": "text/a7905792ab5e.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/ANNABELLE_XMAS_BROCHURE_2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/ANNABELLE_XMAS_BROCHURE_2026.pdf",
+  "file": "text/f2bf30e39cc4.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/0b13665ae00972807ddb09f249d0abcb.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 2930
+  "type": "application/pdf",
+  "chars": 7383
  },
- "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument",
-  "file": "text/e226de966252.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.mcw.gov.cy/mcw/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/da/da.nsf/All/38C"
- },
- "render:https://www.visitcyprus.com/?p=471646": {
-  "url": "https://www.visitcyprus.com/?p=471646",
-  "file": "text/512bc9be805b.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Annabelle_Festive_Menus_2026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Annabelle_Festive_Menus_2026.pdf",
+  "file": "text/4eacd6bafe9c.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/e99cca3cbc010706fcba1d1bd7112857.jpg"
+  "type": "application/pdf",
+  "pages": [
+   "4eacd6bafe9c-1.jpg",
+   "4eacd6bafe9c-2.jpg",
+   "4eacd6bafe9c-3.jpg",
+   "4eacd6bafe9c-4.jpg",
+   "4eacd6bafe9c-5.jpg",
+   "4eacd6bafe9c-6.jpg",
+   "4eacd6bafe9c-7.jpg",
+   "4eacd6bafe9c-8.jpg"
   ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3536
+  "chars": 8
  },
- "render:https://www.visitcyprus.com/?p=468768": {
-  "url": "https://www.visitcyprus.com/?p=468768",
-  "file": "text/5d03622518da.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Aphrodite%20Hills%20Resort%20-%20AHR-Christmas%20Accommodation%20Packages%202026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Aphrodite%20Hills%20Resort%20-%20AHR-Christmas%20Accommodation%20Packages%202026.pdf",
+  "file": "text/95eccf75f301.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/7293a47c0f4cdddd46ff10bcf3d23287.jpg"
+  "type": "application/pdf",
+  "pages": [
+   "95eccf75f301-1.jpg",
+   "95eccf75f301-2.jpg",
+   "95eccf75f301-3.jpg",
+   "95eccf75f301-4.jpg"
   ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3386
+  "chars": 4
  },
- "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument",
-  "file": "text/09f45bc21ec2.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.mcw.gov.cy/mcw/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/da/da.nsf/All/CAF"
- },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/local-archaeological-museum-of-marion-arsinoe-polis-chrysochous/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/local-archaeological-museum-of-marion-arsinoe-polis-chrysochous/",
-  "file": "text/85c2ca7804ec.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Ivi%20Mare%20Festive%20Menu.pdf",
+  "file": "text/a8d799724677.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/c10c64c27e0606d1654b81b9bb482558.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3329
+  "type": "application/pdf",
+  "chars": 39062
  },
- "render:https://www.visitcyprus.com/?p=472544": {
-  "url": "https://www.visitcyprus.com/?p=472544",
-  "file": "text/f3acc9e8a51a.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/King%20Jason%20Paphos%20Festive%20Menu.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/King%20Jason%20Paphos%20Festive%20Menu.pdf",
+  "file": "text/9244625b0c0e.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/4d42f1627cdeca7f951adf8486372c1a.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3196
+  "type": "application/pdf",
+  "chars": 15202
  },
- "render:https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%B1": {
-  "url": "https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%B1",
-  "file": "text/069181365cc7.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE"
- },
- "render:https://www.visitcyprus.com/?p=471731": {
-  "url": "https://www.visitcyprus.com/?p=471731",
-  "file": "text/cf934530e20b.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Louis%20Phaethon%20Beach%20Festive%20Program.pdf",
+  "file": "text/c2260d57b23d.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/f269038fa4534045b59925e7d5e023e1.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3683
+  "type": "application/pdf",
+  "chars": 40877
  },
- "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument",
-  "file": "text/037d5f60534e.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.mcw.gov.cy/mcw/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/da/da.nsf/All/886"
- },
- "render:https://visitcyprus.com/?p=471677": {
-  "url": "https://visitcyprus.com/?p=471677",
-  "file": "text/ad79a99ee056.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026.pdf",
+  "file": "text/4d3ae6318bae.txt",
   "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/8eddc4b0895231bbf7f506e7d72e890b.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3731
+  "type": "application/pdf",
+  "chars": 13961
  },
- "render:https://fairytalemuseum.org.cy/": {
-  "url": "https://fairytalemuseum.org.cy/",
-  "file": "text/de5ba5b7eb0e.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026%20Kids.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Mayfair%20Festive%20Programme%202026%20Kids.pdf",
+  "file": "text/128103bf77d7.txt",
   "status": 200,
-  "imgs": [
-   "https://static.wixstatic.com/media/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png/v1/fill/w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png",
-   "https://static.wixstatic.com/media/11062b_ef6a6ac194704911951645990055c2ce~mv2.png/v1/fill/w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ef6a6ac194704911951645990055c2ce~mv2.png",
-   "https://static.wixstatic.com/media/11a262_e6026acb041040239cee8f9824a50013~mv2.png/v1/fill/w_191,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled-9-01.png",
-   "https://static.wixstatic.com/media/11a262_1280e2e44ce44fbab291ccf5689d7033~mv2.png/v1/crop/x_15,y_0,w_726,h_1080/fill/w_178,h_267,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Vraveia.png",
-   "https://static.wixstatic.com/media/11a262_fc53cef5404444ac8131b340a2fd8613~mv2.jpg/v1/fill/w_967,h_417,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/birthday-01.jpg",
-   "https://static.wixstatic.com/media/11a262_4e378c92f6aa43d1a70118dfb05b418d~mv2.jpg/v1/fill/w_851,h_367,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/birthday-03.jpg",
-   "https://static.wixstatic.com/media/11a262_0c50b6ff7b6047fc879ed1afdaa172a8~mv2.gif",
-   "https://static.wixstatic.com/media/11a262_8e402e7929034e00a7e94d7ea0fc68b3~mv2.png/v1/fill/w_468,h_468,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/PHOTO.png",
-   "https://static.wixstatic.com/media/11a262_14d411537bf94ae496608b48a6d60668~mv2.gif",
-   "https://static.wixstatic.com/media/11a262_260cdd6d549a4350ab5acc969ce4c1fe~mv2.gif",
-   "https://static.wixstatic.com/media/11a262_2346bf4505e142da8f3016aba2544cf5~mv2.jpg/v1/fill/w_325,h_325,fp_0.50_0.50,q_90,enc_avif,quality_auto/11a262_2346bf4505e142da8f3016aba2544cf5~mv2.jpg",
-   "https://static.wixstatic.com/media/11a262_ee1e620829a542efa4eb4cc9d9083b3f~mv2.png/v1/fill/w_326,h_325,fp_0.50_0.50,q_95,enc_avif,quality_auto/11a262_ee1e620829a542efa4eb4cc9d9083b3f~mv2.png",
-   "https://static.wixstatic.com/media/035244_eac0cb69cd9842838188176a1cf524a6~mv2_d_5122_3415_s_4_2.jpg/v1/fill/w_307,h_294,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/035244_eac0cb69cd9842838188176a1cf524a6~mv2_d_5122_3415_s_4_2.jpg",
-   "https://static.wixstatic.com/media/11a262_bcc7fb77c3814310a143672d2ec10d1c~mv2.jpg/v1/fill/w_1120,h_173,al_c,lg_1,q_80,enc_avif,quality_auto/11a262_bcc7fb77c3814310a143672d2ec10d1c~mv2.jpg",
-   "https://static.wixstatic.com/media/11a262_dc76f5d80a4443d7adfff57c240cb839~mv2.png/v1/fill/w_266,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11a262_dc76f5d80a4443d7adfff57c240cb839~mv2.png",
-   "https://static.wixstatic.com/media/11a262_10c1c0e4bead423e9e607c2cb1c2ec26~mv2.jpg/v1/fill/w_164,h_81,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11a262_10c1c0e4bead423e9e607c2cb1c2ec26~mv2.jpg",
-   "https://static.wixstatic.com/media/11a262_1d85fc22ab0449019fc28875333570fd~mv2.png/v1/fill/w_289,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11a262_1d85fc22ab0449019fc28875333570fd~mv2.png",
-   "https://static.wixstatic.com/media/11a262_f44f93bd733a4e14bf72c5b10a6d67e4~mv2.png/v1/fill/w_212,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11a262_f44f93bd733a4e14bf72c5b10a6d67e4~mv2.png",
-   "https://static.wixstatic.com/media/11a262_0178277449e747b380d2a415ed53247d~mv2.png/v1/fill/w_224,h_81,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11a262_0178277449e747b380d2a415ed53247d~mv2.png",
-   "https://static.wixstatic.com/media/11a262_84f99322816249d89dad2c61361d551d~mv2.jpg/v1/fill/w_59,h_30,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11a262_84f99322816249d89dad2c61361d551d~mv2.jpg",
-   "https://static.wixstatic.com/media/11a262_11f5d40e40b34688b9aedf162e3d7fdb~mv2.png/v1/fill/w_49,h_20,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11a262_11f5d40e40b34688b9aedf162e3d7fdb~mv2.png"
-  ],
-  "links": [
-   "mailto:info@fairytalemuseum.org.cy"
-  ],
-  "chars": 1282
+  "type": "application/pdf",
+  "chars": 3862
  },
- "render:https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum": {
-  "url": "https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum",
-  "file": "text/ec1472b796e4.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum\", waiting until \"networkidle\"\n"
- },
- "render:https://lyk-pagkyprion-lef.schools.ac.cy/index.php/el/mouseia": {
-  "url": "https://lyk-pagkyprion-lef.schools.ac.cy/index.php/el/mouseia",
-  "file": "text/2337281c8bbb.txt",
-  "rendered": true,
+ "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf": {
+  "url": "https://pasyxe.com/christmasoffers/Minthis%20Resort%20-%20Step%20in%20to%20the%20Winter%20Forest.pdf",
+  "file": "text/adf8aa238487.txt",
   "status": 200,
-  "imgs": [
-   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/photos/logo.png",
-   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/photos/m_morfi.jpg",
-   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/gallery-teleftaia-nea/2025-2026/final-wb-of-poster_vr_pourouleio-small.jpg"
-  ],
-  "links": [
-   "mailto:lyk-pagkyprion-lef@schools.ac.cy"
-  ],
-  "chars": 3665
- },
- "render:https://thalassamuseum.org.cy/": {
-  "url": "https://thalassamuseum.org.cy/",
-  "file": "text/f9c2f264c1e2.txt",
-  "rendered": true,
-  "status": 502,
-  "imgs": [],
-  "links": [],
-  "chars": 21
- },
- "render:https://visitcyprus.com/?p=471707": {
-  "url": "https://visitcyprus.com/?p=471707",
-  "file": "text/112caeb86006.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/12/7faf56e5874604be96ba8fa8c4e07ea4.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3658
- },
- "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument": {
-  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument",
-  "file": "text/eb79f86a7266.txt",
-  "rendered": true,
-  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument\", waiting until \"networkidle\"\n"
- },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-lemesos-limassol-district/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/archaeological-museum-of-the-lemesos-limassol-district/",
-  "file": "text/b1049c64d757.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/1c6c813bb9d5494160041c1c4ee2fb70.jpg"
-  ],
-  "links": [
-   "tel:+35722691100"
-  ],
-  "chars": 3181
- },
- "render:https://play4kidz.com.cy/en/": {
-  "url": "https://play4kidz.com.cy/en/",
-  "file": "text/e73811fb9e1b.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/0043-play4kids-copy-olg75nhk1jhy9qxzs0q1h63v2kjznxtqdtmwprh5hm.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/02/divider-02-free-img.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/playground-1-om0trz9bhwvgapbpf43voacc6nfazfq9u4dac4q6g0.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/ticket-om0ts075oqwqmbac9mii8s3ss1ao74u0690rteos9s.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/party-om0ts22u2ezb9j7lynbrdrmpyt1emj1guibqrylzxc.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/bistro-om0ts30o990ll568t5qdy9e6k6wru8576mz898klr4.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/muffin-om0trz9bhwvgapbpf43voacc6nfazfq9u4dac4q6g0.png",
-   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/child-om0ts14zvky0xx8z44x4t9v9df61etxqido9aone3k.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud1.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/05/ckoud4.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud2.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud3.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/05/sun.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/02/divider-01-free-img.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2026/11/Picture1.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2025/03/Flyer-1.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2024/03/FLYER-1.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2022/11/Flyer-1.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2022/12/Flyer.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2022/11/Flyer.png",
-   "https://play4kidz.com.cy/wp-content/uploads/2020/02/0043-play4kids-copy.png",
-   "https://play4kidz.com.cy/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_GB.png",
-   "https://play4kidz.com.cy/wp-content/plugins/translatepress-multilingual/assets/images/flags/el.png"
-  ],
-  "links": [
-   "mailto:info@play4kidz.com.cy"
-  ],
-  "chars": 1401
+  "type": "application/pdf",
+  "chars": 49621
  }
 }
