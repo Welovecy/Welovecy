@@ -12,6 +12,8 @@ import { shareUrl } from "@/lib/share";
 import { symbolInfo, type Now } from "@/lib/weather";
 import { cyClock } from "@/lib/busTimes";
 import { BusDayCard, useBusDays } from "./BusDayCard";
+import { TonightCard } from "./TonightCard";
+import { isEvening } from "@/lib/tonight";
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const KEY = "wlc-plan-v1";
@@ -70,12 +72,17 @@ export function DayPlanner() {
   const [wx, setWx] = useState<{ d: string; label: string; hi: number; wet: boolean } | null>(null);
   const [autoRain, setAutoRain] = useState(false);
   const rainTouched = useRef(false);
+  /** a day out, or this evening: the evening leads from four o'clock, and either is one tap away */
+  const [mode, setMode] = useState<"day" | "tonight" | null>(null);
 
   useEffect(() => { load().then(setAll).catch(() => setAll("off")); loadTowns().then(setMore).catch(() => {}); setMonth(cyMonth()); }, []);
   // remember the choices on this phone, so tomorrow starts where today left off
   useEffect(() => { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s?.c) setC({ ...DEFAULT_CHOICE, ...s.c, rain: false }); if (s?.town) { setTown(s.town); setAt(savedStart(s)); } } catch {}
     // a shared day wins over what this phone remembers, and is not saved over it
     const sh = readShare(window.location.search);
+    const q = new URLSearchParams(window.location.search);
+    setMode(sh ? "day" : q.get("when") === "tonight" || (q.get("when") !== "day" && isEvening(cyClock().mins)) ? "tonight" : "day");
+    if (!sh && q.get("when") === "tonight" && q.get("f")) { setTown(q.get("f")!.slice(0, 40)); setAt(null); }
     if (sh) { setShared(sh.ids); setC((x) => ({ ...x, ...sh.c, free: false, rain: false })); if (sh.town) { setTown(sh.town); setAt(null); } rainTouched.current = true; t("Day plan", { change: "opened link" }); }
   }, []);
   useEffect(() => { if (first.current) { first.current = false; return; } if (shared) return; try { localStorage.setItem(KEY, JSON.stringify(at && at.n === town ? { c, town, at } : { c, town })); } catch {} }, [c, town, at, shared]);
@@ -126,6 +133,20 @@ export function DayPlanner() {
   }, [from?.d]);
 
   /** Send the day as a link: the places, the town it starts from and the choices. Never a position or a hotel. */
+  const shareNight = async () => {
+    if (!from) return;
+    const list = [...TOWNS, ...more];
+    const start = list.find((x) => x.n === town)?.n ?? list.map((x) => [km(from.ll, x.ll), x.n] as const).sort((a, b) => a[0] - b[0])[0]?.[1] ?? "";
+    const url = shareUrl(`${window.location.origin}/today?when=tonight&f=${encodeURIComponent(start)}`, "plan");
+    const text = `Tonight in ${start || "Cyprus"}: sunset, somewhere to eat nearby and the way home.`;
+    try {
+      t("Tonight", { change: `share:${"share" in navigator ? "sheet" : "copy"}` });
+      if (navigator.share) { await navigator.share({ title: "What shall we do tonight?", text, url }); return; }
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      setShareMsg("Link copied");
+    } catch { setShareMsg(""); }
+    setTimeout(() => setShareMsg(""), 1800);
+  };
   const share = async () => {
     const ids = c.bus ? (bus.s === "ok" ? [bus.days[0].p.i, ...(bus.days[0].extra ? [bus.days[0].extra.p.i] : [])] : []) : lead ? lead.stops.map((x) => x.i) : [];
     if (!ids.length || !from) return;
@@ -200,6 +221,16 @@ export function DayPlanner() {
           : spot ? "Worked out on your phone. Your location is never sent to us."
           : !base ? <Link href="/around" className="dp-hotel">Or set my hotel</Link> : "\u00a0"}
       </p>
+      <div className="dp-mode" role="group" aria-label="Plan a day out or this evening">
+        <button type="button" aria-pressed={mode === "day"} onClick={() => { setMode("day"); t("Tonight", { change: "to day" }); }}>A day out</button>
+        <button type="button" aria-pressed={mode === "tonight"} onClick={() => { setMode("tonight"); t("Tonight", { change: "to tonight" }); }}>Tonight</button>
+      </div>
+      {mode === null ? <div className="dp-hold" aria-hidden="true" /> : mode === "tonight" ? (
+        !from ? <p className="dp-empty">Use your location, choose a town or set your hotel, and your evening appears here.</p>
+          : all === "off" ? <p className="dp-empty">The planner isn&apos;t loading right now. Check your connection and try again.</p>
+          : !all || month === null ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
+          : <TonightCard key={`${from.ll[0]},${from.ll[1]}`} from={from} pool={all} season={season} onShare={shareNight} shareMsg={shareMsg} />
+      ) : <>
       <div className="dp-row">{chips(WHO, c.who, (v) => set("who", v))}</div>
       <div className="dp-row">{chips(MOOD, c.mood, (v) => set("mood", v))}</div>
       <div className="dp-row">
@@ -261,6 +292,7 @@ export function DayPlanner() {
             <p className="dp-note">Planned on your phone from our own records, by rules, the same way every time. Drives and visit times are estimates ({BUDGET[c.time][1]} stop{BUDGET[c.time][1] > 1 ? "s" : ""} at most for {c.time.toLowerCase()}). We never call something free unless we know it is.</p>
           </section>
         )}
+      </>}
     </div>
   );
 }
