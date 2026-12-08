@@ -21,6 +21,7 @@ export default function Things() {
           <Link className="card panel" style={{ gap: 6 }} href="/horse-riding"><h3>Horse riding</h3><p>Lessons, trail rides and ponies for the little ones</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/spa-days"><h3>Spa days</h3><p>A hammam, mountain springs and hotel day passes</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/partners/stardust-variety-show" data-ev="Partner shown" data-ev-target="stardust-variety-show:things"><h3>A night at the show</h3><p>Stardust: comedy, costumes and dinner, with the coach back. Advertising partner</p></Link>
+          <Link className="card panel" style={{ gap: 6 }} href="/today"><h3>What shall we do today?</h3><p>A day planned from where you&apos;re staying, in one tap</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/water-sports"><h3>Water sports</h3><p>Jet skis, parasailing and kitesurfing, beach by beach</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/boat-trips"><h3>Boat trips</h3><p>Blue Lagoon swims, sunset cruises and glass-bottom boats</p></Link>
           <Link className="card panel" style={{ gap: 6 }} href="/indoor-fun"><h3>Indoor fun</h3><p>Soft play, bowling and trampolines for rain or heat</p></Link>
