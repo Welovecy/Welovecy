@@ -23,6 +23,9 @@ import { ClimateChart } from "@/components/ClimateChart";
 import { fmtD } from "@/lib/geo";
 import type { Fact } from "@/lib/types";
 
+// the municipality page for the town a guide is named after
+const MUNI_OF: Record<string, [string, string]> = { ayianapa: ["ayia-napa", "Ayia Napa Municipality"], limassol: ["limassol", "Limassol Municipality"], paphos: ["paphos", "Paphos Municipality"], larnaca: ["larnaca", "Larnaca Municipality"], akamas: ["polis-chrysochous", "Polis Chrysochous Municipality"] };
+
 export const dynamicParams = false;
 export function generateStaticParams() { return DESTINATIONS.map((d) => ({ slug: d.id })); }
 
@@ -111,6 +114,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <ListingSection dest={d.id} kind="sight" title="Sights" id="s-must" limit={8} viewAll={`/must-see#ms-${d.id}`} skip={profile.start.map(([r]) => r.split(":")[1])} />
         <ListingSection dest={d.id} kind="beach" title="Beaches" id="s-beach" limit={8} viewAll="/beaches" skip={profile.start.map(([r]) => r.split(":")[1])} />
         {d.id === "protaras" ? <p className="wrap"><Link href="/protaras-riviera" className="dlink">Protaras Riviera: the seven places under one name <span aria-hidden="true">›</span></Link></p> : null}
+        {MUNI_OF[d.id] ? <p className="wrap"><Link href={`/municipalities/${MUNI_OF[d.id][0]}`} className="dlink">{MUNI_OF[d.id][1]}: who to call and the places it covers <span aria-hidden="true">›</span></Link></p> : null}
         <section className="wrap" id="s-eat" aria-labelledby="h-eat">
           <div className="sec-head"><h2 id="h-eat">Eat &amp; drink</h2></div>
           <p style={{ maxWidth: 720 }}>{profile.food}</p>
