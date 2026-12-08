@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { track } from "@vercel/analytics";
 import { useBase } from "@/lib/store";
-import { DEFAULT_CHOICE, TOWNS, dur, makePlan, seasonOf, timeline, type Choice, type PlanPlace } from "@/lib/planner";
+import { DEFAULT_CHOICE, TOWNS, dur, makePlan, savedStart, seasonOf, timeline, type Choice, type PlanPlace, type PlanTown } from "@/lib/planner";
 import type { LL } from "@/lib/types";
 
 const KEY = "wlc-plan-v1";
@@ -19,18 +19,18 @@ const load = () => (dataP ??= fetch("/planner.json").then((r) => (r.ok ? r.json(
 export function PlanCard({ where }: { where: string }) {
   const base = useBase();
   const [all, setAll] = useState<PlanPlace[] | null>(null);
-  const [saved, setSaved] = useState<{ c: Choice; town: string } | null>(null);
+  const [saved, setSaved] = useState<{ c: Choice; town: string; at?: PlanTown } | null>(null);
   const [ready, setReady] = useState(false);
   useEffect(() => {
-    let s: { c?: Partial<Choice>; town?: string } | null = null;
+    let s: { c?: Partial<Choice>; town?: string; at?: PlanTown } | null = null;
     try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch {}
-    setSaved({ c: { ...DEFAULT_CHOICE, ...(s?.c ?? {}), rain: false }, town: s?.town ?? "" });
+    setSaved({ c: { ...DEFAULT_CHOICE, ...(s?.c ?? {}), rain: false }, town: s?.town ?? "", at: savedStart(s) ?? undefined });
     setReady(true);
     load().then(setAll).catch(() => setAll([]));
   }, []);
 
   const from: { n: string; ll: LL } | null = useMemo(() => {
-    const tw = TOWNS.find((x) => x.n === saved?.town);
+    const tw = savedStart(saved);
     return tw ?? (base ? { n: base.n, ll: base.ll } : null);
   }, [base, saved]);
   const out = useMemo(() => {
@@ -52,7 +52,7 @@ export function PlanCard({ where }: { where: string }) {
           <>
             <h2 id="h-pc" className="pc-title">Where are you staying?</h2>
             <p className="pc-sub">Pick a town and a day is planned for you, with the drives and what&apos;s free.</p>
-            <div className="pc-towns">{TOWNS.map((x) => <Link key={x.n} href="/today" className="pc-town" onClick={() => pick(x.n)}>{x.n}</Link>)}</div>
+            <div className="pc-towns"><Link href="/today?from=here" className="pc-town is-here" onClick={go}>Use my location</Link>{TOWNS.map((x) => <Link key={x.n} href="/today" className="pc-town" onClick={() => pick(x.n)}>{x.n}</Link>)}<Link href="/today" className="pc-town is-more" onClick={go}>More towns</Link></div>
           </>
         ) : !out ? (
           <>

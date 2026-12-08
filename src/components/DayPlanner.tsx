@@ -4,8 +4,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
 import { openAphrodite } from "./Ask";
 import { useBase } from "@/lib/store";
-import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, seasonOf, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace } from "@/lib/planner";
-import type { LL } from "@/lib/types";
+import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, savedStart, seasonOf, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
+import { loadHere, locate, saveHere, whereIs } from "@/lib/here";
+import { km } from "@/lib/geo";
 
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const KEY = "wlc-plan-v1";
@@ -13,6 +14,8 @@ const KEY = "wlc-plan-v1";
 const cyMonth = () => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Nicosia", month: "numeric" }).format(new Date()));
 
 let dataP: Promise<PlanPlace[]> | null = null;
+let townsP: Promise<PlanTown[]> | null = null;
+const loadTowns = () => (townsP ??= fetch("/plan-towns.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))).catch((e) => { townsP = null; throw e; }));
 const load = () => (dataP ??= fetch("/planner.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))).catch((e) => { dataP = null; throw e; }));
 
 function Stop({ p, c, season, driveMin, at, onSwap }: { p: PlanPlace; c: Choice; season: ReturnType<typeof seasonOf>; driveMin: number; at: number; onSwap: () => void }) {
@@ -43,23 +46,30 @@ export function DayPlanner() {
   const [all, setAll] = useState<PlanPlace[] | null | "off">(null);
   const [c, setC] = useState<Choice>(DEFAULT_CHOICE);
   const [town, setTown] = useState("");
+  /** the centre of a chosen town outside the main eight (from our list, kept on this phone) */
+  const [at, setAt] = useState<PlanTown | null>(null);
+  const [more, setMore] = useState<PlanTown[]>([]);
+  /** where the phone is, for this visit only: used to plan, never kept */
+  const [spot, setSpot] = useState<PlanTown | null>(null);
+  const [finding, setFinding] = useState<"" | "busy" | "no" | "far">("");
   const [seed, setSeed] = useState(1);
   const [seen, setSeen] = useState<Set<string>>(new Set());
   const [edits, setEdits] = useState<Record<number, PlanPlace>>({});
   const [month, setMonth] = useState<number | null>(null);
   const first = useRef(true);
 
-  useEffect(() => { load().then(setAll).catch(() => setAll("off")); setMonth(cyMonth()); }, []);
+  useEffect(() => { load().then(setAll).catch(() => setAll("off")); loadTowns().then(setMore).catch(() => {}); setMonth(cyMonth()); }, []);
   // remember the choices on this phone, so tomorrow starts where today left off
-  useEffect(() => { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s?.c) setC({ ...DEFAULT_CHOICE, ...s.c, rain: false }); if (s?.town) setTown(s.town); } catch {} }, []);
-  useEffect(() => { if (first.current) { first.current = false; return; } try { localStorage.setItem(KEY, JSON.stringify({ c, town })); } catch {} }, [c, town]);
+  useEffect(() => { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s?.c) setC({ ...DEFAULT_CHOICE, ...s.c, rain: false }); if (s?.town) { setTown(s.town); setAt(savedStart(s)); } } catch {} }, []);
+  useEffect(() => { if (first.current) { first.current = false; return; } try { localStorage.setItem(KEY, JSON.stringify(at && at.n === town ? { c, town, at } : { c, town })); } catch {} }, [c, town, at]);
 
-  const from: { n: string; ll: LL; d?: string } | null = useMemo(() => {
-    const tw = TOWNS.find((x) => x.n === town);
+  const from: { n: string; ll: PlanTown["ll"]; d?: string } | null = useMemo(() => {
+    if (spot) return spot;
+    const tw = TOWNS.find((x) => x.n === town) ?? more.find((x) => x.n === town) ?? (at?.n === town ? at : null);
     if (tw) return tw;
     if (base) return { n: base.n, ll: base.ll, d: base.area };
     return null;
-  }, [base, town]);
+  }, [base, town, at, more, spot]);
   const season = useMemo(() => seasonOf(month ?? 6), [month]);
 
   const plans = useMemo(() => {
@@ -81,6 +91,29 @@ export function DayPlanner() {
     if (next) { setEdits((e) => ({ ...e, [i]: next })); t("Day plan", { change: "swap" }); }
   };
 
+  const fresh = () => { setSeed(1); setSeen(new Set()); setEdits({}); };
+  const choose = (n: string) => { setSpot(null); setFinding(""); setTown(n); setAt(more.find((x) => x.n === n) ?? null); fresh(); if (n) t("Day plan", { change: "town" }); };
+  /** Plan from where the phone is. Worked out here from our own index; only the town's name and centre are remembered. */
+  const useHere = async () => {
+    setFinding("busy");
+    const ll = await locate();
+    if (!ll) { setFinding("no"); t("Day plan", { change: "here:refused" }); return; }
+    try {
+      const h = whereIs(ll, await loadHere());
+      if (h.far || !h.town) { setFinding("far"); t("Day plan", { change: "here:far" }); return; }
+      saveHere(ll);
+      const list = [...TOWNS, ...(await loadTowns().catch(() => more))];
+      const known = list.find((x) => x.n === h.town) ?? list.map((x) => [km(ll, x.ll), x] as const).filter(([d]) => d <= 6).sort((a, b) => a[0] - b[0])[0]?.[1];
+      setSpot({ n: `where you are (${h.town})`, ll, d: h.area ?? known?.d ?? "" });
+      setTown(known?.n ?? ""); setAt(known && !TOWNS.includes(known) ? known : null);
+      setFinding(""); fresh(); t("Day plan", { change: "here" });
+    } catch { setFinding("no"); }
+  };
+
+  // the Explore card's "Use my location" lands here and carries on
+  const asked = useRef(false);
+  useEffect(() => { if (!asked.current && new URLSearchParams(window.location.search).get("from") === "here") { asked.current = true; void useHere(); } });
+
   const chips = <T extends string>(list: readonly T[], cur: T, on: (v: T) => void) => list.map((x) => <button key={x} type="button" className="dp-chip" aria-pressed={cur === x} onClick={() => on(x)}>{x}</button>);
   const tl = lead && from ? timeline(lead, season, from.ll, from.n) : null;
   const resortBase = !!from?.d && RESORTS.has(from.d) && !season.resortsOpen;
@@ -90,13 +123,25 @@ export function DayPlanner() {
     <div className="dp">
       <div className="dp-from">
         <label>From{" "}
-          <select value={town || (base ? "" : "")} onChange={(e) => { setTown(e.target.value); setSeed(1); setSeen(new Set()); setEdits({}); }}>
+          <select value={spot ? "@here" : town} onChange={(e) => choose(e.target.value)}>
+            {spot ? <option value="@here">{spot.n.replace(/^w/, "W")}</option> : null}
             {base ? <option value="">{base.n}</option> : <option value="">Choose a town</option>}
-            {TOWNS.map((x) => <option key={x.n} value={x.n}>{x.n}</option>)}
+            <optgroup label="Main towns">{TOWNS.map((x) => <option key={x.n} value={x.n}>{x.n}</option>)}</optgroup>
+            {more.length ? <optgroup label="More towns and villages">{more.map((x) => <option key={x.n} value={x.n}>{x.n}</option>)}</optgroup>
+              : at && at.n === town ? <option value={at.n}>{at.n}</option> : null}
           </select>
         </label>
-        {!base ? <Link href="/around" className="dp-hotel">Or set my hotel</Link> : null}
+        <button type="button" className="dp-here" onClick={useHere} disabled={finding === "busy"} aria-pressed={!!spot}>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg>
+          {finding === "busy" ? "Finding you…" : "Use my location"}
+        </button>
       </div>
+      <p className="dp-fromnote" role="status">
+        {finding === "no" ? "We couldn\u2019t get your location. Allow it in your phone\u2019s settings, or choose a town."
+          : finding === "far" ? "You look to be outside the areas we cover. Choose a town instead."
+          : spot ? "Worked out on your phone. Your location is never sent to us."
+          : !base ? <Link href="/around" className="dp-hotel">Or set my hotel</Link> : "\u00a0"}
+      </p>
       <div className="dp-row">{chips(WHO, c.who, (v) => set("who", v))}</div>
       <div className="dp-row">{chips(MOOD, c.mood, (v) => set("mood", v))}</div>
       <div className="dp-row">
@@ -106,7 +151,7 @@ export function DayPlanner() {
       </div>
 
       {all === "off" ? <p className="dp-empty">The planner isn&apos;t loading right now. Check your connection and try again.</p>
-        : !from ? <p className="dp-empty">Choose a town above, or set your hotel, and a day appears here.</p>
+        : !from ? <p className="dp-empty">Use your location, choose a town or set your hotel, and a day appears here.</p>
         : !all || month === null ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
         : !lead || !tl ? <p className="dp-empty">Nothing fits all of that from {from.n}{c.free ? ", free" : ""}{c.rain ? ", indoors" : ""}. Try more time, or switch one choice off.</p>
         : (

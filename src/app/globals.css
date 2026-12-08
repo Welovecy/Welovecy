@@ -2282,7 +2282,13 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 /* Day planner ("What shall we do today?"): switches above, one planned day below */
 .dp{display:grid;gap:10px;min-width:0}
 .dp-from{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);font-size:15px}
-.dp-from select{appearance:none;-webkit-appearance:none;border:0;border-radius:999px;background:var(--accent-soft);color:var(--accent);font:inherit;font-size:15px;font-weight:600;padding:8px 14px;max-width:230px;cursor:pointer}
+.dp-from select{appearance:none;-webkit-appearance:none;border:0;border-radius:999px;background:var(--accent-soft);color:var(--accent);font:inherit;font-size:15px;font-weight:600;padding:8px 14px;max-width:138px;text-overflow:ellipsis;cursor:pointer}
+.dp-from label{display:flex;align-items:center;gap:8px;min-width:0;white-space:nowrap}
+.dp-here{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1px var(--line);color:var(--accent);font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.dp-here[aria-pressed="true"]{background:var(--accent-soft);box-shadow:none}
+.dp-here:disabled{opacity:.6}
+.dp-fromnote{margin:-4px 0 0;min-height:20px;font-size:13px;line-height:20px;color:var(--muted)}
+.pc-town.is-here,.pc-town.is-more{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
 .dp-hotel{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
 .dp-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
 .dp-row::-webkit-scrollbar{display:none}

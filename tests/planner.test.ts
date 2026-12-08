@@ -44,3 +44,26 @@ describe("day planner", () => {
     expect(none / n).toBeLessThan(0.12);
   });
 });
+
+describe("where a day starts", () => {
+  it("offers towns beyond the main eight, Paralimni among them, never one twice", async () => {
+    const { planTowns } = await import("@/lib/planTowns");
+    const { TOWNS } = await import("@/lib/planner");
+    const more = planTowns(), names = more.map((x) => x.n);
+    expect(names).toContain("Paralimni");
+    expect(names).toContain("Deryneia");
+    expect(new Set(names).size).toBe(names.length);
+    for (const t of TOWNS) expect(names).not.toContain(t.n);
+    for (const n of ["Not specified", "Larnaca Airport", "Marina", "Yermasoyia"]) expect(names).not.toContain(n);
+    // Republic of Cyprus only: nothing north of the line, and every centre on the island
+    for (const t of more) { expect(t.ll[0]).toBeGreaterThan(34.5); expect(t.ll[0]).toBeLessThan(35.25); expect(t.ll[1]).toBeGreaterThan(32.2); expect(t.ll[1]).toBeLessThan(34.1); expect(t.d).toBeTruthy(); }
+  });
+  it("reads a saved start only when it is a whole town centre", async () => {
+    const { savedStart } = await import("@/lib/planner");
+    expect(savedStart({ town: "Paphos" })?.d).toBe("paphos");
+    expect(savedStart({ town: "Paralimni", at: { n: "Paralimni", d: "protaras", ll: [35.04, 33.98] } })?.n).toBe("Paralimni");
+    expect(savedStart({ town: "Paralimni" })).toBeNull();
+    expect(savedStart({ town: "Paralimni", at: { n: "Sotira", d: "protaras", ll: [35.03, 33.95] } })).toBeNull();
+    expect(savedStart(null)).toBeNull();
+  });
+});

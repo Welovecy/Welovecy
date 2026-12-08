@@ -116,9 +116,19 @@ export function why(p: PlanPlace, c: Choice, s: Season): string {
 }
 
 /** Where to plan from when no hotel is set: the town centres, west to east. */
-export const TOWNS: { n: string; d: string; ll: LL }[] = [
+/** Somewhere a day can start from: a name, its area, and a centre for drive times. */
+export interface PlanTown { n: string; d: string; ll: LL }
+export const TOWNS: PlanTown[] = [
   { n: "Paphos", d: "paphos", ll: [34.7557, 32.4161] }, { n: "Polis and Latchi", d: "akamas", ll: [35.0367, 32.4264] },
   { n: "Limassol", d: "limassol", ll: [34.6786, 33.0413] }, { n: "Troodos", d: "troodos", ll: [34.9226, 32.8776] },
   { n: "Nicosia", d: "nicosia", ll: [35.1725, 33.365] }, { n: "Larnaca", d: "larnaca", ll: [34.9167, 33.6292] },
   { n: "Ayia Napa", d: "ayianapa", ll: [34.9887, 33.9997] }, { n: "Protaras", d: "protaras", ll: [35.0125, 34.0583] },
 ];
+
+/** The start saved on this phone: always a town centre from our list, never the phone's own position. */
+export function savedStart(s: { town?: string; at?: PlanTown } | null): PlanTown | null {
+  const main = TOWNS.find((x) => x.n === s?.town);
+  if (main) return main;
+  const a = s?.at;
+  return a && a.n === s?.town && Array.isArray(a.ll) && a.ll.length === 2 && a.ll.every((v) => typeof v === "number") ? { n: a.n, d: String(a.d ?? ""), ll: a.ll } : null;
+}
