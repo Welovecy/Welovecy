@@ -231,7 +231,7 @@
   "file": "text/acfdfadb0314.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 2018
+  "chars": 2024
  },
  "https://charter.cy/charters/catamaran": {
   "url": "https://charter.cy/charters/catamaran",
@@ -280,7 +280,7 @@
   "file": "text/fe1d0d1aee7b.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3722
+  "chars": 3702
  },
  "https://limassolgreens.com/golf": {
   "url": "https://limassolgreens.com/golf",
@@ -427,7 +427,7 @@
   "file": "text/79f188d782f2.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3376
+  "chars": 3407
  },
  "https://hamamomerye.com/packages/": {
   "url": "https://hamamomerye.com/packages/",
@@ -481,7 +481,7 @@
   "file": "text/866a9f0fdb09.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 18492
+  "chars": 18491
  },
  "https://www.aphroditehills.com/golf/academy/": {
   "url": "https://www.aphroditehills.com/golf/academy/",
@@ -626,7 +626,7 @@
   "file": "text/3c2e690bb135.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8365
+  "chars": 8359
  },
  "https://paphosplayland.com/": {
   "url": "https://paphosplayland.com/",
@@ -765,7 +765,7 @@
  "https://www.culture.gov.cy/": {
   "url": "https://www.culture.gov.cy/",
   "file": "text/839172537b04.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
+  "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
  },
  "https://www.ekfraseis.com/en/visits": {
   "url": "https://www.ekfraseis.com/en/visits",
@@ -840,7 +840,7 @@
   "file": "text/3c8f5df14793.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 3939
+  "chars": 3940
  },
  "https://www.visitcyprus.com/": {
   "url": "https://www.visitcyprus.com/",
@@ -861,7 +861,7 @@
   "file": "text/c0fcb935fa9f.txt",
   "status": 200,
   "type": "text/html; charset=UTF-8",
-  "chars": 8267
+  "chars": 8317
  },
  "https://weddingincyprusveniz.com/": {
   "url": "https://weddingincyprusveniz.com/",
@@ -912,487 +912,569 @@
   "type": "text/html;charset=utf-8",
   "chars": 1926
  },
- "render:https://cywatersports.com/latchi/": {
-  "url": "https://cywatersports.com/latchi/",
-  "file": "text/6f7d35c7098e.txt",
+ "render:https://www.protarasaquarium.com/": {
+  "url": "https://www.protarasaquarium.com/",
+  "file": "text/071425131146.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+   "https://protarasaquarium.com/wp-content/uploads/2019/02/logo-aquarium.svg",
+   "https://protarasaquarium.com/wp-content/uploads/2019/02/penguin-cool.svg"
   ],
   "links": [],
-  "chars": 777
+  "chars": 631
  },
- "render:https://cywatersports.com/latsi/": {
-  "url": "https://cywatersports.com/latsi/",
-  "file": "text/602d384a0926.txt",
+ "render:https://camel-park.com/": {
+  "url": "https://camel-park.com/",
+  "file": "text/4860b47b581f.txt",
   "rendered": true,
-  "status": 404,
+  "status": 200,
   "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+   "https://camel-park.com/wp-content/uploads/2020/08/logo.png",
+   "https://camel-park.com/wp-content/uploads/2018/03/banner-line.jpg",
+   "https://camel-park.com/wp-content/uploads/2018/02/Separator-Image-White.png",
+   "https://camel-park.com/wp-content/uploads/2020/09/CamelPark.30-e1527775738273-1-600x344.jpg",
+   "https://camel-park.com/wp-content/uploads/2020/09/new-600x400.jpg",
+   "https://camel-park.com/wp-content/uploads/2020/09/DSC_0055-1-600x400.jpg",
+   "https://camel-park.com/wp-content/uploads/2020/09/DSC_0055-600x400.jpg"
   ],
   "links": [],
-  "chars": 310
+  "chars": 1194
  },
- "render:https://cywatersports.com/polis/": {
-  "url": "https://cywatersports.com/polis/",
-  "file": "text/97a252ca5987.txt",
+ "render:http://www.fasouri-watermania.com/": {
+  "url": "http://www.fasouri-watermania.com/",
+  "file": "text/750e07f1f146.txt",
   "rendered": true,
-  "status": 404,
+  "status": 200,
   "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/themes/watersports/assets/images/404.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/02/fasouri_logo.png#88",
+   "https://www.fasouriwaterpark.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/03/Home_Welcome.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/02/waves_lightblue.png",
+   "https://www.fasouriwaterpark.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/02/FWW-Aerial-Photo.jpg",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/03/crossover2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/Probowl_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/LazyRiver_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/blackhole2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/PADLLE-BOATS_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/TARZAN_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/03/KamikaziSlide_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/TRIPLE-TUBE-SLIDE_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/03/KamikaziSlide_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/03/lazyriver2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/interactive2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/paddleboats2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/6lanematracer2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/wetbubble2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/Wet-bubble-big-orange_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/probowl2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/combinationslide2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/3pletubeslide2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/tarzan2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/wetwall2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/wavepool2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/6-lane-mat-racer_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/babybungee2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/Baby-Bungee-Swings_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/kiddypool2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/kiddies_rainbow_splash2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/Kiddies-rainbow-splash_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/swimmingpool2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/blackcannons2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/Black-cannons_Rest.Icons_.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/2aguatubeslide2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/2-aqua-tube-slides_Rest.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/2bodyslides2_PopUp1.png",
+   "https://www.fasouriwaterpark.com/wp-content/uploads/2024/04/2body-slides_Rest.Icons_.png"
+  ],
+  "links": [
+   "tel:0035725714235",
+   "mailto:info@fasouriwaterpark.com"
+  ],
+  "chars": 1083
+ },
+ "render:https://www.aphroditewaterpark.com/en": {
+  "url": "https://www.aphroditewaterpark.com/en",
+  "file": "text/dfe237a3c999.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.aphroditewaterpark.com/storage/app/media/branding/aphrodite-waterpark-rebranding-1.webp",
+   "https://www.aphroditewaterpark.com/themes/custom/assets/img/cart.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/uploaded-files/IMG-52a64b004ea5c869dab699f449aa14be-V.jpg",
+   "https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_bob_2025_L.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/rides-slides/jkmql-1.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/rides-slides/cross%20over_v4.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/rides-slides/leisure%20pool.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/rjcl3.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/r5xoh.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/rt4sj.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/a43n0.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/p7pzr.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/g9w9x.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/ifjuh.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/riy2k.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/ndrc7.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/rg0qf.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/s69nm.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/5mgnv.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/vexxw.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/y89r9.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/rides/hsgnt.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/rides-slides/the%20raging%20river.jpg",
+   "https://www.aphroditewaterpark.com/storage/app/media/branding/favicon.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/homepage/about.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/cabanas.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/vipicon.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/smokingicon.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/about/image%209.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/about/image-8-5.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/about/image-9-2.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/about/image-8-6.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/about/image-9-3.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/LOCKERS.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/REST%20ROOM.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/babychaning.webp",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/FIRST%20AID%20STATION.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/LIFE%20JACKETS.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/SOUVENIR%20SHOP.png",
+   "https://www.aphroditewaterpark.com/storage/app/media/park-facilities/KIDS%20AREA.png"
+  ],
+  "links": [
+   "mailto:info@aphroditewaterpark.com",
+   "tel:+357%2026%20913%20638"
+  ],
+  "chars": 6876
+ },
+ "render:https://pafoszoo.com/": {
+  "url": "https://pafoszoo.com/",
+  "file": "text/e13438dabdc4.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn.prod.website-files.com/60636fe700061c5e4e550560/60636fe700061c16c2550590_Arrow%402x.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622e26ce5fadbf7ad10a6b03_lemur-shape.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622e26ce4de6f8567a99feab_elephant-side-view.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62237afb5702cb784c8bc1f0_Logo-Pafos-White-Nobackground.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62238193c6cbd12be3d2604e_lemur-background-p-1600.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6246c2de79f3f3633bc45205_Pafos%20Zoo%20Logo%20No%20Background%5B517%5D.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b7c1dcc4ee5b3d579fd05_tiger.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6224b54da41bd47c14a6eba1_arrowhead-right-icon-dark-light.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6223789236f18b4c45cfb5ce_covilla-instagram.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6223789236f18b781dcfb5cd_covilla-facebook-f.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6244088b6b83a7d52b38d5a3_leaf.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6234b560f5197a3ab93574d1_pawprint.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62440849c134647da544beb3_rating.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62ad74f12da639f686ea8748_Flamingo%5B1037%5D.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/644a18092cdf8301125d1e1b_tickets1.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622876acb71c19e24240202f_zoo-bus.webp",
+   "https://cdn.prod.website-files.com/60636fe700061c5e4e550560/60636fe700061c6b2055058f_arrow-dark%402x.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a525752753f144a2db_Elephant.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4c8a4436fa02caaaf_65120752_334317470827619_7240298454676578187_n.avif",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5f78ad2e9cb07ebd9_20210810_184947.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4fb8c939785256607_82853416_102345204834581_5130821749231232196_n.avif",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5f49e42b6cfbaa4b0_IMG-20200730-WA0049.jpg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a4ee8e7b85028607e8_47120023_467647697096077_8187903695541919418_n.avif",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a45aa45e8d7492f1a8_227636350_525459542124117_2158982863617960390_n.avif",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a43b18802d544c87c4_201635560_353091322900279_2263071455998180818_n.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a46736b51dbcfb6a3b_194337399_935287773958421_4526798339489628193_n.avif",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/62b478a5c8a4431dd22caab0_Hanny%26Danny-ZooShoot-KellyPhoto-177.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d21aea2b2785488a8_review3.webp",
+   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd366e1708b4de445b60a2e_quote.svg",
+   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34e55740f6130cc7be66d_arrow_light.svg",
+   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34dd258fd7f8a8fcb6c5f_left-arrow.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d87fdd8b5727ad568_review2.webp",
+   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd34fac58fd7fd3eacb7937_arrow_blue_left.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/6221e03d9281122b3dc416e5_review1.webp",
+   "https://cdn.prod.website-files.com/5db2e8f6b44d610f91587fe2/5dd350a4e192cd7993b77973_arrow_light_right.svg",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63eeb73fd93e7f5d49f4_fxtm.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63efc1f7050f39caa711_360.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63ef906c7ad7603ef9ba_paaza.webp",
+   "https://cdn.prod.website-files.com/61ae3347665a452ec681c09a/622b63ef7ddcc427268c6e0d_easybrain.webp"
+  ],
+  "links": [
+   "tel:(+357)26813852"
+  ],
+  "chars": 4665
+ },
+ "render:https://limassolzoo.com/": {
+  "url": "https://limassolzoo.com/",
+  "file": "text/572b74237fda.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://limassolzoo.com/images/banner/topbanner.png",
+   "https://limassolzoo.com/media/rokgallery/f/f8293a3d-b6bc-40d2-823f-8f876b09c787/f0148318-b033-4845-bfd0-50760387cbc6.jpg",
+   "https://limassolzoo.com/media/rokgallery/7/7f5becb3-605b-4c13-9a5f-0b99133c50f5/87084f06-8422-488d-ce7d-33cf226c8ad6.jpg",
+   "https://limassolzoo.com/media/rokgallery/2/2f8c4d4d-2e00-4f83-b5e1-92613865e0e5/cb8ae53f-0f21-44da-e7b7-ced106c09e00.jpg",
+   "https://limassolzoo.com/media/rokgallery/a/a1591e9c-e699-419e-c91b-a8bf1574e959/72ee39f8-a7ad-40f7-ee03-3dd8cb5eb256.jpg",
+   "https://limassolzoo.com/media/rokgallery/0/02c76bed-48ea-4ff4-95c3-aecb1b06d59c/bc23470b-e465-4084-8137-1da1fab87efd.jpg",
+   "https://limassolzoo.com/media/rokgallery/7/7f667aaa-1c82-4a25-aec5-903b0411b393/11095727-d27e-4e13-8326-2236f3279b32.jpg",
+   "https://limassolzoo.com/media/rokgallery/2/2d93c3ff-a41b-4224-8b3d-2cbc9f8b6506/21976f7e-1316-4d16-d8e4-d94197b1918b.jpg",
+   "https://limassolzoo.com/media/rokgallery/7/71c78205-b804-4e6f-8b60-209524b128d3/e48f3434-dcb7-4352-dad2-c2224ddeb213.jpg",
+   "https://limassolzoo.com/media/rokgallery/d/d67220f7-c9f6-440e-eaed-21184736ef42/2aa9fe02-e58c-42f5-d181-16b66bf9f5d6.jpg",
+   "https://limassolzoo.com/media/rokgallery/6/602a523a-6781-424e-dd2a-07cdc0092101/628a687d-bb9b-48f3-dc3e-917eda0163b1.jpg",
+   "https://limassolzoo.com/media/system/images/printButton.png",
+   "https://limassolzoo.com/images/zoo/img01.jpg",
+   "https://limassolzoo.com/images/zoo/img02.jpg",
+   "https://limassolzoo.com/images/zoo/img03.jpg",
+   "https://limassolzoo.com/images/taismata_small.jpg",
+   "https://limassolzoo.com/images/adopt.png"
+  ],
+  "links": [
+   "mailto:info@limassolzoo.com"
+  ],
+  "chars": 3551
+ },
+ "render:https://goldendonkeys.com/": {
+  "url": "https://goldendonkeys.com/",
+  "file": "text/83385d967314.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2023/02/IMG_0656-removebg-preview-e1676571474790.png?w=457&ssl=1",
+   "https://goldendonkeys.com/wp-content/uploads/2023/02/IMG_0656-removebg-preview-2-e1676572155546.png",
+   "https://goldendonkeys.com/wp-content/uploads/2023/02/cropped-IMG_0656-removebg-preview-1-270x270.png",
+   "https://goldendonkeys.com/wp-content/uploads/2023/10/Cream-Popup-Notification-Event-Details-New-Product-Instagram-Post2.png",
+   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num1.png?fit=24%2C24&ssl=1",
+   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num2.png?fit=24%2C24&ssl=1",
+   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2020/09/travel2-num3.png?fit=24%2C24&ssl=1",
+   "https://i0.wp.com/goldendonkeys.com/wp-content/uploads/2023/03/imageedit_5_5336022699.png?w=641&ssl=1",
+   "https://goldendonkeys.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png"
+  ],
+  "links": [
+   "mailto:info@goldendonkeys.com"
+  ],
+  "chars": 4983
+ },
+ "render:https://www.paradoxmuseumlimassol.com/": {
+  "url": "https://www.paradoxmuseumlimassol.com/",
+  "file": "text/1c5c8d36cc75.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox-theme/public/images/header.svg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox/public/images/logo_fill.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox/public/images/mark_small.svg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/icon_parts.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/icon_stars.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/icon_magic_stick.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/icon_medias.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/plan-your-visit.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/Paradox-Sofa.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/Paradox-Tunel.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/Paradox-Piano.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/Buy-Tickets.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/04/Schools-Visits-Schools.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/3.-Gift-Card-for-Limassol-e1677168726246.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/contact-2.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Nadine-Pescoller.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox/public/images/quote.svg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/kseniia.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Ralph-Capdevila.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Tessa-Richards.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Love-Gadde.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Sara-Hansen.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Var-Nystad.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/uploads/2023/02/Amanda-Figueroa.jpg",
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox-theme/public/images/logo_footer.png",
+   "https://www.paradoxmuseumlimassol.com/wp-content/themes/paradox-theme/public/images/location-footer.svg"
+  ],
+  "links": [
+   "tel:(+357) 25051758"
+  ],
+  "chars": 7873
+ },
+ "render:https://cypruswinemuseum.com/": {
+  "url": "https://cypruswinemuseum.com/",
+  "file": "text/95e4a53e633f.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cypruswinemuseum.com/\nCall log:\n  - navigating to \"https://cypruswinemuseum.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://cyprusmotormuseum.com.cy/": {
+  "url": "https://cyprusmotormuseum.com.cy/",
+  "file": "text/ebde2d35ae13.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cyprusmotormuseum.com.cy/\nCall log:\n  - navigating to \"https://cyprusmotormuseum.com.cy/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://www.boccf.org/el-gr/boccf/museums-collections/mouseio-pieride/": {
+  "url": "https://www.boccf.org/el-gr/boccf/museums-collections/mouseio-pieride/",
+  "file": "text/761242b0f9f7.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.boccf.org/Assets/Content/Files/flags/el-GR.png",
+   "https://www.boccf.org/Assets/Content/Files/flags/en-GB.png",
+   "https://www.boccf.org/globalassets/boccf/logos/boccf-gr-transpnew-300-x-80-px.png",
+   "https://www.boccf.org/globalassets/boccf/logos/boccf-red.png",
+   "https://www.boccf.org/globalassets/boccf/photos-museum/pieridesexh2.jpg",
+   "https://www.boccf.org/globalassets/boccf/photos-museum/pieridesexh1.jpg",
+   "https://www.boccf.org/util/LiveMonitor/Tracking/Index?contentId=102214&languageId=el-GR&r=0.3568237906212166&referrer="
+  ],
+  "links": [
+   "tel:+35722128157"
+  ],
+  "chars": 3079
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/medical-museum-kyriazi-larnaka-larnaca/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/medical-museum-kyriazi-larnaka-larnaca/",
+  "file": "text/1c144ef59c64.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/d722f2a14a84b7ad8053262f61a6106b.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "chars": 3175
+ },
+ "render:https://leventisgallery.org/": {
+  "url": "https://leventisgallery.org/",
+  "file": "text/66f4b0c54791.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://leventisgallery.org/wp-content/uploads/2025/12/leventis-gallery-menu-logo-black-300.webp",
+   "https://leventisgallery.org/wp-content/uploads/2025/12/leventis-gallery-menu-logo-white-landscape.webp",
+   "https://leventisgallery.org/wp-content/uploads/2025/12/menuicon.webp",
+   "https://leventisgallery.org/wp-content/uploads/2025/12/leventis-gallery-mobile-menu-white.webp",
+   "https://leventisgallery.org/wp-content/uploads/2025/12/close-black.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Permanent-Collections-Cyprus-Collection.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Permanent-Collections-Greek-Collection.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Permanent-Collections-Paris-Collection.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Permanent-Collections-Gold-Collection.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/12/drink-and-draw-Social.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/12/the-mystery-.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/11/01-Film-Screenings_Life-Persists_IG_1080x1350.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/11/AGLG_TheAfterlifeofThings_1080x1350.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/12/05.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/12/hazoume-mask.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/12/guided-tour_afterlife.jpg",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Visit-Us-PLAN-YOUR-VISIT.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/08/AGLG-Leventis-Gallery-Home-Visit-Us-School-Trips-and-Programmes.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Visit-Us-The-AGLG-Shop.webp",
+   "https://leventisgallery.org/wp-content/uploads/2026/07/AGLG-Leventis-Gallery-Home-Visit-Us-Zest-at-Pinakothiki.webp"
+  ],
+  "links": [
+   "mailto:info@leventisgallery.org",
+   "tel:0035722668838"
+  ],
+  "chars": 1984
+ },
+ "render:https://leventismuseum.org.cy/": {
+  "url": "https://leventismuseum.org.cy/",
+  "file": "text/7f7a3555fee8.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://leventismuseum.org.cy/wp-content/uploads/elementor/thumbs/2Language_Leventeio_Logo-qp7xuyyylt3ztqou95i4x2jt2o1z5d7ujvxbgmgkzq.png",
+   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg",
+   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg"
+  ],
+  "links": [
+   "mailto:info@leventismuseum.org.cy%20?subject=Contact%20from%20website"
+  ],
+  "chars": 2588
+ },
+ "render:https://cvar.severis.org/en/": {
+  "url": "https://cvar.severis.org/en/",
+  "file": "text/73786b8944eb.txt",
+  "rendered": true,
+  "status": 403,
+  "imgs": [
+   "https://cvar.severis.org/favicon.ico"
   ],
   "links": [],
-  "chars": 310
+  "chars": 264
  },
- "render:https://cywatersports.com/latchi-watersports/": {
-  "url": "https://cywatersports.com/latchi-watersports/",
-  "file": "text/3c411a7e7aa9.txt",
+ "render:https://nimac.org.cy/": {
+  "url": "https://nimac.org.cy/",
+  "file": "text/a950b2a3d89a.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
+   "https://nimac.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png",
+   "https://nimac.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.png",
+   "https://nimac.org.cy/wp-content/uploads/2021/06/nimac-logo.png",
+   "https://nimac.org.cy/wp-content/uploads/2026/11/Who-Owns-the-Pedestals_Banner-700x450.jpg",
+   "https://nimac.org.cy/wp-content/uploads/2026/06/A-slight-indisposition_Landscape-700x450.jpg",
+   "https://nimac.org.cy/wp-content/uploads/2026/09/Copy-of-QW26-Poster-press-700x450.jpg",
+   "https://nimac.org.cy/wp-content/uploads/2026/06/INVITATION_2026_INSTAGRAM-700x450.jpg",
+   "https://nimac.org.cy/wp-content/uploads/2026/08/nimac-annual-report-2024-25-700x450.jpg",
+   "https://nimac.org.cy/wp-content/uploads/2026/06/01-700x450.jpeg",
+   "https://nimac.org.cy/wp-content/uploads/2026/04/open-call-2-700x450.jpg"
   ],
+  "links": [
+   "mailto:info@nimac.org.cy"
+  ],
+  "chars": 1500
+ },
+ "render:https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument": {
+  "url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument",
+  "file": "text/14ac02424bce.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument\nCall log:\n  - navigating to \"https://www.moa.gov.cy/moa/fd/fd.nsf/fd58_en/fd58_en?OpenDocument"
+ },
+ "render:https://thecyprusplanetarium.com/": {
+  "url": "https://thecyprusplanetarium.com/",
+  "file": "text/959f57ffaf6f.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://thecyprusplanetarium.com/assets/tcp-logo-inverted-Bc1Nw76g.png",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1793614313499-PL_DAY_PASS_WEB.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442060310-PL_DECEMBER_ADAPTATIONS_4_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1796371003634-PL_genesis_Web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442054661-PL_DECEMBER_ADAPTATIONS_3_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442045980-PL_DECEMBER_ADAPTATIONS_1_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442050105-PL_DECEMBER_ADAPTATIONS_2_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442064499-PL_DECEMBER_ADAPTATIONS_5_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/hero/1795442068094-PL_DECEMBER_ADAPTATIONS_6_web.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/a352b8d2-b139-4ce0-88d3-bec4ac43c0d9/planetarium-observatory-experience.jpg?v=mx8oxcr3",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/3cef6ace-8314-418e-854d-2b459019217c/dome-shows.jpg",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/0c89f0ae-a059-453c-a464-515feb6a0edb/gift-shop.jpg",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/f83917cb-58d7-44c6-9b69-b7a4fbbbcaa4/virtual-reality.jpg",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/deba30fb-a5ca-4307-8747-6a7878c02b4c/planet-cafe.jpg",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/13891397-b196-4b4f-8ba0-2a36852f7ae5/helioscope.jpg",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/fc595d8c-099e-4a48-aed4-476af01d090b/gyroscope.jpg",
+   "https://thecyprusplanetarium.com/api/public/media/show-images/frozen-in-time-2026/1795867685273.png",
+   "https://thecyprusplanetarium.com/__l5e/assets-v1/409bd3e3-bcfc-4e59-bc2e-3f84e52f54dc/planetarium-drn.jpg"
+  ],
+  "links": [
+   "tel:+35722278700",
+   "mailto:info@planetariumcyprus.com"
+  ],
+  "chars": 3233
+ },
+ "render:http://www.culture.gov.cy/dmculture/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument": {
+  "url": "http://www.culture.gov.cy/dmculture/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument",
+  "file": "text/e6c8ce804ce3.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://www.culture.gov.cy/dmculture/da/da.nsf/All/38CF6DFE0977E664C22571990020C289?OpenDocument\", waiting until \"network"
+ },
+ "render:http://www.culture.gov.cy/dmculture/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument": {
+  "url": "http://www.culture.gov.cy/dmculture/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument",
+  "file": "text/313ad82a9b6c.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://www.culture.gov.cy/dmculture/da/da.nsf/All/CAF4EC728ABCA91CC225719900208766?OpenDocument\", waiting until \"network"
+ },
+ "render:https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%B1": {
+  "url": "https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%B1",
+  "file": "text/069181365cc7.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.dali.org.cy/el/episkeptes/2-%CE%B1%CF%81%CF%87%CE%B1%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC-%CE%BC%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE"
+ },
+ "render:http://www.culture.gov.cy/dmculture/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument": {
+  "url": "http://www.culture.gov.cy/dmculture/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument",
+  "file": "text/e12d24998a6e.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://www.culture.gov.cy/dmculture/da/da.nsf/All/8865F898FAA8A275C22571990020EEAA?OpenDocument\", waiting until \"network"
+ },
+ "render:https://fairytalemuseum.org.cy/": {
+  "url": "https://fairytalemuseum.org.cy/",
+  "file": "text/de5ba5b7eb0e.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fairytalemuseum.org.cy/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum": {
+  "url": "https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum",
+  "file": "text/ec1472b796e4.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cyclassicmotormuseum.wixsite.com/cyclassicmotormuseum\", waiting until \"networkidle\"\n"
+ },
+ "render:https://lyk-pagkyprion-lef.schools.ac.cy/index.php/el/mouseia": {
+  "url": "https://lyk-pagkyprion-lef.schools.ac.cy/index.php/el/mouseia",
+  "file": "text/2337281c8bbb.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/photos/logo.png",
+   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/photos/m_morfi.jpg",
+   "https://lyk-pagkyprion-lef.schools.ac.cy/data/uploads/gallery-teleftaia-nea/2025-2026/final-wb-of-poster_vr_pourouleio-small.jpg"
+  ],
+  "links": [
+   "mailto:lyk-pagkyprion-lef@schools.ac.cy"
+  ],
+  "chars": 3665
+ },
+ "render:https://www.boccf.org/en-gb/homepage/museums-collections2/museum-of-the-history/": {
+  "url": "https://www.boccf.org/en-gb/homepage/museums-collections2/museum-of-the-history/",
+  "file": "text/3f14e4d3b97d.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.boccf.org/Assets/Content/Files/flags/en-GB.png",
+   "https://www.boccf.org/Assets/Content/Files/flags/el-GR.png",
+   "https://www.boccf.org/globalassets/boccf/logos/boccf-en-transpnew-300-x-80.png",
+   "https://www.boccf.org/globalassets/boccf/logos/boccf-red.png",
+   "https://www.boccf.org/globalassets/boccf/photos-museum/coins/nomismatiko1.jpg",
+   "https://www.boccf.org/globalassets/boccf/photos-museum/coins/nomismatiko2.jpg",
+   "https://www.boccf.org/globalassets/boccf/photos-museum/coins/nomismatiko3.jpg",
+   "https://www.boccf.org/util/LiveMonitor/Tracking/Index?contentId=99429&languageId=en&r=0.940040038534083&referrer="
+  ],
+  "links": [
+   "tel:+35722128157"
+  ],
+  "chars": 2404
+ },
+ "render:https://thalassamuseum.org.cy/": {
+  "url": "https://thalassamuseum.org.cy/",
+  "file": "text/f9c2f264c1e2.txt",
+  "rendered": true,
+  "status": 502,
+  "imgs": [],
   "links": [],
-  "chars": 777
+  "chars": 21
  },
- "render:https://cywatersports.com/protaras/": {
-  "url": "https://cywatersports.com/protaras/",
-  "file": "text/708ba2287ad7.txt",
+ "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument": {
+  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument",
+  "file": "text/eb79f86a7266.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.mcw.gov.cy/mcw/da/da.nsf/All/306F2D157B5C878FC225719900205580?OpenDocument\nCall log:\n  - navigating to \"https://www.mcw.gov.cy/mcw/da/da.ns"
+ },
+ "render:https://play4kidz.com.cy/en/": {
+  "url": "https://play4kidz.com.cy/en/",
+  "file": "text/e73811fb9e1b.txt",
   "rendered": true,
   "status": 200,
   "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/uploads/2016/12/watersports-marker.png",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4869!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=124498",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4870!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=126630",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4871!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=70521",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4869!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=102832",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4868!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=27870",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4871!3i3244!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=92187",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4870!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=104964",
-   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i13!2i4868!3i3243!4i256!2m1!1e1!2m3!1e2!6m1!3e5!3m12!2sen-US!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyCZnMepLa_UwpvLUohybSdxu1BIHAlkJbE&token=6204",
-   "https://maps.gstatic.com/mapfiles/transparent.png",
-   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/977467_520599837975157_5922200_o.jpg",
-   "https://cywatersports.com/wp-content/uploads/2021/09/wetwild.jpg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/10246399_580702268712470_2344016830764253118_n.jpg",
-   "https://cywatersports.com/wp-content/uploads/2021/09/Power-Watersports_31941_gallery_305.jpeg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/10408990_777141155693040_8098408199092637285_n.jpg",
-   "https://cywatersports.com/wp-content/uploads/2021/09/xs.jpg",
-   "https://cywatersports.com/wp-content/uploads/2021/09/IMG-0975185ab0cb0faa1b8b80d35e967ecf-V.jpg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/10502167_746151545443515_5746049143353204567_n.jpg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/cwsa-nophoto.jpg",
-   "https://cywatersports.com/wp-content/uploads/2016/12/13248474_627863677377362_6351068898459362188_o.jpg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
-  ],
-  "links": [],
-  "chars": 2179
- },
- "render:https://cywatersports.com/about/": {
-  "url": "https://cywatersports.com/about/",
-  "file": "text/f010b9b75a41.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://cywatersports.com/wp-content/uploads/2018/09/logo.png",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
-   "https://cywatersports.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg"
-  ],
-  "links": [],
-  "chars": 154
- },
- "render:https://mikewatersports.com/": {
-  "url": "https://mikewatersports.com/",
-  "file": "text/6441dc40a3ec.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://mikewatersports.com/storage/2026/04/Mike-Watersports-logo.png",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Export-2.1-1536x1536.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-3.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-13.jpg",
-   "https://mikewatersports.com/storage/2026/04/Gemini-Generated-Image-3-1-1536x1536.png",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Export-11-1536x1536.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-5-2-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-1-6-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-3-3-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-4-4-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-19-1-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-5-3-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/WhatsApp-Image-2026-04-17-at-06.57.12-4-768x810.jpeg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-9-2-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/07/Lumina-Studio-AI-Export-8-768x573.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-Export-12-1-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Lumina-Studio-AI-Export-2-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/06/Lumina-Studio-AI-Export-1-768x768.jpg",
-   "https://mikewatersports.com/storage/2026/04/Google-Gemini-Generated-Image-3.png",
-   "https://mikewatersports.com/storage/2026/04/Gemini-Generated-Image-19.png",
-   "https://lh3.googleusercontent.com/a/ACg8ocJg0V55-1LhdwMB7RyRXHkE9-3nVg-NYjab6-W3W1bsQrmrRA=s128-c0x00000000-cc-rp-mo-ba3",
-   "https://lh3.googleusercontent.com/a-/ALV-UjUlnivpdf4Aa480qRYmdU4RDqrxEJ6zyPPzpjSf3iBT3CqwneC0fA=s128-c0x00000000-cc-rp-mo-ba4"
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/0043-play4kids-copy-olg75nhk1jhy9qxzs0q1h63v2kjznxtqdtmwprh5hm.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/02/divider-02-free-img.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/playground-1-om0trz9bhwvgapbpf43voacc6nfazfq9u4dac4q6g0.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/ticket-om0ts075oqwqmbac9mii8s3ss1ao74u0690rteos9s.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/party-om0ts22u2ezb9j7lynbrdrmpyt1emj1guibqrylzxc.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/bistro-om0ts30o990ll568t5qdy9e6k6wru8576mz898klr4.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/muffin-om0trz9bhwvgapbpf43voacc6nfazfq9u4dac4q6g0.png",
+   "https://play4kidz.com.cy/wp-content/uploads/elementor/thumbs/child-om0ts14zvky0xx8z44x4t9v9df61etxqido9aone3k.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud1.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/05/ckoud4.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud2.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/05/cloud3.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/05/sun.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/02/divider-01-free-img.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2026/11/Picture1.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2025/03/Flyer-1.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2024/03/FLYER-1.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2022/11/Flyer-1.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2022/12/Flyer.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2022/11/Flyer.png",
+   "https://play4kidz.com.cy/wp-content/uploads/2020/02/0043-play4kids-copy.png",
+   "https://play4kidz.com.cy/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_GB.png",
+   "https://play4kidz.com.cy/wp-content/plugins/translatepress-multilingual/assets/images/flags/el.png"
   ],
   "links": [
-   "https://wa.me/+35799605833"
+   "mailto:info@play4kidz.com.cy"
   ],
-  "chars": 7421
- },
- "render:https://nissiwatersports.com/": {
-  "url": "https://nissiwatersports.com/",
-  "file": "text/e6a37389bd30.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://nissiwatersports.com/wp-content/uploads/logo.png",
-   "https://nissiwatersports.com/wp-content/uploads/play-btn.png",
-   "https://nissiwatersports.com/wp-content/uploads/logo_footer.png"
-  ],
-  "links": [
-   "mailto:info@nissiwatersports.com"
-  ],
-  "chars": 4831
- },
- "render:https://makronissoswatersports.com/": {
-  "url": "https://makronissoswatersports.com/",
-  "file": "text/e55a55b9d59a.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/parasailing-ayia-napa-makronissos-watersports_hp-blurb.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/jetski-ayia-napa-makronissos-watersports_hp-blurb.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/inflatables-ayia-napa-makronissos-watersports_hp-blurb.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/something-for-everyone-makronisssos-beach-ayia-napa.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/parasailing-ayia-napa-makronissos-watersports_06-1-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Coral-02-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Windsurf-Sunset-Distance-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/speedboat-boat-trip-ayia-napa-makronissos-watersports_01-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Sea-Floor-01-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/parasailing-ayia-napa-makronissos-watersports_16-1-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Coral-01-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Sea-Floor-02-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/parasailing-ayia-napa-makronissos-watersports_15-1-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/jetski-ayia-napa-makronissos-watersports_09-2-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/parasailing-ayia-napa-makronissos-watersports_18-1-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Shot-03-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/jetski-ayia-napa-makronissos-watersports_08-3-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Paragliding-Birds-Eye-View-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Shot-01-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Distance.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Jetty-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/sup-ayia-napa-makronissos-watersports_01-1-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/Makronissos-Shot-02-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2022/06/general-ayia-napa-makronissos-watersports_01-400x284.jpg",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/suzuki-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/obrien-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/waterbird-parasails-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/ho-sports-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/yamaha-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/martini-pedal-boats-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/iveco-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/ocean-kayak-logo.png",
-   "https://makronissoswatersports.com/cms/wp-content/uploads/2020/02/naish-logo.png"
-  ],
-  "links": [
-   "mailto:info@makronissoswatersports.com"
-  ],
-  "chars": 2834
- },
- "render:https://www.kappariswaterfun.com/": {
-  "url": "https://www.kappariswaterfun.com/",
-  "file": "text/fe150420ff12.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://kappariswaterfun.com/wp-content/uploads/2019/12/logo-kappariswaterfun_w.png",
-   "https://kappariswaterfun.com/wp-content/uploads/2020/10/family-boat-for-rent-protaras-1024x615.jpg",
-   "https://kappariswaterfun.com/wp-content/uploads/2026/05/karnic-premium-boat-front-1024x693.jpeg",
-   "https://kappariswaterfun.com/wp-content/uploads/2021/06/luxury-boat_s-1024x721.jpg",
-   "https://kappariswaterfun.com/wp-content/uploads/2026/03/safari-protaras-1024x559.jpg",
-   "https://kappariswaterfun.com/wp-content/uploads/2020/09/jetski.jpg",
-   "https://kappariswaterfun.com/wp-content/uploads/2021/06/stand-up-paddle_s.jpg",
-   "https://cdn.trustindex.io/assets/platform/Default/star/f.svg",
-   "https://cdn.trustindex.io/assets/platform/Trustindex/logo.svg",
-   "https://cdn.trustindex.io/assets/platform/Google/icon.svg",
-   "https://lh3.googleusercontent.com/a/ACg8ocLqHCa8BF6rbsWXpexyRdSd9wE6HET_y6Hm_L4Jx73TBtXCtg=w40-h40-c-rp-mo-br100",
-   "https://cdn.trustindex.io/assets/platform/Google/star/f.svg",
-   "https://lh3.googleusercontent.com/a-/ALV-UjWPDvCN3zNoYLq_TNQdC3ksI_o-IkUkj3pSFTRrXbKud-c-4xM=w40-h40-c-rp-mo-ba12-br100",
-   "https://lh3.googleusercontent.com/a-/ALV-UjWox8NxG32CyyIaEn8JZqbhe96E-cn4y5beCDkdEH9LgtP-G_Y=w40-h40-c-rp-mo-ba12-br100",
-   "https://lh3.googleusercontent.com/a-/ALV-UjXQfX2cqKZxFHatpzPsdPW-DGo3bh-rvYqHLcIhZGg20TuBYm_0=w40-h40-c-rp-mo-ba12-br100",
-   "https://lh3.googleusercontent.com/a-/ALV-UjUpxkL2dlYoOC5Qn4rOw7Dlg1UN4sl-g66_vN-URu55ea4Jg4tk=w40-h40-c-rp-mo-ba12-br100",
-   "https://lh3.googleusercontent.com/a-/ALV-UjWmSLZKIIr9UHlezYsSfO_OJhreMRJvWa55XxQKwg7jsy9wrgb_=w40-h40-c-rp-mo-ba12-br100",
-   "https://lh3.googleusercontent.com/a/ACg8ocLaWTqpKHSxjMF5OwWlRJodpx1J6IWivKEGMTHGQ4wfiXcn6g=w40-h40-c-rp-mo-br100",
-   "https://lh3.googleusercontent.com/a/ACg8ocL_fmnYY7qPZFRDtqv9qNxihCXQSU6sE63fpHGm0YHqjlq2fg=w40-h40-c-rp-mo-br100",
-   "https://lh3.googleusercontent.com/a/ACg8ocL2-56Fbq_2RuyU0iBFC4w_l4MBVVklWGP-kL_gyXfgUeRFsn9S=w40-h40-c-rp-mo-br100",
-   "https://lh3.googleusercontent.com/a/ACg8ocJtxX_V3JNBJeW6IV62qFZPVg6z2G9ZaFq4QfljtKpDxi7oww=w40-h40-c-rp-mo-br100",
-   "https://kappariswaterfun.com/wp-content/uploads/2024/11/LIGHT_LARGE_LOGO_KAYAK.png-1536x492.png"
-  ],
-  "links": [
-   "tel:+35799787539"
-  ],
-  "chars": 5236
- },
- "render:https://www.stephanoswatersports.com/": {
-  "url": "https://www.stephanoswatersports.com/",
-  "file": "text/27b08ae9d2ef.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.stephanoswatersports.com/wp-content/uploads/2023/02/stephanos-logo-322x100-1.webp",
-   "https://www.stephanoswatersports.com/wp-content/uploads/slider/cache/d7b8915872d0fa8922ff779cbd366bc2/Header_Slider_01.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/slider/cache/6f8727e57792769f0f4daf1ed52e582e/Header_Slider_02.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/slider/cache/11c55125d9a7609641f73582c000245b/Header_Slider_03.jpg",
-   "https://www.stephanoswatersports.com/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Widget/Shadow/ShadowImage/Assets/shadow/dark.png",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2023/02/BOOK-NOW.png",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/paragliding400x266.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/jetski400x266.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/speeboat-400x266-1.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/funrides400x266.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/waterski-frontpage-400x266-1.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/oxoon-frontpage-1.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/pedalboats-frontpage.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/kayaks-frontpage-1.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2020/02/sup-frontpage-1.jpg",
-   "https://www.stephanoswatersports.com/wp-content/uploads/2021/09/kitesurfing-protaras-stephanoswatersports-300x225-frontpage.webp",
-   "https://www.tripadvisor.com/img/cdsi/img2/branding/v2/Tripadvisor_lockup_horizontal_secondary_registered-11900-2.svg"
-  ],
-  "links": [
-   "mailto:stephanoswatersports@gmail.com",
-   "mailto:xswatersports@cytanet.com.cy",
-   "tel:+35799567375"
-  ],
-  "chars": 1918
- },
- "render:https://www.xswatersports.com/": {
-  "url": "https://www.xswatersports.com/",
-  "file": "text/65b2c7ebf530.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.xswatersports.com/assets/LOGO_board-BOS8tHPK.webp"
-  ],
-  "links": [
-   "https://wa.me/35799612229",
-   "tel:+35799612229",
-   "mailto:xswatersports@cytanet.com.cy",
-   "tel:0035799612229",
-   "tel:0035799567375",
-   "mailto:stephanoswatersports@gmail.com"
-  ],
-  "chars": 6343
- },
- "render:https://www.stavroswatersports.com/": {
-  "url": "https://www.stavroswatersports.com/",
-  "file": "text/d32165cf7f9c.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://stavroswatersports.com/wp-content/uploads/2023/02/logo_black1.png",
-   "https://beta.stavroswatersports.com/wp-content/uploads/2023/02/logo_black1.png",
-   "https://beta.stavroswatersports.com/wp-content/uploads/2023/04/DJI_0002-scaled.jpg",
-   "https://beta.stavroswatersports.com/wp-content/uploads/2023/03/080-scaled.jpg",
-   "https://beta.stavroswatersports.com/wp-content/uploads/2023/04/2016-Yamaha-FX-High-Output-EU-Pure-White-with-Azure-Blue-Action-003.jpg",
-   "https://beta.stavroswatersports.com/wp-content/uploads/2023/04/DJI_0006-scaled.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/2023/04/IMG_4140-570x570.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/2023/04/2-570x570.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/2023/04/098-570x570.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/360349192_670083508472186_764518774042198905_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/359724500_178860461845093_7947344097888180811_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/357901522_662577215314406_2775402658580866795_nfull.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/351050537_736755425116563_7768670890520995569_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/350350131_633250072194953_8530406347553380999_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/350282684_956253678984761_1653267193049477125_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/308715278_633708584922788_6931188680090850952_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/301949139_1410250036150575_7002178532766566343_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/198015565_1254010451685023_1288482009566051900_nfull.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/195861293_325505792471341_1295756587373111975_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/196912903_943302849755052_4609783118443120916_nfull.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/191746753_494594868410460_1369353127602924118_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/192169411_1968828993276013_7584784988008890615_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/192739941_529354004910517_6925133447377784353_nlow.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/190083783_849946739204264_918449933814612162_nfull.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/190235699_301535888135967_4391392544892059984_nfull.jpg",
-   "https://stavroswatersports.com/wp-content/uploads/sb-instagram-feed-images/191407631_1240559469726497_8033359882032047681_nfull.jpg"
-  ],
-  "links": [],
-  "chars": 4245
- },
- "render:https://www.figtreebaywatersports.com/": {
-  "url": "https://www.figtreebaywatersports.com/",
-  "file": "text/4d587fb4e749.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.figtreebaywatersports.com/\nCall log:\n  - navigating to \"https://www.figtreebaywatersports.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.greenbaywatersports.com/": {
-  "url": "https://www.greenbaywatersports.com/",
-  "file": "text/a5564cba008d.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.greenbaywatersports.com/\nCall log:\n  - navigating to \"https://www.greenbaywatersports.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.morewatersport.com/": {
-  "url": "https://www.morewatersport.com/",
-  "file": "text/a1cbdcde73e2.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-88b13356-ba0e-46c2-a6d0-ff0158519249.png?w=655&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-6d23ea07-5a60-42b5-a8ec-54b61022810b.png?w=905&e=webp&nll=true&cX=306&cY=0&cW=1308&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-b80853bc-9311-4d51-bae2-1d49340834ac.png?w=683&e=webp&nll=true&cX=305&cY=0&cW=1310&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-c4bdc315-8d41-455d-a2e2-d0ac6120ba90.png?w=478&e=webp&nll=true&cX=906&cY=920&cW=6001&cH=5972",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-1f0123cf-31ca-45b8-a8e3-4bf7a5a013f5.png?w=918&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-e427852a-962d-429f-8a51-718501f6b039.png?w=820&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-d570bda1-43f5-4889-8c54-3e6fd598de1a.png?w=3988&e=webp&nll=true&cX=7&cY=0&cW=28869&cH=3855",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-4e747670-6ece-4d17-b4b8-756314d6c156.png?w=713&e=webp&nll=true&cX=0&cY=1&cW=7806&cH=7805",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-663a5ab4-6205-468b-be82-92bb10d52948.png?w=3350&e=webp&nll=true&cX=0&cY=35&cW=28861&cH=3785",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-4a1c4e3d-2d7b-48cf-b1f9-4624b5b1c065.png?w=663&e=webp&nll=true&cX=0&cY=0&cW=7808&cH=7808",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-0dfc1483-e694-4d8b-a4d9-5bcfa654177b.jpg?w=1370&e=webp&cX=0&cY=15&cW=2048&cH=1334",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-539e232b-bcaf-4721-976b-8f6b5430f3c5.png?w=858&e=webp&nll=true&cX=0&cY=390&cW=7460&cH=7416",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-90aca29d-d672-4560-a58b-6055f32df096.png?w=818&e=webp&nll=true&cX=316&cY=0&cW=1308&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-5c43b451-0e23-45ad-af46-a9d7ccff16c8.png?w=820&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-406ca392-15ef-4381-9683-43966da7e8bf.png?w=820&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-3615117b-bfab-4cde-86a7-0b49ee139275.png?w=820&e=webp&nll=true&cX=304&cY=0&cW=1312&cH=1080",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-011be2a4-6605-4508-b69c-47a5a328f3d6.png?w=636&e=webp&nll=true&cX=155&cY=0&cW=7496&cH=7808",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-4376265f-f023-4c25-bdda-6ac16d509ab7.png?w=73&e=webp&nll=true&cX=0&cY=2&cW=100&cH=97",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5288874/image-aa4cf45b-6282-494b-b53b-c7bc72cf8cb1.png?w=60&e=webp&nll=true&cX=309&cY=437&cW=446&cH=465",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-2479a083-1f1f-454f-886b-5a70b6959e08.png?w=233&e=webp&nll=true&cX=781&cY=858&cW=6246&cH=6179",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-3c7f951f-6b32-457e-8602-9feb5f958e35.png?w=2560&e=webp&nll=true&cX=0&cY=1011&cW=28861&cH=1832",
-   "https://c-p.rmcdn.net/67965897465b9501e7859990/68683f4432e0cc125de0157c/RasterizedImage-dc2892cb-838a-4f85-83ce-030f9d5b201e.png",
-   "https://c-p.rmcdn.net/67965897465b9501e7859990/68683f4432e0cc125de0157c/RasterizedImage-0582df19-9461-4218-beb0-97c48e73896a.png",
-   "https://i-p.rmcdn.net/67965897465b9501e7859990/5665714/image-66216619-a628-4b41-ac1c-0602b4541383.png?w=163&e=webp&nll=true&cX=227&cY=1&cW=7353&cH=7805"
-  ],
-  "links": [
-   "mailto:more.parklane@gmail.com"
-  ],
-  "chars": 429
- },
- "render:https://crestwatersports.com/": {
-  "url": "https://crestwatersports.com/",
-  "file": "text/2ce00e773afa.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://crestwatersports.com/\nCall log:\n  - navigating to \"https://crestwatersports.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.westwatersports.com/": {
-  "url": "https://www.westwatersports.com/",
-  "file": "text/215df7981f52.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.westwatersports.com/\nCall log:\n  - navigating to \"https://www.westwatersports.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://seawolfwatersports.com/": {
-  "url": "https://seawolfwatersports.com/",
-  "file": "text/5fe8fbffc158.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/logo-seawolf-watersports-cyprus.png",
-   "https://seawolfwatersports.com/wp-content/uploads/2023/06/intro-seawolf.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2023/05/seawolf-cyprus-watersports-jetski.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2025/05/Sin-titulo-2-1.webp",
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/seawolf-cyprus-watersports-header-boat-and-rentals.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/seawolf-cyprus-watersports-header-windsurfing.jpg",
-   "https://seawolfwatersports.com/wp-content/themes/xtrm/assets/images/lazy.png",
-   "https://seawolfwatersports.com/wp-content/uploads/2025/07/376769232_18001028408031627_6797062527667704871_n.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/coach-seawolf.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/WhatsApp-Image-2025-07-05-at-17.14.42.jpeg",
-   "https://seawolfwatersports.com/wp-content/uploads/2020/04/2024_O_Brien_Banner_Makai-3588-scaled.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2026/06/QUALI-MSWC-TURKIYE-802-scaled-1.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2026/05/sambo-fun-day-2026.jpg",
-   "https://seawolfwatersports.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-28-at-11.10.23.jpeg",
-   "https://seawolfwatersports.com/wp-content/uploads/2026/04/QUALI-MSWC-TURKIYE-797-scaled-1.jpg",
-   "https://seawolfwatersports.com/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png"
-  ],
-  "links": [
-   "mailto:info@seawolfwatersports.com",
-   "tel:+35799999925",
-   "https://wa.me/35799999925?text=Good%day%20how%20we%20can%20help%20you?"
-  ],
-  "chars": 3148
- },
- "render:https://www.pafoswatersportsandboattrips.com/": {
-  "url": "https://www.pafoswatersportsandboattrips.com/",
-  "file": "text/5b4d8b703aaa.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.pafoswatersportsandboattrips.com/\nCall log:\n  - navigating to \"https://www.pafoswatersportsandboattrips.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://www.papaseasportscoralbay.com/": {
-  "url": "https://www.papaseasportscoralbay.com/",
-  "file": "text/d62eab2f56f6.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.papaseasportscoralbay.com/\nCall log:\n  - navigating to \"https://www.papaseasportscoralbay.com/\", waiting until \"networkidle\"\n"
- },
- "render:https://windsurfcitycyprus.com/": {
-  "url": "https://windsurfcitycyprus.com/",
-  "file": "text/73bc740bc0e3.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://windsurfcitycyprus.com/cdn/shop/files/logoHorizontal-WindsurfCity.svg?v=1744043749&width=160",
-   "https://windsurfcitycyprus.com/cdn/shop/files/wing_foil_cyprus_2.png?v=1747234060&width=1500",
-   "https://windsurfcitycyprus.com/cdn/shop/files/windsurf_wingfoil_center_cyprus.png?v=1747234204&width=1500",
-   "https://windsurfcitycyprus.com/cdn/shop/files/sunrise_sup_tour_larnaca_cyprus.png?v=1747236765&width=1500",
-   "https://windsurfcitycyprus.com/cdn/shop/files/windsurf-lessons-cyprus-CAROUSEL.jpg?v=1747055442",
-   "https://windsurfcitycyprus.com/cdn/shop/files/wing-foil-lessons-CAROUSEL.jpg?v=1747055462",
-   "https://windsurfcitycyprus.com/cdn/shop/files/eFoil_LESSONS-carousel.jpg?v=1747055478",
-   "https://windsurfcitycyprus.com/cdn/shop/files/catamaranlessonscypruslarnaca-CAROUSEL.jpg?v=1747055527",
-   "https://windsurfcitycyprus.com/cdn/shop/files/gift_voucher3.png?v=1745821047&width=750",
-   "https://windsurfcitycyprus.com/cdn/shop/articles/1000000432_f61481d0-ec13-4554-a7a8-7f827bd9f0ca.webp?v=1777313616",
-   "https://windsurfcitycyprus.com/cdn/shop/articles/DSC_0079_2_927e4b9d-8a07-47bf-84ac-ea62e6fd293d.jpg?v=1763738402&width=720",
-   "https://windsurfcitycyprus.com/cdn/shop/articles/DSC_2438_2_7a233b8d-d152-4733-b71f-82fbc609fb2b.jpg?v=1757144340&width=720",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/TripAdvisor-Logo-color.png?v=1746346816",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/Google_logo-color.webp?v=1746346982",
-   "https://windsurfcitycyprus.com/cdn/shop/files/VDWS-Logo1.png?v=1747562636&width=160",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/icon-facebook-color.png?v=1747435165",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/icon-ig-color.png?v=1747435248",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/icons8-youtube-color.png?v=1747435248",
-   "https://cdn.shopify.com/s/files/1/0876/2035/4378/files/icons-tripadvisor-color.png?v=1747435256",
-   "https://windsurfcitycyprus.com/Liquid%20error%20(sections/footer%20line%2092):%20invalid%20url%20input",
-   "https://5d43103688.nxcli.io/blog/wp-content/uploads/2023/08/whatsapp-logo-example.png"
-  ],
-  "links": [],
-  "chars": 4481
- },
- "render:https://mackenziebeachwatersports.com/": {
-  "url": "https://mackenziebeachwatersports.com/",
-  "file": "text/ae45c994f6b3.txt",
-  "rendered": true,
-  "status": 200,
-  "imgs": [
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_4_new-1536x861.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_1_new-1536x864.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_2_new-1536x864.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Hero_3_new-1536x864.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/Watersports_1.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_18-scaled.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_9.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_10-rotated.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_11-rotated.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_12.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_13.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_14.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_15.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_16.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_19.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_2.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_3.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_4.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_5.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_6.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_7.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2023/11/watersports_gallery_8.jpg",
-   "https://www.mackenziebeachwatersports.com/wp-content/uploads/2024/10/cyriciot-e1727896033133.png"
-  ],
-  "links": [
-   "tel:+357-97-867555"
-  ],
-  "chars": 2381
+  "chars": 1401
  }
 }
