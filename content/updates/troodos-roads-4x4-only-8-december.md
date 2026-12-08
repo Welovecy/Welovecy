@@ -1,6 +1,6 @@
 ---
-title: "Snow on Troodos: 15 mountain roads open to 4x4s only"
-summary: "After heavy snow overnight, police have limited 15 roads in the Troodos and Pitsilia mountains to four-wheel drives on Tuesday 8 December. More snow is forecast and tonight will be colder still."
+title: "Troodos roads reopen, except Prodromos to Troodos"
+summary: "Police reopened the Troodos mountain roads to all vehicles on Tuesday afternoon, 8 December. The road from Prodromos to Troodos is still for 4x4s or cars with snow chains only. Tonight will be colder still."
 status: warning
 warning: true
 category: travel
@@ -8,9 +8,15 @@ regions: [troodos]
 places: [troodos-square]
 who: "If you're driving into the mountains or staying in a hill village today or tomorrow morning."
 published: "2026-12-08T12:30:00+02:00"
-updated: "2026-12-08T12:30:00+02:00"
+updated: "2026-12-08T17:30:00+02:00"
 expires: "2026-12-09T12:00:00+02:00"
 sources:
+  - t: "Cyprus Police: newer update on the Troodos road network (update time 13:25)"
+    u: "https://www.cypruspolicenews.com/archives/63594"
+    date: "2026-12-08"
+  - t: "Sigmalive: Troodos roads open, Prodromos road with anti-skid chains"
+    u: "https://www.sigmalive.com/news/local/1340890/anoikti-oi-dromoi-pros-troodos-me-antiolisthitikes-alisides-o-dromos-prodromoy"
+    date: "2026-12-08"
   - t: "Cyprus Mail: mountain roads partially closed due to snowfall (Cyprus Police, list as of 6am)"
     u: "https://cyprus-mail.com/2026/12/08/mountain-roads-partially-closed-due-to-snowfall"
     date: "2026-12-08"
@@ -23,17 +29,20 @@ sources:
   - t: "Cyprus Mail: 'Tonight will be even colder', met office rep says (Department of Meteorology)"
     u: "https://cyprus-mail.com/2026/12/08/tonight-will-be-even-colder-met-office-rep-says"
     date: "2026-12-08"
+  - t: "Sigmalive: cold weather, temperatures to drop to -6°C (Department of Meteorology)"
+    u: "https://en.sigmalive.com/cold-weather-in-cyprus-temperatures-to-drop-to-6c/"
+    date: "2026-12-08"
 related:
   - t: "Weather across Cyprus"
     h: /weather
-caption: "Snow on Troodos ❄️ Police have limited 15 mountain roads to 4x4s this morning, including Platres to Troodos and Karvounas to Troodos. Tonight is colder still, around -6°C up high."
+caption: "Troodos update ❄️ Police have reopened the mountain roads to all cars. Only Prodromos to Troodos still needs a 4x4 or snow chains. Tonight is colder still, around -6°C up high."
 ---
-Heavy snow fell on Troodos overnight, and by dawn on Tuesday 8 December there were 22 cm on the highest peaks. Police have limited 15 mountain roads to four-wheel drives (list as of 6am).
+Police reopened the roads in the Troodos area to all vehicles on Tuesday 8 December (update at 13:25). One restriction stays: the road from Prodromos to Troodos is open only to four-wheel drives or cars fitted with snow chains.
 
-The roads are Platres to Troodos, Karvounas to Troodos, Kakopetria to Spilies, Kakopetria to Karvounas, Kakopetria to Agios Nikolaos, Agros to Alona, Palaichori to Papoutsa, Palaichori to Apliki, Apliki to Farmakas, Palaichori to Askas, Askas to Fterikoudi, Fterikoudi to Alona, Alona to Platanistasa, Farmakas to Odou and Apliki to Kambos.
+This morning, after heavy snow overnight, 15 mountain roads had been limited to 4x4s, including Platres to Troodos and Karvounas to Troodos. Those are open again.
 
-Police say other mountain roads may be slippery too and that conditions can change. More snow is forecast on high ground today and Wednesday, and the met office says tonight will be colder than last night, around -6°C in the mountains.
+Police ask drivers to keep to a safe, low speed and say conditions can change. The met office says tonight will be colder than last night, around -6°C in the mountains, with frost locally in lowland areas, so roads may be icy again by morning.
 
 ## What it means for you
 
-Without a 4x4, the roads up to Troodos Square from Platres and from Karvounas are off limits for now. If you're staying low, wait and check again before setting off. If you do go up, drive slowly, carry warm layers and water, and follow police instructions on the spot.
+You can drive up to Troodos Square from Platres or Karvounas in an ordinary car. Avoid the Prodromos road unless you have a 4x4 or chains. If you're heading up early tomorrow, check for a new police update first, drive slowly and carry warm layers.
