@@ -11,6 +11,7 @@ import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
 import { DirectBuses } from "@/components/DirectBuses";
+import { WsOnBeach } from "@/components/WsOnBeach";
 import { ContribPhotos } from "@/components/ContribCredit";
 import { BeachNotes } from "@/components/BeachNotes";
 import { slidesFor } from "@/lib/contributors";
@@ -96,6 +97,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
         {p.ll ? <DirectBuses ll={p.ll} name={p.name} /> : null}
         {beach ? <BeachNotes r={beach} area={d.name} /> : null}
         {beach ? <Facilities list={beach.fac ?? []} /> : null}
+        {beach ? <WsOnBeach id={beach.i} /> : null}
         {beach ? <InfoList rows={beachFacts(beach).filter(([l]) => l !== "Facilities" && l !== "Blue Flag" && l !== "Shore")} title="Good to know" /> : null}
         {p.offers?.length ? (
           <section className="doffers" aria-labelledby="h-offers">
