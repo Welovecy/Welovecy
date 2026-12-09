@@ -23,8 +23,7 @@ export default function Buses() {
   }));
   return (
     <div className="app-page">
-      <AppHead title="Buses" crumbs={[["Home", "/"], ["Buses"]]} />
-      <div className="wrap" style={{ marginTop: 8 }}><LangSwitch to="/el/buses" label="Ελληνικά" set="el" /></div>
+      <AppHead title="Buses" crumbs={[["Home", "/"], ["Buses"]]} action={<LangSwitch to="/el/buses" label="Ελληνικά" set="el" />} />
       <div className="wrap bus-wrap">
         <BusesNearMe />
 
@@ -66,10 +65,10 @@ export default function Buses() {
           </details>
         </section>
 
-        <section aria-labelledby="h-routes">
-          <h2 id="h-routes" className="sheet-h">Every route</h2>
-          <BusFinder routes={lite} areas={AREAS} />
-        </section>
+        <details className="dfold" id="routes">
+          <summary><span><b>Every route</b><small>{lite.length} routes: find one by number or place</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary>
+          <div className="dfold-in"><BusFinder routes={lite} areas={AREAS} /></div>
+        </details>
         <p className="hint">Routes from <a href={BUS.source.u} target="_blank" rel="noopener noreferrer">{BUS.source.t}</a>. Times change by season, so check the timetable before you travel.</p>
       </div>
     </div>

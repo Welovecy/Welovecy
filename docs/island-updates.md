@@ -56,6 +56,7 @@ caption: "Facebook post text, natural, no link (the share adds it), max one emoj
 2 to 4 sentences of practical advice.
 ```
 Copy rules: no em dashes, human tone, short headline, price never the lead, no AI phrasing.
+A warning headline leads with what is still closed or in force ("Prodromos to Troodos road: 4x4 or chains only"), never with what has reopened: it shows beside the word WARNING on every page. When everything has reopened, the status is resolved, not warning.
 
 ## Twice-daily research run (07:40 and 17:40 Cyprus time)
 1. `git pull` main. Read every live file in content/updates and every doc in the review page's `drafts` collection
