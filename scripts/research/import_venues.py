@@ -19,7 +19,8 @@ Strict on purpose. A row changes the site only where a source we fetched ourselv
   season   the months the venue says it opens, only when they are in the page's own text
   cuisine  only words that map to our own cuisine list, and only where we hold none
 Otherwise Tripadvisor, Google and directory hours are leads: reported, never imported.
-What Dami or an owner told us (data/work/venues_local.json) outranks an undated page; hours with "seen" there come from
+What Dami or an owner told us, or what we read on the venue's own dated Facebook or Instagram post in Dami's browser
+(data/work/venues_local.json, with "seen" naming the post), outranks an undated page; hours with "seen" there come from
 the venue's own dated post as Dami read it, and carry that as their label.
 Everything else is kept in data/work/venues_held.json with the reason, and listed in data/work/venues_report.md.
 Never touches a populated field: the merge in src/lib/data.ts only fills blanks.
@@ -211,10 +212,13 @@ for key in order:
         elif rng: got["season"] = f"Open {rng.group(1).capitalize()} to {rng.group(2).capitalize()}"
         else: why.append("closure held: the words are not on the venue's own page as we read it")
     # what Dami or the owner told us outranks a page with no date on it
+    if loc.get("winter") == "open" and loc.get("seen"):
+        # the venue's own dated posts this winter, read by us: as good as a guide for that one place
+        got["winter"] = {"open": True, "t": f"Open. {loc['seen']}"}
     if loc.get("winter") == "closed":
         got.pop("hrs", None)
-        got["season"] = "Closed for the winter" + (f". Opens again in {loc['reopens']}" if loc.get("reopens") else "")
-        got["label"] = f"checked by We Love Cyprus, {DAY(loc['sd'])}"
+        got["season"] = loc.get("text") or ("Closed for the winter" + (f". Opens again in {loc['reopens']}" if loc.get("reopens") else ""))
+        got["label"] = loc.get("seen") or f"checked by We Love Cyprus, {DAY(loc['sd'])}"
         got["winter"] = {"open": False, "t": got["season"]}; got.pop("wsrc", None)
         why[:] = [w for w in why if not w.startswith("hours")]
     if loc.get("pause") and got.get("hrs"):

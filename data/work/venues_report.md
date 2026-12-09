@@ -2,7 +2,7 @@
 
 From P1_venues_batch_01.csv, WLC_venue_winter_master.csv: 89 rows.
 
-On the site: 39 own pages linked, 15 with opening hours, 35 listed open this winter, 6 closed for the winter, 1 with a season, 2 with a cuisine. Held with a reason: 41. No record of ours: 1.
+On the site: 39 own pages linked, 15 with opening hours, 36 listed open this winter, 10 closed for the winter, 1 with a season, 2 with a cuisine. Held with a reason: 41. No record of ours: 1.
 
 ## Our records
 
@@ -18,14 +18,14 @@ On the site: 39 own pages linked, 15 with opening hours, 35 listed open this win
 - **cy-00146 Bella Italia Snack Bar**: nothing imported. Held: official listing only, no own page
 - **cy-00180 Pizza Hut Snack Bar**: nothing imported. Held: official listing only, no own page
 - **cy-00261 Pizza Hut**: link (pizzahut.com.cy, matched by name). Held: hours held: the note flags it (takeaway); register phone or address differs from the venue's page: Takeaway hours only; not dine-in
-- **cy-00253 Odin Restaurant**: link (odin.cy, matched by name)
+- **cy-00253 Odin Restaurant**: link (odin.cy, matched by name), Closed for the winter since 2 November. Back next season, in 2027
 - **cy-00196 Abacus Restaurant**: link (abacuslounge.com, matched by phone). Held: cuisine not used: 'international' is not in our list
 - **cy-00149 Burger King Ayia Napa**: link (burgerking.com.cy, matched by name)
 - **cy-00209 Clarabel Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00218 Fiji Polynesian Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00217 Farmers Tavern**: nothing imported. Held: directory lead only, no own page
 - **cy-00215 Erofili Restaurant - Bar**: link (erofilicy.com, matched by phone)
-- **cy-00240 Los Banditos Mexican Restaurant**: nothing imported. Held: the page names neither the venue nor its register phone; shares its pin with cy-00241 (Los Mexicanos Mexican Restaurant): possible duplicate, for Dami
+- **cy-00240 Los Banditos Mexican Restaurant**: Closed for the winter since 31 October. Held: the page names neither the venue nor its register phone; shares its pin with cy-00241 (Los Mexicanos Mexican Restaurant): possible duplicate, for Dami
 - **cy-00476 Inamo Restaurant**: link (inamoasian.cy, matched by phone), Closed for the winter
 - **cy-00223 Hard Rock Cafe Ayia Napa**: link (cafe.hardrock.com, matched by phone)
 - **cy-00226 Jello Cafe Restaurant**: link (jello-rest.com, matched by phone), hours: Daily 09:00 to 01:00
@@ -48,14 +48,14 @@ On the site: 39 own pages linked, 15 with opening hours, 35 listed open this win
 - **cy-00442 Second Cup Protaras**: link (mysecondcup.com, matched by name), open this winter (municipal guide)
 - **cy-00471 Ghetto Cocktail Restaurant**: link (ghettococktailbar.com, matched by name), Closed for the winter. Opening the first week of April
 - **cy-00496 Magic Dancing Waters Restaurant**: link (magicdancingwaters.com, matched by name), No dinner or buffet this season. The bar stays open. Held: register phone or address differs from the venue's page: Restaurant and buffet unavailable this season; bar service 19:00-22:00 on show evenings, not restaurant hours
-- **cy-00241 Los Mexicanos Mexican Restaurant**: nothing imported. Held: directory lead only, no own page; shares its pin with cy-00240 (Los Banditos Mexican Restaurant): possible duplicate, for Dami; register phone or address differs from the venue's page: Directory links https://www.facebook.com/losmexicanosmexican (direct access blocked); phone +357 99473570 differs from register; opening from 16:00 is lead only.
+- **cy-00241 Los Mexicanos Mexican Restaurant**: Closed for the season. Held: directory lead only, no own page; shares its pin with cy-00240 (Los Banditos Mexican Restaurant): possible duplicate, for Dami; register phone or address differs from the venue's page: Directory links https://www.facebook.com/losmexicanosmexican (direct access blocked); phone +357 99473570 differs from register; opening from 16:00 is lead only.
 - **cy-00176 Nosh Snack Bar**: nothing imported. Held: directory lead only, no own page
 - **cy-00210 Davinci Napiana Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00245 Marquis de Napa Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00174 Napa Star Cafeteria**: nothing imported. Held: official listing only, no own page
 - **cy-00198 Al Ritrovo Italian Touch Restaurant & Bar**: nothing imported. Held: directory lead only, no own page; register phone or address differs from the venue's page: Mirrored July 2026 posts match phone
 - **cy-00193 To Karamelomeno Kremmidi**: nothing imported. Held: directory lead only, no own page
-- **cy-00189 T. M. C. M ( Tommy's ) Snack Bar - Pub**: nothing imported. Held: directory lead only, no own page
+- **cy-00189 T. M. C. M ( Tommy's ) Snack Bar - Pub**: Temporarily closed. Held: directory lead only, no own page
 - **cy-00202 Ayiannapitika Restaurant**: nothing imported. Held: official listing only, no own page
 - **cy-00284 Tony's Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00491 La Cultura Del Gusto - Wasabi Japanese & Mediterranean**: link (culturadegusto.com, matched by phone), open this winter (municipal guide), hours: Tripadvisor lists daily 18:00 to 23:00. Call to check

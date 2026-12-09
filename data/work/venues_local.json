@@ -83,5 +83,39 @@
   },
   "by": "Dami, from the venue's own holiday notice (Ayia Napa 7 to 25 Dec, Kapparis 7 to 23 Dec)",
   "sd": "2026-12-09"
+ },
+ "cy-00253": {
+  "winter": "closed",
+  "text": "Closed for the winter since 2 November. Back next season, in 2027",
+  "seen": "its Instagram, 1 November",
+  "by": "Claude, @odinrestaurant post of 1 Nov 2026",
+  "sd": "2026-12-09"
+ },
+ "cy-00240": {
+  "winter": "closed",
+  "text": "Closed for the winter since 31 October",
+  "seen": "its Instagram, 25 October",
+  "by": "Claude, @losbandidosayianapa post of 25 Oct 2026",
+  "sd": "2026-12-09"
+ },
+ "cy-00241": {
+  "winter": "closed",
+  "text": "Closed for the season",
+  "seen": "its Facebook page, read 9 December",
+  "by": "Claude, facebook.com/losmexicanosmexican: 'Temporarily closed' and 'That's a wrap for the season!'",
+  "sd": "2026-12-09"
+ },
+ "cy-00189": {
+  "winter": "closed",
+  "text": "Temporarily closed",
+  "seen": "its Facebook page, read 9 December",
+  "by": "Claude, Tommys pub Facebook page label",
+  "sd": "2026-12-09"
+ },
+ "cy-00223": {
+  "winter": "open",
+  "seen": "Posting from the restaurant this winter (its Instagram, 29 November and 2 December).",
+  "by": "Claude, @hardrockcafeayianapa posts of 29 Nov, 2 Dec and 5 Dec 2026",
+  "sd": "2026-12-09"
  }
 }

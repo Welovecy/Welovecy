@@ -66,10 +66,13 @@ describe("what we were told on 9 December", () => {
 
 describe("this winter", () => {
   const state = (id: string, iso: string) => { const h = parseHours(getBusiness(id)!.hrs!); return h ? openState(h, new Date(iso))?.open ?? false : false; };
-  it("open this winter comes only from the municipality's guide, and only for its own area", () => {
+  it("open this winter comes from the municipality's guide for its own area, or from the venue's own dated posts", () => {
     const open = Object.entries(venues).filter(([, v]) => v.winter?.open);
     expect(open.length).toBeGreaterThanOrEqual(15);
-    for (const [id, v] of open) { expect(getBusiness(id)!.d, id).toBe("protaras"); expect(v.winter!.t, id).toContain("Paralimni-Deryneia Municipality"); }
+    for (const [id, v] of open) {
+      if (/Municipality/.test(v.winter!.t)) expect(getBusiness(id)!.d, id).toBe("protaras");
+      else expect(v.winter!.t, id).toMatch(/its (Instagram|Facebook)/); // or the venue's own dated posts
+    }
     for (const id of ["cy-00319", "cy-00348", "cy-00563"]) expect(getBusiness(id)!.winter?.open, id).toBe(true);
   });
   it("a place closed for the winter never carries hours, is never read as open, and leaves Tonight", () => {
@@ -99,7 +102,7 @@ describe("the winter guide's places", () => {
   it("every name on the municipality's list is on the site but one we could not place", () => {
     const listed = Object.entries(venues).filter(([, v]) => v.winter?.open).map(([id]) => getBusiness(id)!);
     expect(listed.filter((b) => b.g === "hotel" || b.g === "apart").length).toBe(3);
-    expect(listed.length).toBe(35); // 34 names less Mandali, with Kypriakon and Caffè Nero on one record, plus 3 hotels
+    expect(listed.filter((b) => b.d === "protaras").length).toBe(35); // 34 names less Mandali, with Kypriakon and Caffè Nero on one record, plus 3 hotels
   });
   it("Tripadvisor's hours say whose they are, ask for a call, and never read as open", () => {
     const ta = Object.keys(venues).map((id) => getBusiness(id)!).filter((b) => /Tripadvisor/.test(b.hrs ?? ""));
@@ -120,5 +123,17 @@ describe("checked by Dami on 9 December", () => {
     if (new Date().toISOString().slice(0, 10) > "2026-12-23") return;
     expect(getBusiness("wlc-0063")!.hrs).toMatch(/^Closed for holidays from 7 December to 23 December 2026/);
     expect(state("wlc-0063", "2026-12-10T12:00:00Z")).toBe(false);
+  });
+});
+
+describe("read from the venues' own pages in Ayia Napa, 9 December", () => {
+  it("four are closed and say whose word it is; Hard Rock Cafe is open", () => {
+    for (const id of ["cy-00253", "cy-00240", "cy-00241", "cy-00189"]) {
+      const b = getBusiness(id)!;
+      expect(b.winter?.open, id).toBe(false);
+      expect(b.hrs, id).toMatch(/\(its (Instagram|Facebook)/);
+      expect(shutNow(b.hrs, b.winter, "2026-12-10"), id).toBe(true);
+    }
+    expect(getBusiness("cy-00223")!.winter).toEqual({ open: true, t: expect.stringContaining("its Instagram") });
   });
 });

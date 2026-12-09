@@ -397,6 +397,12 @@
    "w": "https://odin.cy/",
    "wt": "website",
    "by": "name",
+   "season": "Closed for the winter since 2 November. Back next season, in 2027",
+   "label": "its Instagram, 1 November",
+   "winter": {
+    "open": false,
+    "t": "Closed for the winter since 2 November. Back next season, in 2027"
+   },
    "src": {
     "t": "Odin Restaurant: own website",
     "u": "https://odin.cy/contact/"
@@ -433,6 +439,15 @@
    },
    "sd": "2026-12-09"
   },
+  "cy-00240": {
+   "season": "Closed for the winter since 31 October",
+   "label": "its Instagram, 25 October",
+   "winter": {
+    "open": false,
+    "t": "Closed for the winter since 31 October"
+   },
+   "sd": "2026-12-09"
+  },
   "cy-00476": {
    "w": "https://inamoasian.cy/",
    "wt": "website",
@@ -453,6 +468,10 @@
    "w": "https://cafe.hardrock.com/ayia-napa/",
    "wt": "website",
    "by": "phone",
+   "winter": {
+    "open": true,
+    "t": "Open. Posting from the restaurant this winter (its Instagram, 29 November and 2 December)."
+   },
    "src": {
     "t": "Hard Rock Cafe Ayia Napa: own website",
     "u": "https://cafe.hardrock.com/ayia-napa/"
@@ -636,6 +655,24 @@
    "src": {
     "t": "Magic Dancing Waters Restaurant: own website",
     "u": "https://www.magicdancingwaters.com/bar-restaurant"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00241": {
+   "season": "Closed for the season",
+   "label": "its Facebook page, read 9 December",
+   "winter": {
+    "open": false,
+    "t": "Closed for the season"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00189": {
+   "season": "Temporarily closed",
+   "label": "its Facebook page, read 9 December",
+   "winter": {
+    "open": false,
+    "t": "Temporarily closed"
    },
    "sd": "2026-12-09"
   },
