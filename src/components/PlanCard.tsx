@@ -51,7 +51,7 @@ export function PlanCard({ where }: { where: string }) {
   const names = out?.plan.stops.map((p) => p.n) ?? [];
   const title = names.length === 1 ? names[0] : names.length === 2 ? `${names[0]}, then ${names[1]}` : names.length === 3 ? `${names[0]}, ${names[1]} and ${names[2]}` : "";
   return (
-    <section className="pc" aria-labelledby="h-pc">
+    <section className={`pc${ready && night && from ? " is-night" : ""}`} aria-labelledby="h-pc">
       <p className="pc-eye">{night ? "What shall we do tonight?" : "What shall we do today?"}</p>
       {!ready || (from && !all) ? <div className="pc-ghost" aria-busy="true"><span /><span /></div>
         : !from ? (

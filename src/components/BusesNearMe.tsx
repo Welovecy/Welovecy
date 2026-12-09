@@ -55,7 +55,7 @@ export function BusesNearMe() {
         </div>
       </div>
 
-      {st.s === "idle" ? <p className="bnm-msg">See the closest stops, which way their buses go and when the next ones leave. Worked out on your phone; your location isn&apos;t sent or stored.</p>
+      {st.s === "idle" ? <p className="bnm-msg">Your closest stops and their next buses. Worked out on your phone, never sent or stored.</p>
         : st.s === "busy" ? <div className="bnm-ghost" aria-busy="true"><span /><span /><span /></div>
         : st.s === "off" ? <p className="bnm-msg">Location is off for this site. Turn it on in your browser settings, or {base ? "use Near my hotel" : <Link href="/around">pick where you&apos;re staying</Link>}.</p>
         : st.s === "none" ? <p className="bnm-msg">No bus stop with departures within a 15-minute walk. Try a taxi, or <Link href="/search">search for a place</Link> to start from.</p>
