@@ -17,7 +17,7 @@
    "to": "2026-12-25",
    "why": "holidays"
   },
-  "by": "Dami",
+  "by": "Dami, from the venue's own holiday notice (Ayia Napa 7 to 25 Dec, Kapparis 7 to 23 Dec)",
   "sd": "2026-12-09"
  },
  "cy-00252": {
@@ -49,6 +49,39 @@
  },
  "cy-00523": {
   "hold_hours": "its own page gives two different daily hours (12:00 to 22:00 and 10:00 to 21:00)",
+  "sd": "2026-12-09"
+ },
+ "wlc-0057": {
+  "hours": {
+   "mon": "08:30-17:00",
+   "tue": "08:30-17:00",
+   "wed": "08:30-17:00",
+   "thu": "08:30-17:00",
+   "fri": "08:30-17:00",
+   "sat": "08:30-18:00",
+   "sun": "08:30-18:00"
+  },
+  "seen": "its Instagram, 25 November, checked by We Love Cyprus",
+  "by": "Dami, from the venue's own Instagram post of 25 Nov 2026 (@matu.allday)",
+  "sd": "2026-12-09"
+ },
+ "wlc-0063": {
+  "page": "https://sesoula-kalamaki.com/",
+  "hours": {
+   "mon": "13:00-21:30",
+   "tue": "13:00-21:30",
+   "wed": "13:00-21:30",
+   "thu": "13:00-21:30",
+   "fri": "13:00-21:30",
+   "sat": "13:00-21:30",
+   "sun": "13:00-21:30"
+  },
+  "pause": {
+   "from": "2026-12-07",
+   "to": "2026-12-23",
+   "why": "holidays"
+  },
+  "by": "Dami, from the venue's own holiday notice (Ayia Napa 7 to 25 Dec, Kapparis 7 to 23 Dec)",
   "sd": "2026-12-09"
  }
 }

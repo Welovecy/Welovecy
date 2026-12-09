@@ -19,7 +19,8 @@ Strict on purpose. A row changes the site only where a source we fetched ourselv
   season   the months the venue says it opens, only when they are in the page's own text
   cuisine  only words that map to our own cuisine list, and only where we hold none
 Otherwise Tripadvisor, Google and directory hours are leads: reported, never imported.
-What Dami or an owner told us (data/work/venues_local.json) outranks an undated page.
+What Dami or an owner told us (data/work/venues_local.json) outranks an undated page; hours with "seen" there come from
+the venue's own dated post as Dami read it, and carry that as their label.
 Everything else is kept in data/work/venues_held.json with the reason, and listed in data/work/venues_report.md.
 Never touches a populated field: the merge in src/lib/data.ts only fills blanks.
 Writes the "venues" section of data/research.json.
@@ -176,7 +177,10 @@ for key in order:
     h = loc.get("hours") or {d: r[f"hours_{d}"].strip() for d in DAYS}
     yes = i in OK or bool(loc.get("pause")) or listed
     if any(h.values()) and not stay:
-        if "w" not in got: why.append("hours not used: the venue's page is not confirmed")
+        if loc.get("hours") and loc.get("seen"):
+            # hours Dami or the owner read off the venue's own dated post and passed on: no page of ours to check them against
+            got["hrs"] = hours_text(h); got["label"] = loc["seen"]
+        elif "w" not in got: why.append("hours not used: the venue's page is not confirmed")
         elif not all(h.values()): why.append("hours not used: not all seven days given")
         elif loc.get("hold_hours"): why.append("hours held: " + loc["hold_hours"])
         elif HOLD.search(note) and not loc.get("hours"): why.append(f"hours held: the note flags it ({HOLD.search(note).group(0).lower()})")

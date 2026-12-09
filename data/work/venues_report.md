@@ -2,7 +2,7 @@
 
 From P1_venues_batch_01.csv, WLC_venue_winter_master.csv: 89 rows.
 
-On the site: 38 own pages linked, 13 with opening hours, 35 listed open this winter, 6 closed for the winter, 1 with a season, 2 with a cuisine. Held with a reason: 42. No record of ours: 1.
+On the site: 39 own pages linked, 15 with opening hours, 35 listed open this winter, 6 closed for the winter, 1 with a season, 2 with a cuisine. Held with a reason: 41. No record of ours: 1.
 
 ## Our records
 
@@ -76,14 +76,14 @@ On the site: 38 own pages linked, 13 with opening hours, 35 listed open this win
 - **wlc-0056 Magazaki**: link (magazakitavern.com.cy, matched by phone), open this winter (municipal guide), hours: Daily 12:00 to 23:00
 - **cy-00431 Malmia Cafe**: open this winter (municipal guide)
 - **cy-00497 Mambo's Bar & Restaurant**: open this winter (municipal guide)
-- **wlc-0057 Matu All Day Concept**: open this winter (municipal guide). Held: Tripadvisor hours not used (Daily 08:00-01:00): claimed; conflicting prior sources
+- **wlc-0057 Matu All Day Concept**: open this winter (municipal guide), hours: Monday to Friday 08:30 to 17:00, Saturday to Sunday 08:30 to 18:00
 - **cy-00502 Mojito Bar & Grill Restaurant** (the guide calls it Mojito Bar & Grill): link (mojitocyprus.com, matched by name), open this winter (municipal guide), hours: Monday to Wednesday closed, Thursday to Saturday 18:00 to 22:00, Sunday 12:30 to 15:30 and 18:00 to 21:30
 - **cy-00439 Pig & Whistle Snack Bar** (the guide calls it Pig N’ Whistle Pub): link (pignwhistle.com.cy, matched by name), open this winter (municipal guide). Held: hours held: the times are not in the page's own text
 - **cy-00515 Pinch Restaurant** (the guide calls it Pinch): open this winter (municipal guide)
 - **cy-00521 Polyxenia Isaak Restaurant - Cafe - Bar** (the guide calls it Polyxenia Isaak): link (polyxenia.com, matched by phone), open this winter (municipal guide)
 - **cy-00523 Poseidonio Restaurant**: link (poseidoniorestaurantprotaras.com, matched by phone), open this winter (municipal guide). Held: hours held: its own page gives two different daily hours (12:00 to 22:00 and 10:00 to 21:00)
 - **cy-00531 Sashiko Asian Fusion Restaurant** (the guide calls it Sashiko Asian Fusion): open this winter (municipal guide)
-- **wlc-0063 Sesoula Kalamaki, Kapparis** (the guide calls it Sesoula Kalamaki): open this winter (municipal guide)
+- **wlc-0063 Sesoula Kalamaki, Kapparis** (the guide calls it Sesoula Kalamaki): link (sesoula-kalamaki.com, matched by phone), open this winter (municipal guide), hours: Daily 13:00 to 21:30, Closed for holidays from 7 December to 23 December 2026. Other days daily 13:00 to 21:30
 - **wlc-0058 Starbucks** (the guide calls it Starbucks (Protaras)): open this winter (municipal guide)
 - **wlc-0059 The Players Room & Lounge**: open this winter (municipal guide)
 - **wlc-0060 To Nissiotiko Tavern**: open this winter (municipal guide). Held: Tripadvisor hours not used (Daily 12:00-11:00 (as listed)): unclaimed; anomalous closing time, do not use
@@ -101,4 +101,5 @@ On the site: 38 own pages linked, 13 with opening hours, 35 listed open this win
 
 ## Leads only, never imported
 
+- wlc-0057 Matu All Day Concept: Tripadvisor says Daily 08:00-01:00 (Claimed; conflicting prior sources)
 - cy-00502 Mojito Bar & Grill Restaurant: Tripadvisor says Mon closed; Tue-Sun 18:00-22:00 (Claimed; differs from prior own-page hours)

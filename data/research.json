@@ -912,6 +912,8 @@
     "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
+   "hrs": "Monday to Friday 08:30 to 17:00, Saturday to Sunday 08:30 to 18:00",
+   "label": "its Instagram, 25 November, checked by We Love Cyprus",
    "sd": "2026-12-09"
   },
   "cy-00502": {
@@ -1015,6 +1017,9 @@
    "sd": "2026-12-09"
   },
   "wlc-0063": {
+   "w": "https://sesoula-kalamaki.com/",
+   "wt": "website",
+   "by": "phone",
    "winter": {
     "open": true,
     "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
@@ -1023,7 +1028,17 @@
     "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
+   "hrs": "Daily 13:00 to 21:30",
+   "pause": {
+    "to": "2026-12-23",
+    "t": "Closed for holidays from 7 December to 23 December 2026. Other days daily 13:00 to 21:30",
+    "label": "checked by We Love Cyprus, 9 December"
+   },
    "as": "Sesoula Kalamaki",
+   "src": {
+    "t": "Sesoula Kalamaki, Kapparis: own website",
+    "u": "https://sesoula-kalamaki.com/"
+   },
    "sd": "2026-12-09"
   },
   "wlc-0058": {

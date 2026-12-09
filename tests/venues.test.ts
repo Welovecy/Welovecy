@@ -107,3 +107,18 @@ describe("the winter guide's places", () => {
     for (const b of ta) { expect(b.hrs, b.i).toMatch(/^Tripadvisor lists .+\. Call to check \(Tripadvisor, \d+ December\)$/); expect(parseHours(b.hrs!), b.i).toBeNull(); expect(b.winter?.open, b.i).toBe(true); }
   });
 });
+
+describe("checked by Dami on 9 December", () => {
+  const state = (id: string, iso: string) => { const h = parseHours(getBusiness(id)!.hrs!); return h ? openState(h, new Date(iso))?.open ?? false : false; };
+  it("Matu keeps its winter hours: open in the morning, shut by evening, an hour later at weekends", () => {
+    expect(getBusiness("wlc-0057")!.hrs).toContain("its Instagram, 25 November");
+    expect(state("wlc-0057", "2026-12-10T08:00:00Z")).toBe(true);
+    expect(state("wlc-0057", "2026-12-10T15:30:00Z")).toBe(false); // Thursday 17:30 in Cyprus
+    expect(state("wlc-0057", "2026-12-12T15:30:00Z")).toBe(true); // Saturday 17:30
+  });
+  it("Sesoula Kalamaki in Kapparis is on holiday until the 23rd", () => {
+    if (new Date().toISOString().slice(0, 10) > "2026-12-23") return;
+    expect(getBusiness("wlc-0063")!.hrs).toMatch(/^Closed for holidays from 7 December to 23 December 2026/);
+    expect(state("wlc-0063", "2026-12-10T12:00:00Z")).toBe(false);
+  });
+});
