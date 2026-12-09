@@ -20,5 +20,459 @@
    "efc618e126cd-13.jpg"
   ],
   "chars": 13
+ },
+ "render:https://www.pizzahut.com.cy/stores": {
+  "url": "https://www.pizzahut.com.cy/stores",
+  "file": "text/0878f703e0ff.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://www.pizzahut.com.cy/admin/files/13134.png",
+   "https://www.pizzahut.com.cy/dist/images/eye-show.svg",
+   "https://www.pizzahut.com.cy/dist/images/fail-password.png",
+   "https://www.pizzahut.com.cy/stores",
+   "https://www.pizzahut.com.cy/dist/images/shopping-bag.svg",
+   "https://www.pizzahut.com.cy/dist/images/loader-dark.svg",
+   "https://www.pizzahut.com.cy/dist/images/dropdown.svg",
+   "https://www.pizzahut.com.cy/dist/images/mappin.svg",
+   "https://www.pizzahut.com.cy/admin/files/thumbs/thumb_13167.png",
+   "https://www.pizzahut.com.cy/admin/files/thumbs/thumb_13166.png",
+   "https://www.pizzahut.com.cy/admin/files/thumbs/thumb_13168.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i151!3i101!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=27569",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i150!3i101!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=9008",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i150!3i100!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=7587",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i150!3i102!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=10429",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i151!3i100!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=26148",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i151!3i102!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=28990",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i151!3i103!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=30411",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i150!3i103!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=11850",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i152!3i99!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=59080",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i152!3i101!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=46130",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i152!3i102!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=47551",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i152!3i103!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=48972",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i150!3i99!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=127361",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i151!3i99!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=27685",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i8!2i152!3i100!4i256!2m3!1e0!2sm!3i806573290!3m18!2sen!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHAudjpvZmYscy50OjR8cy5lOmwuaXxwLnY6b2Zm!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyBYousYOQ4vuf7klsNRduhpKzx7S6nWfrY&token=44709",
+   "https://www.pizzahut.com.cy/admin/files/12377.svg",
+   "https://www.pizzahut.com.cy/admin/files/12378.svg",
+   "https://www.pizzahut.com.cy/admin/files/12624.svg",
+   "https://www.pizzahut.com.cy/admin/files/12379.svg",
+   "https://www.pizzahut.com.cy/admin/files/12653.svg",
+   "https://www.pizzahut.com.cy/dist/images/powered-by-fimble.svg"
+  ],
+  "links": [
+   "tel:77777777"
+  ],
+  "chars": 4107
+ },
+ "render:https://ilboccondivinocy.com/": {
+  "url": "https://ilboccondivinocy.com/",
+  "file": "text/0445aeb40553.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://ilboccondivinocy.com/wp-content/uploads/2025/03/cropped-images-removebg-preview-1-120x94.png",
+   "https://ilboccondivinocy.com/wp-content/uploads/bb-plugin/cache/2021-06-27-landscape-835094f928c38bc61678c83e1da8e3a2-b8v67w415tl0.jpg",
+   "https://ilboccondivinocy.com/wp-content/uploads/2024/06/2023-07-03.jpg",
+   "https://ilboccondivinocy.com/wp-content/uploads/2024/06/IMG-20230519-WA0003-1-768x771.jpg",
+   "https://cdn.trustindex.io/assets/platform/Tripadvisor/star/f.svg",
+   "https://cdn.trustindex.io/assets/platform/Tripadvisor/star/h.svg",
+   "https://cdn.trustindex.io/assets/platform/Tripadvisor/logo.svg",
+   "https://cdn.trustindex.io/assets/platform/Tripadvisor/icon.svg",
+   "https://media-cdn.tripadvisor.com/media/photo-m/1280/2c/9e/17/42/caption.jpg",
+   "https://media-cdn.tripadvisor.com/media/photo-o/1a/f6/ea/2e/default-avatar-2020-67.jpg",
+   "https://cdn.trustindex.io/assets/platform/Tripadvisor/star/e.svg",
+   "https://media-cdn.tripadvisor.com/media/photo-o/1a/f6/e8/5b/default-avatar-2020-61.jpg",
+   "https://media-cdn.tripadvisor.com/media/photo-o/0b/30/c6/23/marta-c.jpg",
+   "https://media-cdn.tripadvisor.com/media/photo-o/1a/f6/e6/ea/default-avatar-2020-54.jpg",
+   "https://media-cdn.tripadvisor.com/media/photo-o/05/d6/ea/f4/raymond9858.jpg",
+   "https://ilboccondivinocy.com/wp-content/uploads/2024/06/images-removebg-preview-2.png"
+  ],
+  "links": [
+   "tel:+35799972277"
+  ],
+  "chars": 5476
+ },
+ "render:https://liquidcafebar.com/": {
+  "url": "https://liquidcafebar.com/",
+  "file": "text/d399e9113fa9.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/Liquid-1.png",
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/DSC_8094.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2014/06/ayia-napa1-342x244.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2014/06/Screen-Shot-2017-07-11-at-14.30.11-342x244.png",
+   "https://liquidcafebar.com/wp-content/uploads/2015/08/about-us-1-342x244.png",
+   "https://liquidcafebar.com/wp-content/uploads/2014/09/liquid-358x539.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2014/09/Delicious-Food-358x539.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2014/09/Comfortable-atmosphere-358x539.jpg"
+  ],
+  "links": [],
+  "chars": 2219
+ },
+ "render:https://liquidcafebar.com/about/": {
+  "url": "https://liquidcafebar.com/about/",
+  "file": "text/ffc4d0b0766a.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/Liquid-1.png",
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/DSC_8170-HDR-768x432.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/Love-for-food.jpg",
+   "https://liquidcafebar.com/wp-content/uploads/2021/03/liquid-qr-code-150x150.png"
+  ],
+  "links": [],
+  "chars": 1963
+ },
+ "render:https://sagerest.com/": {
+  "url": "https://sagerest.com/",
+  "file": "text/d30d93152ccb.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://sagerest.com/\", waiting until \"networkidle\"\n"
+ },
+ "render:https://sagerest.com/contact/": {
+  "url": "https://sagerest.com/contact/",
+  "file": "text/588ebffd5770.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://sagerest.com/wp-content/uploads/2017/05/sage.png"
+  ],
+  "links": [],
+  "chars": 945
+ },
+ "render:https://odin.cy/": {
+  "url": "https://odin.cy/",
+  "file": "text/e21cf9b6d8b2.txt",
+  "rendered": true,
+  "status": 522,
+  "imgs": [],
+  "links": [],
+  "chars": 878
+ },
+ "render:https://odin.cy/contact/": {
+  "url": "https://odin.cy/contact/",
+  "file": "text/20348ed4b27d.txt",
+  "rendered": true,
+  "status": 522,
+  "imgs": [],
+  "links": [],
+  "chars": 878
+ },
+ "render:https://abacuslounge.com/": {
+  "url": "https://abacuslounge.com/",
+  "file": "text/60a16e6ace5a.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://abacuslounge.com/wp-content/uploads/2020/12/%CE%A7%CF%89%CF%81%CE%AF%CF%82-%CF%84%CE%AF%CF%84%CE%BB%CE%BF-29.png",
+   "https://abacuslounge.com/wp-content/uploads/2020/12/ChefIcon.png",
+   "https://abacuslounge.com/wp-content/uploads/2020/12/abacus-restaurant-and.jpg"
+  ],
+  "links": [],
+  "chars": 1222
+ },
+ "render:https://burgerking.com.cy/locations": {
+  "url": "https://burgerking.com.cy/locations",
+  "file": "text/73dced30d9bf.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://burgerking.com.cy/sites/all/modules/languageicons/flags/en.png",
+   "https://burgerking.com.cy/sites/all/modules/languageicons/flags/el.png",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/map_pin.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i302!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=63524",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i304!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=62973",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i303!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=128784",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i304!3i202!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=121108",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i302!3i202!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=121659",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i303!3i202!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=55848",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i304!3i203!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=48172",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i303!3i203!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=113983",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i301!3i202!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=56399",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i300!3i203!4i256!2m3!1e0!2sm!3i806552524!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=111337",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i305!3i203!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=113432",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i300!3i202!4i256!2m3!1e0!2sm!3i806552524!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=53202",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i301!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=129335",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i301!3i203!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=114534",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i305!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=128233",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i302!3i203!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=48723",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i300!3i201!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=64075",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i9!2i305!3i202!4i256!2m3!1e0!2sm!3i806573290!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyA_aIVXZ4B3s4gG7DjrjBSvM6jZo-s6ti4&token=55297",
+   "https://maps.gstatic.com/mapfiles/transparent.png",
+   "https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/facebook_icon.png",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/twitter_icon.png",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/google_plus_icon.png",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/mail_icon.png",
+   "https://www.burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/BK(white).png",
+   "https://burgerking.com.cy/sites/all/themes/bk_bootstrap_subtheme/images/arrow_up-2.png"
+  ],
+  "links": [],
+  "chars": 2745
+ },
+ "render:https://erofilicy.com/": {
+  "url": "https://erofilicy.com/",
+  "file": "text/488686ac1c9a.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://erofilicy.com/wp-content/uploads/2024/05/erofili-logo.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/tuna-fish-salad-with-lettuce-cherry-tomatoes-avoca_rgb.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/easy-virgin-mojito-alcohol-free-kid-friendly-refreshing-drink-thumb.webp",
+   "https://erofilicy.com/wp-content/uploads/2024/05/PRAWS-STEAK.jpg",
+   "https://erofilicy.com/wp-content/uploads/2020/03/tv-blackwrite-copyright.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/180px-Australian_Open_Logo_2017.svg_.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/250px-Usopen-header-logo.svg_-200x35.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Wimbledon.svg_.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Premier_League_Logo.svg_-200x84.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/download-200x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Bundesliga_logo_2017.svg_-200x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Serie_A_logo_2022.svg_-116x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Logo_Ligue_1_Uber_Eats_2020.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Eredivisie_nieuw_logo_2017-.svg_-200x117.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Liga_Portugal_Betclic_2023.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Super_League_Greece_logo.svg_.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Cyta_Championship_Logo-200x58.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Champions_League.svg_-200x190.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Europa_League_football_competition_logo.svg_-140x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Europa_Conference_League.svg_-131x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Super_Cup_logo.svg_-147x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/EuroQualifying-200x200.webp",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Nations_League.svg_-136x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/UEFA_Euro_2024_Logo.svg_-151x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/2026_FIFA_World_Cup_emblem.svg_-130x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/2024_Summer_Olympics_logo.svg_-176x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/National_Basketball_Association_logo.svg_-88x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Turkish_Airlines_EuroLeague.svg_-200x40.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/download-1.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/National_Football_League_logo.svg_-145x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Super_Bowl_logo.svg_-165x200.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Major_League_Baseball_logo.svg_-200x108.webp",
+   "https://erofilicy.com/wp-content/uploads/2024/05/download-1.jpg",
+   "https://erofilicy.com/wp-content/uploads/2024/05/images-200x153.png",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Nitto_ATP_Finals_logo-200x128.jpg",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Bnpparibasopen.jpg",
+   "https://erofilicy.com/wp-content/uploads/2024/05/Logo_Roland-Garros.svg_.png"
+  ],
+  "links": [
+   "mailto:contact@erofilicy.com",
+   "tel:+35723723788"
+  ],
+  "chars": 2460
+ },
+ "render:https://losbandidos.cy/": {
+  "url": "https://losbandidos.cy/",
+  "file": "text/e0b8ecb4f748.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://ugc.production.linktr.ee/36436fb4-7c52-4cf0-86b8-c181b1252fc0_logo.png?io=true&size=avatar-v3_0",
+   "https://ugc.production.linktr.ee/c8ff4c61-c42b-457c-af7d-904932413888_image.png?io=true&size=thumbnail-stack_v1_0",
+   "https://ugc.production.linktr.ee/015bc097-2a83-4d95-a9bc-7997fc1f1cfe_image.png?io=true&size=thumbnail-feature-v1_0",
+   "https://ugc.production.linktr.ee/72b94555-46b6-46d4-ab48-22a6152a40d3_staticmap.png",
+   "https://assets.production.linktr.ee/profiles/_next/static/media/cloud.2fc9d81aa35137e3.png",
+   "https://assets.production.linktr.ee/static/avatars/blank-avatar.svg?io=true&size=avatar-v3_0",
+   "https://assets.production.linktr.ee/profiles/_next/static/media/natazia.b1cbbe2a583db9d7.webp"
+  ],
+  "links": [
+   "tel:+35723723258"
+  ],
+  "chars": 3894
+ },
+ "render:https://inamoasian.cy/": {
+  "url": "https://inamoasian.cy/",
+  "file": "text/2d5e85da9893.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://inamoasian.cy/wp-content/uploads/2022/07/Inamo_Logo.png",
+   "https://inamoasian.cy/wp-content/uploads/2022/07/Inamo_Logo-200x130.png",
+   "https://inamoasian.cy/wp-content/uploads/2022/07/Inamo_Text.png"
+  ],
+  "links": [],
+  "chars": 1527
+ },
+ "render:https://cafe.hardrock.com/ayia-napa/": {
+  "url": "https://cafe.hardrock.com/ayia-napa/",
+  "file": "text/0c7be746119a.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://d.adroll.com/cm/bombora/out?af0=f17ff424&adroll_fpc=233523fef9e9e32267229d96d547253a-1796808747938&pv=38052660043.6293&arrfrr=https%3A%2F%2Fcafe.hardrock.com%2Fayia-napa%2F&advertisable=G32AOJVQWVDQLKLMV2F7KT",
+   "https://d.adroll.com/cm/equativ/out?af0=f17ff424&adroll_fpc=233523fef9e9e32267229d96d547253a-1796808747938&pv=38052660043.6293&arrfrr=https%3A%2F%2Fcafe.hardrock.com%2Fayia-napa%2F&advertisable=G32AOJVQWVDQLKLMV2F7KT",
+   "https://d.adroll.com/cm/experian/out?af0=f17ff424&adroll_fpc=233523fef9e9e32267229d96d547253a-1796808747938&pv=38052660043.6293&arrfrr=https%3A%2F%2Fcafe.hardrock.com%2Fayia-napa%2F&advertisable=G32AOJVQWVDQLKLMV2F7KT",
+   "https://d.adroll.com/cm/eyeota/out?af0=f17ff424&adroll_fpc=233523fef9e9e32267229d96d547253a-1796808747938&pv=38052660043.6293&arrfrr=https%3A%2F%2Fcafe.hardrock.com%2Fayia-napa%2F&advertisable=G32AOJVQWVDQLKLMV2F7KT",
+   "https://cafe.hardrock.com/files/templates/1732/logoHRC02.png",
+   "https://cafe.hardrock.com/files/templates/1732/logoHRC01.png",
+   "https://cafe.hardrock.com/ayia-napa/files/5304/9917796_ImageLargeWidth.avif",
+   "https://cafe.hardrock.com/ayia-napa/files/templates/1732/OTLogo_black.png",
+   "https://www.tripadvisor.com/img/cdsi/img2/awards/v2/coe-14348-2.png",
+   "https://static.tacdn.com/img2/brand_refresh/Tripadvisor_lockup_horizontal_registered.png",
+   "https://cafe.hardrock.com/ayia-napa/files/templates/1732/OTLogo_white.png",
+   "https://cdn.cookielaw.org/logos/497e5110-7f28-495b-81dd-9763d5aacf09/0199a6b4-aa0f-718f-af30-48e50d6e856a/93a8ab97-4482-4863-93f2-2902a977e142/hard-rock-logo.png",
+   "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+   "https://bat.bing.com/action/0?ti=121002296&Ver=2&mid=6275ee0f-0cb9-47a4-9292-88efc898bd3f&bo=1&sid=72d57bf0f3b311f19fd855f898ccd64f&vid=72d57ab0f3b311f18c29ffaec3b0223a&vids=1&msclkid=N&pi=0&lg=en-US@posix&sw=1280&sh=900&sc=24&nwd=1&tl=Hard%20Rock%20Cafe%20Ayia%20Napa%20-%20Live%20Music%20and%20Dining%20in%20Ayia%20Napa%20-%20Ayia%20Napa%20Restaurants%20near%20Central%20Square&kw=hard%20rock%20cafe%20Ayia%20Napa,dining%20in%20Ayia%20Napa,restaurants%20in%20Ayia%20Napa,cafes%20in%20Ayia%20Napa,Cyprus%20restaurants&p=https%3A%2F%2Fcafe.hardrock.com%2Fayia-napa%2F&r=&lt=569&evt=pageLoad&sv=2&cdb=AQER&rn=25765"
+  ],
+  "links": [
+   "tel:+35723819888",
+   "mailto:marketing@hrcayianapa.com"
+  ],
+  "chars": 4221
+ },
+ "render:https://www.jello-rest.com/contact": {
+  "url": "https://www.jello-rest.com/contact",
+  "file": "text/e79e841de1a0.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://static.wixstatic.com/media/cd859f_dfcef2db366a466aba7d3a32aa99c6a0~mv2.jpeg/v1/crop/x_150,y_0,w_578,h_544/fill/w_50,h_50,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.jpeg",
+   "https://static.wixstatic.com/media/11062b_ef6a6ac194704911951645990055c2ce~mv2.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ef6a6ac194704911951645990055c2ce~mv2.png",
+   "https://static.wixstatic.com/media/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png"
+  ],
+  "links": [
+   "tel:+35723724128"
+  ],
+  "chars": 330
+ },
+ "render:https://www.sonjagrillandwine.com/": {
+  "url": "https://www.sonjagrillandwine.com/",
+  "file": "text/35e4ce00bfdf.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeaLTq34sTfjO08iRiiZqakOIEg65x_6TnLYV6cuvew8T3fcLHMnw2qpTs6lDS5RXmpOWhmO8YDfCuAWXTtS92DzCGRLMSnKVlJYNrD8O3zIZBiPhW0ZMHjO0Zt7je7BmNzb-qlW4UPFXu-89Sghlzau1fZiXMIWOqafip5QdBAK2KX8MbUUSco_0S9dEI=w16383",
+   "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdVvrkdi_spw5T6T_yc3i4hWQg5KoX3Z_xkB8c5jo1rKqqGLOH5exjfOunTKKDsfnQQ-tHfIbJlWQdtWAE3UxOxJ1sf_WGyKnWjSRLUZ2zwLF7eHl5oIKnlCrPTEy9FQYKHkVR81h_EZt21e3GoheGcXA8b5h62qKU9Ts7hT6kTERElOZddPtDN8Bqc2iYE5AUVvqSsPSljg_Ot0M4-w9qvS2wV2xBUsPP7M98PIc8=w1280",
+   "https://ssl.gstatic.com/atari/images/sociallinks/facebook_white_28dp.png",
+   "https://ssl.gstatic.com/atari/images/sociallinks/instagram_white_28dp.png",
+   "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcYmlw9oaoUM5yKpf-ViSKeWXu8Rt_6iESPEn1HOn_P-3FCmoE7UA-Mz614YGCNJs8CRV3lRzAUiehRS_FZKnEZswefizmd58085l71QYr0VYXCOam_6-ctlb1kvbyUluVWs9QfzqUNmEAew1JWitsuL6OzVvF3vTdMJoci4w5BHIix0zRKNyPqgufd8_S6S8VT2uYXp4ltaXhenYH8"
+  ],
+  "links": [
+   "tel:+35723833309",
+   "mailto:SonjaGrillAndWine@gmail.com"
+  ],
+  "chars": 828
+ },
+ "render:https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/": {
+  "url": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/",
+  "file": "text/4a871c484f71.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cyprus.oceanbasket.com/wp-content/uploads/sites/4/2026/09/AGIA_NAPA_2.webp",
+   "https://cyprus.oceanbasket.com/wp-content/uploads/sites/4/2026/09/AGIA_NAPA_1.webp"
+  ],
+  "links": [
+   "tel:+357%2023%20721703"
+  ],
+  "chars": 2004
+ },
+ "render:https://rocas.cy/contact/": {
+  "url": "https://rocas.cy/contact/",
+  "file": "text/33e24c72b3f9.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://rocas.cy/wp-content/uploads/2026/04/SC-ROCAS-Logo-Long-Colour-5-scaled-768x237.webp",
+   "https://rocas.cy/wp-content/uploads/2026/04/SC-ROCAS-Logo-Long-Colour-11-scaled-e1776388383826-300x93.webp"
+  ],
+  "links": [
+   "mailto:info@rocas.cy",
+   "tel:+35723833850"
+  ],
+  "chars": 719
+ },
+ "render:https://sesoula-kalamaki.com/": {
+  "url": "https://sesoula-kalamaki.com/",
+  "file": "text/c5109b825a97.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://sesoula-kalamaki.com/wp-content/uploads/2025/12/Sesoula-Easter-144x118.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2025/12/Big-Platter-9-12-2025-819x1024.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2025/12/Platter-16-12-2025-819x1024.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Gyro-Pitta.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Platter.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Pancettakia-Portion.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Vegetable-Burger-Portion.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Platters-of-Appetizers.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Sieftalia-Cypriot-Pita.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Cheese-Balls.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Kebab-Smirnis.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Spicy-Meatballs.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Dakos-salad.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Fried-halloumi.jpg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2026/02/Grill-vegetables.jpg",
+   "https://sesoula-kalamaki.com/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg",
+   "https://sesoula-kalamaki.com/wp-content/uploads/2025/12/Sesoula-Easter.jpg",
+   "https://sesoula-kalamaki.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_US.svg",
+   "https://sesoula-kalamaki.com/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg"
+  ],
+  "links": [],
+  "chars": 2465
+ },
+ "render:https://www.mcdonalds.com.cy/locate?key=4": {
+  "url": "https://www.mcdonalds.com.cy/locate?key=4",
+  "file": "text/a0bd1dd53cf3.txt",
+  "rendered": true,
+  "status": 403,
+  "imgs": [],
+  "links": [],
+  "chars": 209
+ },
+ "render:https://www.mcdonalds.com.cy/locate?key=13": {
+  "url": "https://www.mcdonalds.com.cy/locate?key=13",
+  "file": "text/7e232db4e619.txt",
+  "rendered": true,
+  "status": 403,
+  "imgs": [],
+  "links": [],
+  "chars": 209
+ },
+ "render:https://www.wagamama.com.cy/restaurants/ayia-napa": {
+  "url": "https://www.wagamama.com.cy/restaurants/ayia-napa",
+  "file": "text/be2b3e047eb4.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://cdn.userway.org/widgetapp/images/spin_wh.svg",
+   "https://cdn.userway.org/widgetapp/images/body_wh.svg"
+  ],
+  "links": [],
+  "chars": 1083
+ },
+ "render:https://kaliva.com.cy/": {
+  "url": "https://kaliva.com.cy/",
+  "file": "text/6b27c98261c7.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://kaliva.com.cy/assets/templates/images/logo-gold.png",
+   "https://kaliva.com.cy/assets/templates/images/logo-white-500.png",
+   "https://kaliva.com.cy/assets/templates/images/eezyworks-logo.png"
+  ],
+  "links": [],
+  "chars": 195
+ },
+ "render:https://liquidcafebar.com/facilities-2/": {
+  "url": "https://liquidcafebar.com/facilities-2/",
+  "file": "text/d1f683f752d9.txt",
+  "rendered": true,
+  "status": 200,
+  "imgs": [
+   "https://liquidcafebar.com/wp-content/uploads/2019/06/Liquid-1.png"
+  ],
+  "links": [],
+  "chars": 1727
+ },
+ "render:https://phc.com.cy/our-brands/burger-king/": {
+  "url": "https://phc.com.cy/our-brands/burger-king/",
+  "file": "text/67b320a52c59.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://phc.com.cy/our-brands/burger-king/\nCall log:\n  - navigating to \"https://phc.com.cy/our-brands/burger-king/\", waiting until \"networkidle\"\n"
  }
 }

@@ -1,0 +1,338 @@
+MENU
+HUT REWARDS
+OFFERS
+ORDER NOW
+EN
+ORDER OVERVIEW
+Your cart is currently empty.
+Stores
+Select Area
+All stores
+Nicosia
+Limassol
+Larnaca
+Paphos
+Famagusta
+ACADEMIAS
+closed
+	Iosif Hadjiosif 35, Strovolos 2028, Cyprus
+
+	77777777
+
+	17:00 - 21:30
+
+	17:00 - 21:30
+AGIOS DHOMETIOS
+closed
+	Grigoriou Afxentiou 79, Agios Dometios, 2369, Cyprus
+
+	77777777
+
+	18:00 - 22:30
+
+	18:00 - 22:30
+AGLANTZIA
+closed
+	Aglantzias 12, Aglantzia 2108, Cyprus
+
+	77777777
+
+	18:00 - 22:30
+
+	18:00 - 22:30
+AYIA NAPA CENTER
+open
+	25, Archiepiskopou Makariou III Avenue, Ayia Napa 5343, Cyprus
+
+	77777777
+
+	11:00 - 22:30
+AYIOS ATHANASIOS
+closed
+	Anoikodomiseos 25, Agios Athanasios 4104, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+CORAL BAY
+closed
+	Agiou Georgiou Street, Coral Bay Plaza Building, Πέγεια 8575, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+DALI
+closed
+	Archiepiskopou Makariou III 56b, Dali 2540, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+DEUTERAS
+closed
+	Αρχιεπισκόπου Μακαρίου ΄Γ 44, Deftera 2450, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+EMBA
+closed
+	Akamantidos Street 5, Emba 8020, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+FOUR SEASONS
+closed
+	Amathountos 104, Agios Tychon 4532, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+KATO PAPHOS
+closed
+	Poseidonos Ave 5, Paphos 8042, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+KENNEDY
+closed
+	John Kennedy 69, Nicosia 1076, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+KINGS AVENUE MALL
+closed
+	2, Tombs of the Kings Avenue, Kings Avenue Mall, Paphos, 8078, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+KITI
+open
+	Archiepiskopou Makariou III 146, Çite 7550, Cyprus
+
+	77777777
+
+	17:00 - 22:30
+
+	11:00 - 22:30
+KOKKINOTRIMITHIA
+closed
+	19B, Grigori Afxentiou, Kokkinotrimithia, Nicosia 2660, Cyprus
+
+	77777777
+
+	17:00 - 22:30
+
+	17:00 - 22:30
+LAKATAMIA
+closed
+	Archiepiskopou Makariou III 209, Lakatamia 2311, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+LARNACA DROSIA
+closed
+	Georgiou Griva Digeni 51, Larnaca 6045, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+LATSIA
+closed
+	Archbishop Makarios III 28B, Latsia 2220, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+MAKARIOU
+closed
+	Arch. Makarios III Avenue 141, Limassol 3021, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+MESOGI
+open
+	B7 109, Mesogi 8280, Cyprus
+
+	77777777
+
+	11:00 - 22:30
+
+	11:00 - 22:30
+MY MALL
+closed
+	Vertical Port Rd 285, Limassol 3150, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+NICOSIA MALL
+open
+	Madrid Street 2, Lefkoşa 2306
+
+	77777777
+
+	11:00 - 21:00
+OROKLINI
+closed
+	Okeanias 8, Larnaca 7041, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+ORPHANIDES
+closed
+	Theodorou Potamianou 47, Kato Polemidia 4155, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+PALOURIOTISA
+closed
+	Markou Drakou 10, Nicosia 1040, Cyprus
+
+	77777777
+
+	18:00 - 22:30
+
+	18:00 - 22:30
+PAPHOS DIKASTIRIA
+closed
+	Nikolaou I. Nikolaidi Ave 10, Dikastiria 8010, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+PARALIMNI
+closed
+	Protara 16, Paralimni 5288, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+PHINIKOUDES
+closed
+	Athenon 19, Larnaca, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+PROTARAS
+closed
+	Protaras Avenue 26, Protaras 5296, Cyprus
+
+	77777777
+
+	11:00 - 22:30
+STROVOLOS
+closed
+	70A, Stadiou & Kykladon Street, Strovolos, Nicosia 2057, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+XYLOFAGOU
+closed
+	Μιχαλάκη Βραχίμη 16, Xylofagou 7520, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+YERMASOYIA
+closed
+	Georgiou 'A 10A, Germasogeia 4047, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+YEROSKIPOU
+closed
+	Sotiri Papalazarou 12, Yeroskipou 8200, Cyprus
+
+	77777777
+
+	17:00 - 22:30
+
+	17:00 - 22:30
+YPSONAS
+closed
+	Ilia Kannaourou 35, Ypsonas 4187, Cyprus
+
+	77777777
+
+	12:00 - 22:30
+
+	12:00 - 22:30
+12
+4
+7
+7
+4
+77 77 77 77
+Information
+About Us
+Careers
+Menu
+News
+Dine in Allergens
+Delivery Allergens
+Delivery Menu
+Dine In menu
+Stores
+Need Help?
+Contact Us
+General Terms & Conditions
+Terms and Conditions of Offers
+F.A.Q.
+Account
+Log in
+Register
+Forgot my password
+Loyalty Program
+Privacy Policy
+Terms & Conditions
+Cookies Policy
+
+© Copyright 2026 Pizza Hut. All Rights Reserved.
