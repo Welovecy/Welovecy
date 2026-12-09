@@ -5,14 +5,14 @@ import { getGuide } from "./guides";
 import { getUpdate } from "./updates";
 import { CATEGORY_LABEL, STATUS_LABEL } from "./updatesMeta";
 import type { LL } from "./types";
-import { fuelWeek, saving } from "./fuel";
+import { fuelWeek } from "./fuel";
 import { getContributor, coverOf, badge, CONTRIBUTORS, spotsLeft, SPOTS } from "./contributors";
 import { getBeachHotels } from "./hotelsNear";
 import { getGoing } from "./going";
 import { DISTRICTS } from "./duty";
 import { BUS } from "./data";
 import { monthIndex } from "./months";
-import { MONTHS } from "./weather";
+import { CLIMATE, MONTHS } from "./weather";
 import { thisWeekend } from "./weekend";
 import { tripStops } from "./trip";
 import { AREA_NAME, beachAreas, blueFlag, forFamilies, inArea } from "./beachLists";
@@ -82,8 +82,9 @@ export function ogFor(path: string): OgCard {
     const day = new Date(w.date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
     const e = (n: number) => `€${n.toFixed(3)}`;
     return {
-      title: "Same litre, different price.",
-      eyebrow: `Fuel in Cyprus, ${day} · up to €${saving(w.fuels.u95, 50).toFixed(2)} on a tank`,
+      // the week's own news leads: how far unleaded moved since the figure before it
+      title: (() => { const u = w.fuels.u95, c = u.prev ? Math.round((u.avg - u.prev) * 100) : 0; return c ? `Unleaded is ${c < 0 ? "down" : "up"} ${Math.abs(c)} ${Math.abs(c) === 1 ? "cent" : "cents"}.` : "Same litre, different price."; })(),
+      eyebrow: `Fuel in Cyprus, week of ${day} · island-wide averages`,
       tint: "#9A5B13",
       chips: [`Unleaded ${e(w.fuels.u95.avg)}`, `Diesel ${e(w.fuels.diesel.avg)}`, `Heating oil ${e(w.fuels.heating.avg)}`],
     };
@@ -140,7 +141,14 @@ export function ogFor(path: string): OgCard {
   }
   if (a === "weather" && b) {
     const m = monthIndex(b);
-    if (m >= 0) return { title: `Cyprus in ${MONTHS[m]}`, eyebrow: "Weather, sea temperature and what to expect", tint: "#2E6E8E", chips: [] };
+    if (m >= 0) {
+      // the month in three numbers: station averages for the four coastal areas, rounded
+      const coast = (["ayianapa", "larnaca", "limassol", "paphos"] as const).map((k) => CLIMATE[k]).filter(Boolean);
+      const avg = (f: (c: (typeof coast)[number]) => number | undefined) => { const v = coast.map(f).filter((x): x is number => typeof x === "number"); return v.length ? Math.round(v.reduce((p, q) => p + q, 0) / v.length) : null; };
+      const hi = avg((c) => c.hi[m]), sea = avg((c) => c.sea?.[m]), sun = avg((c) => c.sun[m] / [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m]);
+      const chips = [hi !== null ? `${hi}°C by day on the coast` : "", sea !== null ? `Sea ${sea}°C` : "", sun !== null ? `About ${sun} hours of sun a day` : ""].filter(Boolean);
+      return { title: `Cyprus in ${MONTHS[m]}`, eyebrow: "What the month is usually like", tint: "#2E6E8E", chips };
+    }
   }
   if (a === "places" && b) {
     const x = getPlace(b);
