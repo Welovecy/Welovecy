@@ -49,6 +49,10 @@ button{font:inherit;color:inherit}
 @media (max-width:1180px){.mainnav{display:none}.menubtn{display:grid}.tools{margin-left:auto}}
 .sheet{border-top:1px solid var(--line);background:var(--bg);max-height:calc(100dvh - 64px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain}
 .sheet nav{display:grid;padding-block:8px 16px}
+.sheet-g{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;padding-top:6px}
+.sheet-g p{grid-column:1/-1;margin:10px 4px 0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sheet-g a{padding:12px 4px;font-size:17px}
+.sheet-g a[aria-current]{color:var(--accent)}
 .sheet a{padding:14px 4px;font-size:19px;font-weight:600;font-family:var(--display);color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line)}
 
 /* photos (stand-ins until real photography is supplied) */

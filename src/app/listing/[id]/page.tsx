@@ -111,6 +111,16 @@ export default async function ListingPage({ params }: P) {
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
       <div className="wrap dwrap"><AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} /></div>
       {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
+      <section className="wrap dwrap" aria-labelledby="h-more">
+        <h2 id="h-more" className="dsec-h">More in {d.name}</h2>
+        <ul className="ios-group">
+          {stay ? null : <li><Link className="ios-row" href={`/eat-drink/${d.id}`}><span className="ios-row-t"><strong>More places to eat and drink</strong><span>By cuisine and by area</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li>}
+          {stay ? <li><Link className="ios-row" href={`/stay/${d.id}`}><span className="ios-row-t"><strong>More places to stay</strong><span>Every licensed hotel and apartment</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li> : null}
+          {stay ? <li><Link className="ios-row" href={`/eat-drink/${d.id}`}><span className="ios-row-t"><strong>Eat and drink</strong><span>Restaurants, tavernas and bars</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li> : null}
+          <li><Link className="ios-row" href="/today"><span className="ios-row-t"><strong>Plan my day</strong><span>A day out or tonight, in one tap</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li>
+          <li><Link className="ios-row" href={`/destinations/${d.id}`}><span className="ios-row-t"><strong>The {d.name} guide</strong><span>Beaches, sights and getting around</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li>
+        </ul>
+      </section>
       <AboutInfo sources={src.list} reviewed={src.reviewed} reportHref={reportMail(b.n, href)} name={b.n}
         more={<p className="ai-note">Run this business? <Link href={`/list-your-business?id=${encodeURIComponent(b.i)}`}>Update your page</Link>.</p>} />
     </>

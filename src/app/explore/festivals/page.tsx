@@ -16,7 +16,7 @@ export default function Festivals() {
   const tbc = datesTbc().filter((e) => FESTIVAL_TYPES.includes(e.type));
   return (
     <div className="wrap ex">
-      <h1 className="ex-h1">Explore Cyprus</h1>
+      <h1 className="ex-h1">Festivals</h1>
       <ExploreTabs on="festivals" />
       <EventsBrowser events={upcoming(today)} types={FESTIVAL_TYPES} today={today} wk={weekend(today)} month={addDays(today, 30)} title="Festivals" />
       {tbc.length ? (

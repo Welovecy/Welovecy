@@ -15,7 +15,7 @@ export default function Events() {
   const today = cyToday();
   return (
     <div className="wrap ex">
-      <h1 className="ex-h1">Explore Cyprus</h1>
+      <h1 className="ex-h1">What&apos;s on</h1>
       <ExploreTabs on="events" />
       <EventsBrowser events={upcoming(today)} today={today} wk={weekend(today)} month={addDays(today, 30)} title="Events" />
     </div>

@@ -24,8 +24,7 @@ export function DutyView({ district }: { district: string }) {
   return (
     <>
       <section className="wrap pad-top" aria-labelledby="h-tonight">
-        <p className="eyebrow">{fmtDay(today)}</p>
-        <h2 id="h-tonight" style={{ fontSize: 28, marginTop: 4 }}>On duty today in {D.name}</h2>
+        <h2 id="h-tonight" className="vh">On duty today in {D.name}</h2>
         <div className="duty-hours"><strong>{h.text}</strong><span className="muted">{h.why}</span></div>
         <p className="tag duty-fresh">From the official rota. This page refreshes every 10 minutes.</p>
         {cards.length > 1 ? <DutyMap items={cards} name={D.name} /> : null}

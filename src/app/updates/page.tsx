@@ -17,7 +17,7 @@ export default function UpdatesPage() {
   const items = liveUpdates().map(card);
   return (
     <div className="wrap ex up-page">
-      <h1 className="ex-h1">Explore Cyprus</h1>
+      <h1 className="ex-h1">Island Updates</h1>
       <ExploreTabs on="updates" />
       <header className="xmas-head up-intro">
         <p className="xmas-eye">Island Updates</p>

@@ -2,17 +2,14 @@ import Link from "next/link";
 import { KindIcon, type IconV } from "./KindIcon";
 import { ThingsHint } from "./ThingsHint";
 
-/** The themed guides, in the order a trip tends to go: out on the water, active days, slow days, then the rainy-day and after-dark ones. */
+/** The themed guides, in the order a trip tends to go: out on the water, active days, slow days, then the rainy-day one. Adventure parks, horse riding and stargazing hold a handful of places each, so they are rows on /things, not tiles. */
 export const THINGS: { v: IconV | "wine"; label: string; line: string; href: string }[] = [
   { v: "boats", label: "Boat trips", line: "Every harbour", href: "/boat-trips" },
-  { v: "adventure", label: "Adventure", line: "Ropes and ziplines", href: "/adventure" },
-  { v: "riding", label: "Horse riding", line: "Lessons and trails", href: "/horse-riding" },
   { v: "golf", label: "Golf", line: "Five courses", href: "/golf" },
   { v: "wine", label: "Wine routes", line: "Seven routes", href: "/wine" },
   { v: "maker", label: "Made in the village", line: "Halloumi, clay, lace", href: "/makers" },
   { v: "wellness", label: "Spa days", line: "Spas and day passes", href: "/spa-days" },
   { v: "family", label: "Indoor fun", line: "Rain or heat", href: "/indoor-fun" },
-  { v: "stars", label: "Stargazing", line: "Domes and telescopes", href: "/stargazing" },
 ];
 
 /** One swipeable row of guide tiles (a grid on wide screens). Taps are counted as "Things tap". */
