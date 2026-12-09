@@ -9,6 +9,9 @@ describe("Ask anywhere: which questions the search box answers itself", () => {
     expect(intentOf("Fuel this week")).toEqual({ k: "fuel" });
     expect(intentOf("petrol prices")).toEqual({ k: "fuel" });
     expect(intentOf("On this weekend")).toEqual({ k: "weekend" });
+    for (const q of ["Christmas dinner", "christmas dinner offers from hotels", "hotels with Christmas buffet in Paphos", "New Year's Eve gala", "festive lunch", "xmas hotel packages"]) expect(intentOf(q), q).toEqual({ k: "festive" });
+    expect(intentOf("christmas markets")).toBeNull();
+    expect(intentOf("christmas events")).toEqual({ k: "weekend" });
     expect(intentOf("what's on")).toEqual({ k: "weekend" });
     expect(intentOf("weather")).toEqual({ k: "weather" });
     expect(intentOf("Next bus")).toEqual({ k: "bus" });

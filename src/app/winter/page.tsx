@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ogMeta } from "@/lib/og";
 import Link from "next/link";
+import { FESTIVE, FESTIVE_HREF, seasonOver } from "@/lib/festive";
 import { POIS, listingHref, poiSub } from "@/lib/data";
 import { cyToday, EVENTS, DISTRICT_OF, DISTRICT_LABEL, whenText, type District } from "@/lib/events";
 import { isIndoor } from "@/lib/indoor";
@@ -53,6 +54,13 @@ export default function Winter() {
           <h2 id="h-soon" className="sheet-h">Coming up</h2>
           <ComingUp items={datedWinter()} built={cyToday()} />
         </section>
+
+        {seasonOver() ? null : (
+          <section aria-labelledby="h-fest">
+            <h2 id="h-fest" className="sheet-h">Christmas and New Year at hotels</h2>
+            <ul className="wn-list"><li><Link className="wn-row" href={FESTIVE_HREF}><span className="wn-t"><b>Dinners, lunches and festive stays</b><span>{FESTIVE.hotels.length} hotels, from each hotel&apos;s own brochure</span></span></Link></li></ul>
+          </section>
+        )}
 
         <section aria-labelledby="h-villages">
           <h2 id="h-villages" className="sheet-h">Christmas villages and markets</h2>

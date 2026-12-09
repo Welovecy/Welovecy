@@ -7,6 +7,7 @@ import { PlanCard } from "./PlanCard";
 import { openAphrodite } from "./Ask";
 import { useBase } from "@/lib/store";
 import { BUS_TOWNS, districtOf, type Answers, type Intent } from "@/lib/answers";
+import { FESTIVE_HREF, cyDate, liveByArea, seasonOver } from "@/lib/festive";
 import { AIRPORTS, findFlights, stateText, type AirportId, type Board, type Flight } from "@/lib/flights";
 
 let answersP: Promise<Answers> | null = null;
@@ -166,6 +167,24 @@ function Bus({ q, to, lookup }: { q: string; to?: string; lookup?: (name: string
   );
 }
 
+/** Christmas and New Year at hotels: how many hotels in each area still have something on, and the guide. */
+function Festive({ q }: { q: string }) {
+  const [today, setToday] = useState<string | null>(null);
+  useEffect(() => { setToday(cyDate()); }, []);
+  const areas = today && !seasonOver(today) ? liveByArea(today) : [];
+  return (
+    <Shell title="Christmas and New Year at hotels" eyebrow="From each hotel's own brochure" q={q}>
+      {today && !areas.length ? <p className="ans-note">This festive season has ended.</p> : (
+        <>
+          <p className="ans-note">{areas.length ? areas.map((g) => `${g.area} (${g.hotels.length})`).join(" · ") : "\u00a0"}</p>
+          <Link className="ans-more ans-lead" href={FESTIVE_HREF}>See the offers, hotel by hotel ›</Link>
+          <p className="ans-note">Dates, times and prices as each hotel published them. Book with the hotel.</p>
+        </>
+      )}
+    </Shell>
+  );
+}
+
 /** The answer itself, above the search results, when the typed words are one of the questions we can answer from our own data. */
 export function AnswerCard({ intent, q, lookup }: { intent: Intent; q: string; lookup?: (name: string) => { n: string; h: string } | null }) {
   const k = intent.k;
@@ -182,6 +201,7 @@ export function AnswerCard({ intent, q, lookup }: { intent: Intent; q: string; l
       </Shell>
     );
     case "plan": return <PlanCard where="search" />;
+    case "festive": return <Festive q={q} />;
     case "ask": return (
       <section className="ans ans-q" aria-label="Ask Aphrodite">
         <button type="button" className="btn btn-primary" onClick={() => openAphrodite(q)}>

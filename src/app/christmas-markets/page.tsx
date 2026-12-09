@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { FESTIVE_HREF, seasonOver } from "@/lib/festive";
 import { EventsBrowser } from "@/components/Explore";
 import { upcoming, weekend } from "@/lib/events";
 import { addDays, cyToday } from "@/lib/duty";
@@ -27,6 +29,7 @@ export default function ChristmasMarkets() {
         <p className="xmas-lead">Nine Christmas villages in the hills, markets in the town squares, and a few one-day fairs worth planning a weekend around. Every date here comes from the organiser or the press, and we update the list as new ones are announced.</p>
       </header>
       <EventsBrowser events={season} today={today} wk={weekend(today)} month={addDays(today, 30)} title="Christmas markets and events" noun="Christmas markets and events" />
+      {seasonOver() ? null : <p className="xmas-note">Looking for Christmas dinner or New Year&apos;s Eve at a hotel? <Link href={FESTIVE_HREF}>Christmas and New Year at hotels</Link>.</p>}
       <p className="xmas-note">Times can change with the weather. Check the organiser&apos;s page before you travel.</p>
     </div>
   );

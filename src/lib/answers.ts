@@ -11,6 +11,7 @@ export type Intent =
   | { k: "weekend" }
   | { k: "weather" }
   | { k: "plan" }
+  | { k: "festive" }
   | { k: "ask" };
 
 const clean = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9?' ]+/g, " ").replace(/\s+/g, " ").trim();
@@ -31,6 +32,7 @@ export function intentOf(raw: string): Intent | null {
     const to = m?.[1].replace(/\b(please|now|today|tonight|tomorrow)\b/g, "").trim();
     return to ? { k: "bus", to } : { k: "bus" };
   }
+  if (/\b(christmas|xmas|new years?|new year's|nye|festive|boxing day)\b/.test(bare) && /\b(hotels?|dinners?|lunch(es)?|buffets?|galas?|brunch|meals?|offers?|packages?|menus?|eve|stays?|eat|party|parties)\b/.test(bare) && !/\b(markets?|villages?)\b/.test(bare)) return { k: "festive" };
   if (/\b(this weekend|weekend|whats on|what's on|what is on|events?|things on)\b/.test(bare)) return { k: "weekend" };
   if (/\b(weather|forecast)\b/.test(bare)) return { k: "weather" };
   if (/\bplan (my|a|the|our) day\b|\bwhat (shall|should|can|to) (we |i )?do\b|\bthings to do\b|\bday out\b|\bideas for today\b/.test(bare)) return { k: "plan" };

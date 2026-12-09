@@ -53,3 +53,20 @@ describe("festive hotel offers", () => {
     expect(u.expires?.slice(0, 10)).toBe(FESTIVE.until);
   });
 });
+
+import { runTool } from "../src/lib/ask/tools";
+describe("Aphrodite's festive_offers", () => {
+  it("answers by area, and says so when we hold nothing there", async () => {
+    vi.useFakeTimers(); vi.setSystemTime(new Date("2026-12-10T10:00:00Z"));
+    const p = await runTool("festive_offers", { area: "Paphos" }, {} as any) as any;
+    expect(p.hotels.length).toBe(8);
+    expect(p.hotels.every((h: any) => h.area === "Paphos" && h.offers.length)).toBe(true);
+    expect(p.page).toContain("/updates/christmas-new-year-hotel-offers-2026");
+    const l = await runTool("festive_offers", { area: "Limassol" }, {} as any) as any;
+    expect(l.hotels).toBeUndefined();
+    expect(l.none_in).toBe("Limassol");
+    vi.setSystemTime(new Date("2027-01-08T10:00:00Z"));
+    expect((await runTool("festive_offers", {}, {} as any) as any).ended).toBe(true);
+    vi.useRealTimers();
+  });
+});

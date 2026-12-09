@@ -29,6 +29,7 @@ import { stopTimes, towards } from "../stopDir";
 import { bestToTown, TOWN_CENTRE as TOWN_MID, TOWNS, type Journey } from "../journey";
 import { hubList } from "../hubs";
 import { liveUpdates } from "../updates";
+import { FESTIVE, FESTIVE_HREF, cyDate, liveByArea, liveOffers, seasonOver, whenOf } from "../festive";
 import { getBeachHotels } from "../hotelsNear";
 import { getGoing } from "../going";
 import { getContributor } from "../contributors";
@@ -157,6 +158,14 @@ export const TOOLS = [
         query: { type: "string", description: "Flight number, city or airline to match, e.g. 'A3 903', 'Manchester', 'Jet2'. Leave out for delays and cancellations overall." },
       },
       required: ["airport"],
+    },
+  },
+  {
+    name: "festive_offers",
+    description: "Christmas and New Year at hotels (until 6 January 2027): Christmas Eve and Christmas Day lunches and dinners, New Year's Eve galas, festive stays and family days, read from each hotel's own brochure on the Cyprus Hotel Association's festive listing. Use for any question about Christmas dinner, Christmas lunch, festive buffets, New Year's Eve at a hotel or hotel Christmas packages. Only offers whose day has not passed.",
+    input_schema: {
+      type: "object",
+      properties: { area: { type: "string", description: "Optional town or area the visitor names, e.g. 'Paphos', 'Limassol', 'Protaras', 'Nicosia', 'Troodos'." } },
     },
   },
   {
@@ -566,6 +575,26 @@ function islandUpdates(a: Args) {
   };
 }
 
+/** Christmas and New Year at hotels, from the same records as the guide. An area we hold nothing for says so plainly. */
+function festiveOffers(a: Args) {
+  const today = cyDate();
+  const page = url(FESTIVE_HREF);
+  if (seasonOver(today)) return { ended: true, note: "This festive season has ended. Say so; offer no hotel or price." };
+  const areas = liveByArea(today);
+  const want = norm(S(a.area));
+  const hit = want ? areas.map((g) => ({ area: g.area, hotels: g.hotels.filter((h) => norm(`${g.area} ${h.town} ${h.name}`).includes(want)) })).filter((g) => g.hotels.length) : areas;
+  const covered = areas.map((g) => `${g.area} (${g.hotels.length})`).join(", ");
+  if (want && !hit.length) return { none_in: S(a.area), covered, page, note: `We hold no hotel offer in ${S(a.area)}. Say so plainly, name the areas we do cover, and link the guide. Never name a hotel that is not in this result.` };
+  return {
+    page, source: `${FESTIVE.source.t} ${FESTIVE.source.u}`, checked: FESTIVE.checked, covered,
+    note: "Editorial, not advertising. Name at most four hotels with one or two offers each, then link the guide for the rest. Give a price only exactly as written here, with its meal and date; where there is none say 'ask the hotel for the price'. Never call anything cheap or the best. Booking is with the hotel.",
+    hotels: hit.flatMap((g) => g.hotels.map((h) => ({
+      name: h.name, town: h.town, area: g.area, phone: h.phone ?? null, hotel_page: url(listingHref(h.id)),
+      offers: liveOffers(h, today).slice(0, want ? 8 : 3).map((o) => ({ when: whenOf(o), what: o.t, time: o.time ?? null, price: o.price ?? "ask the hotel", note: o.note ?? null })),
+    }))),
+  };
+}
+
 function know(a: Args) {
   const facts = searchFacts(S(a.query));
   if (!facts.length) return { facts: [], note: "No checked fact for this. Try guides or site_pages, or say you don't know.", page: url(KNOW_HREF) };
@@ -760,6 +789,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "weddings": return weddings(args);
     case "site_pages": return sitePages(args);
     case "island_updates": return islandUpdates(args);
+    case "festive_offers": return festiveOffers(args);
     case "events": return events(args);
     case "place_info": return placeInfo(args);
     case "day_plan": return dayPlan(args, ctx);
