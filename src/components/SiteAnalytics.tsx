@@ -15,6 +15,10 @@ export function SiteAnalytics() {
       if (!c) return;
       const key = `wlc-camp-${c.name}`;
       if (window.sessionStorage.getItem(key)) return;
+      // The analytics script sets up its queue a moment after the page starts, and an event sent before that is dropped without a word.
+      // So make the same queue ourselves if it is not there yet (found on 9 Dec: the first test visit was never counted).
+      const w = window as unknown as { va?: (...p: unknown[]) => void; vaq?: unknown[][] };
+      if (!w.va) w.va = (...p: unknown[]) => { (w.vaq = w.vaq || []).push(p); };
       window.sessionStorage.setItem(key, "1");
       track("Campaign", { name: c.name, from: c.from, page: window.location.pathname.replace(/\/(cy|wlc|mk)-[\w-]+/g, "/[id]").slice(0, 60) });
     } catch {}

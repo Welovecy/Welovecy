@@ -11,12 +11,14 @@ export function Morning({ today }: { today: string }) {
   const u95 = f.fuel.fuels.u95;
   const move = u95.prev ? Math.round((u95.avg - u95.prev) * 100) : 0;
   const news = liveUpdates().slice(0, 3);
+  // the page is rebuilt every ten minutes, so the headline can follow the clock
+  const hour = Number(new Date().toLocaleTimeString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Asia/Nicosia" }).slice(0, 2));
   const Row = ({ href, t, s }: { href: string; t: string; s: string }) => (
     <li><Link className="ios-row" href={href}><span className="ios-row-t"><strong>{t}</strong><span>{s}</span></span><i className="ios-chev" aria-hidden="true">›</i></Link></li>
   );
   return (
     <>
-      <AppHead title="Cyprus this morning" sub={dayLong(today)} crumbs={[["Home", "/"], ["This morning"]]} />
+      <AppHead title={hour < 12 ? "Cyprus this morning" : hour < 18 ? "Cyprus today" : "Cyprus this evening"} sub={dayLong(today)} crumbs={[["Home", "/"], ["This morning"]]} />
       <section className="wrap mo" aria-label="Today at a glance">
         <MorningWeather />
         <ul className="mo-sun">

@@ -19,12 +19,16 @@ export function MorningWeather() {
     <ul className="mo-wx" aria-label="The weather right now">
       {MORNING_TOWNS.map(([id, name]) => {
         const n = wx[id];
-        const today = n?.days?.[0];
+        // "up to" only makes sense while the day is ahead of us: from mid-afternoon the line gives tomorrow instead
+        const late = Number(new Date().toLocaleTimeString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Asia/Nicosia" }).slice(0, 2)) >= 15;
+        const iso = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "Asia/Nicosia" });
+        const want = iso(new Date(Date.now() + (late ? 864e5 : 0)));
+        const day = n?.days?.find((x) => x.date === want);
         return (
           <li key={id} className="mo-wx-t">
             <span className="mo-wx-n">{name}</span>
             <strong className="mo-wx-v">{n ? `${Math.round(n.t)}°` : id in wx ? "–" : " "}</strong>
-            <span className="mo-wx-l">{n ? `${symbolInfo(n.sym).label}${today ? ` · up to ${Math.round(today.hi)}°` : ""}` : id in wx ? "Not available just now" : " "}</span>
+            <span className="mo-wx-l">{n ? `${symbolInfo(n.sym).label}${day ? ` · ${late ? "tomorrow" : "up to"} ${Math.round(day.hi)}°` : ""}` : id in wx ? "Not available just now" : " "}</span>
           </li>
         );
       })}
