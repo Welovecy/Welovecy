@@ -21,8 +21,7 @@ export default function Petrol() {
   const week = fuelWeek();
   return (
     <>
-      <PageHead title="Fuel prices and stations" lead={`What fuel cost in the latest week, how much the cheapest pump saves you, and the nearest of ${stations.length} stations.`} crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Fuel prices and stations"]]} />
-      <div className="wrap" style={{ marginTop: 8 }}><LangSwitch to="/el/petrol" label="Ελληνικά" set="el" /></div>
+      <PageHead title="Fuel" lead={`This week's prices and the nearest of ${stations.length} stations.`} crumbs={[["Home", "/"], ["Practical info", "/practical"], ["Fuel prices and stations"]]} action={<LangSwitch to="/el/petrol" label="Ελληνικά" set="el" />} />
       <div className="wrap pad-top">
         <FuelPrices week={week} dayLabel={dayText(week.date)} />
         <div className="fp-more">

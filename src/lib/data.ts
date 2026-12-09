@@ -165,7 +165,7 @@ const destBy = new Map(DESTINATIONS.map((d) => [d.id, d]));
    Keys are record ids: place-<slug> for places, the POI or business id otherwise. */
 {
   type Fact = { t: string; src: { t: string; u: string }; sd: string };
-  const R = researchJson as unknown as { hours: Record<string, Fact>; notices: Record<string, Fact> };
+  const R = researchJson as unknown as { hours: Record<string, Fact>; notices: Record<string, Fact>; venues?: Record<string, { w?: string; wt?: string; cz?: string[]; hrs?: string; season?: string }> };
   const poi = new Map(POIS.map((p) => [p.i, p]));
   const biz = new Map(BUSINESSES.map((b) => [b.i, b]));
   const place = new Map(PLACES.map((p) => [`place-${p.slug}`, p]));
@@ -179,6 +179,15 @@ const destBy = new Map(DESTINATIONS.map((d) => [d.id, d]));
     } else if (r) {
       r.hrs = f.t; r.hsrc = f.src;
     } else if (b) b.hrs = `${f.t} (${f.src.t.split(":")[0]})`;
+  }
+  /* Venue research (scripts/research/import_venues.py): a venue's own page, and hours or a season only where its page states them.
+     Fills blanks only: a field the register or the owner already gave us is never replaced. */
+  for (const [id, v] of Object.entries(R.venues ?? {})) {
+    const b = biz.get(id);
+    if (!b) continue;
+    if (!b.w && v.w) b.w = v.w;
+    if (!b.cz?.length && v.cz?.length) b.cz = v.cz as Business["cz"];
+    if (!b.hrs && (v.hrs || v.season)) b.hrs = `${v.hrs ?? v.season} (its own ${v.wt === "website" ? "website" : "page"})`;
   }
   for (const [id, f] of Object.entries(R.notices)) {
     const pl = place.get(id), r = poi.get(id);

@@ -39,7 +39,7 @@ export default async function GoingArea({ params }: P) {
     <>
       <PageHead
         title={`Eat and drink in ${n}`}
-        lead={`${venuesIn(d).length} licensed restaurants, cafés, bars and clubs, sorted by distance from where you're staying.`}
+        lead={`${venuesIn(d).length} licensed places, nearest to where you're staying first.`}
         crumbs={[["Home", "/"], ["Eat and drink", "/eat-drink"], [n]]}
       >
         <div className="chips" role="navigation" aria-label="Area">

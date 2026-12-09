@@ -18,8 +18,8 @@ export default function DutyIndex() {
   return (
     <>
       <PageHead
-        title="Pharmacies on duty tonight"
-        lead="Choose your area to see today's duty pharmacies, with phone numbers and directions."
+        title="Pharmacies tonight"
+        lead="Choose your area for today's duty pharmacies."
         crumbs={[["Home", "/"], ["Essentials", "/essentials"], ["Pharmacies on duty"]]}
       >
         <div className="duty-hours"><span className="eyebrow">{fmtDay(today)}</span><strong>{h.text}</strong></div>

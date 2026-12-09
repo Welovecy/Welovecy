@@ -339,5 +339,212 @@
    },
    "sd": "2026-11-28"
   }
+ },
+ "venues": {
+  "cy-00517": {
+   "w": "https://www.pizzahut.com.cy/stores",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Pizza Hut: own website",
+    "u": "https://www.pizzahut.com.cy/stores"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00475": {
+   "w": "https://ilboccondivinocy.com/",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Il Boccon Divino: own website",
+    "u": "https://ilboccondivinocy.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00172": {
+   "w": "https://liquidcafebar.com/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Liquid Cafe: own website",
+    "u": "https://liquidcafebar.com/about/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00268": {
+   "w": "https://sagerest.com/",
+   "wt": "website",
+   "by": "phone",
+   "season": "Open May to October",
+   "src": {
+    "t": "Sage Restaurant: own website",
+    "u": "https://sagerest.com/contact/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00261": {
+   "w": "https://www.pizzahut.com.cy/stores",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Pizza Hut: own website",
+    "u": "https://www.pizzahut.com.cy/stores"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00253": {
+   "w": "https://odin.cy/",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Odin Restaurant: own website",
+    "u": "https://odin.cy/contact/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00196": {
+   "w": "https://abacuslounge.com/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Abacus Restaurant: own website",
+    "u": "https://abacuslounge.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00149": {
+   "w": "https://burgerking.com.cy/locations",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Burger King Ayia Napa: own website",
+    "u": "https://burgerking.com.cy/locations"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00215": {
+   "w": "https://erofilicy.com/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Erofili Restaurant - Bar: own website",
+    "u": "https://erofilicy.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00476": {
+   "w": "https://inamoasian.cy/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Inamo Restaurant: own website",
+    "u": "https://inamoasian.cy/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00223": {
+   "w": "https://cafe.hardrock.com/ayia-napa/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Hard Rock Cafe Ayia Napa: own website",
+    "u": "https://cafe.hardrock.com/ayia-napa/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00226": {
+   "w": "https://www.jello-rest.com/contact",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Jello Cafe Restaurant: own website",
+    "u": "https://www.jello-rest.com/contact"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00536": {
+   "w": "https://www.sonjagrillandwine.com/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Sonja Grill & Wine: own website",
+    "u": "https://www.sonjagrillandwine.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00252": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/",
+   "wt": "website",
+   "by": "phone",
+   "src": {
+    "t": "Ocean Basket: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00530": {
+   "w": "https://rocas.cy/contact/",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Rocas Experience Restaurant: own website",
+    "u": "https://rocas.cy/contact/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00270": {
+   "w": "https://sesoula-kalamaki.com/",
+   "wt": "website",
+   "by": "phone",
+   "cz": [
+    "cypriot",
+    "greek"
+   ],
+   "src": {
+    "t": "Sesoula Kalamaki Restaurant: own website",
+    "u": "https://sesoula-kalamaki.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00246": {
+   "w": "https://www.mcdonalds.com.cy/locate?key=4",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Mc Donald's Restaurant: own website",
+    "u": "https://www.mcdonalds.com.cy/locate?key=4"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00499": {
+   "w": "https://www.mcdonalds.com.cy/locate?key=13",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Mc Donald's Restaurant: own website",
+    "u": "https://www.mcdonalds.com.cy/locate?key=13"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00286": {
+   "w": "https://www.wagamama.com.cy/restaurants/ayia-napa",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Wagamama Agia Napa: own website",
+    "u": "https://www.wagamama.com.cy/restaurants/ayia-napa"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00229": {
+   "w": "https://kaliva.com.cy/",
+   "wt": "website",
+   "by": "name",
+   "src": {
+    "t": "Kaliva on the Beach: own website",
+    "u": "https://kaliva.com.cy/"
+   },
+   "sd": "2026-12-09"
+  }
  }
 }

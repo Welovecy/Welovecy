@@ -48,15 +48,17 @@ export function Sources({ list, reviewed, title = "Sources" }: { list: Source[];
   );
 }
 
-export function PageHead({ title, lead, crumbs, children }: { title: React.ReactNode; lead?: string; crumbs: [string, string?][]; children?: React.ReactNode }) {
+/** Page top in the app style: compact title, one quiet line, then the page. Breadcrumbs show from 900px up (phones have the bottom bar); search engines always get them. */
+export function PageHead({ title, lead, crumbs, action, children }: { title: React.ReactNode; lead?: string; crumbs: [string, string?][]; action?: React.ReactNode; children?: React.ReactNode }) {
   return (
-    <div className="wrap">
+    <div className="wrap app-head ph">
       <Crumbs items={crumbs} />
-      <div className="hero-copy">
-        <h1 className="h-page">{title}</h1>
-        {lead ? <p className="lead">{lead}</p> : null}
-        {children}
+      <div className="app-head-row">
+        <h1 className="app-title">{title}</h1>
+        {action}
       </div>
+      {lead ? <p className="ph-lead">{lead}</p> : null}
+      {children}
     </div>
   );
 }

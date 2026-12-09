@@ -15,7 +15,7 @@ export default function GoingIndex() {
   const areas = DESTINATIONS.filter((d) => goingPages(d.id).length);
   return (
     <>
-      <PageHead title="Eat and drink" lead="Choose your area, then a cuisine or a night out. Everything is sorted by distance from where you're staying." crumbs={[["Home", "/"], ["Eat and drink"]]} />
+      <PageHead title="Eat and drink" lead="Pick an area, then a cuisine or a night out." crumbs={[["Home", "/"], ["Eat and drink"]]} />
       <section className="wrap pad-top">
         <div className="going-grid">
           {areas.map((d) => {

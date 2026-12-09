@@ -2417,3 +2417,13 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .around-demo{margin-top:6px}
 .around-demo .hero2-inner{padding-top:clamp(36px,9vw,72px)}
 .around-page .sheet{margin-top:12px;max-height:none;overflow:visible}
+
+/* Pass 1 (9 Dec 2026): every page top in the app style. Breadcrumbs from 900px up; on phones the title, one quiet line, then the answer. */
+.ph{padding-block:18px 2px;gap:10px}
+.ph>.crumbs{display:none}
+.ph-lead{margin:0;font-size:15px;line-height:1.4;color:var(--muted);max-width:60ch}
+.ph .chips{margin-top:2px}
+.ph+.wrap.pad-top,.ph+section.pad-top{padding-top:14px}
+@media (min-width:900px){.ph>.crumbs{display:flex}.ph-lead{font-size:17px}}
+.hask-hi b{font-weight:700}
+.hask-base{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}

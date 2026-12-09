@@ -46,12 +46,12 @@ export default async function DutyDistrict({ params }: P) {
   return (
     <>
       <JsonLd data={ld} />
-      <PageHead title={<>Pharmacies on duty tonight <span className="h1-sub">{d.name} · {fmtDay(cyToday(), { weekday: "short", day: "numeric", month: "short" })}</span></>} crumbs={[["Home", "/"], ["Essentials", "/essentials"], ["Pharmacies on duty", "/pharmacies-on-duty"], [d.short]]}>
+      <PageHead title="Pharmacies tonight" lead={`${d.name} · ${fmtDay(cyToday(), { weekday: "short", day: "numeric", month: "short" })}`} crumbs={[["Home", "/"], ["Essentials", "/essentials"], ["Pharmacies on duty", "/pharmacies-on-duty"], [d.short]]} action={<LangSwitch to={`/el/pharmacies-on-duty/${d.id}`} label="Ελληνικά" set="el" />}>
         <div className="chips" role="navigation" aria-label="Area">
           {DISTRICTS.map((x) => <Link key={x.id} className="chip stay-chip" href={dutyHref(x.id)} aria-current={x.id === d.id ? "page" : undefined}>{x.name}</Link>)}
         </div>
       </PageHead>
-      <div className="wrap" style={{ marginTop: 10 }}><LangSwitch to={`/el/pharmacies-on-duty/${d.id}`} label="Ελληνικά" set="el" /><GreekHop to={`/el/pharmacies-on-duty/${d.id}`} /></div>
+      <GreekHop to={`/el/pharmacies-on-duty/${d.id}`} />
       <DutyView district={d.id} />
     </>
   );

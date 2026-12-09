@@ -5,6 +5,7 @@ import { track } from "@vercel/analytics";
 import { useRouter } from "next/navigation";
 import { Orb, openAphrodite } from "./Ask";
 import { intentOf } from "@/lib/answers";
+import { baseVerb, useBase } from "@/lib/store";
 
 /** Real questions she answers well, shown one at a time in the empty box. */
 const EXAMPLES = [
@@ -43,6 +44,7 @@ export function HomeAsk() {
   useEffect(() => { if (prev === null) return; const id = setTimeout(() => setPrev(null), 200); return () => clearTimeout(id); }, [prev]);
 
   const router = useRouter();
+  const base = useBase();
   const ask = (text: string, how: string) => {
     const s = text.trim();
     // an everyday question we can answer ourselves (a bus, tonight's pharmacies, fuel, a flight) goes to its answer card
@@ -55,7 +57,7 @@ export function HomeAsk() {
 
   return (
     <div className="hask">
-      <p className="hask-hi"><Orb size={44} /><span>I&apos;m Aphrodite, your local guide. Ask me about beaches, buses, food or tonight&apos;s pharmacies.</span></p>
+      <p className="hask-hi"><Orb size={44} />{base ? <span>{baseVerb(base)} <b>{base.n}</b>. <Link className="hask-base" href={base.around} onClick={() => t("Home ask", { how: "base" })}>See what&apos;s around ›</Link></span> : <span>I&apos;m Aphrodite, your local guide. Ask me about beaches, buses, food or tonight&apos;s pharmacies.</span>}</p>
       <h1 className="vhero-title">Ask Cyprus anything.</h1>
       <form className="hask-box" onSubmit={submit} role="search" aria-label="Ask Aphrodite">
         <span className="hask-field">

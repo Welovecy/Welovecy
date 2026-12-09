@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { track } from "@vercel/analytics";
 import { CATEGORY_LABEL, REGION_LABEL, STATUS_LABEL, ago, isExpired, shareUrl, updateHref, type UpdateCard, type UpdateCategory, type UpdateRegion } from "@/lib/updatesMeta";
 
@@ -90,13 +91,18 @@ export function ShareUpdate({ slug, title, caption }: { slug: string; title: str
   );
 }
 
+const WIDE = /^\/($|explore|updates|today|weather|buses|search|around|winter|this-weekend|el($|\/))/;
+const REGION_PATHS: Record<string, string[]> = { famagusta: ["ayianapa", "protaras", "famagusta"], paphos: ["paphos", "akamas"] };
+
 /** A thin line across the site while an official warning is in force; it goes by itself when the warning ends. */
 export function WarningBar({ items }: { items: UpdateCard[] }) {
   // drawn from the build so it never pops in; only taken away if it ends while the page is open
   const [live, setLive] = useState<UpdateCard[]>(() => items.filter((u) => u.warning));
   useEffect(() => { setLive(items.filter((u) => u.warning && !isExpired(u))); }, [items]);
-  if (!live.length) return null;
-  const u = live[0];
+  const path = usePathname();
+  // an island-wide warning shows everywhere; a regional one on the pages about the whole island and on that region's own pages
+  const u = live.find((x) => x.regions.includes("all") || WIDE.test(path) || x.regions.some((r) => (REGION_PATHS[r] ?? [r]).some((id) => path.includes(`/${id}`))));
+  if (!u) return null;
   const until = u.expires ? Date.parse(u.expires) : 0;
   return (
     <>

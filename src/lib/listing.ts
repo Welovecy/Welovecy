@@ -15,6 +15,7 @@ export function bizFacts(b: Business): Fact[] {
   f.push(b.a ? ["Address", b.a, false] : ["Address", "Not listed in the register.", true]);
   if (b.p) f.push(["Phone", b.p, false]);
   if (b.e) f.push(["Email", b.e, false]);
+  if (b.w && /^https:\/\//.test(b.w)) f.push(["Website", b.w.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, ""), false]);
   if (isStay(b) && b.r) f.push([b.g === "apart" ? "Units" : "Rooms", `${b.r}${b.b ? ` (${b.b} beds)` : ""}`, false]);
   if (b.s && STATUS_NOTE.test(b.s)) f.push(["Licence", "Licensing or classification in process, per the register.", false]);
   if (b.in) { const h = getBusiness(b.in); if (h) f.push(["Where", `${b.fl ? b.fl + ", " : ""}${h.n}`, false]); }
