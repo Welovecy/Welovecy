@@ -15,7 +15,8 @@
    "evidence_url": "https://www.pizzahut.com.cy/stores",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Takeaway only. Official address 26 Protaras Avenue vs register 24; central phone 77777777 vs register 23831439. Confirm branch match before importing hours. Published daily 11:00-22:30."
+   "note": "Takeaway only. Official address 26 Protaras Avenue vs register 24; central phone 77777777 vs register 23831439. Confirm branch match before importing hours. Published daily 11:00-22:30.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00455": {
@@ -31,7 +32,8 @@
    "evidence_url": "https://2gis.com.cy/cyprus/firm/70000001028082486",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory daily 12:00-23:00; official page not found in search."
+   "note": "Directory daily 12:00-23:00; official page not found in search.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00462": {
@@ -47,7 +49,8 @@
    "evidence_url": "https://restaurantguru.com/El-Chico-Mexican-Restaurant-Protaras",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory hours conflict with https://www.cyprusrestaurants.com/el-chico (17:30-23:00 vs 12:00-22:30); official page not verified."
+   "note": "Directory hours conflict with https://www.cyprusrestaurants.com/el-chico (17:30-23:00 vs 12:00-22:30); official page not verified.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00464": {
@@ -63,7 +66,8 @@
    "evidence_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/erato-restaurant/",
    "source_type": "official",
    "checked_on": "2026-12-09",
-   "note": "Official tourism listing only; own page and hours not found."
+   "note": "Official tourism listing only; own page and hours not found.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00525": {
@@ -80,7 +84,8 @@
    "evidence_url": "https://www.cyprusalive.com/en/town/the-raj-indian-restaurant",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory phone +357 99033080 differs from register; lead only. Hours lead https://thepearcyprus.com/eat/the-raj/ daily 17:30-23:00."
+   "note": "Directory phone +357 99033080 differs from register; lead only. Hours lead https://thepearcyprus.com/eat/the-raj/ daily 17:30-23:00.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00472": {
@@ -96,7 +101,8 @@
    "evidence_url": "https://www.tripadvisor.com/Restaurant_Review-g667803-d2368531-Reviews-Hippocampus_Lounge_Restaurant-Protaras_Paralimni_Famagusta_District.html",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory daily 12:00-01:00; no own page verified."
+   "note": "Directory daily 12:00-01:00; no own page verified.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00146": {
@@ -112,7 +118,8 @@
    "evidence_url": "https://www.gov.cy/media/sites/26/2024/05/GASTRONOMY_AMMOCHOSTOS_GR.pdf#page=22",
    "source_type": "official",
    "checked_on": "2026-12-09",
-   "note": "Official register only; own page and hours not found in name/phone search."
+   "note": "Official register only; own page and hours not found in name/phone search.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00180": {
@@ -128,14 +135,14 @@
    "evidence_url": "https://www.pizzahut.com.cy/stores",
    "source_type": "official",
    "checked_on": "2026-12-09",
-   "note": "Possible duplicate of cy-00261: same register phone and coordinates; official branch at 25 Makarios Avenue. Hold hours and merge decision."
+   "note": "Possible duplicate of cy-00261: same register phone and coordinates; official branch at 25 Makarios Avenue. Hold hours and merge decision.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00261": {
   "name": "Pizza Hut",
   "why": [
    "hours held: the note flags it (takeaway)",
-   "shares its pin with cy-00180 (Pizza Hut Snack Bar): possible duplicate, for Dami",
    "register phone or address differs from the venue's page: Takeaway hours only; not dine-in"
   ],
   "row": {
@@ -155,7 +162,10 @@
    "evidence_url": "https://www.pizzahut.com.cy/stores",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Takeaway hours only; not dine-in. Official central phone 77777777 differs from register 23723709."
+   "note": "Takeaway hours only; not dine-in. Official central phone 77777777 differs from register 23723709.",
+   "match_status": "existing_priority_id",
+   "hours_evidence_url": "https://www.pizzahut.com.cy/stores",
+   "hours_source_type": "own_page"
   }
  },
  "cy-00196": {
@@ -174,7 +184,8 @@
    "evidence_url": "https://abacuslounge.com/",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Phone matches. Hours not stated in retrieved text."
+   "note": "Phone matches. Hours not stated in retrieved text.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00209": {
@@ -190,7 +201,8 @@
    "evidence_url": "https://ayianapa.net/restaurants/clarabel-restaurant/",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory links Facebook profile id 100057488979724; own page not verified. Directory says opens 15:00, no complete hours."
+   "note": "Directory links Facebook profile id 100057488979724; own page not verified. Directory says opens 15:00, no complete hours.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00218": {
@@ -206,7 +218,8 @@
    "evidence_url": "https://www.foodyas.com/CY/Ayia-Napa/296952720378328/Fiji-Polynesian-Restaurant",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Mirror daily 17:00-23:00; own page not verified."
+   "note": "Mirror daily 17:00-23:00; own page not verified.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00217": {
@@ -222,7 +235,8 @@
    "evidence_url": "https://www.findglocal.com/CY/Ayia-Napa/1649830375235841/Farmers-Tavern-Ayia-Napa",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Mirror shows winter closure December 2025 and reopening April 2026; no 2026-27 confirmation. Directory claims all-year https://ayianapa.net/restaurants/farmers-tavern/; do not infer."
+   "note": "Mirror shows winter closure December 2025 and reopening April 2026; no 2026-27 confirmation. Directory claims all-year https://ayianapa.net/restaurants/farmers-tavern/; do not infer.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00240": {
@@ -241,7 +255,8 @@
    "evidence_url": "https://losbandidos.cy/",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Own domain redirects to official Linktree. Happy hour daily 17:00-19:00 is not full opening hours; winter status unknown."
+   "note": "Own domain redirects to official Linktree. Happy hour daily 17:00-19:00 is not full opening hours; winter status unknown.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00530": {
@@ -268,7 +283,10 @@
    "evidence_url": "https://rocas.cy/contact/",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000. Kitchen 12:30-22:30. Verify match before importing."
+   "note": "Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000. Kitchen 12:30-22:30. Verify match before importing.",
+   "match_status": "existing_priority_id",
+   "hours_evidence_url": "https://rocas.cy/contact/",
+   "hours_source_type": "own_page"
   }
  },
  "cy-00230": {
@@ -284,7 +302,8 @@
    "evidence_url": "https://ayianapa.net/restaurants/karousos-beach-restaurant/",
    "source_type": "lead_only",
    "checked_on": "2026-12-09",
-   "note": "Directory links https://www.facebook.com/Karousosbeachrestaurant; own page not verified. Directory hours 09:00-23:00 daily; do not import."
+   "note": "Directory links https://www.facebook.com/Karousosbeachrestaurant; own page not verified. Directory hours 09:00-23:00 daily; do not import.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00246": {
@@ -309,7 +328,10 @@
    "evidence_url": "https://www.mcdonalds.com.cy/locate?key=4",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Dine-in hours; takeaway daily 10:00-06:00. Phone matches."
+   "note": "Dine-in hours; takeaway daily 10:00-06:00. Phone matches.",
+   "match_status": "existing_priority_id",
+   "hours_evidence_url": "https://www.mcdonalds.com.cy/locate?key=4",
+   "hours_source_type": "own_page"
   }
  },
  "cy-00286": {
@@ -327,7 +349,8 @@
    "evidence_url": "https://www.wagamama.com.cy/restaurants/ayia-napa",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Address matches; brand lists 77777078 vs register 23020176. Hours not retrieved."
+   "note": "Address matches; brand lists 77777078 vs register 23020176. Hours not retrieved.",
+   "match_status": "existing_priority_id"
   }
  },
  "cy-00229": {
@@ -345,7 +368,393 @@
    "evidence_url": "https://kaliva.com.cy/",
    "source_type": "own_page",
    "checked_on": "2026-12-09",
-   "note": "Brand name matches; hours not stated in retrieved text. Same coordinates as cy-00228; possible duplicate, verify before import."
+   "note": "Brand name matches; hours not stated in retrieved text. Same coordinates as cy-00228; possible duplicate, verify before import.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00262": {
+  "name": "Quadro Osteria Italiana Restaurant",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00262",
+   "name": "Quadro Osteria Italiana Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.findglocal.com/CY/Ayia-Napa/248878048479307/Quadro-restaurant",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory mirrors social posts through 26 Aug 2026; phone and address match. Directory hours 17:00-22:45 daily are lead only. Direct Facebook inaccessible.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00518": {
+  "name": "Pizza Hut - K. F. C.",
+  "why": [
+   "official listing only, no own page",
+   "shares its pin with cy-00517 (Pizza Hut): possible duplicate, for Dami"
+  ],
+  "row": {
+   "site_id": "cy-00518",
+   "name": "Pizza Hut - K. F. C.",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.pizzahut.com.cy/stores",
+   "source_type": "official",
+   "checked_on": "2026-12-09",
+   "note": "Combined record not matched as a single current venue. Pizza Hut lists Paralimni at 16 Protara and Protaras at 26; KFC Protaras at 41 per https://www.kfc.com.cy/stores . Do not attach either brand hours until identity resolved.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00212": {
+  "name": "En Yevo",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00212",
+   "name": "En Yevo",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.tripadvisor.com/Restaurant_Review-g262055-d8420489-Reviews-En_yevo_Tavernaki-Ayia_Napa_Famagusta_District.html",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory phone/address match; temporary closure notice and daily 15:00-23:00 are leads only. Direct Facebook inaccessible.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00228": {
+  "name": "Kaliva Beach Restaurant",
+  "why": [
+   "shares its pin with cy-00229 (Kaliva on the Beach): possible duplicate, for Dami"
+  ],
+  "row": {
+   "site_id": "cy-00228",
+   "name": "Kaliva Beach Restaurant",
+   "status": "found",
+   "official_page_url": "https://kaliva.com.cy/",
+   "official_page_type": "website",
+   "season": "unknown",
+   "evidence_url": "https://kaliva.com.cy/",
+   "source_type": "own_page",
+   "checked_on": "2026-12-09",
+   "note": "Official beach venue website; no exact hours or winter dates on retrieved page.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00265": {
+  "name": "Red Ruby Asian Restaurant",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00265",
+   "name": "Red Ruby Asian Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://restaurantguru.com/Red-Ruby-Asian-Restaurant-Ayia-Napa",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Temporary closure lead; conflicting directory hours at https://www.sluurpy.com/en/ayia-napa/restaurant/5570694/red-ruby-asian-restaurant ; direct Facebook blocked. Visit Cyprus page gives address 9 in English and 8 in Greek: https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/red-ruby-asian-restaurant/ . Do not infer permanent closure.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00500": {
+  "name": "Meraki Restaurant",
+  "why": [
+   "directory lead only, no own page",
+   "register phone or address differs from the venue's page: Directory address matches but phone +357 23831534 differs from register +357 99208284"
+  ],
+  "row": {
+   "site_id": "cy-00500",
+   "name": "Meraki Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://tavernscyprus.com/taverns/meraki-tavern/",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory address matches but phone +357 23831534 differs from register +357 99208284. Directory hours 14:00-23:00 daily not verified.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00496": {
+  "name": "Magic Dancing Waters Restaurant",
+  "why": [
+   "register phone or address differs from the venue's page: Restaurant and buffet unavailable this season; bar service 19:00-22:00 on show evenings, not restaurant hours"
+  ],
+  "row": {
+   "site_id": "cy-00496",
+   "name": "Magic Dancing Waters Restaurant",
+   "status": "found",
+   "official_page_url": "https://www.magicdancingwaters.com/bar-restaurant",
+   "official_page_type": "website",
+   "season": "closed_winter",
+   "evidence_url": "https://www.magicdancingwaters.com/bar-restaurant",
+   "source_type": "own_page",
+   "checked_on": "2026-12-09",
+   "note": "Restaurant and buffet unavailable this season; bar service 19:00-22:00 on show evenings, not restaurant hours. Review food listing. Official address 9 Protaras Avenue and phone +357 99388230 differ from register. Public show season starts 22 March 2027 per https://www.magicdancingwaters.com/ ; not a restaurant reopening date.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00241": {
+  "name": "Los Mexicanos Mexican Restaurant",
+  "why": [
+   "directory lead only, no own page",
+   "shares its pin with cy-00240 (Los Banditos Mexican Restaurant): possible duplicate, for Dami",
+   "register phone or address differs from the venue's page: Directory links https://www.facebook.com/losmexicanosmexican (direct access blocked); phone +357 99473570 differs from register; opening from 16:00 is lead only."
+  ],
+  "row": {
+   "site_id": "cy-00241",
+   "name": "Los Mexicanos Mexican Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://ayianapa.net/restaurants/los-mexicanos/",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory links https://www.facebook.com/losmexicanosmexican (direct access blocked); phone +357 99473570 differs from register; opening from 16:00 is lead only.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00176": {
+  "name": "Nosh Snack Bar",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00176",
+   "name": "Nosh Snack Bar",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.restaurants10.com/CY/Ayia-Napa/662421350287742/Nosh---JapAmerican",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Mirrored posts dated February 2026 suggest operation then, not this winter. Phone +357 23725700 differs. Menu https://nosh.nanofood.gr/ecatalog/219 inaccessible; conflicting directory hours.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00210": {
+  "name": "Davinci Napiana Restaurant",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00210",
+   "name": "Davinci Napiana Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://ayianapa.net/restaurants/davinci-napiana/",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory phone +357 23722242 differs; Facebook https://www.facebook.com/Napianarestaurant blocked. Own branded Linktree https://linktr.ee/davinci_napiana describes Italian cuisine, but not a permitted official page type. Directory hours not imported.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00245": {
+  "name": "Marquis de Napa Restaurant",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00245",
+   "name": "Marquis de Napa Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://ayianapa.net/restaurants/marquis-de-napa/",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Phone matches. Facebook https://www.facebook.com/profile.php?id=100063838891173 blocked. Directory daily 11:00-23:00 unverified.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00174": {
+  "name": "Napa Star Cafeteria",
+  "why": [
+   "official listing only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00174",
+   "name": "Napa Star Cafeteria",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.visitcyprus.com/wp-content/uploads/2026/03/GASTRONOMY_AMMOCHOSTOS_11.3.2026_EN.pdf#page=18",
+   "source_type": "official",
+   "checked_on": "2026-12-09",
+   "note": "Official register matches phone and name. Own website/social page not found in searches; winter status and hours not verified.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00198": {
+  "name": "Al Ritrovo Italian Touch Restaurant & Bar",
+  "why": [
+   "directory lead only, no own page",
+   "register phone or address differs from the venue's page: Mirrored July 2026 posts match phone"
+  ],
+  "row": {
+   "site_id": "cy-00198",
+   "name": "Al Ritrovo Italian Touch Restaurant & Bar",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.restaurants10.com/CY/Ayia-Napa/141356512556858/Al-Ritrovo--italian-touch",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Mirrored July 2026 posts match phone. Directory address Kryou Nerou 23 differs from register Melissi 1; hours conflict with https://restaurantguru.com/Al-Ritrovo-Ayia-Napa. Direct own page not verified.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00193": {
+  "name": "To Karamelomeno Kremmidi",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00193",
+   "name": "To Karamelomeno Kremmidi",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://restaurantguru.com/To-Karamelomeno-Kremmidi-Ayia-Napa",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Directory phone +357 70008222 differs; Instagram handle to_karamelomeno_kremmidi is an unverified lead. Hours not imported.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00189": {
+  "name": "T. M. C. M ( Tommy's ) Snack Bar - Pub",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00189",
+   "name": "T. M. C. M ( Tommy's ) Snack Bar - Pub",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://ayianapa.net/bars/tommys-pub/",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Phone matches. Directory hours 09:30-02:00 conflict with 09:00-02:00 at https://www.restaurants10.com/CY/Ayia-Napa/40036004419/Tommys-pub. Own page not verified.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00202": {
+  "name": "Ayiannapitika Restaurant",
+  "why": [
+   "official listing only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00202",
+   "name": "Ayiannapitika Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/ayiannapitika-restaurant/",
+   "source_type": "official",
+   "checked_on": "2026-12-09",
+   "note": "Official tourism listing matches phone and address. Own page not found in searches; no hours or winter status.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00284": {
+  "name": "Tony's Restaurant",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00284",
+   "name": "Tony's Restaurant",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.sluurpy.com/en/ayia-napa/restaurant/5572605/tony-s-taverna",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Phone matches. Facebook https://www.facebook.com/tonystaverna blocked. Directory 18:00-23:00 conflicts with 17:00-23:00 at https://restaurantguru.com/Tonys-taverna-Ayia-Napa.",
+   "match_status": "existing_priority_id"
+  }
+ },
+ "cy-00447": {
+  "name": "The Greenery Snack Bar",
+  "why": [
+   "directory lead only, no own page"
+  ],
+  "row": {
+   "site_id": "cy-00447",
+   "name": "The Greenery Snack Bar",
+   "status": "not_found",
+   "season": "unknown",
+   "evidence_url": "https://www.nightclubs1.com/CY/Paralimni/489042717636819/The-Greenery-Pub-Protaras",
+   "source_type": "lead_only",
+   "checked_on": "2026-12-09",
+   "note": "Municipal Protaras Riviera guide supplied by user lists winter 2026–27 operation; corroboration https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide . Not proof of all-year or daily hours. Social mirror lists 09:00–03:00 daily; Tripadvisor lists 09:00–23:00; direct own page not verified. Do not import hours.",
+   "guide_name": "The Greenery",
+   "category": "food_drink",
+   "match_status": "matched",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide Additional research: https://www.nightclubs1.com/CY/Paralimni/489042717636819/The-Greenery-Pub-Protaras — Lead only; conflicting directory hours.",
+   "hours_note": "No additional verified weekly schedule in this pass; retain prior evidence in note.",
+   "tripadvisor_hours": "Daily 09:00-23:00",
+   "tripadvisor_url": "https://www.tripadvisor.com/Restaurant_Review-g667803-d14955646-Reviews-The_Greenery-Protaras_Paralimni_Famagusta_District.html",
+   "tripadvisor_note": "lead_only; winter schedule not established. Unclaimed; conflicting prior sources",
+   "tripadvisor_checked_on": "2026-12-09"
+  }
+ },
+ "cy-00439": {
+  "name": "Pig & Whistle Snack Bar",
+  "why": [
+   "hours held: the times are not in the page's own text"
+  ],
+  "row": {
+   "name": "Pig N’ Whistle Pub",
+   "hours_mon": "09:00-01:00",
+   "hours_tue": "09:00-01:00",
+   "hours_wed": "09:00-01:00",
+   "hours_thu": "09:00-01:00",
+   "hours_fri": "09:00-01:00",
+   "hours_sat": "09:00-01:00",
+   "hours_sun": "09:00-01:00",
+   "season": "unknown",
+   "checked_on": "2026-12-09",
+   "guide_name": "Pig N’ Whistle Pub",
+   "category": "food_drink",
+   "match_status": "needs_full_inventory_match",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "hours_evidence_url": "https://pignwhistle.com.cy/",
+   "hours_source_type": "own_page",
+   "hours_note": "55 Kennedy Avenue"
+  }
+ },
+ "cy-00523": {
+  "name": "Poseidonio Restaurant",
+  "why": [
+   "hours held: its own page gives two different daily hours (12:00 to 22:00 and 10:00 to 21:00)"
+  ],
+  "row": {
+   "name": "Poseidonio Restaurant",
+   "hours_mon": "12:00-22:00",
+   "hours_tue": "12:00-22:00",
+   "hours_wed": "12:00-22:00",
+   "hours_thu": "12:00-22:00",
+   "hours_fri": "12:00-22:00",
+   "hours_sat": "12:00-22:00",
+   "hours_sun": "12:00-22:00",
+   "season": "unknown",
+   "checked_on": "2026-12-09",
+   "guide_name": "Poseidonio Restaurant",
+   "category": "food_drink",
+   "match_status": "needs_full_inventory_match",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "hours_evidence_url": "https://www.poseidoniorestaurantprotaras.com/",
+   "hours_source_type": "own_page",
+   "hours_note": "Operator contact section"
   }
  }
 }

@@ -4,18 +4,18 @@ import research from "../data/research.json";
 import raw from "../data/businesses.json";
 import { getBusiness } from "../src/lib/data";
 import { openState, parseHours } from "../src/lib/openNow";
+import { eatNear, shutNow, type EatSpot } from "../src/lib/tonight";
 
-type V = { w?: string; hrs?: string; season?: string; cz?: string[]; src: { u: string }; sd: string };
+type V = { winter?: { open: boolean; t: string }; w?: string; hrs?: string; season?: string; cz?: string[]; src: { u: string }; sd: string };
 const venues = (research as unknown as { venues: Record<string, V> }).venues;
 const reg = new Map((raw as unknown as { i: string; w?: string; cz?: string[]; g: string }[]).map((b) => [b.i, b]));
 
 describe("venue research", () => {
-  it("every row is one of our eating or drinking records, with its own page and a source", () => {
+  it("every row is one of our records, with a dated source; a link is always the venue's own https page", () => {
     for (const [id, v] of Object.entries(venues)) {
       const b = reg.get(id);
-      expect(b && ["eat", "cafe", "night"].includes(b.g), id).toBe(true);
-      expect(v.w, id).toMatch(/^https:\/\//);
-      expect(v.src.u, id).toMatch(/^https:\/\//);
+      expect(b, id).toBeTruthy();
+      if (v.w) { expect(v.w, id).toMatch(/^https:\/\//); expect(v.src.u, id).toMatch(/^https:\/\//); expect(["eat", "cafe", "night"], id).toContain(b!.g); }
       expect(v.sd, id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
   });
@@ -61,5 +61,36 @@ describe("what we were told on 9 December", () => {
     if (new Date().toISOString().slice(0, 10) > "2026-12-25") return;
     expect(getBusiness("cy-00270")!.hrs).toMatch(/^Closed for holidays from 7 December to 25 December 2026/);
     expect(state("cy-00270", "2026-12-10T12:00:00Z")).toBe(false);
+  });
+});
+
+describe("this winter", () => {
+  const state = (id: string, iso: string) => { const h = parseHours(getBusiness(id)!.hrs!); return h ? openState(h, new Date(iso))?.open ?? false : false; };
+  it("open this winter comes only from the municipality's guide, and only for its own area", () => {
+    const open = Object.entries(venues).filter(([, v]) => v.winter?.open);
+    expect(open.length).toBeGreaterThanOrEqual(15);
+    for (const [id, v] of open) { expect(getBusiness(id)!.d, id).toBe("protaras"); expect(v.winter!.t, id).toContain("Paralimni-Deryneia Municipality"); }
+    for (const id of ["cy-00319", "cy-00348", "cy-00563"]) expect(getBusiness(id)!.winter?.open, id).toBe(true);
+  });
+  it("a place closed for the winter never carries hours, is never read as open, and leaves Tonight", () => {
+    for (const id of ["cy-00476", "cy-00530", "cy-00471", "cy-00248", "cy-00549", "cy-00496"]) {
+      const b = getBusiness(id)!;
+      expect(b.winter?.open, id).toBe(false);
+      expect(state(id, "2026-12-10T17:00:00Z"), id).toBe(false);
+      expect(shutNow(b.hrs, b.winter, "2026-12-10"), id).toBe(true);
+    }
+    expect(shutNow("Open May to October (its own website)", undefined, "2026-12-10")).toBe(true);
+    expect(shutNow("Open May to October (its own website)", undefined, "2027-06-10")).toBe(false);
+    expect(shutNow("Daily 09:00 to 01:00", undefined, "2026-12-10")).toBe(false);
+  });
+  it("Mojito is shut on Wednesday and open on Thursday evening; Just Italian is open for lunch", () => {
+    expect(state("cy-00502", "2026-12-09T17:00:00Z")).toBe(false);
+    expect(state("cy-00502", "2026-12-10T17:00:00Z")).toBe(true);
+    expect(state("cy-00480", "2026-12-10T11:30:00Z")).toBe(true);
+  });
+  it("Tonight puts places listed open this winter first, and drops the closed ones", () => {
+    const spot = (n: string, w?: 1 | -1): EatSpot => [35.0, 34.0, n, "restaurant", n, ...(w ? [w] as [1 | -1] : [])] as EatSpot;
+    const e = eatNear([spot("a"), spot("shut", -1), spot("listed", 1)], [35.0, 34.0]);
+    expect(e.eat.map((x) => x.n)).toEqual(["listed", "a"]);
   });
 });

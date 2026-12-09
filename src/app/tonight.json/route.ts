@@ -4,7 +4,7 @@ import { EVENTS, cyToday, overlaps } from "@/lib/events";
 import { placeFor } from "@/lib/placeIndex";
 import { TOWNS } from "@/lib/planner";
 import { planTowns } from "@/lib/planTowns";
-import type { EatSpot, TonightDoc } from "@/lib/tonight";
+import { shutNow, type EatSpot, type TonightDoc } from "@/lib/tonight";
 import type { LL } from "@/lib/types";
 
 /**
@@ -18,7 +18,7 @@ const r5 = (n: number) => Math.round(n * 1e5) / 1e5;
 
 export function GET() {
   const day = cyToday();
-  const eat: EatSpot[] = BUSINESSES.filter((b) => b.vt && KINDS.has(b.vt) && b.ll && !b.pr).map((b) => [r5(b.ll![0]), r5(b.ll![1]), b.n, b.vt!, b.i]);
+  const eat: EatSpot[] = BUSINESSES.filter((b) => b.vt && KINDS.has(b.vt) && b.ll && !b.pr).map((b) => [r5(b.ll![0]), r5(b.ll![1]), b.n, b.vt!, b.i, ...(b.winter?.open ? [1 as const] : shutNow(b.hrs, b.winter, day) ? [-1 as const] : [])] as EatSpot);
   // where an event is: its own pin, or the middle of its town from our records (an estimate, only for "how far")
   const towns = [...TOWNS, ...planTowns()];
   const whereIs = (town: string): LL | undefined => towns.find((t) => t.n === town)?.ll ?? placeFor(town)?.e;

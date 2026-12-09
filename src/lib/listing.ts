@@ -20,6 +20,7 @@ export function bizFacts(b: Business): Fact[] {
   if (b.s && STATUS_NOTE.test(b.s)) f.push(["Licence", "Licensing or classification in process, per the register.", false]);
   if (b.in) { const h = getBusiness(b.in); if (h) f.push(["Where", `${b.fl ? b.fl + ", " : ""}${h.n}`, false]); }
   if (b.at) { const p = getPoi(b.at); if (p) f.push(["Where", `Inside ${p.n}`, false]); }
+  if (b.winter?.open) f.push(["This winter", b.winter.t, false]);
   f.push(b.hrs ? ["Opening hours", b.hrs, false] : ["Opening hours", "Not yet verified.", true]);
   f.push(["Map position", b.in ? "Same building as the hotel." : b.at && !b.pr ? `Same site as ${getPoi(b.at)?.n ?? "the attraction"}.` : b.ll ? (b.pr === "area" ? "Approximate, matched to the postcode area. Use Directions for the exact address." : b.pr === "approx" ? "Approximate, matched to the street. Use Directions for the exact address." : b.ls === "ov" ? "Matched to Overture Maps." : b.ls === "us" ? "Pinned by We Love Cyprus from the hotel's own map listing." : "Matched to OpenStreetMap.") : "No map pin yet. Directions search the address.", !b.ll || !!b.pr]);
   return f;

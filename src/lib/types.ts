@@ -88,6 +88,8 @@ export interface Business {
   cz?: CuisineId[];
   /** a venue inside a hotel: the hotel's id, where in the building, and opening hours from the venue itself */
   in?: string; fl?: string; hrs?: string;
+  /** This winter, from a dated source: listed as open by its municipality, or closed by its own word or ours. */
+  winter?: { open: boolean; t: string };
   /** an attraction this venue sits inside (a restaurant in a waterpark, a café in a mall) */
   at?: string;
 }

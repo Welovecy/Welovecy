@@ -382,7 +382,7 @@ function findPlaces(a: Args) {
     if (cz && !b.cz?.includes(cz as never)) continue;
     const s = Math.max(score(b.n, q), ...(ALIAS[b.i] ?? []).map((a) => score(a, q))) || (q && b.cz?.some((c) => norm(cuisineLabel(c)).includes(q)) ? 15 : 0) || (q && b.vt && b.vt.includes(q) ? 15 : 0);
     if (!s) continue;
-    const facts = [b.l, b.c, b.cz?.map(cuisineLabel).join("/"), b.a, b.tw, b.p ? `tel ${b.p}` : "", b.in ? `inside a hotel${b.fl ? `, ${b.fl}` : ""}` : "", b.hrs, nowLine(b.hrs)].filter(Boolean).join(" · ");
+    const facts = [b.l, b.c, b.cz?.map(cuisineLabel).join("/"), b.a, b.tw, b.p ? `tel ${b.p}` : "", b.in ? `inside a hotel${b.fl ? `, ${b.fl}` : ""}` : "", b.hrs, nowLine(b.hrs), b.winter?.open ? `THIS WINTER: ${b.winter.t}` : ""].filter(Boolean).join(" · ");
     out.push({ n: b.n, kind: k, area: areaName(b.d), facts, link: url(`/listing/${encodeURIComponent(b.i)}`), s });
   }
   out.sort((x, y) => y.s - x.s || x.n.localeCompare(y.n));
@@ -396,7 +396,7 @@ function aboutBiz(id: string): string | undefined {
   if (!b) return undefined;
   const host = b.in ? getBusiness(b.in)?.n : undefined;
   const park = b.at ? POIS.find((p) => p.i === b.at)?.n : undefined;
-  return [b.vt ?? b.l, b.cz?.map(cuisineLabel).join("/"), host ? `inside ${host}${b.fl ? `, ${b.fl}` : ""}` : "", park ? `inside ${park}` : "", b.hrs].filter(Boolean).join(" · ");
+  return [b.vt ?? b.l, b.cz?.map(cuisineLabel).join("/"), host ? `inside ${host}${b.fl ? `, ${b.fl}` : ""}` : "", park ? `inside ${park}` : "", b.hrs, b.winter?.open ? `THIS WINTER: ${b.winter.t}` : ""].filter(Boolean).join(" · ");
 }
 
 let bizMap: Map<string, (typeof BUSINESSES)[number]> | null = null;
