@@ -2412,3 +2412,8 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .fx-hotel>.fx-links:last-child,.fx-hotel>.fx-note:last-child{padding-bottom:16px}
 .fx-foot{margin:14px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.fx-hotel>summary svg{transition:none}}
+
+/* The hotel demo on the Around page: under the search box, showing what you get */
+.around-demo{margin-top:6px}
+.around-demo .hero2-inner{padding-top:clamp(36px,9vw,72px)}
+.around-page .sheet{margin-top:12px;max-height:none;overflow:visible}
