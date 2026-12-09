@@ -1,6 +1,6 @@
 # Venue research import, 2026-12-09
 
-On the site: 20 own pages linked, 0 with opening hours, 1 with a season, 1 with a cuisine. Held: 24.
+On the site: 20 own pages linked, 1 with opening hours, 1 with a season, 1 with a cuisine. Held: 23.
 
 ## P1_venues_batch_01.csv: 32 rows
 
@@ -11,7 +11,7 @@ On the site: 20 own pages linked, 0 with opening hours, 1 with a season, 1 with 
 - **cy-00464 Erato Restaurant**: nothing imported. Held: official listing only, no own page
 - **cy-00525 Raj Indian Restaurant**: nothing imported. Held: directory lead only, no own page; register phone or address differs from the venue's page: Directory phone +357 99033080 differs from register; lead only
 - **cy-00472 Hippocampus Lounge Restaurant**: nothing imported. Held: directory lead only, no own page
-- **cy-00172 Liquid Cafe**: link (liquidcafebar.com, matched by phone). Held: hours ready (Daily 09:00 to 02:00), waiting for a yes: its website says all year, but the page carries no date
+- **cy-00172 Liquid Cafe**: link (liquidcafebar.com, matched by phone), hours: Daily 09:00 to 02:00
 - **cy-00268 Sage Restaurant**: link (sagerest.com, matched by phone), Open May to October
 - **cy-00146 Bella Italia Snack Bar**: nothing imported. Held: official listing only, no own page
 - **cy-00180 Pizza Hut Snack Bar**: nothing imported. Held: official listing only, no own page

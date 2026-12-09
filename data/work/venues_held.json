@@ -99,31 +99,6 @@
    "note": "Directory daily 12:00-01:00; no own page verified."
   }
  },
- "cy-00172": {
-  "name": "Liquid Cafe",
-  "why": [
-   "hours ready (Daily 09:00 to 02:00), waiting for a yes: its website says all year, but the page carries no date"
-  ],
-  "row": {
-   "site_id": "cy-00172",
-   "name": "Liquid Cafe",
-   "status": "found",
-   "official_page_url": "https://liquidcafebar.com/",
-   "official_page_type": "website",
-   "hours_mon": "09:00-02:00",
-   "hours_tue": "09:00-02:00",
-   "hours_wed": "09:00-02:00",
-   "hours_thu": "09:00-02:00",
-   "hours_fri": "09:00-02:00",
-   "hours_sat": "09:00-02:00",
-   "hours_sun": "09:00-02:00",
-   "season": "all_year",
-   "evidence_url": "https://liquidcafebar.com/about/",
-   "source_type": "own_page",
-   "checked_on": "2026-12-09",
-   "note": "Year-round stated at https://liquidcafebar.com/facilities-2/. Hours cross midnight."
-  }
- },
  "cy-00146": {
   "name": "Bella Italia Snack Bar",
   "why": [

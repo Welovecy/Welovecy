@@ -34,3 +34,13 @@ describe("venue research", () => {
     }
   });
 });
+
+describe("hours switched on by a yes", () => {
+  it("Liquid Cafe reads as open at lunchtime and after midnight, shut at dawn", () => {
+    const h = parseHours(getBusiness("cy-00172")!.hrs!);
+    expect(h).not.toBeNull();
+    expect(openState(h, new Date("2026-12-09T10:00:00Z"))?.open).toBe(true);
+    expect(openState(h, new Date("2026-12-09T23:30:00Z"))?.open).toBe(true);
+    expect(openState(h, new Date("2026-12-10T03:00:00Z"))?.open).toBe(false);
+  });
+});
