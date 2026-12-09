@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
 import { openAphrodite } from "./Ask";
 import { useBase } from "@/lib/store";
-import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, hhmm, makePlan, readShare, savedStart, seasonOf, shareQuery, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
+import { BUDGET, DEFAULT_CHOICE, MOOD, RESORTS, TIME, TOWNS, WHO, dur, eligible, hhmm, makePlan, readShare, savedStart, seasonOf, shareQuery, swapStop, timeline, visit, why, type Choice, type Plan, type PlanPlace, type PlanTown } from "@/lib/planner";
 import { loadHere, locate, saveHere, whereIs } from "@/lib/here";
 import { km } from "@/lib/geo";
 import { spanText, todayHours } from "@/lib/openNow";
@@ -15,6 +15,7 @@ import { BusDayCard, useBusDays } from "./BusDayCard";
 import { TonightCard } from "./TonightCard";
 import { isEvening } from "@/lib/tonight";
 
+import { setDay, useDay } from "@/lib/dayStore";
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 const KEY = "wlc-plan-v1";
 /** The month in Cyprus, whatever the phone's own clock zone. */
@@ -67,6 +68,9 @@ export function DayPlanner() {
   const first = useRef(true);
   /** a day someone sent as a link: shown as it was sent until the first change */
   const [shared, setShared] = useState<string[] | null>(null);
+  /** a day of one's own (from Saved or "Add to my day"), not one someone sent */
+  const [mine, setMine] = useState(false);
+  const kept = useDay();
   const [shareMsg, setShareMsg] = useState("");
   /** today's forecast for the area the day starts from */
   const [wx, setWx] = useState<{ d: string; label: string; hi: number; wet: boolean } | null>(null);
@@ -86,6 +90,7 @@ export function DayPlanner() {
     const q = new URLSearchParams(window.location.search);
     setMode(sh ? "day" : q.get("when") === "tonight" || (q.get("when") !== "day" && isEvening(cyClock().mins)) ? "tonight" : "day");
     if (!sh && q.get("when") === "tonight" && q.get("f")) { setTown(q.get("f")!.slice(0, 40)); setAt(null); }
+    if (sh && q.get("mine") === "1") setMine(true);
     if (sh) { setShared(sh.ids); setC((x) => ({ ...x, ...sh.c, free: false, rain: false })); if (sh.town) { setTown(sh.town); setAt(null); } rainTouched.current = true; t("Day plan", { change: "opened link" }); }
   }, []);
   useEffect(() => { if (first.current) { first.current = false; return; } if (shared) return; try { localStorage.setItem(KEY, JSON.stringify(at && at.n === town ? { c, town, at } : { c, town })); } catch {} }, [c, town, at, shared]);
@@ -273,10 +278,11 @@ export function DayPlanner() {
         : !lead || !tl ? <p className="dp-empty">Nothing fits all of that from {from.n}{c.free ? ", free" : ""}{c.rain ? ", indoors" : ""}. Try more time, or switch one choice off.</p>
         : (
           <section className="dp-card" aria-live="polite" aria-label="Your day">
-            <p className="dp-eye">{sent.length ? `A day from ${from.n}, sent to you` : `Today, from ${from.n}`}</p>
+            <p className="dp-eye">{sent.length ? (mine ? `Your day, from ${from.n}` : `A day from ${from.n}, sent to you`) : `Today, from ${from.n}`}</p>
             <h2 className="dp-title">{title}</h2>
             <p className="dp-meta"><span><b>{dur(tl.total)}</b> door to door</span><span><b>{dur(tl.travel)}</b> of it driving</span><span>{lead.stops.every((p) => p.free) ? <><b>Free</b> to enter. Parking, sunbeds and food can cost</> : <><b>Entry</b> to check</>}</span></p>
             {resortBase ? <p className="dp-note is-season">Most places in Protaras and Ayia Napa are closed until April. Until then we suggest what is open-air there (beaches, trails, open sights) and the few places whose own hours say they are open today, such as Thalassa Museum in Ayia Napa. For more museums and days out, try a full day and we look further afield.</p> : null}
+            {mine && sent.some((p) => !eligible(p, { ...c, free: false, rain: false, mood: "Surprise me" }, season)) ? <p className="dp-note is-season">Check first: {sent.filter((p) => !eligible(p, { ...c, free: false, rain: false, mood: "Surprise me" }, season)).map((p) => p.n).join(" and ")} may be closed today or for the season.</p> : null}
             <ol className="dp-tl">
               {tl.rows.map((r, n) => r.p
                 ? <Stop key={r.p.i} p={r.p} c={c} season={season} driveMin={r.drive ?? 0} at={r.at} onSwap={() => swap(r.i ?? 0)} />
@@ -286,6 +292,9 @@ export function DayPlanner() {
               <button type="button" className="btn btn-primary" onClick={again}>Another idea</button>
               {c.time !== "2 hours" && !sent.length ? <button type="button" className="btn btn-ghost" onClick={() => set("time", c.time === "Full day" ? "Half day" : "2 hours")}>Make it shorter</button> : null}
               <button type="button" className="btn btn-ghost" onClick={share}>{shareMsg || "Send this day"}</button>
+              {(() => { const ids = lead.stops.map((x) => x.i), on = ids.length === kept.length && ids.every((x, n) => x === kept[n]); return (
+                <button type="button" className="btn btn-ghost" aria-pressed={on} onClick={() => { setDay(on ? [] : ids); t("Day plan", { change: on ? "unkeep" : "keep" }); }}>{on ? "Kept on Saved ✓" : "Keep this day"}</button>
+              ); })()}
             </div>
             {(sent.length ? [] : plans.slice(1)).map((p, k) => (
               <details key={k} className="dp-alt">

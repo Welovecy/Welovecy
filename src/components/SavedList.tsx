@@ -9,7 +9,11 @@ import type { AroundKind } from "@/lib/types";
 import { SaveButton } from "./SaveButton";
 import { KindIcon } from "./KindIcon";
 import { AppHead } from "./Bits";
-import { openAphrodite } from "./Ask";
+import { useRouter } from "next/navigation";
+import { cyMonth } from "@/lib/season";
+import { seasonOf, type PlanPlace } from "@/lib/planner";
+import { dayFromSaved, myDayHref } from "@/lib/myDay";
+import { useDay } from "@/lib/dayStore";
 
 /** href → [small photo, kind] */
 export type SavedMeta = Record<string, [string | undefined, AroundKind]>;
@@ -81,6 +85,21 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
       await navigator.clipboard.writeText(url); setTripMsg("Link copied");
     } catch { /* closed */ }
     setTimeout(() => setTripMsg(""), 1800);
+  };
+
+  // "Plan a day with these": the planner's own rules over the saved places, worked out on the phone
+  const router = useRouter();
+  const day = useDay();
+  const [planMsg, setPlanMsg] = useState("");
+  const planDay = async () => {
+    setPlanMsg("Planning…");
+    try {
+      const pool = (await fetch("/planner.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))) as PlanPlace[];
+      const d = dayFromSaved(pool, list.map((x) => x.href), { ...seasonOf(cyMonth()), at: new Date() }, base?.ll);
+      try { track("Day plan", { change: d ? "from saved" : "from saved: none" }); } catch {}
+      if (!d) { setPlanMsg("none"); return; }
+      router.push(myDayHref(d.ids, base ? undefined : d.town));
+    } catch { setPlanMsg(""); }
   };
 
   const head = (
@@ -157,7 +176,9 @@ export function SavedList({ meta, emptyPics }: { meta: SavedMeta; emptyPics: str
         {list.some((x) => tripToken(x.href)) ? (
           <button type="button" className="btn btn-primary wide" onClick={sendTrip}>{tripMsg || "Send as a trip"}</button>
         ) : null}
-        <button type="button" className="btn btn-ghost wide" onClick={() => openAphrodite(`Plan a day with my saved places: ${list.slice(0, 8).map((x) => x.n).join(", ")}`)}>Plan a day with these</button>
+        {day.length ? <Link prefetch={false} className="dcard" href={myDayHref(day)}><b>My day</b><span>{day.length === 1 ? "1 place" : `${day.length} places`} kept. Open it in the planner</span><i aria-hidden="true">›</i></Link> : null}
+        <button type="button" className="btn btn-ghost wide" onClick={planDay} disabled={planMsg === "Planning…"}>{planMsg === "Planning…" ? planMsg : "Plan a day with these"}</button>
+        {planMsg === "none" ? <p className="tag" role="status" style={{ textAlign: "center" }}>None of these make a day out today. Save a beach, a sight or a walk, or <Link prefetch={false} href="/today">let us plan one</Link>.</p> : null}
         <div className="actions" style={{ justifyContent: "center" }}>
           {confirm ? (
             <>

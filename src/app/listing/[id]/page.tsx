@@ -1,3 +1,5 @@
+import { AddToDay } from "@/components/AddToDay";
+import { planPool } from "@/lib/plannerPool";
 import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
 import { DirectBuses } from "@/components/DirectBuses";
@@ -130,6 +132,9 @@ export default async function ListingPage({ params }: P) {
 /** A bus stop within 800 m: decided on the server, so "Leaving by bus" never appears late and moves the page. */
 const stopNear = (ll: LL) => BUS.stops.some((s) => km(s.ll, ll) <= 0.8);
 
+/** Places the day planner knows: only these can be added to "my day". */
+const PLAN_IDS = new Set(planPool().map((p) => p.i));
+
 const telOf = (n?: string) => {
   if (!n) return undefined;
   const t = n.trim();
@@ -173,6 +178,7 @@ function PoiView({ id }: { id: string }) {
         <SeasonBanner k={r.i} built={cyMonth()} />
         <ActionBar dir={r.sea ? undefined : poiDirections(r)} around={r.ll ? `${href}/around` : undefined} tel={telOf(r.ph ? String(r.ph) : undefined)} web={r.web ?? undefined} save={{ key: href, n: r.n, href, sub: poiSub(r) }} ask={isBeach ? `What's ${r.n} like?` : `Tell me about ${r.n}`} />
         {r.ll && r.pr !== "approx" ? <FromYou ll={r.ll} /> : null}
+        {PLAN_IDS.has(r.i) ? <AddToDay id={r.i} name={r.n} /> : null}
         <ContribPhotos keys={[isBeach ? `beach-${r.i}` : `poi-${r.i}`]} name={r.n} />
         {r.k === "pharmacy" ? (
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>

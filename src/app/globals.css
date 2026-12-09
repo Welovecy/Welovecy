@@ -2440,3 +2440,11 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .rv-win b{font-size:16px;font-weight:600}
 .rv-win small{font-size:13.5px;color:var(--muted)}
 @media (min-width:900px){.rv-sec>.dfolds,.rv-note{max-width:760px}}
+
+/* My day: the add row on place pages, and the kept day on Saved */
+.dday{display:flex;align-items:center;gap:12px;min-height:52px;flex-wrap:wrap}
+.dday-b{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-weight:600;font-size:15px;cursor:pointer;transition:background var(--duration-quick) var(--ease-smooth-out),border-color var(--duration-quick) var(--ease-smooth-out)}
+.dday-b[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.dday-n{font-size:14px;color:var(--muted)}
+.dday-go{font-size:15px;font-weight:600;text-decoration:none;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.dday-b{transition:none}}

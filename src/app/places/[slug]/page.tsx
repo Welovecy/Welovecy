@@ -1,3 +1,5 @@
+import { AddToDay } from "@/components/AddToDay";
+import { planPool } from "@/lib/plannerPool";
 import { placeTitle } from "@/lib/seo";
 import { fit } from "@/lib/fit";
 import { AskAbout } from "@/components/AskAbout";
@@ -26,6 +28,9 @@ import { directionsTo } from "@/lib/geo";
 import Link from "next/link";
 import { hotelsNearFor, hotelsNearHref } from "@/lib/hotelsNear";
 import { UnescoBadge, UNESCO_NAMES, localityOf } from "@/components/Guide";
+
+/** Places the day planner knows: only these can be added to "my day". */
+const PLAN_IDS = new Set(planPool().map((x) => x.i));
 
 export const dynamicParams = false;
 export function generateStaticParams() { return PLACES.map((p) => ({ slug: p.slug })); }
@@ -84,6 +89,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
         ) : null}
         <SeasonBanner k={`place-${p.slug}`} built={cyMonth()} />
         <ActionBar dir={p.ll ? directionsTo(p.ll) : undefined} around={p.ll ? `${href}/around` : undefined} save={{ key: href, n: p.name, href, sub: `${p.cat} · ${d.name}` }} ask={`Tell me about ${p.name}`} />
+        {PLAN_IDS.has(`pl-${p.slug}`) ? <AddToDay id={`pl-${p.slug}`} name={p.name} /> : null}
         {p.ll ? <FromYou ll={p.ll} /> : null}
         <ContribPhotos keys={[`place-${p.slug}`, beach ? `beach-${beach.i}` : ""]} name={p.name} />
         <div className="dprose">
