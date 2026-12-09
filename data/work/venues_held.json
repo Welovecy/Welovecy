@@ -244,85 +244,9 @@
    "note": "Own domain redirects to official Linktree. Happy hour daily 17:00-19:00 is not full opening hours; winter status unknown."
   }
  },
- "cy-00476": {
-  "name": "Inamo Restaurant",
-  "why": [
-   "hours held: the page does not say it is open in winter"
-  ],
-  "row": {
-   "site_id": "cy-00476",
-   "name": "Inamo Restaurant",
-   "status": "found",
-   "official_page_url": "https://inamoasian.cy/",
-   "official_page_type": "website",
-   "hours_mon": "17:00-00:00",
-   "hours_tue": "17:00-00:00",
-   "hours_wed": "17:00-00:00",
-   "hours_thu": "17:00-00:00",
-   "hours_fri": "17:00-00:00",
-   "hours_sat": "17:00-00:00",
-   "hours_sun": "17:00-00:00",
-   "season": "unknown",
-   "evidence_url": "https://inamoasian.cy/",
-   "source_type": "own_page",
-   "checked_on": "2026-12-09",
-   "note": "Phone matches; kitchen 17:00-22:45. Winter operation not stated."
-  }
- },
- "cy-00226": {
-  "name": "Jello Cafe Restaurant",
-  "why": [
-   "hours held: the page does not say it is open in winter"
-  ],
-  "row": {
-   "site_id": "cy-00226",
-   "name": "Jello Cafe Restaurant",
-   "status": "found",
-   "official_page_url": "https://www.jello-rest.com/contact",
-   "official_page_type": "website",
-   "hours_mon": "09:00-01:00",
-   "hours_tue": "09:00-01:00",
-   "hours_wed": "09:00-01:00",
-   "hours_thu": "09:00-01:00",
-   "hours_fri": "09:00-01:00",
-   "hours_sat": "09:00-01:00",
-   "hours_sun": "09:00-01:00",
-   "season": "unknown",
-   "evidence_url": "https://www.jello-rest.com/contact",
-   "source_type": "own_page",
-   "checked_on": "2026-12-09",
-   "note": "Phone matches; winter operation not stated."
-  }
- },
- "cy-00252": {
-  "name": "Ocean Basket",
-  "why": [
-   "hours held: the times are not in the page's own text"
-  ],
-  "row": {
-   "site_id": "cy-00252",
-   "name": "Ocean Basket",
-   "status": "found",
-   "official_page_url": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/",
-   "official_page_type": "website",
-   "hours_mon": "12:00-23:00",
-   "hours_tue": "12:00-23:00",
-   "hours_wed": "12:00-23:00",
-   "hours_thu": "12:00-23:00",
-   "hours_fri": "12:00-23:00",
-   "hours_sat": "12:00-23:00",
-   "hours_sun": "12:00-23:00",
-   "season": "unknown",
-   "evidence_url": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/",
-   "source_type": "own_page",
-   "checked_on": "2026-12-09",
-   "note": "Phone matches; winter operation not stated."
-  }
- },
  "cy-00530": {
   "name": "Rocas Experience Restaurant",
   "why": [
-   "hours held: the note flags it (verify)",
    "cuisine not used: 'Mediterranean fusion' is not in our list",
    "register phone or address differs from the venue's page: Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000"
   ],
@@ -345,32 +269,6 @@
    "source_type": "own_page",
    "checked_on": "2026-12-09",
    "note": "Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000. Kitchen 12:30-22:30. Verify match before importing."
-  }
- },
- "cy-00270": {
-  "name": "Sesoula Kalamaki Restaurant",
-  "why": [
-   "hours held: the times are not in the page's own text"
-  ],
-  "row": {
-   "site_id": "cy-00270",
-   "name": "Sesoula Kalamaki Restaurant",
-   "status": "found",
-   "official_page_url": "https://sesoula-kalamaki.com/",
-   "official_page_type": "website",
-   "hours_mon": "13:00-21:30",
-   "hours_tue": "13:00-21:30",
-   "hours_wed": "13:00-21:30",
-   "hours_thu": "13:00-21:30",
-   "hours_fri": "13:00-21:30",
-   "hours_sat": "13:00-21:30",
-   "hours_sun": "13:00-21:30",
-   "season": "unknown",
-   "cuisine": "Greek; Cypriot",
-   "evidence_url": "https://sesoula-kalamaki.com/",
-   "source_type": "own_page",
-   "checked_on": "2026-12-09",
-   "note": "Phone matches. Site mentions winter Sunday live music without specifying branch; winter status unknown."
   }
  },
  "cy-00230": {

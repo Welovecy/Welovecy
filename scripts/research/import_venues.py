@@ -53,7 +53,7 @@ def times_in(span, text):
     t = text.lower().replace(" ", " ")
     for h, m in re.findall(r"(\d{2}):(\d{2})", span):
         H = int(h); h12 = H % 12 or 12
-        forms = [f"{H}:{m}", f"{H:02d}:{m}", f"{H}.{m}", f"{h12}:{m}"] + ([f"{h12}pm", f"{h12} pm", f"{h12}am", f"{h12} am", f"{h12}:00"] if m == "00" else [])
+        forms = [f"{H}:{m}", f"{H:02d}:{m}", f"{H}.{m}", f"{h12}:{m}", f"{h12}.{m}"] + ([f"{h12}pm", f"{h12} pm", f"{h12}am", f"{h12} am", f"{h12}:00"] if m == "00" else [])
         if H == 0: forms += ["midnight", "24:00", "00:00"]
         if not any(f in t for f in forms): return False
     return True
@@ -71,6 +71,8 @@ def hours_text(h):
     return ", ".join(out)
 host = lambda u: re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", u))
 
+LOCAL = json.load(open("data/work/venues_local.json", encoding="utf-8")) if os.path.exists("data/work/venues_local.json") else {}
+DAY = lambda iso: f"{int(iso[8:10])} {MONTHS[int(iso[5:7]) - 1].capitalize()}"
 OK = set(json.load(open("data/work/venues_hours_ok.json"))) if os.path.exists("data/work/venues_hours_ok.json") else set()
 doc = json.load(open("data/research.json", encoding="utf-8"))
 doc["venues"] = {}
@@ -97,19 +99,30 @@ for path in batches:
                 got["by"] = "phone" if match_phone else "name"
             else: why.append("the page names neither the venue nor its register phone")
         elif r["status"] != "found": why.append({"lead_only": "directory lead only, no own page", "official": "official listing only, no own page"}.get(r["source_type"], "no own page found"))
-        h = {d: r[f"hours_{d}"].strip() for d in DAYS}
+        loc = LOCAL.get(i, {})
+        h = loc.get("hours") or {d: r[f"hours_{d}"].strip() for d in DAYS}
+        yes = i in OK or bool(loc.get("pause"))
         if any(h.values()):
             if "w" not in got: why.append("hours not used: the venue's page is not confirmed")
             elif not all(h.values()): why.append("hours not used: not all seven days given")
             elif HOLD.search(note): why.append(f"hours held: the note flags it ({HOLD.search(note).group(0).lower()})")
             elif not all(times_in(v, text) for v in set(h.values()) if v != "closed"): why.append("hours held: the times are not in the page's own text")
-            elif r["season"] != "all_year": why.append("hours held: the page does not say it is open in winter")
-            elif i not in OK: why.append(f"hours ready ({hours_text(h)}), waiting for a yes: its website says all year, but the page carries no date")
+            elif r["season"] != "all_year" and not yes: why.append("hours held: the page does not say it is open in winter")
+            elif not yes: why.append(f"hours ready ({hours_text(h)}), waiting for a yes: its website says all year, but the page carries no date")
             else: got["hrs"] = hours_text(h)
         if r["season"] == "closed_winter" and "w" in got:
             m = re.search(r"\b(" + "|".join(MONTHS) + r")\b\s*(?:-|–|to|until|through)\s*\b(" + "|".join(MONTHS) + r")\b", text.lower())
             if m: got["season"] = f"Open {m.group(1).capitalize()} to {m.group(2).capitalize()}"
             else: why.append("season held: the months are not in the page's own text")
+        # what Dami or the owner told us outranks a page with no date on it
+        if loc.get("winter") == "closed":
+            got.pop("hrs", None)
+            got["season"] = "Closed for the winter" + (f". Opens again in {loc['reopens']}" if loc.get("reopens") else "")
+            got["label"] = f"checked by We Love Cyprus, {DAY(loc['sd'])}"
+            why[:] = [w for w in why if not w.startswith("hours")]
+        if loc.get("pause") and got.get("hrs"):
+            a, z = loc["pause"]["from"], loc["pause"]["to"]
+            got["pause"] = {"to": z, "t": f"Closed for {loc['pause'].get('why', 'a break')} from {DAY(a)} to {DAY(z)} {z[:4]}. Other days {got['hrs'][0].lower() + got['hrs'][1:]}", "label": f"checked by We Love Cyprus, {DAY(loc['sd'])}"}
         if r["cuisine"] and "w" in got and not b.get("cz"):
             cz = sorted({CUISINE[c] for c in (fold(x) for x in re.split(r"[;,/]", r["cuisine"])) if c in CUISINE})
             if cz: got["cz"] = cz
@@ -124,7 +137,7 @@ for path in batches:
             got["sd"] = r["checked_on"]
             venues[i] = {**venues.get(i, {}), **got}
         if why or not got: held[i] = {"name": b["n"], "why": why, "row": {k: v for k, v in r.items() if v}}
-        used = ", ".join(x for x in [f"link ({host(got['w'])}, matched by {got['by']})" if got.get("w") else "", f"hours: {got['hrs']}" if got.get("hrs") else "", got.get("season", ""), "cuisine: " + ", ".join(got["cz"]) if got.get("cz") else ""] if x)
+        used = ", ".join(x for x in [f"link ({host(got['w'])}, matched by {got['by']})" if got.get("w") else "", f"hours: {got['hrs']}" if got.get("hrs") else "", got.get("season", ""), got["pause"]["t"] if got.get("pause") else "", "cuisine: " + ", ".join(got["cz"]) if got.get("cz") else ""] if x)
         report.append(f"- **{i} {b['n']}**: {used or 'nothing imported'}{'. Held: ' + '; '.join(why) if why else ''}")
     report.append("")
 

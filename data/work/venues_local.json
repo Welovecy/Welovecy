@@ -1,0 +1,7 @@
+{
+ "note": "What Dami or an owner told us about a venue, with the day. Read by scripts/research/import_venues.py. winter: closed (optional reopens) | pause: closed between two dates | hours: the venue's own page, where a research row misread it (still checked against the page text).",
+ "cy-00476": { "winter": "closed", "by": "Dami", "sd": "2026-12-09" },
+ "cy-00530": { "winter": "closed", "reopens": "March", "by": "Dami", "sd": "2026-12-09" },
+ "cy-00270": { "pause": { "from": "2026-12-07", "to": "2026-12-25", "why": "holidays" }, "by": "Dami", "sd": "2026-12-09" },
+ "cy-00252": { "hours": { "mon": "12:00-22:00", "tue": "12:00-22:00", "wed": "12:00-22:00", "thu": "12:00-22:00", "fri": "12:00-22:30", "sat": "12:00-22:30", "sun": "12:00-22:00" }, "by": "its own page (the research row said 23:00)", "sd": "2026-12-09" }
+}

@@ -437,6 +437,8 @@
    "w": "https://inamoasian.cy/",
    "wt": "website",
    "by": "phone",
+   "season": "Closed for the winter",
+   "label": "checked by We Love Cyprus, 9 December",
    "src": {
     "t": "Inamo Restaurant: own website",
     "u": "https://inamoasian.cy/"
@@ -457,6 +459,7 @@
    "w": "https://www.jello-rest.com/contact",
    "wt": "website",
    "by": "phone",
+   "hrs": "Daily 09:00 to 01:00",
    "src": {
     "t": "Jello Cafe Restaurant: own website",
     "u": "https://www.jello-rest.com/contact"
@@ -477,6 +480,7 @@
    "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/",
    "wt": "website",
    "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
    "src": {
     "t": "Ocean Basket: own website",
     "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-ayia-napa/"
@@ -487,6 +491,8 @@
    "w": "https://rocas.cy/contact/",
    "wt": "website",
    "by": "name",
+   "season": "Closed for the winter. Opens again in March",
+   "label": "checked by We Love Cyprus, 9 December",
    "src": {
     "t": "Rocas Experience Restaurant: own website",
     "u": "https://rocas.cy/contact/"
@@ -497,6 +503,12 @@
    "w": "https://sesoula-kalamaki.com/",
    "wt": "website",
    "by": "phone",
+   "hrs": "Daily 13:00 to 21:30",
+   "pause": {
+    "to": "2026-12-25",
+    "t": "Closed for holidays from 7 December to 25 December 2026. Other days daily 13:00 to 21:30",
+    "label": "checked by We Love Cyprus, 9 December"
+   },
    "cz": [
     "cypriot",
     "greek"

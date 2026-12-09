@@ -1,6 +1,6 @@
 # Venue research import, 2026-12-09
 
-On the site: 20 own pages linked, 1 with opening hours, 1 with a season, 1 with a cuisine. Held: 23.
+On the site: 20 own pages linked, 4 with opening hours, 3 with a season, 1 with a cuisine. Held: 19.
 
 ## P1_venues_batch_01.csv: 32 rows
 
@@ -24,13 +24,13 @@ On the site: 20 own pages linked, 1 with opening hours, 1 with a season, 1 with 
 - **cy-00217 Farmers Tavern**: nothing imported. Held: directory lead only, no own page
 - **cy-00215 Erofili Restaurant - Bar**: link (erofilicy.com, matched by phone)
 - **cy-00240 Los Banditos Mexican Restaurant**: nothing imported. Held: the page names neither the venue nor its register phone; shares its pin with cy-00241 (Los Mexicanos Mexican Restaurant): possible duplicate, for Dami
-- **cy-00476 Inamo Restaurant**: link (inamoasian.cy, matched by phone). Held: hours held: the page does not say it is open in winter
+- **cy-00476 Inamo Restaurant**: link (inamoasian.cy, matched by phone), Closed for the winter
 - **cy-00223 Hard Rock Cafe Ayia Napa**: link (cafe.hardrock.com, matched by phone)
-- **cy-00226 Jello Cafe Restaurant**: link (jello-rest.com, matched by phone). Held: hours held: the page does not say it is open in winter
+- **cy-00226 Jello Cafe Restaurant**: link (jello-rest.com, matched by phone), hours: Daily 09:00 to 01:00
 - **cy-00536 Sonja Grill & Wine**: link (sonjagrillandwine.com, matched by phone)
-- **cy-00252 Ocean Basket**: link (cyprus.oceanbasket.com, matched by phone). Held: hours held: the times are not in the page's own text
-- **cy-00530 Rocas Experience Restaurant**: link (rocas.cy, matched by name). Held: hours held: the note flags it (verify); cuisine not used: 'Mediterranean fusion' is not in our list; register phone or address differs from the venue's page: Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000
-- **cy-00270 Sesoula Kalamaki Restaurant**: link (sesoula-kalamaki.com, matched by phone), cuisine: cypriot, greek. Held: hours held: the times are not in the page's own text
+- **cy-00252 Ocean Basket**: link (cyprus.oceanbasket.com, matched by phone), hours: Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00
+- **cy-00530 Rocas Experience Restaurant**: link (rocas.cy, matched by name), Closed for the winter. Opens again in March. Held: cuisine not used: 'Mediterranean fusion' is not in our list; register phone or address differs from the venue's page: Official address Lefkolas 23 vs register 33; phone +357 23833850 vs +357 97511000
+- **cy-00270 Sesoula Kalamaki Restaurant**: link (sesoula-kalamaki.com, matched by phone), hours: Daily 13:00 to 21:30, Closed for holidays from 7 December to 25 December 2026. Other days daily 13:00 to 21:30, cuisine: cypriot, greek
 - **cy-00230 Karousos Beach Restaurant**: nothing imported. Held: directory lead only, no own page
 - **cy-00246 Mc Donald's Restaurant**: link (mcdonalds.com.cy, matched by name). Held: hours held: the note flags it (takeaway)
 - **cy-00499 Mc Donald's Restaurant**: link (mcdonalds.com.cy, matched by name)
