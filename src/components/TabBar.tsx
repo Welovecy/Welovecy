@@ -18,7 +18,7 @@ const I = {
 };
 /* Which button is lit on pages that are not a tab themselves: everything you browse belongs to Explore, the daily tools to Home (where their buttons are). */
 const EXPLORE = /^\/(destinations|places|beaches|must-see|stay|hotels-near|eat-drink|things|listing|guides|updates|this-weekend|winter|christmas-markets|unesco|wine|golf|boat-trips|water-sports|spa-days|adventure|horse-riding|indoor-fun|stargazing|makers|weddings|protaras-riviera|municipalities|quiz|cats-of-cyprus|distances|cyprus-history|contributors)(\/|$)/;
-const DAILY = /^\/(today|buses|flights|petrol|pharmacies-on-duty|weather|essentials|practical|know-before-you-go|living-in-cyprus)(\/|$)/;
+const DAILY = /^\/(morning|today|buses|flights|petrol|pharmacies-on-duty|weather|essentials|practical|know-before-you-go|living-in-cyprus)(\/|$)/;
 const TABS: [string, string, keyof typeof I][] = [
   ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/search", "Search", "search"], ["/saved", "Saved", "saved"],
 ];

@@ -13,6 +13,7 @@ import { DISTRICTS } from "./duty";
 import { BUS } from "./data";
 import { monthIndex } from "./months";
 import { CLIMATE, MONTHS } from "./weather";
+import { dayFacts, dayLong, isDay } from "./morning";
 import { thisWeekend } from "./weekend";
 import { tripStops } from "./trip";
 import { AREA_NAME, beachAreas, blueFlag, forFamilies, inArea } from "./beachLists";
@@ -138,6 +139,13 @@ export function ogFor(path: string): OgCard {
   if (a === "buses" && b === "stop" && seg[2]) {
     const st = BUS.stops.find((x) => x.i === decodeURIComponent(seg[2]));
     if (st) return { title: st.n, eyebrow: "Bus stop · next buses and routes", ll: st.ll, tint: "#2D5F3F", chips: [...new Set(st.rk.map((r) => r.split("|").pop()!))].slice(0, 4).map((r) => `Bus ${r}`) };
+  }
+  if (a === "morning") {
+    // the morning page's card: only what is true of that date whenever the card is drawn (a post may be scheduled days ahead)
+    const iso = b && isDay(b) ? b : null;
+    if (!iso) return { title: "Cyprus this morning", eyebrow: "Weather, pharmacies, fuel and what's on today", tint: "#B8722C", chips: [] };
+    const f = dayFacts(iso);
+    return { title: dayLong(iso), eyebrow: "Cyprus this morning", tint: "#B8722C", chips: [`Sunrise ${f.rise}`, `Sunset ${f.set}`, f.sea !== null ? `Sea about ${f.sea}°C` : ""].filter(Boolean) };
   }
   if (a === "weather" && b) {
     const m = monthIndex(b);

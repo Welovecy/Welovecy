@@ -18,7 +18,7 @@ const NAV: [string, string][] = [
 // The phone menu: the same words as the bottom bar, the homepage buttons and the footer, in three short groups.
 const MENU: [string, [string, string][]][] = [
   ["Explore", [["/explore", "Explore"], ["/things", "Things to do"], ["/beaches", "Beaches"], ["/must-see", "Must-see"], ["/stay", "Where to stay"], ["/eat-drink", "Eat and drink"], ["/explore/events", "What's on"]]],
-  ["Today", [["/today", "Plan my day"], ["/buses", "Buses"], ["/flights", "Flights"], ["/pharmacies-on-duty", "Pharmacies"], ["/petrol", "Fuel this week"], ["/weather", "Weather"], ["/updates", "Island Updates"]]],
+  ["Today", [["/morning", "This morning"], ["/today", "Plan my day"], ["/buses", "Buses"], ["/flights", "Flights"], ["/pharmacies-on-duty", "Pharmacies"], ["/petrol", "Fuel this week"], ["/weather", "Weather"], ["/updates", "Island Updates"]]],
   ["Good to know", [["/around", "Around you"], ["/essentials", "Essentials"], ["/practical", "Practical info"], ["/know-before-you-go", "Know before you go"]]],
 ];
 
