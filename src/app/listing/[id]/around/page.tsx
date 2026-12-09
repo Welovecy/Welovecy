@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BUSINESSES, POIS, bizSub, getBusiness, getPoi, isStay, listingHref, placeForPoi, poiSub } from "@/lib/data";
+import { ogMeta } from "@/lib/og";
 import { AroundPage } from "@/components/AroundPage";
 
 type P = { params: Promise<{ id: string }> };
@@ -12,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const id = decodeURIComponent((await params).id);
   const n = getBusiness(id)?.n || getPoi(id)?.n;
-  return n ? { title: `What's around ${n}`, description: `Beaches, sights, food and essentials near ${n}, with walking times and taxi estimates.` , robots: { index: false, follow: true } } : {};
+  return n ? { title: `What's around ${n}`, description: `Beaches, sights, food and essentials near ${n}, with walking times and taxi estimates.` , robots: { index: false, follow: true }, openGraph: ogMeta(`/listing/${id}/around`) } : {};
 }
 
 export default async function ListingAround({ params }: P) {

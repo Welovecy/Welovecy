@@ -1,4 +1,5 @@
-import { getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
+import { POIS, getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
+import { WALK_MAX_KM, driveMinutes, km, walkMinutes } from "./geo";
 import { getPartner } from "./partners";
 import { getGuide } from "./guides";
 import { getUpdate } from "./updates";
@@ -146,6 +147,20 @@ export function ogFor(path: string): OgCard {
     if (x) {
       const d = getDest(x.dest);
       return { title: x.name, eyebrow: `${x.cat}${d ? ` · ${d.name}` : ""}`, img: big(photoFor(`place-${x.slug}`)?.u), tint: x.tint ?? "#2E6E8E", ll: x.ll, chips: [] };
+    }
+  }
+  if (a === "listing" && b && seg[2] === "around") {
+    // a hotel's "what's around" link, pasted into a chat or a comment: the hotel's own name and what is nearest, as estimates
+    const x = getBusiness(b) ?? getPoi(b);
+    if (x?.ll) {
+      const ll = x.ll;
+      const far = (d: number) => (d <= WALK_MAX_KM ? `about ${walkMinutes(d)} min walk` : `about ${driveMinutes(d)} min drive`);
+      const near = (k: string) => POIS.filter((r) => r.k === k && r.ll && r.i !== x.i && r.pr !== "approx").map((r) => km(ll, r.ll!)).sort((p, q) => p - q)[0];
+      const stop = BUS.stops.map((t) => km(ll, t.ll)).sort((p, q) => p - q)[0];
+      const beach = near("beach"), shop = near("market");
+      const chips = [beach !== undefined && beach <= 15 ? `Beach ${far(beach)}` : "", shop !== undefined && shop <= WALK_MAX_KM ? `Supermarket ${far(shop)}` : "" /* only when one we hold is within a walk: we do not map every shop, so a drive would mislead */, stop !== undefined && stop <= WALK_MAX_KM ? `Bus stop ${far(stop)}` : ""].filter(Boolean);
+      const d = getDest(x.d);
+      return { title: `What's around ${x.n}`, eyebrow: `${d ? `${d.name} · ` : ""}Beaches, food, shops and buses`, tint: "#3F5E7A", ll, chips };
     }
   }
   if (a === "listing" && b) {
