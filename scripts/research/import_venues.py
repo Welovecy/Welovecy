@@ -12,11 +12,13 @@ Strict on purpose. A row changes the site only where a source we fetched ourselv
   hours    all seven days given, every time found in the page's own text, nothing in the note that says hold, conflict,
            verify, duplicate, takeaway or closed, and proof it is open now: the page says all year AND the id is in
            data/work/venues_hours_ok.json (a yes from Dami or the owner), or its municipality lists it as open this winter
+  Tripadvisor hours are used in one case only (Dami, 9 Dec 2026): the place is on a municipality's winter guide and we
+           have no hours from its own page. They show as "Tripadvisor lists …. Call to check" and never give an open-now badge.
   winter   "open" only from a municipality's dated winter guide (WINTER_GUIDES); "closed" from the venue's own words
            on its own page (CLOSED) or from data/work/venues_local.json
   season   the months the venue says it opens, only when they are in the page's own text
   cuisine  only words that map to our own cuisine list, and only where we hold none
-Tripadvisor, Google and directory hours are leads: reported, never imported.
+Otherwise Tripadvisor, Google and directory hours are leads: reported, never imported.
 What Dami or an owner told us (data/work/venues_local.json) outranks an undated page.
 Everything else is kept in data/work/venues_held.json with the reason, and listed in data/work/venues_report.md.
 Never touches a populated field: the merge in src/lib/data.ts only fills blanks.
@@ -96,6 +98,13 @@ def hours_text(h):
         out.append(f"{names[i]}{' to ' + names[j] if j > i else ''} {say(h[DAYS[i]])}")
         i = j + 1
     return ", ".join(out)
+TA_DAYS = {"mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday", "fri": "Friday", "sat": "Saturday", "sun": "Sunday"}
+def ta_text(t):
+    """"Mon-Sat 12:00-23:00; Sun 12:00-22:00" as a sentence: "Monday to Saturday 12:00 to 23:00, Sunday 12:00 to 22:00"."""
+    t = re.sub(r"(\d{2}:\d{2})-(\d{2}:\d{2})", r"\1 to \2", t)
+    t = re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)-(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b", lambda m: f"{TA_DAYS[m[1].lower()]} to {TA_DAYS[m[2].lower()]}", t)
+    t = re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b", lambda m: TA_DAYS[m[1].lower()], t)
+    return t.replace("; ", ", ").replace("Daily", "daily")
 host = lambda u: re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", u))
 
 LOCAL = json.load(open("data/work/venues_local.json", encoding="utf-8")) if os.path.exists("data/work/venues_local.json") else {}
@@ -175,6 +184,17 @@ for key in order:
         elif not yes: why.append(f"hours ready ({hours_text(h)}), waiting for proof it is open this winter" if r["season"] != "all_year" else f"hours ready ({hours_text(h)}), waiting for a yes: its website says all year, but the page carries no date")
         else: got["hrs"] = hours_text(h)
 
+    # Tripadvisor's hours, only for a place its municipality lists as open this winter and only when we have nothing better
+    # (Dami, 9 Dec 2026): shown as Tripadvisor's, with "call to check", and never read as open now
+    ta, tan = (r.get("tripadvisor_hours") or "").strip(), r.get("tripadvisor_note") or ""
+    if ta and listed and not got.get("hrs"):
+        if re.search(r"conflict|anomal|differs|do not use", tan, re.I): why.append(f"Tripadvisor hours not used ({ta}): " + tan.split(". ")[-1].strip().lower())
+        else:
+            got["hrs"] = f"Tripadvisor lists {ta_text(ta)}. Call to check"
+            got["label"] = f"Tripadvisor, {DAY(r.get('tripadvisor_checked_on') or r['checked_on'])}"
+            got["ta"] = r.get("tripadvisor_url") or ""
+    elif ta: leads.append(f"- {i} {b['n']}: Tripadvisor says {ta} ({tan.split('. ')[-1].strip() or 'lead only'})")
+
     # closed, in the venue's own words
     if "w" in got and (r["season"] == "closed_winter" or ws == "closed_winter"):
         flat = re.sub(r"\s+", " ", text.lower())
@@ -204,7 +224,6 @@ for key in order:
         k = tuple(b["ll"]); other = next((x["i"] for x in biz.values() if x["i"] != i and x.get("ll") and tuple(x["ll"]) == k and x["g"] == b["g"]), None)
         if other: why.append(f"shares its pin with {other} ({biz[other]['n']}): possible duplicate, for Dami")
     if re.search(r"vs register|differs from register|differ from register", note): why.append("register phone or address differs from the venue's page: " + r["note"].split(". ")[0])
-    if r.get("tripadvisor_hours"): leads.append(f"- {i} {b['n']}: Tripadvisor says {r['tripadvisor_hours']} ({(r.get('tripadvisor_note') or '').split('. ')[-1].strip() or 'lead only'})")
     if r["_how"] == "matched by hand" and fold(b["n"]) != fold(gname): got["as"] = gname
     if got.get("w") or got.get("winter") or got.get("season"):
         if got.get("w"): got["src"] = {"t": f"{b['n']}: own {'website' if got['wt'] == 'website' else got['wt'].capitalize() + ' page'}", "u": ev or url}

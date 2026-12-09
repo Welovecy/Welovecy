@@ -850,5 +850,258 @@
   "su": "https://cyprus-mail.com/2026/05/08/restaurant-review-paphos-favourite-back-to-the-good-old-days",
   "x": 1,
   "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0049",
+  "n": "Avli",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Protaras",
+  "d": "protaras",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0050",
+  "n": "Burger Box",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "a": "13, Poseidonos, Paralimni",
+  "p": "+357 23 725545",
+  "w": "https://www.burgerboxcy.com/",
+  "sd": "2026-12-09",
+  "su": "https://www.burgerboxcy.com/",
+  "x": 1,
+  "vt": "restaurant",
+  "cz": [
+   "burger"
+  ]
+ },
+ {
+  "i": "wlc-0051",
+  "n": "Coffeehouse",
+  "g": "cafe",
+  "l": "Café",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "a": "52, Kapparis Avenue, Paralimni",
+  "ll": [
+   35.053957,
+   34.01018
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "cafe"
+ },
+ {
+  "i": "wlc-0052",
+  "n": "Costa Coffee",
+  "g": "cafe",
+  "l": "Café",
+  "tw": "Protaras",
+  "d": "protaras",
+  "w": "https://www.costacoffee.com.cy/our-stores",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "cafe"
+ },
+ {
+  "i": "wlc-0053",
+  "n": "Di Capilla Seaside Stories",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Protaras",
+  "d": "protaras",
+  "a": "Seafront walkway, Protaras to Pernera",
+  "p": "+357 23 831295",
+  "w": "https://dicapilla.com/",
+  "ll": [
+   35.025971,
+   34.0495
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://dicapilla.com/",
+  "x": 1,
+  "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0054",
+  "n": "Fabrica Coffee 'n Bites",
+  "g": "cafe",
+  "l": "Café",
+  "tw": "Protaras",
+  "d": "protaras",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "cafe"
+ },
+ {
+  "i": "wlc-0055",
+  "n": "Kalifi Beach Bar",
+  "g": "night",
+  "l": "Beach bar",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "a": "Poseidonos, 5290, Paralimni",
+  "p": "+357 23 833428",
+  "w": "https://kalifibeachbar.com/",
+  "ll": [
+   35.054686,
+   34.016128
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://kalifibeachbar.com/",
+  "x": 1,
+  "vt": "beachbar"
+ },
+ {
+  "i": "wlc-0056",
+  "n": "Magazaki",
+  "g": "eat",
+  "l": "Taverna",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "a": "44, Kennedy Avenue, 5290, Paralimni",
+  "p": "+357 23 743777",
+  "w": "https://magazakitavern.com.cy/",
+  "ll": [
+   35.053609,
+   34.010616
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://magazakitavern.com.cy/",
+  "x": 1,
+  "vt": "taverna"
+ },
+ {
+  "i": "wlc-0057",
+  "n": "Matu All Day Concept",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "ll": [
+   35.055293,
+   34.007404
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0058",
+  "n": "Starbucks",
+  "g": "cafe",
+  "l": "Café",
+  "tw": "Protaras",
+  "d": "protaras",
+  "a": "Protaras road, Fig Tree Bay",
+  "ll": [
+   35.011262,
+   34.057021
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "cafe"
+ },
+ {
+  "i": "wlc-0059",
+  "n": "The Players Room & Lounge",
+  "g": "night",
+  "l": "Bar",
+  "tw": "Protaras",
+  "d": "protaras",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "bar"
+ },
+ {
+  "i": "wlc-0060",
+  "n": "To Nissiotiko Tavern",
+  "g": "eat",
+  "l": "Taverna",
+  "tw": "Protaras",
+  "d": "protaras",
+  "a": "Protaras Avenue",
+  "ll": [
+   35.018269,
+   34.045097
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "taverna"
+ },
+ {
+  "i": "wlc-0061",
+  "n": "Vangelis Tavern",
+  "g": "eat",
+  "l": "Taverna",
+  "tw": "Protaras",
+  "d": "protaras",
+  "a": "27, Protaras Avenue",
+  "ll": [
+   35.016784,
+   34.050642
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "taverna"
+ },
+ {
+  "i": "wlc-0062",
+  "n": "Vietri All Day",
+  "g": "cafe",
+  "l": "Café",
+  "tw": "Protaras",
+  "d": "protaras",
+  "a": "64, Protaras Avenue",
+  "ll": [
+   35.01179,
+   34.056551
+  ],
+  "ls": "ov",
+  "sd": "2026-12-09",
+  "su": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+  "x": 1,
+  "vt": "cafe"
+ },
+ {
+  "i": "wlc-0063",
+  "n": "Sesoula Kalamaki, Kapparis",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Kapparis",
+  "d": "protaras",
+  "a": "64, Kapparis Avenue, 5290, Paralimni",
+  "p": "+357 23 725505",
+  "w": "https://sesoula-kalamaki.com/",
+  "sd": "2026-12-09",
+  "su": "https://sesoula-kalamaki.com/",
+  "x": 1,
+  "vt": "restaurant",
+  "cz": [
+   "cypriot",
+   "greek"
+  ]
  }
 ]

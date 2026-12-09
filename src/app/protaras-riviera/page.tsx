@@ -4,7 +4,7 @@ import { Crumbs } from "@/components/Bits";
 import { DetailHero } from "@/components/Detail";
 import { KindIcon } from "@/components/KindIcon";
 import { cardImg } from "@/components/Rail";
-import { getPlace, listingHref, photoFor, placeHref } from "@/lib/data";
+import { BUSINESSES, getPlace, isStay, listingHref, photoFor, placeHref } from "@/lib/data";
 import { getGuide, guideHref } from "@/lib/guides";
 import { ogMeta } from "@/lib/og";
 import { poisFor } from "@/lib/views";
@@ -54,6 +54,11 @@ export default function ProtarasRiviera() {
   const seePlaces = SEE_PLACES.map((s) => getPlace(s)).filter((p) => !!p);
   const guides = GUIDES.map((s) => getGuide(s)).filter((g) => !!g);
   const tio = sights.find((r) => r.i === "att-tio-protaras");
+  // what the municipality's winter guide lists as open, while it is winter
+  const month = Number(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Nicosia", month: "2-digit" }).format(new Date()));
+  const open = month >= 11 || month <= 3 ? BUSINESSES.filter((b) => b.winter?.open).sort((x, y) => x.n.localeCompare(y.n)) : [];
+  const winter = ([["eat", "Restaurants and tavernas"], ["cafe", "Cafés"], ["night", "Bars"], ["stay", "Hotels"]] as const)
+    .map(([id, t]) => ({ id, t, list: open.filter((b) => (id === "stay" ? isStay(b) : b.g === id)) })).filter((g) => g.list.length);
   return (
     <div className="rv">
       <DetailHero photo={photoFor("dest-protaras")} tint="#3A7E8E" eyebrow="Seven places, one coast" title="Protaras Riviera" chips={["Protaras", "Pernera", "Kapparis", "Paralimni", "Deryneia", "Frenaros", "Acheritou"]} />
@@ -67,6 +72,28 @@ export default function ProtarasRiviera() {
           ))}
         </div>
       </section>
+
+      {winter.length ? (
+        <section className="wrap rv-sec" aria-labelledby="h-winter" id="winter">
+          <div className="dsec-row"><h2 id="h-winter" className="dsec-h">Open this winter</h2></div>
+          <p className="rv-note">From the municipality&apos;s own list for winter 2026 to 2027: {winter.filter((g) => g.id !== "stay").reduce((n, g) => n + g.list.length, 0)} places to eat and drink and {winter.find((g) => g.id === "stay")?.list.length ?? 0} hotels. Hours can be shorter in winter, so call before you set off.</p>
+          <div className="dfolds">
+            {winter.map((g) => (
+              <details className="dfold" key={g.id}>
+                <summary><span><b>{g.t}</b><small>{g.list.length} open</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary>
+                <div className="dfold-in">
+                  <ul className="rv-win">
+                    {g.list.map((b) => (
+                      <li key={b.i}><Link href={listingHref(b.i)}><b>{b.n}</b><small>{[b.tw, b.hrs && !/^Tripadvisor/.test(b.hrs) ? b.hrs.replace(/ \([^)]*\)$/, "") : ""].filter(Boolean).join(" · ")}</small></Link></li>
+                    ))}
+                  </ul>
+                </div>
+              </details>
+            ))}
+          </div>
+          <p className="tag">Source: Paralimni-Deryneia Municipality, &quot;Protaras Riviera: Welcome in every season&quot;, December 2026. Written up by We Love Cyprus.</p>
+        </section>
+      ) : null}
 
       <section className="wrap rv-sec" aria-labelledby="h-beaches">
         <div className="dsec-row"><h2 id="h-beaches" className="dsec-h">The beaches</h2><Link href="/guides/best-beaches-in-protaras-pernera-and-kapparis" className="dlink">The guide <span aria-hidden="true">›</span></Link></div>

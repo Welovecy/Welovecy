@@ -673,7 +673,8 @@
  "cy-00447": {
   "name": "The Greenery Snack Bar",
   "why": [
-   "directory lead only, no own page"
+   "directory lead only, no own page",
+   "Tripadvisor hours not used (Daily 09:00-23:00): unclaimed; conflicting prior sources"
   ],
   "row": {
    "site_id": "cy-00447",
@@ -696,6 +697,52 @@
    "tripadvisor_hours": "Daily 09:00-23:00",
    "tripadvisor_url": "https://www.tripadvisor.com/Restaurant_Review-g667803-d14955646-Reviews-The_Greenery-Protaras_Paralimni_Famagusta_District.html",
    "tripadvisor_note": "lead_only; winter schedule not established. Unclaimed; conflicting prior sources",
+   "tripadvisor_checked_on": "2026-12-09"
+  }
+ },
+ "cy-00550": {
+  "name": "To Kipriako - Caffe Nero Restaurant Fig Tree Bay",
+  "why": [
+   "shares its pin with cy-00481 (K.f.c. Restaurant): possible duplicate, for Dami"
+  ],
+  "row": {
+   "name": "Kypriakon",
+   "season": "unknown",
+   "checked_on": "2026-12-09",
+   "guide_name": "Kypriakon",
+   "category": "food_drink",
+   "match_status": "needs_full_inventory_match",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "hours_note": "No additional verified weekly schedule in this pass; retain prior evidence in note."
+  }
+ },
+ "wlc-0057": {
+  "name": "Matu All Day Concept",
+  "why": [
+   "Tripadvisor hours not used (Daily 08:00-01:00): claimed; conflicting prior sources"
+  ],
+  "row": {
+   "name": "Matu All Day Concept",
+   "season": "unknown",
+   "checked_on": "2026-12-09",
+   "guide_name": "Matu All Day Concept",
+   "category": "food_drink",
+   "match_status": "needs_full_inventory_match",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "hours_evidence_url": "https://www.foodyas.com/CY/Paralimni/118494541200129/Matu-All-Day-Concept",
+   "hours_source_type": "lead_only",
+   "hours_note": "Social mirror posts June 2026; hours conflict with Tripadvisor https://www.tripadvisor.com/Restaurant_Review-g667803-d26310235-Reviews-Matu_All_Day_Concept-Protaras_Paralimni_Famagusta_District.html",
+   "tripadvisor_hours": "Daily 08:00-01:00",
+   "tripadvisor_url": "https://www.tripadvisor.com/Restaurant_Review-g667803-d26310235-Reviews-Matu_All_Day_Concept-Protaras_Paralimni_Famagusta_District.html",
+   "tripadvisor_note": "lead_only; winter schedule not established. Claimed; conflicting prior sources",
    "tripadvisor_checked_on": "2026-12-09"
   }
  },
@@ -755,6 +802,30 @@
    "hours_evidence_url": "https://www.poseidoniorestaurantprotaras.com/",
    "hours_source_type": "own_page",
    "hours_note": "Operator contact section"
+  }
+ },
+ "wlc-0060": {
+  "name": "To Nissiotiko Tavern",
+  "why": [
+   "Tripadvisor hours not used (Daily 12:00-11:00 (as listed)): unclaimed; anomalous closing time, do not use"
+  ],
+  "row": {
+   "name": "To Nissiotiko Tavern",
+   "season": "unknown",
+   "checked_on": "2026-12-09",
+   "guide_name": "To Nissiotiko Tavern",
+   "category": "food_drink",
+   "match_status": "needs_full_inventory_match",
+   "winter_status": "listed_open_winter_2026_2027",
+   "winter_evidence_url": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona",
+   "winter_source_type": "municipal guide supplied as image; news corroboration",
+   "winter_checked_on": "2026-12-09",
+   "winter_note": "Daily hours and exact operating dates not stated. Do not infer all_year.  Municipal guide image supplied by user; publication corroborated at https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "hours_note": "No additional verified weekly schedule in this pass; retain prior evidence in note.",
+   "tripadvisor_hours": "Daily 12:00-11:00 (as listed)",
+   "tripadvisor_url": "https://www.tripadvisor.com/Restaurant_Review-g667803-d26037686-Reviews-To_nissiotiko-Protaras_Paralimni_Famagusta_District.html",
+   "tripadvisor_note": "lead_only; winter schedule not established. Unclaimed; anomalous closing time, do not use",
+   "tripadvisor_checked_on": "2026-12-09"
   }
  }
 }

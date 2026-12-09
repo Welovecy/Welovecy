@@ -161,6 +161,14 @@ export const TOOLS = [
     },
   },
   {
+    name: "open_this_winter",
+    description: "Places to eat, drink and stay that are confirmed open this winter (November to March), from a municipality's own dated winter guide. Today that is the Paralimni-Deryneia Municipality's Protaras Riviera guide for winter 2026 to 2027: Protaras, Pernera, Kapparis and Paralimni. Use for 'what is open in Protaras in winter', 'where can I eat in Protaras tonight' or 'which hotels are open in Protaras now' between November and March.",
+    input_schema: {
+      type: "object",
+      properties: { kind: { type: "string", enum: ["eat", "cafe", "bar", "stay"], description: "Optional: restaurants and tavernas, cafes, bars, or hotels." }, near: { type: "string", description: "Optional place or hotel to sort by distance from. Default: the visitor's base." } },
+    },
+  },
+  {
     name: "festive_offers",
     description: "Christmas and New Year at hotels (until 6 January 2027): Christmas Eve and Christmas Day lunches and dinners, New Year's Eve galas, festive stays and family days, read from each hotel's own brochure on the Cyprus Hotel Association's festive listing. Use for any question about Christmas dinner, Christmas lunch, festive buffets, New Year's Eve at a hotel or hotel Christmas packages. Only offers whose day has not passed.",
     input_schema: {
@@ -575,6 +583,28 @@ function islandUpdates(a: Args) {
   };
 }
 
+/** What a municipality's winter guide lists as open, nearest first when we know where the visitor is. */
+function openThisWinter(a: Args, ctx: Ctx) {
+  const kindOf = (b: (typeof BUSINESSES)[number]) => (isStay(b) ? "stay" : b.g === "cafe" ? "cafe" : b.g === "night" ? "bar" : "eat");
+  const want = S(a.kind);
+  const from = resolve(S(a.near), ctx)?.ll;
+  const list = BUSINESSES.filter((b) => b.winter?.open && (!want || kindOf(b) === want))
+    .map((b) => ({ b, d: from && b.ll ? km(from, b.ll) : null }))
+    .sort((x, y) => (x.d ?? 99) - (y.d ?? 99) || x.b.n.localeCompare(y.b.n));
+  if (!list.length) return { places: [], note: "We hold no winter guide for this. Say so, and that most resort places close from November to March, so call first." };
+  return {
+    source: "Paralimni-Deryneia Municipality, Protaras Riviera winter guide 2026 to 2027 (3 hotels, 34 places to eat and drink)",
+    area: "Protaras, Pernera, Kapparis and Paralimni only. For Ayia Napa or anywhere else, we have no such list: say to call first.",
+    note: "Listed as open this winter, not a promise about today. Give hours only when the place has them here, and say whose they are: a line that starts 'Tripadvisor lists' is Tripadvisor's, so add 'call to check'. Name up to five, nearest first, each with its link.",
+    page: url("/protaras-riviera#h-winter"),
+    places: list.slice(0, 12).map(({ b, d }) => ({
+      name: b.n, kind: b.l, where: [b.tw, b.a].filter(Boolean).join(", "), ...(b.p ? { phone: b.p } : {}), ...(b.hrs ? { hours: b.hrs } : {}), ...(nowLine(b.hrs) ? { now: nowLine(b.hrs) } : {}),
+      ...(d != null ? { away: howFar(d) } : {}), link: url(listingHref(b.i)),
+    })),
+    more: Math.max(0, list.length - 12),
+  };
+}
+
 /** Christmas and New Year at hotels, from the same records as the guide. An area we hold nothing for says so plainly. */
 function festiveOffers(a: Args) {
   const today = cyDate();
@@ -790,6 +820,7 @@ export async function runTool(name: string, args: Args, ctx: Ctx): Promise<unkno
     case "site_pages": return sitePages(args);
     case "island_updates": return islandUpdates(args);
     case "festive_offers": return festiveOffers(args);
+    case "open_this_winter": return openThisWinter(args, ctx);
     case "events": return events(args);
     case "place_info": return placeInfo(args);
     case "day_plan": return dayPlan(args, ctx);

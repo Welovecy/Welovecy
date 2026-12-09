@@ -651,6 +651,9 @@
     "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
+   "hrs": "Tripadvisor lists daily 18:00 to 23:00. Call to check",
+   "label": "Tripadvisor, 9 December",
+   "ta": "https://www.tripadvisor.com/Restaurant_Review-g12934550-d1802110-Reviews-La_Cultura_Del_Gusto-Pernera_Paralimni_Famagusta_District.html",
    "src": {
     "t": "La Cultura Del Gusto - Wasabi Japanese & Mediterranean: own website",
     "u": "https://culturadegusto.com/contact-us/"
@@ -658,6 +661,17 @@
    "sd": "2026-12-09"
   },
   "cy-00447": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0049": {
    "winter": {
     "open": true,
     "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
@@ -677,6 +691,93 @@
     "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
+   "hrs": "Tripadvisor lists daily 10:00 to 23:00. Call to check",
+   "label": "Tripadvisor, 9 December",
+   "ta": "https://www.tripadvisor.com/Restaurant_Review-g12934550-d2470917-Reviews-Blue_Spice-Pernera_Paralimni_Famagusta_District.html",
+   "sd": "2026-12-09"
+  },
+  "wlc-0050": {
+   "w": "https://www.burgerboxcy.com/",
+   "wt": "website",
+   "by": "phone",
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "hrs": "Monday to Thursday 13:00 to 21:30, Friday to Saturday 13:00 to 22:00, Sunday 13:00 to 21:30",
+   "as": "Burger Box (Kapparis)",
+   "src": {
+    "t": "Burger Box: own website",
+    "u": "https://www.burgerboxcy.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00550": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "as": "Kypriakon",
+   "sd": "2026-12-09"
+  },
+  "wlc-0051": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0052": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "name",
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0053": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0054": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "as": "Fabrica Coffee ’n Bites (Protaras)",
    "sd": "2026-12-09"
   },
   "cy-00466": {
@@ -699,6 +800,9 @@
     "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
+   "hrs": "Tripadvisor lists daily 17:00 to 00:00. Call to check",
+   "label": "Tripadvisor, 9 December",
+   "ta": "https://www.tripadvisor.com/Restaurant_Review-g667803-d2439584-Reviews-Folio_Restaurant-Protaras_Paralimni_Famagusta_District.html",
    "sd": "2026-12-09"
   },
   "cy-00480": {
@@ -721,6 +825,62 @@
    },
    "sd": "2026-12-09"
   },
+  "wlc-0055": {
+   "w": "https://kalifibeachbar.com/",
+   "wt": "website",
+   "by": "phone",
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "src": {
+    "t": "Kalifi Beach Bar: own website",
+    "u": "https://kalifibeachbar.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "cy-00487": {
+   "w": "https://karasfishtavern.com/",
+   "wt": "website",
+   "by": "phone",
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "as": "Karas Fish Tavern",
+   "src": {
+    "t": "Karas Village Tavern: own website",
+    "u": "https://karasfishtavern.com/"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0056": {
+   "w": "https://magazakitavern.com.cy/",
+   "wt": "website",
+   "by": "phone",
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "hrs": "Daily 12:00 to 23:00",
+   "src": {
+    "t": "Magazaki: own website",
+    "u": "https://magazakitavern.com.cy/"
+   },
+   "sd": "2026-12-09"
+  },
   "cy-00431": {
    "winter": {
     "open": true,
@@ -733,6 +893,17 @@
    "sd": "2026-12-09"
   },
   "cy-00497": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0057": {
    "winter": {
     "open": true,
     "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
@@ -841,6 +1012,80 @@
     "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
    },
    "as": "Sashiko Asian Fusion",
+   "sd": "2026-12-09"
+  },
+  "wlc-0063": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "as": "Sesoula Kalamaki",
+   "sd": "2026-12-09"
+  },
+  "wlc-0058": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "as": "Starbucks (Protaras)",
+   "sd": "2026-12-09"
+  },
+  "wlc-0059": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0060": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "sd": "2026-12-09"
+  },
+  "wlc-0061": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "hrs": "Tripadvisor lists Monday to Saturday 12:00 to 23:00, Sunday 12:00 to 22:00. Call to check",
+   "label": "Tripadvisor, 9 December",
+   "ta": "https://www.tripadvisor.com/Restaurant_Review-g667803-d2625219-Reviews-Vangelis_Tavern-Protaras_Paralimni_Famagusta_District.html",
+   "sd": "2026-12-09"
+  },
+  "wlc-0062": {
+   "winter": {
+    "open": true,
+    "t": "Open. On the Paralimni-Deryneia Municipality's list of places open in winter 2026 to 2027."
+   },
+   "wsrc": {
+    "t": "Paralimni-Deryneia Municipality: Protaras Riviera winter guide 2026 to 2027 (reported by Famagusta News, 8 Dec 2026)",
+    "u": "https://en.famagusta.news/local/dimos-paralimniou-deryneia-afta-einai-ta-xenodocheia-kai-ta-kentra-estiasis-pou-paramenoun-anoichta-ton-cheimona"
+   },
+   "hrs": "Tripadvisor lists daily 08:00 to 00:00. Call to check",
+   "label": "Tripadvisor, 9 December",
+   "ta": "https://www.tripadvisor.com/Restaurant_Review-g667803-d33219072-Reviews-Vietri_All_Day-Protaras_Paralimni_Famagusta_District.html",
    "sd": "2026-12-09"
   },
   "cy-00319": {

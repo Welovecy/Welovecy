@@ -94,3 +94,16 @@ describe("this winter", () => {
     expect(e.eat.map((x) => x.n)).toEqual(["listed", "a"]);
   });
 });
+
+describe("the winter guide's places", () => {
+  it("every name on the municipality's list is on the site but one we could not place", () => {
+    const listed = Object.entries(venues).filter(([, v]) => v.winter?.open).map(([id]) => getBusiness(id)!);
+    expect(listed.filter((b) => b.g === "hotel" || b.g === "apart").length).toBe(3);
+    expect(listed.length).toBe(35); // 34 names less Mandali, with Kypriakon and Caffè Nero on one record, plus 3 hotels
+  });
+  it("Tripadvisor's hours say whose they are, ask for a call, and never read as open", () => {
+    const ta = Object.keys(venues).map((id) => getBusiness(id)!).filter((b) => /Tripadvisor/.test(b.hrs ?? ""));
+    expect(ta.length).toBeGreaterThanOrEqual(4);
+    for (const b of ta) { expect(b.hrs, b.i).toMatch(/^Tripadvisor lists .+\. Call to check \(Tripadvisor, \d+ December\)$/); expect(parseHours(b.hrs!), b.i).toBeNull(); expect(b.winter?.open, b.i).toBe(true); }
+  });
+});

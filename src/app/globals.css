@@ -2427,3 +2427,12 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 @media (min-width:900px){.ph>.crumbs{display:flex}.ph-lead{font-size:17px}}
 .hask-hi b{font-weight:700}
 .hask-base{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* Open this winter, on the Protaras Riviera page: closed rows by kind, each place one line with its town and hours */
+.rv-note{margin:0 0 10px;font-size:15px;line-height:1.45;color:var(--muted);max-width:60ch}
+.rv-win{list-style:none;margin:0;padding:0 0 8px;display:grid}
+.rv-win a{display:grid;gap:2px;padding:11px 0;min-height:48px;text-decoration:none;color:inherit;border-top:1px solid var(--line)}
+.rv-win li:first-child a{border-top:0}
+.rv-win b{font-size:16px;font-weight:600}
+.rv-win small{font-size:13.5px;color:var(--muted)}
+@media (min-width:900px){.rv-sec>.dfolds,.rv-note{max-width:760px}}
