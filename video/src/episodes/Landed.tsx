@@ -6,8 +6,8 @@ import { Phone } from "../kit/Phone";
 import { EndCard } from "../kit/EndCard";
 import east from "../data/east.json";
 
-/** d01 "You've landed at Larnaca": cut to the narration (public/audio/d01/vo.mp3, starts at frame LEAD). */
-export const LANDED_DUR = 1425;
+/** d01 "You've landed at Larnaca": cut to the narration (public/audio/d01/vo2.mp3, starts at frame LEAD). */
+export const LANDED_DUR = 1725;
 const W = 1080, H = 1920, LEAD = 12;
 const at = (sec: number) => Math.round(LEAD + sec * 30);
 type LL = [number, number];
@@ -21,7 +21,7 @@ const TOWNS: [string, LL, "t" | "b"][] = [["Larnaca", [34.9135, 33.6365], "b"], 
 
 const CAM_A = { w: 960, c: [35.02, 33.25] as LL, cy: 1080 };
 const CAM_B = { w: 4000, c: [34.945, 33.805] as LL, cy: 1100 };
-const ZOOM: [number, number] = [at(1.9), at(4.3)];
+const ZOOM: [number, number] = [at(5.5), at(8.2)];
 const cam = (f: number) => {
   const t = seg(f, ZOOM[0], ZOOM[1]);
   const w = CAM_A.w * Math.pow(CAM_B.w / CAM_A.w, t);
@@ -45,12 +45,14 @@ const along = (pts: LL[], t: number, k: K): P => {
 const BUS: LL[] = [...ROUTE.toTown, ...ROUTE.fromTown];
 /** Chapters, cut to the voice. `go` is when the line starts to draw and `len` how long it takes. */
 const WAYS = [
-  { id: "shuttle", name: "Shuttle", tag: "Most people", col: C.sun, from: at(6.6), to: at(16.3), go: at(9.1), len: 100, pts: ROUTE.direct, top: 45,
-    rows: [["Leaves from right outside arrivals", 9.2], ["No changes", 11.2], ["Ayia Napa first, then Protaras", 12.9], ["Protaras in about an hour", 14.3]] as [string, number][] },
-  { id: "bus", name: "Bus", tag: "On a budget", col: C.sea, from: at(16.3), to: at(26.0), go: at(17.8), len: 190, pts: BUS, top: 120,
-    rows: [["Local bus into Larnaca", 17.8], ["Then the Intercity, east", 19.6], ["The cheapest, and the slowest", 21.6], ["Give it 2 hours or more", 24.3]] as [string, number][] },
-  { id: "taxi", name: "Taxi", tag: "Late, or lots of bags", col: C.olive, from: at(26.0), to: at(38.2), go: at(28.8), len: 100, pts: ROUTE.direct, top: 45,
-    rows: [["From the rank outside arrivals", 28.8], ["€65–75 by taxi (estimate)", 31.0], ["For up to four people", 33.6], ["Agree the price first", 35.6]] as [string, number][] },
+  { id: "transfer", name: "Transfer", tag: "Already booked", col: C.ink, from: at(10.9), to: at(15.7), go: at(12.8), len: 70, pts: ROUTE.direct, top: 45,
+    rows: [["Your driver meets you in arrivals", 12.8], ["You're sorted", 14.8]] as [string, number][] },
+  { id: "shuttle", name: "Shuttle", tag: "No changes", col: C.sun, from: at(15.7), to: at(24.0), go: at(17.4), len: 104, pts: ROUTE.direct, top: 45,
+    rows: [["Leaves from right outside arrivals", 16.9], ["Straight to Ayia Napa", 19.0], ["Then Protaras, in about an hour", 21.2], ["No changes", 22.9]] as [string, number][] },
+  { id: "bus", name: "Bus", tag: "On a budget", col: C.sea, from: at(24.0), to: at(32.1), go: at(25.3), len: 188, pts: BUS, top: 120,
+    rows: [["Local bus into Larnaca", 25.3], ["Then the Intercity", 27.0], ["The cheapest way", 28.6], ["Allow at least 2 hours", 29.9]] as [string, number][] },
+  { id: "taxi", name: "Taxi", tag: "No booking", col: C.olive, from: at(32.1), to: at(42.9), go: at(33.6), len: 100, pts: ROUTE.direct, top: 45,
+    rows: [["A rank right outside arrivals", 33.6], ["€65–75 by taxi (estimate)", 35.9], ["For up to four people", 38.6], ["Agree the price before you set off", 40.6]] as [string, number][] },
 ];
 
 const Big = ({ p, label, o, side }: { p: P; label: string; o: number; side: "t" | "b" }) => (
@@ -64,17 +66,17 @@ export const Landed = () => {
   const f = useCurrentFrame();
   const k = cam(f);
   const A = pt(AIRPORT, k), T = pt(TOWN, k), N = pt(NAPA, k), PR = pt(PROTARAS, k);
-  const draw = seg(f, 4, at(1.6));
+  const draw = seg(f, 4, at(1.4));
   const detail = seg(f, ZOOM[0] + 24, ZOOM[1]);
-  const arrive = seg(f, at(38.2), at(38.9));
+  const arrive = seg(f, at(42.7), at(43.4));
   const mapOut = 1 - arrive;
   const vol = (a: number, b: number, v: number, fade = 20) => (fr: number) => v * interpolate(fr, [0, fade, b - a - fade, b - a], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ background: "#D5E6F1" }}>
       <Fonts />
-      <Sequence from={LEAD}><Audio src={staticFile("audio/d01/vo.mp3")} /></Sequence>
-      <Sequence from={0} durationInFrames={at(7.5)}><Audio src={staticFile("audio/d01/airport.mp3")} volume={vol(0, at(7.5), 0.22, 36)} /></Sequence>
-      <Sequence from={at(37.6)} durationInFrames={LANDED_DUR - at(37.6)}><Audio src={staticFile("audio/d01/waves.mp3")} volume={vol(at(37.6), LANDED_DUR, 0.3, 30)} /></Sequence>
+      <Sequence from={LEAD}><Audio src={staticFile("audio/d01/vo2.mp3")} /></Sequence>
+      <Sequence from={0} durationInFrames={at(11.2)}><Audio src={staticFile("audio/d01/airport.mp3")} volume={vol(0, at(11.2), 0.22, 40)} /></Sequence>
+      <Sequence from={at(42.2)} durationInFrames={LANDED_DUR - at(42.2)}><Audio src={staticFile("audio/d01/waves.mp3")} volume={vol(at(42.2), LANDED_DUR, 0.3, 30)} /></Sequence>
 
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ opacity: mapOut }}>
         <defs><linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#D5E6F1" /><stop offset="1" stopColor="#D5E6F1" stopOpacity={0} /></linearGradient></defs>
@@ -96,7 +98,7 @@ export const Landed = () => {
           const o = seg(f, w.from, w.from + 8) * (1 - seg(f, w.to - 8, w.to));
           if (o <= 0) return null;
           const t = seg(f, w.go, w.go + w.len);
-          const onward = w.id === "shuttle" ? seg(f, at(12.9), at(15.6)) : 0;
+          const onward = w.id === "shuttle" ? seg(f, at(21.2), at(22.8)) : 0;
           const dot = onward > 0 ? along(ROUTE.protaras, onward, k) : along(w.pts, t, k);
                     return (
             <g key={w.id} opacity={o}>
@@ -104,7 +106,7 @@ export const Landed = () => {
               <path d={path(w.pts, k)} fill="none" stroke={w.col} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - t} />
               {w.id === "shuttle" ? <path d={path(ROUTE.protaras, k)} fill="none" stroke={w.col} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - onward} /> : null}
               {w.id === "bus" ? (
-                <g opacity={seg(f, at(18.6), at(19.0))} transform={`translate(${T[0]} ${T[1]})`}>
+                <g opacity={seg(f, at(26.2), at(26.6))} transform={`translate(${T[0]} ${T[1]})`}>
                   <circle r={20} fill={C.paper} stroke={w.col} strokeWidth={8} />
                   <text x={-34} y={-30} textAnchor="end" fontFamily={FONT.body} fontWeight={700} fontSize={30} fill={w.col} stroke="#F6F3EC" strokeWidth={9} paintOrder="stroke">Change here</text>
                 </g>
@@ -113,28 +115,30 @@ export const Landed = () => {
               {t > 0 && onward === 0 ? (
                 <g transform={`translate(${Math.min(670, Math.max(200, dot[0]))} ${dot[1] - 118})`}>
                   <rect x={-172} y={-52} width={344} height={86} rx={22} fill={C.ink} />
-                  <text textAnchor="middle" y={6} fontFamily={FONT.display} fontWeight={800} fontSize={44} fill={C.paper}>{w.id === "bus" ? (t < 1 ? `${Math.round(w.top * t)} min` : "2 hours or more") : t < 1 ? `${Math.round(KM * t)} km · ${Math.round(w.top * t)} min` : `${KM} km · 45 min`}</text>
+                  <text textAnchor="middle" y={6} fontFamily={FONT.display} fontWeight={800} fontSize={44} fill={C.paper}>{w.id === "bus" ? (t < 1 ? `${Math.round(w.top * t)} min` : "At least 2 hours") : t < 1 ? `${Math.round(KM * t)} km · ${Math.round(w.top * t)} min` : `${KM} km · 45 min`}</text>
                 </g>
               ) : null}
             </g>
           );
         })}
 
-        <Big p={A} label="Larnaca Airport" o={seg(f, at(0.9), at(1.3))} side={k.t > 0.5 ? "b" : "t"} />
-        <Big p={N} label="Ayia Napa" o={seg(f, at(2.4), at(2.8))} side="b" />
-        <Big p={PR} label="Protaras" o={seg(f, at(4.4), at(4.8))} side="t" />
+        <Big p={A} label="Larnaca Airport" o={seg(f, at(0.5), at(0.9))} side={k.t > 0.5 ? "b" : "t"} />
+        <Big p={N} label="Ayia Napa" o={seg(f, at(6.0), at(6.4))} side="b" />
+        <Big p={PR} label="Protaras" o={seg(f, at(7.6), at(8.0))} side="t" />
 
         <rect width={W} height={760} fill="url(#top)" opacity={detail} />
 
-        {/* the opening, in the narrator's words */}
-        <g opacity={seg(f, 8, 18) * (1 - seg(f, at(1.75), at(2.1)))}>
-          <text x={64} y={430} fontFamily={FONT.display} fontWeight={800} fontSize={118} fill={C.ink} letterSpacing={-4}>You&apos;ve just</text>
-          <text x={64} y={552} fontFamily={FONT.display} fontWeight={800} fontSize={118} fill={C.sun} letterSpacing={-4}>landed.</text>
+        {/* the opening: the series name, then who it is for */}
+        <g opacity={seg(f, 6, 16) * (1 - seg(f, at(5.3), at(5.7)))}>
+          <text x={64} y={330} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={C.sun} letterSpacing={3}>LARNACA AIRPORT</text>
+          <text x={64} y={452} fontFamily={FONT.display} fontWeight={800} fontSize={132} fill={C.ink} letterSpacing={-5}>Just landed.</text>
+          <text x={64} y={540} fontFamily={FONT.body} fontWeight={600} fontSize={50} fill={C.ink} opacity={seg(f, at(1.8), at(2.2))}>Heading to Ayia Napa or Protaras?</text>
+          <text x={64} y={610} fontFamily={FONT.body} fontWeight={600} fontSize={50} fill={C.muted} opacity={seg(f, at(4.5), at(4.9))}>Here&apos;s how to get there.</text>
         </g>
-        <g opacity={seg(f, at(2.3), at(2.7)) * (1 - seg(f, at(6.5), at(6.8)))}>
+        <g opacity={seg(f, at(6.0), at(6.4)) * (1 - seg(f, at(10.7), at(11.0)))}>
           <text x={64} y={330} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={C.sun} letterSpacing={3}>LARNACA AIRPORT TO AYIA NAPA</text>
-          <text x={64} y={440} fontFamily={FONT.display} fontWeight={800} fontSize={104} fill={C.ink} letterSpacing={-4}>{Math.round(KM * seg(f, at(2.3), at(4.6)))} km down the road.</text>
-          <text x={64} y={550} fontFamily={FONT.display} fontWeight={800} fontSize={104} fill={C.ink} letterSpacing={-4} opacity={seg(f, at(5.3), at(5.6))}>About 45 minutes.</text>
+          <text x={64} y={440} fontFamily={FONT.display} fontWeight={800} fontSize={104} fill={C.ink} letterSpacing={-4}>{Math.round(KM * seg(f, at(6.0), at(8.3)))} km away.</text>
+          <text x={64} y={550} fontFamily={FONT.display} fontWeight={800} fontSize={104} fill={C.ink} letterSpacing={-4} opacity={seg(f, at(8.9), at(9.3))}>About 45 minutes.</text>
         </g>
 
         {WAYS.map((w, i) => {
@@ -142,7 +146,7 @@ export const Landed = () => {
           if (o <= 0) return null;
           return (
             <g key={w.id} opacity={o} transform={`translate(0 ${20 * (1 - seg(f, w.from, w.from + 12))})`}>
-              <text x={64} y={330} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={w.col} letterSpacing={3}>{`${i + 1} OF 3 · ${w.tag.toUpperCase()}`}</text>
+              <text x={64} y={330} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={w.col} letterSpacing={3}>{`${i + 1} OF 4 · ${w.tag.toUpperCase()}`}</text>
               <text x={64} y={452} fontFamily={FONT.display} fontWeight={800} fontSize={124} fill={C.ink} letterSpacing={-4}>{w.name}</text>
               {w.rows.map(([r, sec], j) => {
                 const a = seg(f, at(sec), at(sec) + 10);
@@ -158,23 +162,23 @@ export const Landed = () => {
         })}
       </svg>
 
-      {/* arrival: our own Nissi sunrise, and the site in the hand */}
-      {arrive > 0 && f < at(45.2) ? (
+      {/* arrival: our own Nissi sunrise, and the hotel's page in the hand */}
+      {arrive > 0 && f < at(55.0) ? (
         <AbsoluteFill style={{ opacity: arrive }}>
-          <Sequence from={at(38.2)}><OffthreadVideo src={staticFile("nissi-sunrise-tall.mp4")} muted style={{ width: W, height: H, objectFit: "cover" }} /></Sequence>
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(18,19,21,.62), rgba(18,19,21,.1) 42%, rgba(18,19,21,.35))" }} />
+          <Sequence from={at(42.7)}><OffthreadVideo src={staticFile("nissi-sunrise-tall.mp4")} muted style={{ width: W, height: H, objectFit: "cover" }} /></Sequence>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(18,19,21,.68), rgba(18,19,21,.2) 40%, rgba(18,19,21,.4))" }} />
           <svg width={W} height={H} style={{ position: "absolute" }}>
-            <g opacity={seg(f, at(38.5), at(38.9))}>
-              <text x={64} y={330} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={C.sunNight} letterSpacing={3}>WHEN YOU GET THERE</text>
-              <text x={64} y={440} fontFamily={FONT.display} fontWeight={800} fontSize={96} fill={C.paper} letterSpacing={-3}>Look up your hotel.</text>
-              <text x={64} y={540} fontFamily={FONT.display} fontWeight={800} fontSize={96} fill={C.paper} letterSpacing={-3} opacity={seg(f, at(42.2), at(42.6))}>See what&apos;s around it.</text>
+            <g opacity={seg(f, at(43.1), at(43.5))}>
+              <text x={64} y={300} fontFamily={FONT.body} fontWeight={700} fontSize={34} fill={C.sunNight} letterSpacing={3}>ONCE YOU&apos;VE ARRIVED</text>
+              <text x={64} y={400} fontFamily={FONT.display} fontWeight={800} fontSize={92} fill={C.paper} letterSpacing={-3}>{f < at(52.2) ? "Find your hotel." : "All on one page."}</text>
             </g>
           </svg>
-          <Phone x={210} y={interpolate(seg(f, at(39.3), at(40.3)), [0, 1], [1960, 700])} w={660} h={1300} src="capture/around-adams.png" scroll={interpolate(seg(f, at(41.6), at(44.6)), [0, 1], [0, 420])} clock="14:20" />
+          <Phone x={150} y={interpolate(seg(f, at(44.2), at(45.2)), [0, 1], [1960, 470])} w={780} h={1560} src="capture/hotel-adams.png"
+            scroll={interpolate(f, [at(46.3), at(47.3), at(48.3), at(49.7), at(50.6), at(52.0)], [0, 330, 930, 1420, 2100, 2900], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => x * x * (3 - 2 * x) })} clock="14:20" />
         </AbsoluteFill>
       ) : null}
       <svg width={W} height={H} style={{ position: "absolute" }}>
-        <EndCard f={f} from={at(44.9)} W={W} H={H} link="welovecy.com" credit="Map: OpenStreetMap contributors · Times and the taxi fare are estimates, checked November 2026" />
+        <EndCard f={f} from={at(54.7)} W={W} H={H} link="welovecy.com" credit="Map: OpenStreetMap contributors · Times and the taxi fare are estimates, checked November 2026" />
       </svg>
     </AbsoluteFill>
   );

@@ -29,11 +29,14 @@
     }
   ],
   "narration": [
-    "You've just landed at Larnaca. Ayia Napa is fifty three kilometres down the road. About forty five minutes.",
-    "Most people take the airport shuttle. It leaves from right outside arrivals, and it doesn't change. Ayia Napa first, then on to Protaras in about an hour.",
-    "On a budget? There's a local bus into Larnaca, then the Intercity east. It's the cheapest way, and the slowest. Give it two hours or more.",
-    "Landing late, or carrying a lot? Take a taxi from the rank outside. Around sixty five to seventy five euros to Ayia Napa, for up to four. That's an estimate, so agree the price first.",
-    "And when you get there, look up your hotel on We Love Cyprus. We'll show you what's around it."
+    "Just landed in Larnaca, heading to Ayia Napa or Protaras? Here's how to get there.",
+    "Ayia Napa is fifty three kilometres away. Around forty five minutes by road.",
+    "Already booked a transfer? Your driver meets you in arrivals. You're sorted.",
+    "If not, the airport shuttle leaves from right outside, and takes you straight to Ayia Napa, then on to Protaras. No changes.",
+    "On a budget? Take a local bus into Larnaca, then the Intercity. It's the cheapest way, but allow at least two hours.",
+    "Prefer a taxi? There's a rank right outside arrivals. Around sixty five to seventy five euros to Ayia Napa, for up to four people. Agree the price before you set off.",
+    "Once you've arrived, find your hotel on We Love Cyprus. See what's nearby, where to eat, which beach is closest, and when your next bus is due. It's all on one page."
   ],
-  "voice": "ElevenLabs, Eleven v4, voice 'Jon - Relaxed, Deep and Approachable', one take, 10 Dec 2026. Sound effects: ElevenLabs Sound Effects v3 (airport arrivals hall; waves at sunrise)."
+  "voice": "ElevenLabs, Eleven v4, voice 'Jon - Relaxed, Deep and Approachable', take 1 of the 10 Dec 2026 evening script (vo2.mp3; script by Dami and ChatGPT, checked by Claude). Sound effects: ElevenLabs Sound Effects v3.",
+  "series": "Just Landed"
 }
