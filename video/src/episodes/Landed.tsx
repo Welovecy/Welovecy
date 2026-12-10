@@ -1,8 +1,8 @@
-import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import React from "react";
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { C, FONT, seg } from "../kit/brand";
 import { Fonts } from "../kit/Fonts";
 import { Island, pinAt } from "../kit/island";
-import { Phone } from "../kit/Phone";
 import { EndCard } from "../kit/EndCard";
 import east from "../data/east.json";
 
@@ -61,6 +61,38 @@ const Big = ({ p, label, o, side }: { p: P; label: string; o: number; side: "t" 
     <text y={side === "t" ? -36 : 62} textAnchor="middle" fontFamily={FONT.display} fontWeight={800} fontSize={42} fill={C.ink} stroke="#F6F3EC" strokeWidth={10} paintOrder="stroke" letterSpacing={-0.5}>{label}</text>
   </g>
 );
+
+
+/**
+ * The site in the hand, as Dami recorded it on his own phone (dark mode): search, pick the hotel, then what's around it.
+ * The phone's own status bar (clock, battery, the red recording dot) is cropped off and ours drawn in its place.
+ */
+const SEARCH = at(46.2), PICK = at(47.1);
+const Hand = ({ f, y }: { f: number; y: number }) => {
+  const w = 780, h = 1560, bez = 16, sw = w - bez * 2, k = sw / 1206, crop = 200 * k, status = 64;
+  const tap = (a: number, x: number, yy: number) => {
+    const t = seg(f, a, a + 14);
+    return t > 0 && t < 1 ? <div style={{ position: "absolute", left: x * k - 60, top: status + yy * k - crop - 60, width: 120, height: 120, borderRadius: 60, background: "rgba(255,255,255,.35)", transform: `scale(${0.4 + 0.8 * t})`, opacity: 1 - t }} /> : null;
+  };
+  const media: React.CSSProperties = { position: "absolute", left: 0, top: status - crop, width: sw };
+  return (
+    <div style={{ position: "absolute", left: 150, top: y, width: w, height: h, filter: "drop-shadow(0 40px 60px rgba(10,20,40,.45))" }}>
+      <div style={{ position: "absolute", inset: 0, borderRadius: 86, background: "linear-gradient(135deg,#3a3d44 0%,#16181c 38%,#0c0d10 62%,#2b2e34 100%)" }} />
+      <div style={{ position: "absolute", left: bez, top: bez, width: sw, height: h - bez * 2, borderRadius: 72, overflow: "hidden", background: C.night }}>
+        {f < SEARCH ? <Img src={staticFile("rec/search1.png")} style={media} /> : null}
+        {f >= SEARCH && f < PICK ? <Img src={staticFile("rec/search2.png")} style={media} /> : null}
+        {f >= PICK ? <Sequence from={PICK} layout="none"><OffthreadVideo src={staticFile("rec/around.mp4")} muted playbackRate={1.9} style={media} /></Sequence> : null}
+        {tap(at(45.6), 328, 1015)}
+        {tap(at(46.6), 392, 2183)}
+        <div style={{ position: "absolute", left: 0, top: 0, width: sw, height: status, background: C.night, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 44px", boxSizing: "border-box", fontFamily: FONT.body, fontWeight: 600, fontSize: 28, color: C.nightInk }}>
+          <span>9:41</span>
+          <span style={{ position: "absolute", left: sw / 2 - 90, top: 12, width: 180, height: 44, borderRadius: 22, background: "#000" }} />
+          <span style={{ width: 44, height: 20, borderRadius: 6, border: `2px solid ${C.nightMuted}`, boxSizing: "border-box" }} />
+        </div>
+      </div>
+    </div>
+  );
+};
 
 export const Landed = () => {
   const f = useCurrentFrame();
@@ -173,8 +205,7 @@ export const Landed = () => {
               <text x={64} y={400} fontFamily={FONT.display} fontWeight={800} fontSize={92} fill={C.paper} letterSpacing={-3}>{f < at(52.2) ? "Find your hotel." : "All on one page."}</text>
             </g>
           </svg>
-          <Phone x={150} y={interpolate(seg(f, at(44.2), at(45.2)), [0, 1], [1960, 470])} w={780} h={1560} src="capture/hotel-adams.png"
-            scroll={interpolate(f, [at(46.3), at(47.3), at(48.3), at(49.7), at(50.6), at(52.0)], [0, 330, 930, 1420, 2100, 2900], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => x * x * (3 - 2 * x) })} clock="14:20" />
+          <Hand f={f} y={interpolate(seg(f, at(44.2), at(45.0)), [0, 1], [1960, 470])} />
         </AbsoluteFill>
       ) : null}
       <svg width={W} height={H} style={{ position: "absolute" }}>
