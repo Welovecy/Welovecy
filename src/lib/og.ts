@@ -25,6 +25,7 @@ const BRAND: OgCard = { title: "Find your Cyprus.", eyebrow: "A guide to the Rep
 
 /** Fixed cards for the main sections. */
 const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
+  "/ask": { title: "Ask Cyprus anything.", eyebrow: "Aphrodite, the We Love Cyprus guide", img: "/img/aphrodite-rock.jpg", chips: ["Buses", "Open this winter", "Pharmacy tonight"] },
   "/beaches": { title: "Find your beach.", eyebrow: "132 beaches across Cyprus", img: photoFor("place-nissi")?.u, chips: ["Blue Flag", "Sandy", "Near me"] },
   "/must-see": { title: "Must-see Cyprus", eyebrow: "Sights worth the trip", img: photoFor("place-kourion")?.u, chips: [] },
   "/around": { title: "What's around your hotel", eyebrow: "Beaches, food, pharmacies and buses, by walk or drive", chips: [] },
