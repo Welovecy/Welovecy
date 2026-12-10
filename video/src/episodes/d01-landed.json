@@ -1,0 +1,20 @@
+{
+  "id": "d01",
+  "title": "You've landed at Larnaca. Now what?",
+  "made": "2026-12-10",
+  "lines": [
+    { "t": "Ayia Napa is about 45 minutes away; Protaras about an hour (shuttle)", "src": "welovecy.com/guides/larnaca-airport-to-ayia-napa-and-protaras, from Kapnos Airport Shuttle's own pages" },
+    { "t": "Shuttle stops outside arrivals, no changes", "src": "same guide; kapnosairportshuttle.com" },
+    { "t": "Bus: local bus into Larnaca, then the Intercity; 2 hours or more", "src": "same guide; intercity-buses.com, publictransport.com.cy" },
+    { "t": "Taxi: rank outside arrivals; €65–75 to Ayia Napa for up to four (2026 estimate from the official night tariff)", "src": "same guide; Visit Cyprus urban taxi tariffs" },
+    { "t": "Map: coastline from OpenStreetMap; the road line follows official bus stop positions on the Larnaca to Ayia Napa road", "src": "data/bus.json, Public Works Department via Motion Bus Card open data (CC BY 4.0)" }
+  ],
+  "narration": [
+    "You've just landed at Larnaca. Your sunbed is in Ayia Napa or Protaras, about forty five minutes east. There are three ways to get there.",
+    "One. The airport shuttle. It leaves from a stop right outside arrivals and doesn't change. About forty five minutes to Ayia Napa, about an hour to Protaras. For most people, this is the one.",
+    "Two. The bus. A local bus takes you into Larnaca, then the Intercity carries you east. It's the cheapest way, and the slowest. Give it two hours or more.",
+    "Three. A taxi from the rank outside arrivals. About forty five minutes, door to door. For up to four people, expect roughly sixty five to seventy five euros to Ayia Napa. That's an estimate, so agree the price before you set off.",
+    "So. Landing late, or carrying a lot? Taxi. Travelling light in the daytime? Bus. Everyone else, the shuttle.",
+    "Whichever you choose, we'll show you what's around your hotel when you get there. We Love Cyprus."
+  ]
+}
