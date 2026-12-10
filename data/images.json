@@ -1221,5 +1221,53 @@
   "a": "Adams Beach Hotel",
   "l": "Courtesy of the venue",
   "t": "A treatment room for two at Coral Spa"
+ },
+ "biz-cy-02979": {
+  "u": "/img/venues/elysium/resort.jpg",
+  "a": "Elysium",
+  "l": "Courtesy of the venue",
+  "t": "The Elysium in Paphos from the air, with its lagoon pool"
+ },
+ "biz-cy-02979.2": {
+  "u": "/img/venues/elysium/indoor-pool.jpg",
+  "a": "Elysium",
+  "l": "Courtesy of the venue",
+  "t": "The indoor pool at the Elysium"
+ },
+ "poi-ac-elysium-spa": {
+  "u": "/img/venues/elysium/spa.jpg",
+  "a": "Elysium",
+  "l": "Courtesy of the venue",
+  "t": "A relaxation room at the Elysium spa"
+ },
+ "poi-ac-elysium-spa.2": {
+  "u": "/img/venues/elysium/indoor-pool.jpg",
+  "a": "Elysium",
+  "l": "Courtesy of the venue",
+  "t": "The indoor pool at the Elysium"
+ },
+ "biz-cy-03350": {
+  "u": "/img/venues/thalassa/hotel.jpg",
+  "a": "Thalassa Boutique Hotel & Spa",
+  "l": "Courtesy of the venue",
+  "t": "Thalassa on its point at Coral Bay, from the air"
+ },
+ "biz-cy-03350.2": {
+  "u": "/img/venues/thalassa/indoor-pool.jpg",
+  "a": "Thalassa Boutique Hotel & Spa",
+  "l": "Courtesy of the venue",
+  "t": "The indoor pool at Thalassa"
+ },
+ "poi-ac-thalassa-spa": {
+  "u": "/img/venues/thalassa/spa.jpg",
+  "a": "Thalassa Boutique Hotel & Spa",
+  "l": "Courtesy of the venue",
+  "t": "The whirlpool at the Anagenisis Spa, Thalassa"
+ },
+ "poi-ac-thalassa-spa.2": {
+  "u": "/img/venues/thalassa/indoor-pool.jpg",
+  "a": "Thalassa Boutique Hotel & Spa",
+  "l": "Courtesy of the venue",
+  "t": "The indoor pool at Thalassa"
  }
 }

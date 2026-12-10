@@ -1103,5 +1103,138 @@
    "cypriot",
    "greek"
   ]
+ },
+ {
+  "i": "wlc-0064",
+  "n": "Ristorante Bacco",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Paphos",
+  "d": "paphos",
+  "a": "Elysium, Vasilissis Verenikis Street, Paphos",
+  "w": "https://www.elysium-hotel.com/dining/ristorante-bacco/",
+  "ll": [
+   34.771631,
+   32.406561
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://www.elysium-hotel.com/dining/ristorante-bacco/",
+  "x": 1,
+  "in": "cy-02979",
+  "vt": "restaurant",
+  "cz": [
+   "italian"
+  ]
+ },
+ {
+  "i": "wlc-0065",
+  "n": "O'Shin Restaurant",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Paphos",
+  "d": "paphos",
+  "a": "Elysium, Vasilissis Verenikis Street, Paphos",
+  "w": "https://www.elysium-hotel.com/dining/oshin-restaurant/",
+  "ll": [
+   34.771631,
+   32.406561
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://www.elysium-hotel.com/dining/oshin-restaurant/",
+  "x": 1,
+  "in": "cy-02979",
+  "vt": "restaurant",
+  "cz": [
+   "asian"
+  ]
+ },
+ {
+  "i": "wlc-0066",
+  "n": "Mediterraneo Restaurant",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Paphos",
+  "d": "paphos",
+  "a": "Elysium, Vasilissis Verenikis Street, Paphos",
+  "w": "https://www.elysium-hotel.com/dining/mediterraneo-restaurant/",
+  "ll": [
+   34.771631,
+   32.406561
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://www.elysium-hotel.com/dining/mediterraneo-restaurant/",
+  "x": 1,
+  "in": "cy-02979",
+  "fl": "Pool level",
+  "vt": "restaurant",
+  "cz": [
+   "cypriot",
+   "seafood"
+  ]
+ },
+ {
+  "i": "wlc-0067",
+  "n": "Epicurean Restaurant",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Paphos",
+  "d": "paphos",
+  "a": "Elysium, Vasilissis Verenikis Street, Paphos",
+  "w": "https://www.elysium-hotel.com/dining/epicurean-restaurant/",
+  "ll": [
+   34.771631,
+   32.406561
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://www.elysium-hotel.com/dining/epicurean-restaurant/",
+  "x": 1,
+  "in": "cy-02979",
+  "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0068",
+  "n": "Ambrosia",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Peyia",
+  "d": "paphos",
+  "a": "Thalassa, Coral Bay, Pegeia",
+  "w": "https://thalassa.com.cy/dining/restaurants/",
+  "ll": [
+   34.85501,
+   32.36401
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://thalassa.com.cy/dining/restaurants/",
+  "x": 1,
+  "in": "cy-03350",
+  "fl": "Lobby level",
+  "vt": "restaurant"
+ },
+ {
+  "i": "wlc-0069",
+  "n": "Psari Restaurant",
+  "g": "eat",
+  "l": "Restaurant",
+  "tw": "Peyia",
+  "d": "paphos",
+  "a": "Thalassa, Coral Bay, Pegeia",
+  "w": "https://thalassa.com.cy/dining/restaurants/",
+  "ll": [
+   34.85501,
+   32.36401
+  ],
+  "ls": "us",
+  "sd": "2026-12-10",
+  "su": "https://thalassa.com.cy/dining/restaurants/",
+  "x": 1,
+  "in": "cy-03350",
+  "fl": "On the cliff edge",
+  "vt": "restaurant"
  }
 ]
