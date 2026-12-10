@@ -1179,5 +1179,47 @@
   "l": "Courtesy of the operator",
   "p": "https://www.stardustvarietyshow.co.uk/",
   "t": "The Stardust cast in red feathers on stage at The Octagon"
+ },
+ "biz-cy-00011": {
+  "u": "/img/venues/adams-beach/pools.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "Adams Beach from the air, with its pools and Nissi Bay behind"
+ },
+ "biz-cy-00011.2": {
+  "u": "/img/venues/adams-beach/bay.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "The hotel and its bay at dusk"
+ },
+ "biz-cy-00011.3": {
+  "u": "/img/venues/adams-beach/entrance.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "The entrance at night"
+ },
+ "poi-ac-coral-spa": {
+  "u": "/img/venues/adams-beach/spa-reception.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "Coral Spa reception at Adams Beach"
+ },
+ "poi-ac-coral-spa.2": {
+  "u": "/img/venues/adams-beach/spa-relax.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "A relaxation room at Coral Spa"
+ },
+ "poi-ac-coral-spa.3": {
+  "u": "/img/venues/adams-beach/spa-loungers.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "Loungers at Coral Spa"
+ },
+ "poi-ac-coral-spa.4": {
+  "u": "/img/venues/adams-beach/spa-treatment.jpg",
+  "a": "Adams Beach Hotel",
+  "l": "Courtesy of the venue",
+  "t": "A treatment room for two at Coral Spa"
  }
 }
