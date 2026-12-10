@@ -735,6 +735,55 @@
    "hrs": "Monday and Wednesday to Saturday 09:00 to 18:00; closed Tuesday and Sunday"
   },
   {
+   "i": "ac-coral-spa",
+   "k": "activity",
+   "th": "wellness",
+   "cat": "Hotel spa",
+   "n": "Coral Spa, Adams Beach",
+   "tw": "Ayia Napa",
+   "ll": [
+    34.98838,
+    33.96661
+   ],
+   "pr": "source",
+   "desc": "The spa and fitness centre on the ground floor of Adams Beach in Ayia Napa, opened in spring 2021.",
+   "offers": [
+    {
+     "n": "Treatments",
+     "line": "Health and beauty treatments by Cinq Mondes and Velmont, on their own or as spa journeys"
+    },
+    {
+     "n": "Fitness centre",
+     "line": "A gym beside the spa, for guests aged 13 and over"
+    },
+    {
+     "n": "Awards",
+     "line": "Best International Hotel Spa Interior, International Property Awards 2021 to 2022; a 2022 World Luxury Spa Awards winner"
+    },
+    {
+     "n": "Good to know",
+     "line": "The spa is for guests aged 17 and over"
+    }
+   ],
+   "chips": [
+    "Hotel spa",
+    "Adults 17 and over",
+    "Gym"
+   ],
+   "web": "https://www.adams.com.cy/coralspa/",
+   "srcs": [
+    {
+     "t": "Adams Beach Hotel: Coral Spa & Fitness",
+     "u": "https://www.adams.com.cy/coralspa/"
+    }
+   ],
+   "pinNote": "The hotel's position. The spa is on the ground floor.",
+   "a": "Nissi Avenue, Ayia Napa",
+   "ph": "+357 23840181",
+   "biz": "cy-00011",
+   "hrsNote": "The hotel lists the spa as open every day, 10:00 to 20:00. Book ahead by phone or at spa@adams.com.cy."
+  },
+  {
    "i": "ac-althaea-spa",
    "k": "activity",
    "th": "wellness",

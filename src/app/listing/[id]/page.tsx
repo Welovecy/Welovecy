@@ -36,6 +36,7 @@ import { ActionBar, FromYou } from "@/components/DetailClient";
 import { ContribPhotos } from "@/components/ContribCredit";
 import { BeachNotes } from "@/components/BeachNotes";
 import { slidesFor } from "@/lib/contributors";
+import { morePhotos } from "@/lib/data";
 import { beachFacts } from "@/components/BeachFacts";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -92,15 +93,17 @@ export default async function ListingPage({ params }: P) {
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={b.ll} tint={stay ? "#3F5E7A" : "#8A4B3C"} eyebrow={bizSub(b)} title={b.n} kind={stay ? "stay" : b.g === "night" ? "night" : "eat"} />
+      <DetailHero photo={photo} ll={b.ll} tint={stay ? "#3F5E7A" : "#8A4B3C"} eyebrow={bizSub(b)} title={b.n} kind={stay ? "stay" : b.g === "night" ? "night" : "eat"} more={morePhotos(`biz-${b.i}`)} />
       <div className="wrap dwrap">
-        <Crumbs items={[["Home", "/"], [stay ? "Where to stay" : d.name, stay ? `/stay/${d.id}` : `/destinations/${d.id}`], [b.n]]} />
         {!host ? <p className="dlead">{bizLead(b)}</p> : null}
         {host ? <p className="dlead">{b.fl ? `${b.fl} of ` : "Inside "}<Link href={listingHref(host.i)}>{host.n}</Link></p> : null}
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
+      </div>
+      {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
+      <div className="wrap dwrap">
         {festiveFor(b.i) ? <FestiveRow id={b.i} built={cyDate()} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
         {!stay && b.ll && !b.pr && stopNear(b.ll) ? <LeaveBy ll={b.ll} name={b.n} /> : null}
@@ -110,8 +113,10 @@ export default async function ListingPage({ params }: P) {
         ) : null}
       </div>
       {stay && b.ll && !b.pr ? <BusesNear ll={b.ll} here={b.n} title="Nearest buses" /> : null}
-      {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
-      <div className="wrap dwrap"><AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} /></div>
+      <div className="wrap dwrap">
+        <Crumbs items={[["Home", "/"], [stay ? "Where to stay" : d.name, stay ? `/stay/${d.id}` : `/destinations/${d.id}`], [b.n]]} />
+        <AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} />
+      </div>
       {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
       <section className="wrap dwrap" aria-labelledby="h-more">
         <h2 id="h-more" className="dsec-h">More in {d.name}</h2>
@@ -168,7 +173,7 @@ function PoiView({ id }: { id: string }) {
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} v={iconV(r)} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} more={slidesFor(r.n, isBeach ? `beach-${r.i}` : `poi-${r.i}`)} />
+      <DetailHero photo={photo} ll={r.ll} eyebrow={`${isBeach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`} title={r.n} chips={chips} kind={r.k} v={iconV(r)} tint={isBeach ? "#2E6E8E" : "#6B5A3E"} more={[...morePhotos(isBeach ? `beach-${r.i}` : `poi-${r.i}`), ...slidesFor(r.n, isBeach ? `beach-${r.i}` : `poi-${r.i}`)]} />
       <div className="wrap dwrap">
         <Crumbs items={[["Home", "/"], hubFor(r) ?? [isBeach ? "Beaches" : sightish ? "Must-see" : "Essentials", isBeach ? "/beaches" : sightish ? "/must-see" : `/essentials/${r.d}/${r.k}`], [r.n]]} />
         {r.desc ? <p className="dlead">{r.desc}</p> : null}

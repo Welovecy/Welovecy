@@ -286,6 +286,14 @@ export function spots(): Spot[] {
   return out;
 }
 
+/** More photos of the same place, in order: images.json keys `<key>.2`, `<key>.3`… (the venue's own, with its permission). */
+export function morePhotos(key: string): { u: string; t: string }[] {
+  const out: { u: string; t: string }[] = [];
+  for (let n = 2; IMAGES[`${key}.${n}`]; n++) out.push({ u: IMAGES[`${key}.${n}`].u, t: IMAGES[`${key}.${n}`].t });
+  return out;
+}
+/** What sits inside a hotel besides its restaurants: its spa, a park in its grounds. */
+export const poisIn = (hotelId: string) => POIS.filter((r) => r.biz === hotelId);
 export function photoFor(key: string): Photo | undefined {
   if (key === "home-hero" || key === "place-aphrodite-rock") {
     return { u: "/img/aphrodite-rock.jpg", a: "", l: "", t: "Aphrodite's Rock at sunset" };
