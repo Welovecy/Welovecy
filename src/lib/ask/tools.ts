@@ -100,7 +100,7 @@ export const TOOLS = [
   },
   {
     name: "weather",
-    description: "Live weather now and the next days for an area (MET Norway), plus monthly averages (sea temperature, rain, sunshine) and today's sunset.",
+    description: "Live weather now and the next days for an area (MET Norway), plus monthly averages (sea temperature, rainy days in the month, never millimetres, sunshine hours) and today's sunset.",
     input_schema: {
       type: "object",
       properties: { area: { type: "string", description: `Area id: ${AREAS}.` }, month: { type: "number", description: "Optional 1-12 for monthly averages." } },
@@ -478,7 +478,7 @@ async function weather(a: Args) {
   out.today = { sunrise: cyTime(st.rise), sunset: cyTime(st.set) };
   const cl = CLIMATE[id];
   const m = Number(a.month);
-  if (cl && m >= 1 && m <= 12) out.averages = { month: MONTHS[m - 1], high_c: cl.hi[m - 1], low_c: cl.lo[m - 1], rain_mm: cl.rain[m - 1], sea_c: cl.sea?.[m - 1], sun_hours: cl.sun[m - 1] };
+  if (cl && m >= 1 && m <= 12) out.averages = { month: MONTHS[m - 1], high_c: cl.hi[m - 1], low_c: cl.lo[m - 1], rainy_days: Math.round(cl.rain[m - 1]), sea_c: cl.sea?.[m - 1], sun_hours: cl.sun[m - 1] };
   return out;
 }
 
