@@ -5,11 +5,22 @@ import { Fonts } from "../kit/Fonts";
 import { Island, pinAt } from "../kit/island";
 import { EndCard } from "../kit/EndCard";
 import east from "../data/east.json";
+import voice from "../data/landed-voice.json";
 
-/** d01 "You've landed at Larnaca": cut to the narration (public/audio/d01/vo2.mp3, starts at frame LEAD). */
-export const LANDED_DUR = 1725;
+/** d01 "You've landed at Larnaca": cut to the narration (public/audio/d01/vo3.mp3, Pearl, starts at frame LEAD).
+ * Times below are in the first narration's seconds; `warp` moves each to the same word in Pearl's read. */
+export const LANDED_DUR = 1797;
 const W = 1080, H = 1920, LEAD = 12;
-const at = (sec: number) => Math.round(LEAD + sec * 30);
+const PAIRS = voice.pairs as [number, number][];
+const warp = (sec: number) => {
+  const last = PAIRS[PAIRS.length - 1];
+  if (sec >= last[0]) return sec + (last[1] - last[0]);
+  let i = 1;
+  while (PAIRS[i][0] < sec) i++;
+  const [a0, b0] = PAIRS[i - 1], [a1, b1] = PAIRS[i];
+  return b0 + ((sec - a0) / (a1 - a0)) * (b1 - b0);
+};
+const at = (sec: number) => Math.round(LEAD + warp(sec) * 30);
 type LL = [number, number];
 type P = readonly [number, number];
 const R = east.roads as unknown as Record<string, LL[][]>;
@@ -106,7 +117,7 @@ export const Landed = () => {
   return (
     <AbsoluteFill style={{ background: "#D5E6F1" }}>
       <Fonts />
-      <Sequence from={LEAD}><Audio src={staticFile("audio/d01/vo2.mp3")} /></Sequence>
+      <Sequence from={LEAD}><Audio src={staticFile("audio/d01/vo3.mp3")} /></Sequence>
       <Sequence from={0} durationInFrames={at(11.2)}><Audio src={staticFile("audio/d01/airport.mp3")} volume={vol(0, at(11.2), 0.22, 40)} /></Sequence>
       <Sequence from={at(42.2)} durationInFrames={LANDED_DUR - at(42.2)}><Audio src={staticFile("audio/d01/waves.mp3")} volume={vol(at(42.2), LANDED_DUR, 0.3, 30)} /></Sequence>
 
