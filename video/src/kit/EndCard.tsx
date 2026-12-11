@@ -1,6 +1,6 @@
 import { C, FONT, seg } from "./brand";
 /** End card: the heart-sun fills, the olive branch draws on, then the spoken short link. Holds 1.5 s at least. */
-export const EndCard = ({ f, from, W, H, link, credit, sub = "Ask Aphrodite, tap the orb" }: { f: number; from: number; W: number; H: number; link: string; credit: string; sub?: string }) => {
+export const EndCard = ({ f, from, W, H, link, credit, sub = "Ask Aphrodite, tap the orb", line = "Cyprus, answered for where you are right now." }: { f: number; from: number; W: number; H: number; link: string; credit: string; sub?: string; line?: string }) => {
   const o = seg(f, from, from + 8);
   if (o <= 0) return null;
   const k = Math.min(W, H) / 1080;
@@ -20,7 +20,7 @@ export const EndCard = ({ f, from, W, H, link, credit, sub = "Ask Aphrodite, tap
       <g opacity={txt} transform={`translate(0 ${10 * (1 - txt)})`} fontFamily={FONT.body} textAnchor="middle">
         <text x={W / 2} y={cy + 240 * k} fontFamily={FONT.display} fontWeight={800} fontSize={86 * k} fill={C.ink} letterSpacing={-2}>{link}</text>
         <text x={W / 2} y={cy + 320 * k} fontWeight={500} fontSize={44 * k} fill={C.muted}>{sub}</text>
-        <text x={W / 2} y={cy + 420 * k} fontWeight={600} fontSize={40 * k} fill={C.ink}>Cyprus, answered for where you are right now.</text>
+        <text x={W / 2} y={cy + 420 * k} fontWeight={600} fontSize={40 * k} fill={C.ink}>{line}</text>
         {credit.split(" · ").map((c, i, a) => <text key={i} x={W / 2} y={H - (70 + 36 * (a.length - 1 - i)) * k} fontSize={26 * k} fill={C.muted}>{c}</text>)}
       </g>
     </g>

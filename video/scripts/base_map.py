@@ -51,7 +51,7 @@ def ways(kinds, col, w, a=1.0):
             p = r["p"]; cr.move_to(*uv(p[0][0], p[0][1]))
             for q in p[1:]: cr.line_to(*uv(q[0], q[1]))
     cr.stroke()
-ways({"residential", "unclassified", "living_street", "service"}, (226, 216, 196), 2.0, 0.9)
+ways({"residential", "unclassified", "living_street", "service"}, (212, 199, 172), 2.3, 1.0)
 ways({"tertiary", "tertiary_link"}, (255, 255, 255), 6.5); ways({"tertiary", "tertiary_link"}, (222, 210, 186), 4.0)
 ways({"secondary", "secondary_link"}, (255, 255, 255), 9); ways({"secondary", "secondary_link"}, (214, 200, 172), 6)
 ways({"primary", "primary_link"}, (255, 255, 255), 12); ways({"primary", "primary_link"}, (204, 188, 154), 8.5)

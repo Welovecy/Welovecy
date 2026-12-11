@@ -52,8 +52,10 @@ const BEACHES = beachList as unknown as [string, LL][];
 // camera: where it looks (lat, lng), zoom, tilt in degrees, and the screen height of that point
 type Cam = { c: LL; z: number; tilt: number; cy: number };
 const KEYS: [number, Cam][] = [
-  [0, { c: [34.775, 32.44], z: 0.4, tilt: 18, cy: 1230 }],
-  [T.near - 0.4, { c: [34.773, 32.44], z: 0.43, tilt: 24, cy: 1240 }],
+  [-0.4, { c: [34.709, 32.497], z: 1.15, tilt: 54, cy: 1330 }],
+  [1.5, { c: [34.713, 32.49], z: 0.95, tilt: 50, cy: 1380 }],
+  [3.1, { c: [34.713, 32.49], z: 0.93, tilt: 50, cy: 1380 }],
+  [T.near - 0.1, { c: [34.75, 32.46], z: 0.6, tilt: 44, cy: 1330 }],
   [T.near + 1.6, { c: [34.772, 32.448], z: 0.45, tilt: 40, cy: 1330 }],
   [T.rank - 0.3, { c: [34.778, 32.443], z: 0.47, tilt: 42, cy: 1340 }],
   [T.rank + 1.6, { c: [34.7175, 32.489], z: 1.0, tilt: 46, cy: 1220 }],
@@ -126,6 +128,57 @@ const Chip = ({ ll, k, o, text, col, up = 70 }: { ll: LL; k: Cam; o: number; tex
   return <div style={{ position: "absolute", left: x, top: y - up, transform: `translate(-50%,-50%) scale(${0.7 + 0.3 * o})`, opacity: o, background: col, color: "#fff", fontFamily: FONT.display, fontWeight: 800, fontSize: 40, padding: "8px 22px", borderRadius: 40, boxShadow: "0 10px 22px rgba(20,20,30,.3)", whiteSpace: "nowrap" }}>{text}</div>;
 };
 
+/** The hook: a plane comes in over the sea and touches down at the airport, its shadow closing in beneath it. */
+const FLIGHT: LL[] = [[34.688, 32.538], [34.697, 32.52], [34.7045, 32.504], [34.7102, 32.4925], [34.7128, 32.4868]];
+const flightAt = (t: number): LL => {
+  const n = FLIGHT.length - 1, x = Math.max(0, Math.min(1, t)) * n, i = Math.min(n - 1, Math.floor(x)), r = x - i;
+  // a smooth curve through the points
+  const p0 = FLIGHT[Math.max(0, i - 1)], p1 = FLIGHT[i], p2 = FLIGHT[i + 1], p3 = FLIGHT[Math.min(n, i + 2)];
+  const cr = (a: number, b: number, c: number, d: number) => 0.5 * (2 * b + (c - a) * r + (2 * a - 5 * b + 4 * c - d) * r * r + (3 * b - a - 3 * c + d) * r * r * r);
+  return [cr(p0[0], p1[0], p2[0], p3[0]), cr(p0[1], p1[1], p2[1], p3[1])];
+};
+const PlaneShape = ({ fill, stroke }: { fill: string; stroke?: string }) => (
+  <path d="M0 -62 C 7 -62 10 -48 10 -34 L 10 -14 L 62 14 L 62 24 L 10 12 L 9 40 L 26 52 L 26 60 L 0 54 L -26 60 L -26 52 L -9 40 L -10 12 L -62 24 L -62 14 L -10 -14 L -10 -34 C -10 -48 -7 -62 0 -62 Z" fill={fill} stroke={stroke} strokeWidth={stroke ? 3 : 0} strokeLinejoin="round" />
+);
+const Plane = ({ f, k, from, to }: { f: number; k: Cam; from: number; to: number }) => {
+  const raw = (f - from) / (to - from); if (raw < 0 || raw > 1.5) return null;
+  const t = 1 - Math.pow(1 - Math.min(1, raw), 1.7);
+  const g = flightAt(t), g2 = flightAt(Math.min(1, t + 0.02)), [x, y, s] = see(g, k), [x2, y2] = see(g2, k);
+  const alt = 520 * Math.pow(1 - t, 1.5), ang = t > 0.97 ? Math.atan2(see(flightAt(1), k)[0] - see(flightAt(0.97), k)[0], -(see(flightAt(1), k)[1] - see(flightAt(0.97), k)[1])) : Math.atan2(x2 - x, -(y2 - y));
+  const size = (1.25 + 2.3 * (1 - t)) * s, out = raw > 1 ? 1 - Math.min(1, (raw - 1) / 0.3) : 1, deg = (ang * 180) / Math.PI;
+  const trail = [0.05, 0.1, 0.15, 0.2, 0.26, 0.32].map((b) => { const tt = Math.max(0, t - b); const p = see(flightAt(tt), k); return [p[0], p[1] - 520 * Math.pow(1 - tt, 1.5), b] as const; });
+  const ring = raw > 0.98 ? Math.min(1, (raw - 0.98) / 0.35) : 0;
+  return (
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0, opacity: out, overflow: "visible" }}>
+      <defs><filter id="psh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={3 + 12 * (1 - t)} /></filter></defs>
+      {ring > 0 ? <ellipse cx={x} cy={y} rx={30 + 150 * ring} ry={(30 + 150 * ring) * 0.42} fill="none" stroke="#fff" strokeWidth={6 * (1 - ring)} opacity={1 - ring} /> : null}
+      <g transform={`translate(${x} ${y}) scale(${size * (0.85 + 0.15 * t)} ${size * 0.55 * (0.85 + 0.15 * t)}) rotate(${deg})`} opacity={0.16 + 0.3 * t} filter="url(#psh)"><PlaneShape fill="#1b2430" /></g>
+      {trail.map(([tx, ty, b], i) => <circle key={i} cx={tx} cy={ty} r={(10 - i) * s} fill="#fff" opacity={(0.5 - b * 1.4) * (1 - t * 0.6)} />)}
+      <g transform={`translate(${x} ${y - alt}) scale(${size} ${size * (0.62 + 0.1 * (1 - t))}) rotate(${deg})`}><PlaneShape fill="#fff" stroke="#1D1D1F" /><path d="M0 -62 C 7 -62 10 -48 10 -34 L -10 -34 C -10 -48 -7 -62 0 -62 Z" fill={C.sun} /></g>
+    </svg>
+  );
+};
+/** The airport as people see it when they walk out: a big photo that stands up where the plane came down. */
+const Arrival = ({ f, k, a, b }: { f: number; k: Cam; a: number; b: number }) => {
+  const o = interpolate(f, [a, a + 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.2, 1.25, 0.4, 1) }) * (1 - seg(f, b, b + 8));
+  if (o <= 0) return null;
+  const [x, y] = see(AIRPORT, k), w = 760, cx = Math.max(w / 2 + 40, Math.min(W - w / 2 - 40, x));
+  return (
+    <div style={{ position: "absolute", left: 0, top: 0, opacity: Math.min(1, o * 1.6) }}>
+      <svg width={W} height={H} style={{ position: "absolute", left: 0, top: 0 }}><path d={`M${x} ${y} L${cx - 40} ${y - 170} L${cx + 40} ${y - 170} Z`} fill="#fff" /></svg>
+      <div style={{ position: "absolute", left: cx - w / 2, top: y - 170, transform: `translateY(-100%) scale(${0.7 + 0.3 * o})`, transformOrigin: `${x - (cx - w / 2)}px 100%`, width: w, background: "#fff", borderRadius: 34, padding: 12, boxSizing: "border-box", boxShadow: "0 40px 70px rgba(20,25,40,.4), 0 3px 0 rgba(0,0,0,.06)" }}>
+        <div style={{ width: w - 24, height: 430, borderRadius: 24, overflow: "hidden" }}>
+          <Img src={staticFile("d02/airport.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.06 + 0.1 * seg(f, a, b + 8)})`, transformOrigin: "40% 45%" }} />
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "14px 14px 8px" }}>
+          <span style={{ width: 18, height: 18, borderRadius: 9, background: C.sun }} />
+          <span style={{ fontFamily: FONT.display, fontWeight: 800, fontSize: 44, letterSpacing: -1.2, color: C.ink }}>Paphos Airport</span>
+        </div>
+      </div>
+    </div>
+  );
+};
+
 /** The site in the hand: Dami's own recording (search, pick the hotel, what's around). The phone's status bar is cropped and ours drawn. */
 const Hand = ({ f, y, from, rate }: { f: number; y: number; from: number; rate: number }) => {
   const w = 780, h = 1560, bez = 16, sw = w - bez * 2, crop = 200 * (sw / 1206), status = 64;
@@ -146,7 +199,8 @@ const Hand = ({ f, y, from, rate }: { f: number; y: number; from: number; rate: 
 
 type Beat = { from: number; to: number; eyebrow: string; col: string; title: string[]; rows?: [number, string][] };
 const BEATS: Beat[] = [
-  { from: 0.1, to: T.near - 0.2, eyebrow: "JUST LANDED · PAPHOS", col: C.sun, title: ["You're not far", "from your holiday."] },
+  { from: -1, to: say("you're") - 0.25, eyebrow: "JUST LANDED", col: C.sun, title: ["Just landed", "in Paphos?"] },
+  { from: say("you're") - 0.1, to: T.near - 0.2, eyebrow: "GOOD NEWS", col: C.sun, title: ["You're not far", "from your holiday."] },
   { from: T.near, to: T.family - 0.2, eyebrow: "FROM PAPHOS AIRPORT", col: C.sun, title: ["Paphos, 20 minutes.", "Coral Bay, 30."] },
   { from: T.family, to: T.rank - 0.2, eyebrow: "FAMILY OR FRIENDS", col: C.ink, title: ["Pre-book", "your taxi."], rows: [[T.driver, "Your driver waits in arrivals"], [T.sixty, "€60–75 to Coral Bay (estimate)"]] },
   { from: T.rank, to: T.budget - 0.2, eyebrow: "HAVEN'T BOOKED", col: C.ink, title: ["Taxi rank,", "right outside."] },
@@ -209,7 +263,9 @@ export const Paphos: React.FC = () => {
           {/* distance haze: the far land fades into the sky, which is most of what makes it feel deep */}
           <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 1000, background: "linear-gradient(180deg,#CFE4F1 0%,#CFE4F1 40%,rgba(207,228,241,.86) 58%,rgba(207,228,241,.4) 80%,rgba(207,228,241,0) 100%)" }} />
 
-          <Pin ll={AIRPORT} k={k} o={pop(0.5) * gone(T.rank2 - 0.2)} name="Paphos Airport" big h={130} />
+          <Plane f={f} k={k} from={0} to={at(1.45)} />
+          <Arrival f={f} k={k} a={at(1.5)} b={at(say("far"))} />
+          <Pin ll={AIRPORT} k={k} o={pop(say("far") + 0.25) * gone(T.rank2 - 0.2)} name="Paphos Airport" big h={130} />
           <Pin ll={KATO} k={k} o={pop(T.near + 1.9) * gone(T.family - 0.3)} name="Paphos" sub={`${Math.round(KM.taxiTown)} km · about 20 min`} h={150} />
           <Pin ll={CORAL} k={k} o={pop(T.coral + 1.3) * gone(T.rank - 0.4)} name="Coral Bay" sub={`${Math.round(KM.taxiCoral)} km · about 30 min`} h={90} />
           <Pin ll={AIRPORT} k={k} o={pop(T.rank2) * gone(T.budget)} name="Taxi rank" sub="Right outside arrivals" big h={170} />
@@ -252,7 +308,7 @@ export const Paphos: React.FC = () => {
       ) : null}
 
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
-        <EndCard f={f} from={at(T.dot - 0.1)} W={W} H={H} link="welovecy.com" sub="Find your hotel. See what's around." credit="Map: OpenStreetMap contributors · Times and taxi prices are estimates, December 2026 · Photo credits: welovecy.com/credits" />
+        <EndCard f={f} from={at(T.dot - 0.1)} W={W} H={H} link="welovecy.com" sub="Find your hotel. See what's around." line="Works like an app on your phone." credit="Map: OpenStreetMap contributors · Times and taxi prices are estimates, December 2026 · Photo credits: welovecy.com/credits" />
       </svg>
     </AbsoluteFill>
   );
