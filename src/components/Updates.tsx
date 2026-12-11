@@ -91,6 +91,7 @@ export function ShareUpdate({ slug, title, caption }: { slug: string; title: str
   );
 }
 
+export const WARN_KEY = "wlc-warn-closed";
 const WIDE = /^\/($|explore|updates|today|weather|buses|search|around|winter|this-weekend|el($|\/))/;
 const REGION_PATHS: Record<string, string[]> = { famagusta: ["ayianapa", "protaras", "famagusta"], paphos: ["paphos", "akamas"] };
 
@@ -101,16 +102,21 @@ export function WarningBar({ items }: { items: UpdateCard[] }) {
   useEffect(() => { setLive(items.filter((u) => u.warning && !isExpired(u))); }, [items]);
   const path = usePathname();
   // an island-wide warning shows everywhere; a regional one on the pages about the whole island and on that region's own pages
-  const u = live.find((x) => x.regions.includes("all") || WIDE.test(path) || x.regions.some((r) => (REGION_PATHS[r] ?? [r]).some((id) => path.includes(`/${id}`))));
+  // a visitor can close a warning; it stays closed on this phone, and a new warning shows again
+  const [closed, setClosed] = useState("");
+  useEffect(() => { try { setClosed(localStorage.getItem(WARN_KEY) || ""); } catch {} }, []);
+  const u = live.find((x) => x.slug !== closed && (x.regions.includes("all") || WIDE.test(path) || x.regions.some((r) => (REGION_PATHS[r] ?? [r]).some((id) => path.includes(`/${id}`)))));
   if (!u) return null;
   const until = u.expires ? Date.parse(u.expires) : 0;
+  const close = () => { try { localStorage.setItem(WARN_KEY, u.slug); } catch {} setClosed(u.slug); t("Warning closed", { slug: u.slug }); };
   return (
     <>
-      <div className="up-warnbar" role="status" data-until={until || undefined}>
+      <div className="up-warnbar" role="status" data-until={until || undefined} data-slug={u.slug}>
         <Link href={updateHref(u.slug)}><b>Warning</b> {u.title}<span aria-hidden="true"> ›</span></Link>
+        <button type="button" onClick={close} aria-label="Hide this warning"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" /></svg></button>
       </div>
-      {/* hides a warning that has ended since the page was built, before the first paint, so nothing jumps */}
-      {until ? <script dangerouslySetInnerHTML={{ __html: "(function(e){if(e&&Date.now()>Number(e.dataset.until))e.style.display='none'})(document.currentScript&&document.currentScript.previousElementSibling)" }} /> : null}
+      {/* hides a warning that has ended since the page was built, or that this visitor closed, before the first paint, so nothing jumps */}
+      <script dangerouslySetInnerHTML={{ __html: `(function(e){try{if(e&&((e.dataset.until&&Date.now()>Number(e.dataset.until))||localStorage.getItem("${WARN_KEY}")===e.dataset.slug))e.style.display='none'}catch(x){}})(document.currentScript&&document.currentScript.previousElementSibling)` }} />
     </>
   );
 }
