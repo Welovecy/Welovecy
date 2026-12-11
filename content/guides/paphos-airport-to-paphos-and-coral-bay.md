@@ -2,7 +2,7 @@
 title: Paphos Airport to Paphos and Coral Bay
 description: Two airport buses, one change for Coral Bay, and a taxi rank outside the door. Here's which to take.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-11
 topic: Getting around
 image: place-paphos-castle
 quick:
@@ -24,7 +24,7 @@ sources:
     u: https://www.pafosbuses.com/tickets
   - t: "Pafos Buses: Tombs of the Kings bus station"
     u: https://pafosbuses.com/main-bus-stations-1/tombs-of-the-kings-bus-station
-  - t: "Visit Cyprus: urban taxi tariffs (night tariff used for our 2026 estimates)"
+  - t: "Visit Cyprus: urban taxi tariffs"
     u: https://www.visitcyprus.com/
   - t: "Visit Cyprus: taxi service guide (passenger surcharges)"
     u: https://www.visitcyprus.com/wp-content/uploads/files/PracticalInfo/transportation/guide_taxi_service_cyprus_6120115_EN.pdf
@@ -66,7 +66,7 @@ Pay the driver. A one-way ticket on Paphos district buses is **€2**, or **€3
 
 ## By taxi
 
-The taxi rank is outside arrivals. For up to four people, expect about **€20–30 to Paphos town** and **€35–45 to Coral Bay** (2026 estimates, from the official night tariff, rounded). **Agree the price with the driver before you set off**, and say how many you are: a fifth or sixth passenger costs more, and minivans are priced separately. It's the sensible choice after midnight, with small children or with lots of bags.
+The taxi rank is outside arrivals. Expect about **€40–55 to Paphos** and **€60–75 to Coral Bay** by taxi (estimate): the lower figure is a four-seater car, the higher a six-seater minivan, which is what four people with luggage usually need. These are the prices a Paphos taxi company quoted us in December 2026. **Agree the price with the driver before you set off**, and say how many you are. If you're a family or a group, pre-book and your driver will be waiting in arrivals. It's the sensible choice after midnight, with small children or with lots of bags.
 
 ## Which one should you choose?
 
