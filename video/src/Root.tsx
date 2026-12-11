@@ -10,6 +10,7 @@ import { NotYet, DUR as NDUR } from "./episodes/NotYet";
 import { Landed, LANDED_DUR } from "./episodes/Landed";
 import { LandedLook } from "./episodes/LandedLook";
 import { PaphosLook } from "./episodes/PaphosLook";
+import { Paphos, PAPHOS_DUR } from "./episodes/Paphos";
 export const Root = () => (
   <>
     <Composition id="s01-9x16" component={Sunday2040} durationInFrames={720} fps={30} width={1080} height={1920} />
@@ -25,6 +26,7 @@ export const Root = () => (
     <Composition id="e02-look" component={SigaLook} durationInFrames={LOOK_DUR} fps={30} width={1080} height={1920} />
     <Composition id="a02-9x16" component={NotYet} durationInFrames={NDUR} fps={30} width={1080} height={1920} defaultProps={{ pearl: undefined as string | undefined }} />
     <Composition id="d01-9x16" component={Landed} durationInFrames={LANDED_DUR} fps={30} width={1080} height={1920} />
+    <Composition id="d02-9x16" component={Paphos} durationInFrames={PAPHOS_DUR} fps={30} width={1080} height={1920} />
     <Composition id="d02-look" component={PaphosLook} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="d01-look" component={LandedLook} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
