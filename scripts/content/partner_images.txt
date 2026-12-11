@@ -11,3 +11,9 @@ https://static.wixstatic.com/media/d55a62_a6566524f9414c20bb96657abb40a365~mv2.j
 https://static.wixstatic.com/media/d55a62_5c68a9536d8948c09d0c27352f20e4c2~mv2.jpeg stardust/vocals
 https://static.wixstatic.com/media/d55a62_7cbc5ac7fa514638a511da300a596ad0~mv2.jpeg stardust/crowd
 https://static.wixstatic.com/media/d55a62_e1a6a73f83574002b4b55dfdefd483ed~mv2.png stardust/logo
+# Paphos 'Just Landed' film: photos already on the site (Commons, credited on /credits)
+https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paphos_Harbour_Castle.jpg/1280px-Paphos_Harbour_Castle.jpg video-paphos/castle
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mosaics_in_the_House_of_Dionysus_%28IV%29_%285030885600%29.jpg/1280px-Mosaics_in_the_House_of_Dionysus_%28IV%29_%285030885600%29.jpg video-paphos/mosaics
+https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tombs_of_the_Kings%2C_Paphos%2C_Cyprus.jpg/1280px-Tombs_of_the_Kings%2C_Paphos%2C_Cyprus.jpg video-paphos/tombs
+https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coral_Bay%2C_Cyprus%2C_mimosas.jpg/1280px-Coral_Bay%2C_Cyprus%2C_mimosas.jpg video-paphos/coral-bay
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alykes_Beach%2C_Paphos%2C_Cyprus_01.jpg/1280px-Alykes_Beach%2C_Paphos%2C_Cyprus_01.jpg video-paphos/alykes
