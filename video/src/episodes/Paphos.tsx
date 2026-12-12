@@ -56,8 +56,8 @@ const KEYS: [number, Cam][] = [
   [1.5, { c: [34.713, 32.49], z: 0.95, tilt: 50, cy: 1380 }],
   [3.1, { c: [34.713, 32.49], z: 0.93, tilt: 50, cy: 1380 }],
   [T.near - 0.1, { c: [34.75, 32.46], z: 0.6, tilt: 44, cy: 1330 }],
-  [T.near + 1.6, { c: [34.772, 32.448], z: 0.45, tilt: 40, cy: 1330 }],
-  [T.rank - 0.3, { c: [34.778, 32.443], z: 0.47, tilt: 42, cy: 1340 }],
+  [T.near + 1.6, { c: [34.772, 32.4445], z: 0.45, tilt: 40, cy: 1330 }],
+  [T.rank - 0.3, { c: [34.778, 32.4405], z: 0.47, tilt: 42, cy: 1340 }],
   [T.rank + 1.6, { c: [34.7175, 32.489], z: 1.0, tilt: 46, cy: 1220 }],
   [T.budget + 0.2, { c: [34.7175, 32.489], z: 1.0, tilt: 46, cy: 1220 }],
   [T.b612 + 0.2, { c: [34.737, 32.468], z: 0.66, tilt: 44, cy: 1230 }],
@@ -116,8 +116,8 @@ const Photo = ({ ll, k, o, src, name, h = 150, dx = 0 }: { ll: LL; k: Cam; o: nu
       <div style={{ position: "absolute", left: -30 * s, top: -9 * s, width: 60 * s, height: 18 * s, borderRadius: "50%", background: "rgba(40,30,10,.3)", filter: "blur(4px)" }} />
       <div style={{ position: "absolute", left: -2, top: -up, width: 4, height: up, background: "#fff", boxShadow: "0 0 0 1px rgba(0,0,0,.12)" }} />
       <div style={{ position: "absolute", left: -8, top: -8, width: 16, height: 16, borderRadius: 8, background: "#fff", boxShadow: "0 0 0 3px rgba(0,0,0,.25)" }} />
-      <div style={{ position: "absolute", left: dx, top: -up, transform: `translate(-50%,-100%) scale(${0.82 + 0.18 * o}) rotate(${(1 - o) * -4}deg)`, transformOrigin: "50% 100%", width: 340, background: "#fff", borderRadius: 22, padding: 8, boxSizing: "border-box", boxShadow: "0 24px 44px rgba(30,25,10,.34), 0 2px 0 rgba(0,0,0,.06)" }}>
-        <Img src={staticFile(src)} style={{ width: 324, height: 216, objectFit: "cover", borderRadius: 16, display: "block" }} />
+      <div style={{ position: "absolute", left: dx, top: -up, transform: `translate(-50%,-100%) scale(${0.82 + 0.18 * o}) rotate(${(1 - o) * -4}deg)`, transformOrigin: "50% 100%", width: 380, background: "#fff", borderRadius: 24, padding: 8, boxSizing: "border-box", boxShadow: "0 24px 44px rgba(30,25,10,.34), 0 2px 0 rgba(0,0,0,.06)" }}>
+        <Img src={staticFile(src)} style={{ width: 364, height: 242, objectFit: "cover", borderRadius: 16, display: "block" }} />
         <div style={{ fontFamily: FONT.display, fontWeight: 800, fontSize: 30, letterSpacing: -0.6, color: C.ink, padding: "8px 8px 4px", textAlign: "center" }}>{name}</div>
       </div>
     </div>
@@ -220,7 +220,7 @@ export const Paphos: React.FC = () => {
   // how far each line has been drawn
   const taxiTown = S_(T.near + 0.6, T.near + 2.2), taxiCoral = S_(T.coral - 0.1, T.coral + 1.6);
   const taxiOff = gone(T.budget - 0.4);
-  const ride = S_(T.pre, T.rank - 1);
+  const ride = S_(T.pre - 0.3, T.rank - 0.6);
   const l612 = S_(T.b612, T.kato + 1.2), l613 = S_(T.b613, T.old + 0.5), l615 = S_(T.change + 0.3, T.allow + 0.2);
   const draw = (id: string, t: number, col: string, w = 15, o = 1) => t > 0 && o > 0 ? (
     <g opacity={o}>
@@ -230,7 +230,20 @@ export const Paphos: React.FC = () => {
     </g>
   ) : null;
   const stopsOf = (id: string, t: number, o = 1) => t > 0 ? STOPS[id].map(([n, ll], i, a) => { const [x, y] = uv(ll); return i / (a.length - 1) <= t + 0.02 ? <circle key={id + i} cx={x} cy={y} r={5} fill="#fff" opacity={o} /> : null; }) : null;
-  const head = (id: string, t: number, col: string) => { if (t <= 0 || t >= 1) return null; const [x, y] = alongRoute(ROUTE[id], t); return <g><circle cx={x} cy={y} r={30} fill={col} opacity={0.22} /><circle cx={x} cy={y} r={15} fill="#fff" stroke={col} strokeWidth={8} /></g>; };
+  /** A small vehicle seen from above, riding the head of its line. */
+  const head = (id: string, t: number, col: string, kind: "bus" | "taxi" = "bus") => {
+    if (t <= 0.004 || t >= 1) return null;
+    const [x, y] = alongRoute(ROUTE[id], t), [x2, y2] = alongRoute(ROUTE[id], Math.min(1, t + 0.006));
+    const a = (Math.atan2(y2 - y, x2 - x) * 180) / Math.PI, L = kind === "bus" ? 78 : 56, B = kind === "bus" ? 34 : 30;
+    return (
+      <g transform={`translate(${x} ${y}) rotate(${a}) scale(${Math.max(1, Math.min(2.4, 1.05 / k.z))})`}>
+        <rect x={-L / 2 + 5} y={-B / 2 + 9} width={L} height={B} rx={10} fill="rgba(30,25,10,.3)" filter="url(#sh)" />
+        <rect x={-L / 2} y={-B / 2} width={L} height={B} rx={kind === "bus" ? 9 : 12} fill={kind === "bus" ? col : "#1D1D1F"} stroke="#fff" strokeWidth={5} />
+        {kind === "bus" ? <><rect x={L / 2 - 20} y={-B / 2 + 6} width={10} height={B - 12} rx={3} fill="#DDEFFB" /><rect x={-L / 2 + 10} y={-B / 2 + 7} width={L - 40} height={B - 14} rx={4} fill="rgba(255,255,255,.28)" /></>
+          : <><rect x={-6} y={-B / 2 + 6} width={20} height={B - 12} rx={4} fill="#DDEFFB" /><rect x={-16} y={-5} width={9} height={10} rx={2} fill="#F7C948" /></>}
+      </g>
+    );
+  };
   const beat = BEATS.find((b) => sec >= b.from - 0.05 && sec < b.to + 0.4);
   const beachO = (ll: LL, i: number) => { const a = ll[0] > 34.768 ? T.b615 + 0.3 + (ll[0] - 34.768) * 22 : T.kato - 0.6 + i * 0.05; return pop(a, 0.4); };
 
@@ -238,6 +251,9 @@ export const Paphos: React.FC = () => {
     <AbsoluteFill style={{ background: "#7FB2D6" }}>
       <Fonts />
       <Sequence from={LEAD}><Audio src={staticFile("audio/d02/vo.mp3")} /></Sequence>
+      <Sequence from={0} durationInFrames={54}><Audio src={staticFile("audio/d02/whoosh.mp3")} volume={0.16} /></Sequence>
+      <Sequence from={at(1.42)} durationInFrames={20}><Audio src={staticFile("audio/d02/thump.mp3")} volume={0.3} /></Sequence>
+      {[1.5, T.near + 1.9, T.coral + 1.3, T.rank2, T.kato, T.kato + 0.25, T.kato + 2.5, T.old - 0.2, T.take + 1.2, T.change - 0.35, T.allow - 0.9].map((a) => <Sequence key={a} from={at(a)} durationInFrames={12}><Audio src={staticFile("audio/d02/pop.mp3")} volume={0.1} /></Sequence>)}
 
       {outro < 1 ? (
         <AbsoluteFill style={{ opacity: 1 - outro }}>
@@ -252,7 +268,7 @@ export const Paphos: React.FC = () => {
                 {BEACHES.map(([n, ll], i) => { const o = beachO(ll, i); if (o <= 0) return null; const [x, y] = uv(ll); return <g key={n} transform={`translate(${x} ${y}) scale(${o})`}><circle r={24} fill="#F7C948" opacity={0.3} /><circle r={12} fill="#F7C948" stroke="#fff" strokeWidth={5} /></g>; })}
                 {draw("taxiCoral", taxiCoral, LINE.taxi, 11, taxiOff)}
                 {draw("taxiTown", taxiTown, LINE.taxi, 11, taxiOff * (1 - S_(T.family, T.family + 0.5)))}
-                {taxiOff > 0 && ride > 0 && ride < 1 ? head("taxiCoral", ride, LINE.taxi) : null}
+                {taxiOff > 0 && ride > 0 && ride < 1 ? head("taxiCoral", ride, LINE.taxi, "taxi") : null}
                 {draw("613", l613, LINE["613"])}{stopsOf("613", l613)}
                 {draw("612", l612, LINE["612"])}{stopsOf("612", l612)}
                 {draw("615", l615, LINE["615"])}{stopsOf("615", l615)}
@@ -272,15 +288,15 @@ export const Paphos: React.FC = () => {
 
           <Chip ll={alongRouteLL("612", 0.68)} k={k} o={pop(T.b612 + 0.5) * gone(T.heading - 0.2)} text="612" col={LINE["612"]} />
           <Pin ll={[34.7455, 32.4282]} k={k} o={pop(T.kato) * gone(T.heading - 0.2)} name="Kato Paphos" col={LINE["612"]} h={90} />
-          <Photo ll={CASTLE} k={k} o={pop(T.kato + 0.5) * gone(T.kato + 1.9)} src="d02/castle.jpg" name="Paphos Castle" h={200} dx={70} />
-          <Photo ll={MOSAICS} k={k} o={pop(T.kato + 2.1) * gone(T.heading - 0.3)} src="d02/mosaics.jpg" name="Paphos mosaics" h={210} dx={80} />
+          <Photo ll={CASTLE} k={k} o={pop(T.kato + 0.25) * gone(T.kato + 2.3)} src="d02/castle.jpg" name="Paphos Castle" h={200} dx={70} />
+          <Photo ll={MOSAICS} k={k} o={pop(T.kato + 2.5) * gone(T.heading + 0.25)} src="d02/mosaics.jpg" name="Paphos mosaics" h={210} dx={80} />
           <Chip ll={alongRouteLL("613", 0.8)} k={k} o={pop(T.b613 + 0.5) * gone(T.heading - 0.2)} text="613" col={LINE["613"]} />
           <Pin ll={OLD} k={k} o={pop(T.old - 0.2) * gone(T.heading - 0.1)} name="Old town" sub="Karavella station" col={LINE["613"]} h={120} />
 
-          <Photo ll={TOMBS} k={k} o={pop(T.change + 0.2) * gone(T.b615 + 1.0)} src="d02/tombs.jpg" name="Tombs of the Kings" h={300} dx={150} />
+          <Photo ll={TOMBS} k={k} o={pop(T.change - 0.35) * gone(T.b615 + 1.7)} src="d02/tombs.jpg" name="Tombs of the Kings" h={300} dx={150} />
           <Pin ll={STATION} k={k} o={pop(T.take + 1.2) * gone(T.b615 + 0.8)} name="Change here" sub="Tombs of the Kings station" h={120} />
           <Chip ll={alongRouteLL("615", 0.5)} k={k} o={pop(T.b615 + 0.6) * gone(T.once - 0.6)} text="615" col={LINE["615"]} />
-          <Photo ll={CORALBEACH} k={k} o={pop(T.allow - 0.3) * gone(T.once - 0.4)} src="d02/coral-bay.jpg" name="Coral Bay Beach" h={170} dx={-40} />
+          <Photo ll={CORALBEACH} k={k} o={pop(T.allow - 0.9) * gone(T.once - 0.15)} src="d02/coral-bay.jpg" name="Coral Bay Beach" h={170} dx={-40} />
 
           {BEATS.map((b) => {
             const o = S_(b.from, b.from + 0.35) * (1 - S_(b.to, b.to + 0.3)); if (o <= 0) return null;
