@@ -46,5 +46,13 @@
  "cy-00892": {
   "ll": null,
   "note": "McDonald's registered at Spyrou Kyprianou and P. Delta Avenue, 6057. It had been given the Finikoudes branch's pin (30-32 Athinon, cy-00891). Unpinned until we have its own."
+ },
+ "cy-02801": {
+  "ll": [
+   34.806836,
+   32.395895
+  ],
+  "ls": "ov",
+  "note": "St. George Beach & Spa, Chloraka seafront. The earlier pin (34.817, 32.433) was Club St. George Resort, a different property inland (OSM lookup, 13 Dec). This pin is Overture's Ocyan Spa & Wellness Center, whose address reads 'St. George Beach Hotel & Spa Resort' and whose phone is the hotel's register phone +357 26 845 000."
  }
 }

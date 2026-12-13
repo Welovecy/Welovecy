@@ -21,6 +21,8 @@ import { AREA_NAME, beachAreas, blueFlag, forFamilies, inArea } from "./beachLis
 /** What a page's share card shows. Built from our own data by page path, never from free text in the URL. */
 export interface OgCard { title: string; eyebrow: string; img?: string; tint: string; ll?: LL; chips: string[] }
 
+/** The longest walk to a listed beach that a hotel's share card will mention. */
+export const BEACH_CHIP_MIN = 8;
 const BRAND: OgCard = { title: "Find your Cyprus.", eyebrow: "A guide to the Republic of Cyprus", img: "/img/aphrodite-rock.jpg", tint: "#2E6E8E", chips: ["Beaches", "Must-see", "What's around your hotel"] };
 
 /** Fixed cards for the main sections. */
@@ -175,7 +177,8 @@ export function ogFor(path: string): OgCard {
       const near = (k: string) => POIS.filter((r) => r.k === k && r.ll && r.i !== x.i && r.pr !== "approx").map((r) => km(ll, r.ll!)).sort((p, q) => p - q)[0];
       const stop = BUS.stops.map((t) => km(ll, t.ll)).sort((p, q) => p - q)[0];
       const beach = near("beach"), shop = near("market");
-      const chips = [beach !== undefined && beach <= 15 ? `Beach ${far(beach)}` : "", shop !== undefined && shop <= WALK_MAX_KM ? `Supermarket ${far(shop)}` : "" /* only when one we hold is within a walk: we do not map every shop, so a drive would mislead */, stop !== undefined && stop <= WALK_MAX_KM ? `Bus stop ${far(stop)}` : ""].filter(Boolean);
+      // a beach only when one we list is a short walk: many hotels sit on a stretch of shore we have no listing for, and a long walk or a drive to the nearest listed beach would read as if the hotel were far from the sea
+      const chips = [beach !== undefined && beach <= WALK_MAX_KM && walkMinutes(beach) <= BEACH_CHIP_MIN ? `Beach ${far(beach)}` : "", shop !== undefined && shop <= WALK_MAX_KM ? `Supermarket ${far(shop)}` : "" /* only when one we hold is within a walk: we do not map every shop, so a drive would mislead */, stop !== undefined && stop <= WALK_MAX_KM ? `Bus stop ${far(stop)}` : ""].filter(Boolean);
       const d = getDest(x.d);
       return { title: `What's around ${x.n}`, eyebrow: `${d ? `${d.name} · ` : ""}Beaches, food, shops and buses`, tint: "#3F5E7A", ll, chips };
     }

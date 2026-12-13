@@ -5,6 +5,7 @@ import { track } from "@vercel/analytics";
 import { useRouter } from "next/navigation";
 import { Orb, openAphrodite } from "./Ask";
 import { intentOf } from "@/lib/answers";
+import { hotelDoor, type DoorEntry } from "@/lib/hotelDoor";
 import { baseVerb, useBase } from "@/lib/store";
 
 /** Real questions she answers well, shown one at a time in the empty box. */
@@ -50,6 +51,16 @@ export function HomeAsk() {
     // an everyday question we can answer ourselves (a bus, tonight's pharmacies, fuel, a flight) goes to its answer card
     const it = how === "typed" ? intentOf(s) : null;
     if (it && it.k !== "ask") { t("Home ask", { how: `card:${it.k}` }); router.push(`/search?q=${encodeURIComponent(s.slice(0, 80))}`); return; }
+    // a hotel's name opens that hotel's "what's around" page: it is what we tell people in the group to do
+    if (how === "typed" && !it && s.length >= 4) {
+      fetch("/search-index.json").then((r) => (r.ok ? r.json() : [])).then((list: DoorEntry[]) => {
+        const to = hotelDoor(s, list);
+        if (to === "search") { t("Home ask", { how: "search" }); router.push(`/search?q=${encodeURIComponent(s.slice(0, 80))}`); }
+        else if (to) { t("Home ask", { how: "hotel" }); router.push(to); }
+        else { t("Home ask", { how }); openAphrodite(s); }
+      }).catch(() => { t("Home ask", { how }); openAphrodite(s); });
+      return;
+    }
     t("Home ask", { how });
     openAphrodite(s || undefined);
   };
