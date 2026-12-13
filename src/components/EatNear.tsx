@@ -27,7 +27,7 @@ export function EatNear({ areas }: { areas: { id: string; name: string; href: st
   useEffect(() => { const h = recentHere(); if (h && inCyprus(h)) setHere(h); setReady(true); }, []);
   const from = here ? { ll: here, n: "you" } : base ? { ll: base.ll, n: base.n } : null;
   useEffect(() => { if (from && !doc) load().then(setDoc).catch(() => setMsg("The list did not load. Check your connection and try again.")); }, [from, doc]);
-  const rows = useMemo(() => (from && doc ? nearestEat(from.ll, doc.eat, f, 30) : []), [from?.ll[0], from?.ll[1], doc, f]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rows = useMemo(() => (from && doc ? nearestEat(from.ll, doc.eat, f, 30, doc.offers) : []), [from?.ll[0], from?.ll[1], doc, f]); // eslint-disable-line react-hooks/exhaustive-deps
   const area = areas.find((a) => a.id === areaOf(rows));
 
   const find = async () => {
@@ -60,7 +60,7 @@ export function EatNear({ areas }: { areas: { id: string; name: string; href: st
       {from ? (
         <>
           <div className="en-f" role="group" aria-label="Show">
-            {FILTERS.map(([id, t]) => <button key={id} type="button" aria-pressed={f === id} onClick={() => { setF(id); setMore(false); }}>{t}</button>)}
+            {[...(doc?.offers ? [["offers", "Offers"] as [EatFilter, string]] : []), ...FILTERS].map(([id, t]) => <button key={id} type="button" aria-pressed={f === id} onClick={() => { setF(id); setMore(false); }}>{t}</button>)}
           </div>
           {doc ? (
             rows.length ? (
@@ -68,7 +68,7 @@ export function EatNear({ areas }: { areas: { id: string; name: string; href: st
                 {rows.slice(0, more ? 30 : 10).map((r, i) => (
                   <li key={r.id} style={{ ["--i" as string]: Math.min(i, 10) }}>
                     <Link prefetch={false} className="ios-row press" href={`/listing/${encodeURIComponent(r.id)}`}>
-                      <span className="ios-row-t"><strong>{r.n}</strong><span>{r.what}{r.winter ? " · On the municipality's winter list" : ""}</span></span>
+                      <span className="ios-row-t"><strong>{r.n}</strong><span>{r.offer ? <em className="offer-em">{r.offer}</em> : <>{r.what}{r.winter ? " · On the municipality's winter list" : ""}</>}</span></span>
                       <span className="eat-n">{r.far}</span><i className="ios-chev" aria-hidden="true">›</i>
                     </Link>
                   </li>

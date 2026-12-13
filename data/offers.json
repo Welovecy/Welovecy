@@ -1,0 +1,8 @@
+{
+  "note": "We Love Cyprus offers. Every offer is set by the restaurant, in writing, and added here by hand after Dami approves it. Records with sample:true are made up for previews: they never show on the live site (src/lib/offers.ts) and a test checks it.",
+  "offers": [
+    { "id": "sample-karas", "biz": "cy-00487", "title": "20% off food", "what": "Food only. Drinks and set menus are not included.", "days": [1, 2, 3, 4], "from": "17:00", "to": "19:30", "start": "2026-12-01", "end": "2027-03-31", "sample": true },
+    { "id": "sample-bluespice", "biz": "cy-00457", "title": "30% off food", "what": "Food only. Drinks are not included. Tables of two to six.", "days": [0, 1, 2, 3, 4, 5, 6], "from": "12:00", "to": "16:00", "start": "2026-12-01", "end": "2027-02-28", "sample": true },
+    { "id": "sample-vangelis", "biz": "wlc-0061", "title": "Meze for two, dessert on the house", "what": "With any meze for two. One per table.", "days": [5, 6, 0], "from": "13:00", "to": "22:00", "start": "2026-12-01", "end": "2027-01-31", "sample": true }
+  ]
+}

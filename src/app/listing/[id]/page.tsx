@@ -1,3 +1,5 @@
+import { OfferRow } from "@/components/OfferPass";
+import { offersFor } from "@/lib/offers";
 import { AddToDay } from "@/components/AddToDay";
 import { planPool } from "@/lib/plannerPool";
 import { AskAbout } from "@/components/AskAbout";
@@ -110,6 +112,7 @@ export default async function ListingPage({ params }: P) {
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
+        <OfferRow offers={offersFor(b.i)} />
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
       </div>
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
