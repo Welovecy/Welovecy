@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DESTINATIONS } from "@/lib/data";
 import { BEACH_HOTELS, NEAR_KM, WALK_KM, hotelsNearHref } from "@/lib/hotelsNear";
+import { More } from "@/components/More";
 import { PageHead } from "@/components/Bits";
 
 export const metadata: Metadata = {
@@ -16,6 +17,18 @@ export const metadata: Metadata = {
 
 export default function HotelsNearIndex() {
   const groups = DESTINATIONS.map((d) => ({ d, list: BEACH_HOTELS.filter((b) => b.d === d.id) })).filter((g) => g.list.length);
+  const FIRST = 4;
+  const row = (b: (typeof BEACH_HOTELS)[number]) => {
+    const close = b.hotels.filter((h) => h.d <= WALK_KM).length;
+    return (
+      <li key={b.slug}>
+        <Link className="row" href={hotelsNearHref(b.slug)}>
+          <KindIcon k="beach" size={44} />
+          <span className="rowtxt"><strong>Hotels near {b.name}</strong><span>{[b.town, close ? `${close} a short walk away` : null, `${b.hotels.length} within ${NEAR_KM} km`].filter(Boolean).join(" · ")}</span></span>
+        </Link>
+      </li>
+    );
+  };
   return (
     <>
       <PageHead
@@ -28,19 +41,8 @@ export default function HotelsNearIndex() {
       {groups.map(({ d, list }) => (
         <section key={d.id} className="wrap" aria-labelledby={`h-${d.id}`} data-near={DEST_CENTRE[d.id].join(",")}>
           <div className="sec-head"><h2 id={`h-${d.id}`}>{d.name}</h2><Link href={`/stay/${d.id}`}>All places to stay</Link></div>
-          <ul className="rows" style={{ maxWidth: 760 }}>
-            {list.map((b) => {
-              const close = b.hotels.filter((h) => h.d <= WALK_KM).length;
-              return (
-                <li key={b.slug}>
-                  <Link className="row" href={hotelsNearHref(b.slug)}>
-                    <KindIcon k="beach" size={44} />
-                    <span className="rowtxt"><strong>Hotels near {b.name}</strong><span>{[b.town, close ? `${close} a short walk away` : null, `${b.hotels.length} within ${NEAR_KM} km`].filter(Boolean).join(" · ")}</span></span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+          <ul className="rows" style={{ maxWidth: 760 }}>{list.slice(0, FIRST).map(row)}</ul>
+          <More n={list.length - FIRST} what="more beaches"><ul className="rows" style={{ maxWidth: 760 }}>{list.slice(FIRST).map(row)}</ul></More>
         </section>
       ))}
       <NearBoot />
