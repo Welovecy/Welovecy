@@ -2492,7 +2492,8 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .eat-tabs button[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .eat-tabs .t-pill{border-radius:999px;background:var(--fg);box-shadow:none}
 .eat-tabs.is-pilled button[aria-selected="true"]{border-color:transparent}
-.eat-panel{display:none;gap:18px}
+.eat-panel{display:none;gap:18px;padding:0}
+.eat .ios-sec{padding:0}
 .eat .eat-panel .eat-head h2{margin:0;font-size:28px;letter-spacing:-.6px}
 .eat-head p{margin:4px 0 0;color:var(--muted)}
 .eat-head b{color:var(--fg)}

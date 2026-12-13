@@ -29,7 +29,7 @@ export function EatAreas({ areas, winterNow }: { areas: EatArea[]; winterNow: bo
         <section key={a.id} id={`eat-${a.id}`} className="eat-panel" role="tabpanel" aria-label={a.name}>
           <div className="eat-head">
             <h2>{a.name}</h2>
-            <p><b>{a.total}</b> licensed places to eat and drink{winterNow && a.winter ? <>, <b>{a.winter}</b> confirmed open this winter</> : null}.</p>
+            <p><b>{a.total}</b> licensed places to eat and drink{winterNow && a.winter >= 3 ? <>, <b>{a.winter}</b> confirmed open this winter</> : null}.</p>
           </div>
           {a.cuisines.length ? (
             <div className="ios-sec">
