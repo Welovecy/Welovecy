@@ -2500,7 +2500,7 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .eat .ios-h{padding:0}
 .eat-n{flex:none;font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px}
 .eat-all{justify-self:start}
-@media (min-width:900px){.tg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.tg{grid-template-columns:repeat(3,minmax(0,1fr))}.tg-tile .photo{--ratio:3/2!important}.tg-t strong{font-size:22px}}
 @media (prefers-reduced-motion:reduce){.eat-tabs button{transition:none}}
 /* Local businesses: free owner-written profiles (/local) */
 .lb-dot{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--accent-soft);color:var(--accent)}

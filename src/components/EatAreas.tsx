@@ -16,7 +16,7 @@ export function EatAreas({ areas, winterNow }: { areas: EatArea[]; winterNow: bo
   const [sel, setSel] = useState(() => { const a = typeof document === "undefined" ? undefined : document.getElementById("eat-areas")?.dataset.area; return a && areas.some((x) => x.id === a) ? a : areas[0].id; });
   const pick = (id: string) => { setSel(id); try { track("Eat area", { area: id }); } catch {} };
   const css = areas.map((a) => `#eat-areas[data-area="${a.id}"] #eat-${a.id}{display:grid}`).join("");
-  const boot = `(function(){try{var b=JSON.parse(localStorage.getItem("wlc-base-v2")||"null"),c=document.getElementById("eat-areas");if(b&&b.area&&c&&document.getElementById("eat-"+b.area)){c.dataset.area=b.area;c.querySelectorAll("[role=tab]").forEach(function(t){t.setAttribute("aria-selected",String(t.dataset.id===b.area))})}}catch(e){}})()`;
+  const boot = `(function(){try{var b=JSON.parse(localStorage.getItem("wlc-base-v2")||"null"),c=document.getElementById("eat-areas");if(b&&b.area&&c&&c.querySelector('[role=tab][data-id="'+b.area+'"]')){c.dataset.area=b.area;c.querySelectorAll("[role=tab]").forEach(function(t){t.setAttribute("aria-selected",String(t.dataset.id===b.area))})}}catch(e){}})()`;
   return (
     <div id="eat-areas" data-area={sel} suppressHydrationWarning>
       <style dangerouslySetInnerHTML={{ __html: css }} />
