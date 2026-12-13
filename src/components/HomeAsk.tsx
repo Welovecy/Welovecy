@@ -11,6 +11,7 @@ import { baseVerb, useBase } from "@/lib/store";
 /** Real questions she answers well, shown one at a time in the empty box. */
 const EXAMPLES = [
   "Which pharmacy is open tonight in Paphos?",
+  "Type your hotel, like Adams Beach",
   "Next bus from Larnaca airport to Ayia Napa?",
   "A quiet beach near Protaras?",
   "Where can I eat near me?",

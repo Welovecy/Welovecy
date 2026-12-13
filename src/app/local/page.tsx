@@ -25,7 +25,7 @@ export default function Local() {
               {list.map((b) => (
                 <Link key={b.slug} prefetch={false} href={localHref(b.slug)} className="ios-row press">
                   <span className="lb-dot" aria-hidden="true">{b.n.slice(0, 1)}</span>
-                  <span className="ios-row-t"><strong>{b.n}</strong><span>{[b.kind === "Something else" ? whatOf(b) : "", b.area].filter(Boolean).join(" · ")}</span></span>
+                  <span className="ios-row-t"><strong>{b.n}</strong><span>{[b.partner ? "Advertising partner" : "", b.kind === "Something else" ? whatOf(b) : "", b.area].filter(Boolean).join(" · ")}</span></span>
                   <span className="ios-chev" aria-hidden="true">›</span>
                 </Link>
               ))}

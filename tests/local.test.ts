@@ -1,7 +1,8 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { LOCAL, LOCAL_MAX_PHOTOS, localGroups, whatOf } from "@/lib/local";
+import { LOCAL, LOCAL_MAX_PHOTOS, localGroups, photosOf, whatOf } from "@/lib/local";
 import { BIZ_KINDS } from "@/lib/business";
 
 describe("local businesses", () => {
@@ -20,6 +21,9 @@ describe("local businesses", () => {
   it("a free profile shows at most three photos, and every one is a file we host", () => {
     for (const b of LOCAL) {
       expect(b.photos.length).toBeLessThanOrEqual(LOCAL_MAX_PHOTOS);
+      if (!b.partner) expect(photosOf(b).length).toBe(b.photos.length);
+      for (const p of b.partner?.gallery ?? []) expect(existsSync(join(process.cwd(), "public", p.f))).toBe(true);
+      for (const o of b.partner?.offers ?? []) { expect(o.d).not.toMatch(/€|\beuros?\b/i); if (o.href) expect(o.href).toMatch(/^https:\/\//); }
       for (const p of b.photos) { expect(p.f.startsWith("/img/local/")).toBe(true); expect(existsSync(join(process.cwd(), "public", p.f))).toBe(true); }
     }
   });
@@ -27,6 +31,13 @@ describe("local businesses", () => {
     const all = JSON.stringify(LOCAL.map(({ about, ...rest }) => rest));
     expect(all).not.toMatch(/[^\s"]+@[^\s"]+\.[a-z]{2,}/i);
     expect(JSON.stringify(LOCAL)).not.toContain("—");
+  });
+  it("a partner is listed in the same order as everyone else: depth, not rank", () => {
+    for (const [, list] of localGroups()) expect(list.map((b) => b.n)).toEqual([...list].map((b) => b.n).sort((a, b) => a.localeCompare(b)));
+  });
+  it("draws each business its own share card", async () => {
+    const { ogFor } = await import("@/lib/og");
+    for (const b of LOCAL) { const c = ogFor(`/local/${b.slug}`); expect(c.title).toBe(b.n); expect(c.eyebrow).toContain(b.area); }
   });
   it("says what a business does even when the form's kinds did not fit", () => {
     for (const b of LOCAL) expect(whatOf(b)).not.toBe("Something else");

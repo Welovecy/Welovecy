@@ -22,9 +22,25 @@ export interface LocalBiz {
   added: string;
   /** the submission it came from, for our records */
   sid: string;
+  /** an advertising partner's deeper page: always labelled, never ranked above a free profile */
+  partner?: LocalPartner;
+}
+/** What a featured (advertising) partner's page adds. Everything here is the business's own, passed by Dami on the review desk. */
+export interface LocalPartner {
+  since: string;
+  /** a longer story, in paragraphs */
+  story?: string[];
+  /** more photos, after the first three */
+  gallery?: { f: string; wh: number[] }[];
+  /** what they offer, as cards: a name, a line, an optional link to their own page. Never a price we cannot see on their page. */
+  offers?: { t: string; d: string; href?: string }[];
+  /** posts written by the business, newest first; signed as theirs on the page */
+  posts?: { date: string; t: string; body: string[] }[];
 }
 export const LOCAL = (raw as { list: LocalBiz[] }).list;
 export const LOCAL_MAX_PHOTOS = 3;
+export const isPartner = (b: LocalBiz) => Boolean(b.partner);
+export const photosOf = (b: LocalBiz) => [...b.photos, ...(b.partner?.gallery ?? [])];
 export const localHref = (slug: string) => `/local/${slug}`;
 export const getLocal = (slug: string) => LOCAL.find((b) => b.slug === slug);
 export const whatOf = (b: LocalBiz) => (b.kind === "Something else" ? b.what || "Local business" : b.kind);

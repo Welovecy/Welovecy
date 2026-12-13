@@ -1,0 +1,83 @@
+<title>We Love Cyprus review desk</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{--bg:#FBFAF6;--fg:#1D1D1F;--muted:#6B6B70;--card:#fff;--line:#E6E1D6;--accent:#0E63A8;--ok:#1E7A4C;--no:#9A3412;--wait:#8A5200;--soft:#F1EEE6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161A;--fg:#F2F0EA;--muted:#A3A39C;--card:#1D2026;--line:#2E323A;--accent:#6DB3F2;--ok:#6CCB97;--no:#F0916B;--wait:#FFC46B;--soft:#23272E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161A;--fg:#F2F0EA;--muted:#A3A39C;--card:#1D2026;--line:#2E323A;--accent:#6DB3F2;--ok:#6CCB97;--no:#F0916B;--wait:#FFC46B;--soft:#23272E;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding-block:22px 70px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:28px;letter-spacing:-.5px;margin:0 0 4px} h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:26px 0 4px}
+.lead{color:var(--muted);margin:0 0 6px} .status{font-size:14px;color:var(--muted);margin:6px 0 0}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.top b{font-size:20px;letter-spacing:-.3px} .top span{color:var(--muted);font-size:14px}
+.pill{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;margin-top:6px;background:var(--soft);color:var(--muted)}
+.pill.approve{color:var(--ok)} .pill.skip{color:var(--no)} .pill.ask{color:var(--wait)}
+dl{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:6px 12px;font-size:15px} dt{color:var(--muted)} dd{margin:0;overflow-wrap:anywhere}
+.note{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:12px}
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.ph button{all:unset;display:block;position:relative;cursor:pointer;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--soft)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph button.off img{opacity:.28;filter:grayscale(1)}
+.ph i{position:absolute;left:6px;top:6px;font:700 12px/1 inherit;font-style:normal;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:4px 7px}
+.ph button:focus-visible{outline:3px solid var(--accent)}
+.hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+textarea{width:100%;box-sizing:border-box;margin-top:12px;min-height:64px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;background:var(--bg);color:var(--fg)}
+.row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.row button,.bar button{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;background:transparent;color:var(--fg);cursor:pointer}
+.row button.on.approve{background:var(--ok);border-color:var(--ok);color:#fff} .row button.on.skip{background:var(--no);border-color:var(--no);color:#fff} .row button.on.ask{background:var(--wait);border-color:var(--wait);color:#fff}
+.big{position:fixed;inset:0;background:rgba(0,0,0,.88);display:grid;place-items:center;z-index:20;padding:16px} .big img{max-width:100%;max-height:100%;border-radius:10px}
+.bar{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)} .bar pre{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:10px 0 0;overflow-wrap:anywhere}
+</style>
+<div class="wrap">
+<h1>Review desk</h1>
+<p class="lead">What people have sent to We Love Cyprus. Nothing here is on the site until you approve it.</p>
+<p class="status" id="st">Loading your earlier decisions…</p>
+<div id="list"></div>
+<div class="bar">
+<p class="lead">Your decisions are saved here as you tap, and Claude reads them from this page. If saving shows a problem, copy them and paste them into the chat.</p>
+<button type="button" id="copy">Copy my decisions</button>
+<pre id="sum"></pre>
+</div>
+</div>
+<script id="d" type="application/json">__ITEMS__</script>
+<script>
+const ITEMS=JSON.parse(document.getElementById("d").textContent);
+const LABEL={approve:"Approved",skip:"Skipped",ask:"Ask them first"};
+const state={}; ITEMS.forEach(x=>state[x.sid]={decision:"",note:"",photos:x.photos.map(p=>p.n)});
+let db=null; const st=document.getElementById("st"); const els={};
+const el=(t,c,txt)=>{const e=document.createElement(t); if(c)e.className=c; if(txt!==undefined)e.textContent=txt; return e};
+function summary(){return ITEMS.map(x=>{const s=state[x.sid]; let l=x.name+": "+(LABEL[s.decision]||"No decision yet"); if(x.kind==="contributor"&&x.photos.length&&s.decision==="approve")l+=" · photos "+(s.photos.length===x.photos.length?"all":s.photos.join(", ")||"none"); if(s.note)l+=" · note: "+s.note; return l}).join("\n")}
+function paint(sid){const s=state[sid],e=els[sid]; if(!e)return; e.pill.className="pill "+(s.decision||""); e.pill.textContent=LABEL[s.decision]||"Waiting for you"; Object.entries(e.btn).forEach(([k,b])=>b.className=k+(s.decision===k?" on":"")); e.tiles.forEach((t,n)=>t.classList.toggle("off",!s.photos.includes(n))); if(document.activeElement!==e.note)e.note.value=s.note||""; document.getElementById("sum").textContent=summary()}
+let saving=Promise.resolve();
+function save(sid){paint(sid); if(!db){st.textContent="Not saved online. Use Copy my decisions.";return} const s=state[sid]; saving=saving.then(()=>db.doc("decisions/"+sid).set({name:ITEMS.find(x=>x.sid===sid).name,decision:s.decision,note:s.note,photos:s.photos,at:new Date().toISOString()})).then(()=>{st.textContent="Saved."}).catch(()=>{st.textContent="Could not save that one. Use Copy my decisions."})}
+const list=document.getElementById("list"); let lastKind="";
+ITEMS.forEach(x=>{
+  if(x.kind!==lastKind){list.append(el("h2","",x.kind==="contributor"?"Contributors":"Businesses")); lastKind=x.kind}
+  const c=el("div","c"); const top=el("div","top"); top.append(el("b","",x.name),el("span","",x.area+" · sent "+x.sent)); c.append(top);
+  const pill=el("span","pill"); c.append(pill);
+  const dl=el("dl"); x.lines.forEach(([k,v])=>{dl.append(el("dt","",k)); const dd=el("dd"); if(/^https:\/\//.test(v)){const a=el("a","",v); a.href=v; a.target="_blank"; a.rel="noopener"; dd.append(a)} else dd.textContent=v; dl.append(dd)}); c.append(dl);
+  if(x.note)c.append(el("div","note",x.note));
+  const tiles=new Map();
+  if(x.photos.length){const g=el("div","ph"); x.photos.forEach(p=>{const b=el("button"); b.type="button"; b.setAttribute("aria-label","Photo "+p.n); const im=el("img"); im.src=p.src; im.alt=""; im.loading="lazy"; b.append(im,el("i","",String(p.n)));
+      let timer=null,long=false;
+      b.addEventListener("pointerdown",()=>{long=false;timer=setTimeout(()=>{long=true;const o=el("div","big");const bi=el("img");bi.src=p.src;o.append(bi);o.addEventListener("click",()=>o.remove());document.body.append(o)},450)});
+      ["pointerup","pointerleave","pointercancel"].forEach(ev=>b.addEventListener(ev,()=>clearTimeout(timer)));
+      b.addEventListener("click",()=>{if(long)return; if(x.kind!=="contributor"){const o=el("div","big");const bi=el("img");bi.src=p.src;o.append(bi);o.addEventListener("click",()=>o.remove());document.body.append(o);return} const s=state[x.sid]; s.photos=s.photos.includes(p.n)?s.photos.filter(n=>n!==p.n):[...s.photos,p.n].sort((a,b)=>a-b); save(x.sid)});
+      tiles.set(p.n,b); g.append(b)}); c.append(g);
+    c.append(el("p","hint",x.kind==="contributor"?"Tap a photo to leave it out. Press and hold to see it large.":"Tap a photo to see it large."))}
+  const note=el("textarea"); note.placeholder="A note for Claude, if you want (optional)"; note.addEventListener("change",()=>{state[x.sid].note=note.value.trim().slice(0,600); save(x.sid)}); c.append(note);
+  const row=el("div","row"); const btn={};
+  [["approve","Approve"],["ask","Ask them first"],["skip","Skip"]].forEach(([k,t])=>{const b=el("button",k,t); b.type="button"; b.addEventListener("click",()=>{state[x.sid].decision=state[x.sid].decision===k?"":k; save(x.sid)}); btn[k]=b; row.append(b)}); c.append(row);
+  els[x.sid]={pill,btn,tiles,note}; list.append(c); paint(x.sid);
+});
+document.getElementById("copy").addEventListener("click",e=>{const t=summary(); navigator.clipboard.writeText(t).then(()=>{e.target.textContent="Copied"; setTimeout(()=>e.target.textContent="Copy my decisions",1400)}).catch(()=>{const r=document.createRange(); r.selectNodeContents(document.getElementById("sum")); const g=getSelection(); g.removeAllRanges(); g.addRange(r)})});
+(async()=>{
+  const timer=setTimeout(()=>{if(!db)st.textContent="Saving is not available in this view. Use Copy my decisions."},10000);
+  try{ const d=window.claude&&await window.claude.use("db"); if(!d){clearTimeout(timer); st.textContent="Saving is not available in this view. Use Copy my decisions."; return}
+    const snap=await d.collection("decisions").get(); clearTimeout(timer);
+    snap.docs.forEach(doc=>{const v=doc.data(); if(state[doc.id]){state[doc.id]={decision:String(v.decision||""),note:String(v.note||""),photos:Array.isArray(v.photos)?v.photos.filter(n=>Number.isInteger(n)):state[doc.id].photos}; paint(doc.id)}});
+    db=d; st.textContent="Ready. Your decisions save as you tap.";
+  }catch(e){clearTimeout(timer); st.textContent="Saving is not available right now. Use Copy my decisions."}
+})();
+</script>

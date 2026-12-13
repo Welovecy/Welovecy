@@ -2484,6 +2484,16 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .lb-facts dd{margin:0;overflow-wrap:anywhere}
 .lb-own{margin:0;padding:0 16px}
 .lb-own a{font-weight:600}
+.lb-ad{margin:0;padding:0 16px}
+.lb-offers{display:grid;gap:10px}
+.lb-offer{display:grid;gap:4px;padding:14px 16px;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.lb-offer span{color:var(--muted)}
+.lb-offer a{font-weight:600;justify-self:start}
+.lb-post summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lb-post summary small{display:block;color:var(--muted);font-size:13px}
+.lb-post-in{padding:0 16px 14px;display:grid;gap:10px}
+.lb-post-in p{margin:0}
+.lb-by{font-size:13px;color:var(--muted)}
 .lb-add{margin-top:8px;padding:20px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:grid;gap:8px;justify-items:start}
 .lb-add h2{margin:0;font-size:22px;letter-spacing:-.4px}
 .lb-add p{margin:0;color:var(--muted)}

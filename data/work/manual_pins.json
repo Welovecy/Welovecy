@@ -54,5 +54,21 @@
   ],
   "ls": "ov",
   "note": "St. George Beach & Spa, Chloraka seafront. The earlier pin (34.817, 32.433) was Club St. George Resort, a different property inland (OSM lookup, 13 Dec). This pin is Overture's Ocyan Spa & Wellness Center, whose address reads 'St. George Beach Hotel & Spa Resort' and whose phone is the hotel's register phone +357 26 845 000."
+ },
+ "cy-01715": {
+  "ll": [
+   34.650738,
+   32.720386
+  ],
+  "ls": "ov",
+  "note": "Columbia Beach, Pissouri Bay. Overture's 'Columbia Beach Resort' (confidence 1.0) carries the register phone 25 833 000 as 2583-3000. The hotel and the resort are one site on the bay with one phone, so both records take this pin."
+ },
+ "cy-01716": {
+  "ll": [
+   34.650738,
+   32.720386
+  ],
+  "ls": "ov",
+  "note": "Columbia Beach, Pissouri Bay. Overture's 'Columbia Beach Resort' (confidence 1.0) carries the register phone 25 833 000 as 2583-3000. The hotel and the resort are one site on the bay with one phone, so both records take this pin."
  }
 }

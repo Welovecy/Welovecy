@@ -1,4 +1,5 @@
 import { POIS, getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
+import { getLocal, whatOf } from "./local";
 import { WALK_MAX_KM, driveMinutes, km, walkMinutes } from "./geo";
 import { getPartner } from "./partners";
 import { getGuide } from "./guides";
@@ -117,6 +118,11 @@ export function ogFor(path: string): OgCard {
     const first = CONTRIBUTORS[0];
     const left = spotsLeft();
     return { title: "Become a Founding Contributor", eyebrow: `${left} of ${SPOTS} spots left · We Love Cyprus`, img: first ? coverOf(first)?.f : undefined, tint: "#2E6E8E", chips: ["Your own profile", "Your name on the places"] };
+  }
+  if (a === "local" && b) {
+    // a local business's own link: its name, what it does and where, and its first photo when it sent one
+    const x = getLocal(b);
+    if (x) return { title: x.n, eyebrow: `${whatOf(x)} · ${x.area}`, img: x.photos[0]?.f, tint: "#3F5E7A", chips: [x.partner ? "Advertising partner" : "Local business", "In their own words"] };
   }
   if (a === "contributors" && b) {
     const c = getContributor(b);

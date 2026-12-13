@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppHead } from "@/components/Bits";
 import { ogMeta } from "@/lib/og";
-import { LOCAL, addedText, getLocal, hostOf, localHref, telHref, whatOf } from "@/lib/local";
+import { ShareButton } from "@/components/ShareButton";
+import { LOCAL, addedText, getLocal, hostOf, localHref, photosOf, telHref, whatOf } from "@/lib/local";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return LOCAL.map((b) => ({ slug: b.slug })); }
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${b.n}, ${b.area}: ${what.toLowerCase()}`,
     description: `${b.about.slice(0, 150).replace(/\s+\S*$/, "")}…`,
     alternates: { canonical: localHref(b.slug) },
-    openGraph: ogMeta("/local"),
+    openGraph: ogMeta(localHref(b.slug)),
   };
 }
 
@@ -24,16 +25,18 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
   const b = getLocal((await params).slug);
   if (!b) notFound();
   const what = whatOf(b);
-  const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", name: b.n, description: b.about, telephone: b.phone || undefined, url: b.web || undefined, areaServed: b.area, address: { "@type": "PostalAddress", addressLocality: b.area, addressCountry: "CY" }, image: b.photos.map((p) => `https://www.welovecy.com${p.f}`) };
+  const photos = photosOf(b), pt = b.partner;
+  const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", name: b.n, description: b.about, telephone: b.phone || undefined, url: b.web || undefined, areaServed: b.area, address: { "@type": "PostalAddress", addressLocality: b.area, addressCountry: "CY" }, image: photos.map((p) => `https://www.welovecy.com${p.f}`) };
   return (
     <>
-      <AppHead title={b.n} sub={`${what} · ${b.area}`} crumbs={[["Home", "/"], ["Local businesses", "/local"], [b.n, localHref(b.slug)]]} />
+      <AppHead title={b.n} sub={`${what} · ${b.area}`} crumbs={[["Home", "/"], ["Local businesses", "/local"], [b.n, localHref(b.slug)]]} action={<ShareButton title={b.n} />} />
       <div className="wrap ios ios-col themep lb">
-        {b.photos.length ? (
+        {pt ? <p className="lb-ad"><span className="capsule">Advertising partner</span></p> : null}
+        {photos.length ? (
           <div className="lb-rail" role="group" aria-label={`Photos from ${b.n}`}>
-            {b.photos.map((p, i) => (
+            {photos.map((p, i) => (
               // eslint-disable-next-line @next/next/no-img-element
-              <img key={p.f} src={p.f} width={p.wh[0]} height={p.wh[1]} alt={`${b.n}, photo ${i + 1} of ${b.photos.length}`} loading={i ? "lazy" : "eager"} decoding="async" />
+              <img key={p.f} src={p.f} width={p.wh[0]} height={p.wh[1]} alt={`${b.n}, photo ${i + 1} of ${photos.length}`} loading={i ? "lazy" : "eager"} decoding="async" />
             ))}
           </div>
         ) : null}
@@ -44,7 +47,36 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
         <section className="ios-sec" aria-labelledby="lb-about">
           <h2 id="lb-about" className="ios-h">In their words</h2>
           <p className="lb-about">{b.about}</p>
+          {pt?.story?.map((t, i) => <p key={i} className="lb-about">{t}</p>)}
         </section>
+        {pt?.offers?.length ? (
+          <section className="ios-sec" aria-labelledby="lb-offers">
+            <h2 id="lb-offers" className="ios-h">What they offer</h2>
+            <div className="lb-offers">
+              {pt.offers.map((o) => (
+                <div key={o.t} className="lb-offer">
+                  <strong>{o.t}</strong>
+                  <span>{o.d}</span>
+                  {o.href ? <a href={o.href} target="_blank" rel="noopener noreferrer">See it on their site ↗</a> : null}
+                </div>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {pt?.posts?.length ? (
+          <section className="ios-sec" aria-labelledby="lb-posts">
+            <h2 id="lb-posts" className="ios-h">From {b.n}</h2>
+            {pt.posts.map((x) => (
+              <details key={x.date + x.t} className="dfold lb-post">
+                <summary className="press"><span><strong>{x.t}</strong><small>{addedText(x.date)}</small></span><span className="ios-chev" aria-hidden="true">›</span></summary>
+                <div className="lb-post-in">
+                  {x.body.map((t, i) => <p key={i}>{t}</p>)}
+                  <p className="lb-by">Written by {b.n.replace(/\.$/, "")}.</p>
+                </div>
+              </details>
+            ))}
+          </section>
+        ) : null}
         <section className="ios-sec" aria-labelledby="lb-facts">
           <h2 id="lb-facts" className="ios-h">Good to know</h2>
           <dl className="ios-group lb-facts">
@@ -54,7 +86,7 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
             {b.reviews ? <div><dt>Reviews</dt><dd><a href={b.reviews} target="_blank" rel="noopener noreferrer">See their reviews page ↗</a></dd></div> : null}
           </dl>
         </section>
-        <p className="ios-foot">Details supplied by the owner and added on {addedText(b.added)}. We Love Cyprus has not visited or tested this business.</p>
+        <p className="ios-foot">{pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
         <p className="lb-own"><Link prefetch={false} href="/list-your-business">Run this business? Update your page ›</Link></p>
         <p className="lb-own"><Link prefetch={false} href="/local">All local businesses ›</Link></p>
       </div>
