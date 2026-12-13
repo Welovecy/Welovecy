@@ -17,7 +17,7 @@ const I = {
   plane: <path d="M3 18h18M5 13l4 1 9-5c1.5-.8 2.6.9 1.2 1.9L13 15l-3 5-1.5-.4.5-4-3 .9L4 15z" />,
 };
 /* Which button is lit on pages that are not a tab themselves: everything you browse belongs to Explore, the daily tools to Home (where their buttons are). */
-const EXPLORE = /^\/(destinations|places|beaches|must-see|stay|hotels-near|eat-drink|things|listing|guides|updates|this-weekend|winter|christmas-markets|unesco|wine|golf|boat-trips|water-sports|spa-days|adventure|horse-riding|indoor-fun|stargazing|makers|weddings|protaras-riviera|municipalities|quiz|cats-of-cyprus|distances|cyprus-history|contributors)(\/|$)/;
+const EXPLORE = /^\/(destinations|places|beaches|must-see|stay|hotels-near|eat-drink|things|listing|guides|updates|this-weekend|winter|christmas-markets|unesco|wine|golf|boat-trips|water-sports|spa-days|adventure|horse-riding|indoor-fun|stargazing|makers|weddings|protaras-riviera|municipalities|quiz|cats-of-cyprus|distances|cyprus-history|contributors|local)(\/|$)/;
 const DAILY = /^\/(ask|morning|today|buses|flights|petrol|pharmacies-on-duty|weather|essentials|practical|know-before-you-go|living-in-cyprus)(\/|$)/;
 const TABS: [string, string, keyof typeof I][] = [
   ["/", "Home", "home"], ["/explore", "Explore", "explore"], ["/search", "Search", "search"], ["/saved", "Saved", "saved"],

@@ -1,4 +1,5 @@
 import { BUSINESSES, DESTINATIONS, PLACES, POIS, PROFILES, bizSub, getDest, isStay, listingHref, placeForPoi, placeHref, poiSub } from "@/lib/data";
+import { LOCAL, localHref, whatOf } from "@/lib/local";
 import { norm } from "@/lib/text";
 import { GUIDES, guideHref } from "@/lib/guides";
 import { datesTbc, upcoming } from "@/lib/events";
@@ -63,6 +64,8 @@ export function GET() {
       q: norm(`${r.n} ${r.ch ?? ""} ${r.brand ?? ""} ${what} ${st} ${town} ${EK[r.k]} ${(ALIAS[r.i] ?? []).join(" ")}`), d: r.d,
     });
   }
+  // Local businesses that added themselves: found by name, by what they do and by town.
+  for (const b of LOCAL) out.push({ t: "e", n: b.n, s: `${whatOf(b)} · ${b.area}`, h: localHref(b.slug), q: norm(`${b.n} ${whatOf(b)} ${b.kind} ${b.area} local business`), d: b.d });
   // Restaurants, cafés, bars and clubs: every licensed venue, so anything on the site can be found by name.
   for (const b of BUSINESSES) {
     if (isStay(b) || b.vt === "cabaret") continue;

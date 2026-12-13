@@ -43,6 +43,7 @@ export function Footer() {
         </div>
         <div>
           <h4>Businesses</h4>
+          <Link href="/local">Local businesses</Link>
           <Link href="/list-your-business">Your business on the guide</Link>
           <Link href="/list-your-business#update">Suggest an update</Link>
           <a href={`mailto:${EMAIL_HELLO}`}>{EMAIL_HELLO}</a>

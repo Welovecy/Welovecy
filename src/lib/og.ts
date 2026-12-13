@@ -43,6 +43,7 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/indoor-fun": { title: "Indoor fun", eyebrow: "For rainy days and hot afternoons", tint: "#C77A2E", chips: ["Soft play", "Bowling", "Trampolines"] },
   "/stargazing": { title: "Stargazing in Cyprus", eyebrow: "Planetariums and observatories", tint: "#3B4A8C", chips: ["Dome shows", "Telescopes", "Troodos"] },
   "/today": { title: "What shall we do today?", eyebrow: "A day, planned from where you are", tint: "#0B63A8", chips: ["Who's coming", "How long", "Free or not"] },
+  "/local": { title: "Local businesses", eyebrow: "Cyprus businesses, in their own words", tint: "#3F5E7A", chips: ["Free for every local business"] },
   "/water-sports": { title: "Water sports in Cyprus", eyebrow: "Licensed centres, beach by beach", tint: "#1787A6", chips: ["Jet skis", "Parasailing", "Wakeboard", "Kitesurf"] },
   "/boat-trips": { title: "Boat trips in Cyprus", eyebrow: "Cruises from every harbour", tint: "#1F6FA8", chips: ["Blue Lagoon", "Sunset", "Glass bottom"] },
   "/protaras-riviera": { title: "Protaras Riviera", eyebrow: "Seven places, one coast", tint: "#3A7E8E", chips: ["Protaras", "Pernera", "Kapparis", "Paralimni"] },

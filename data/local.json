@@ -1,0 +1,74 @@
+{
+ "note": "Local businesses: free profiles from /list-your-business, each approved by Dami on the review desk. Every fact is the owner's own (src owner); we add nothing. Never emails, never the sender's name.",
+ "list": [
+  {
+   "slug": "wax-studio-cyprus",
+   "n": "Wax Studio Cyprus",
+   "kind": "Wellness or beauty",
+   "area": "Larnaca",
+   "d": "larnaca",
+   "phone": "+357 95 556543",
+   "web": "https://waxstudiocyprus.com/",
+   "reviews": "https://maps.app.goo.gl/HGzM5CJDF3pbXfpQ8",
+   "hours": "",
+   "about": "Wax Studio Cyprus is a beauty studio at Kalograion 6 in central Larnaca. We offer professional waxing for women and men, electrolysis hair removal and relaxing massage. Book directly through our official website. For questions, message us on WhatsApp at +357 95 556543.",
+   "photos": [],
+   "added": "2026-12-13",
+   "sid": "23af0d81-ee7d-4f0c-a79b-dc5347180e30"
+  },
+  {
+   "slug": "aqua-sprint-water-delivery",
+   "n": "Aqua Sprint Water Delivery Service",
+   "kind": "Something else",
+   "what": "Water delivery",
+   "area": "Limassol",
+   "d": "limassol",
+   "phone": "+357 96361960",
+   "web": "https://aquasprint.cy/",
+   "reviews": "",
+   "hours": "Mon to Sat 7am to 9pm",
+   "about": "Aqua Sprint Water Delivery Service is specialized in healthy water delivery to your homes, offices, companies, gyms, salons and events.",
+   "photos": [
+    {
+     "f": "/img/local/aqua-sprint/3.jpg",
+     "wh": [
+      900,
+      1200
+     ]
+    },
+    {
+     "f": "/img/local/aqua-sprint/1.jpg",
+     "wh": [
+      849,
+      1200
+     ]
+    },
+    {
+     "f": "/img/local/aqua-sprint/2.jpg",
+     "wh": [
+      675,
+      428
+     ]
+    }
+   ],
+   "added": "2026-12-13",
+   "sid": "e668f7db-7031-4c18-887a-592767d32014"
+  },
+  {
+   "slug": "highworth-cyprus",
+   "n": "Highworth (Cyprus) Ltd",
+   "kind": "Something else",
+   "what": "Corporate services",
+   "area": "Nicosia",
+   "d": "nicosia",
+   "phone": "+357 22777884",
+   "web": "https://highworth.cy/",
+   "reviews": "",
+   "hours": "Mon - Fri: 08:30 - 17:30; Sat - Sun: Closed",
+   "about": "Highworth (Cyprus) Ltd is a boutique corporate services provider in Nicosia, delivering integrated professional solutions internationally. Established in 2017, we specialise in company formation, tax advisory, fiduciary services, accounting, and banking solutions. Our multidisciplinary team provides personalised, senior-level attention with direct access to experienced professionals. We focus on compliance, governance, and economic substance. Serving clients globally, we offer end-to-end support with fast response times. Contact us via WhatsApp to discuss your corporate needs.",
+   "photos": [],
+   "added": "2026-12-13",
+   "sid": "c9d1f577-3d30-4aff-80cb-4319050a601c"
+  }
+ ]
+}
