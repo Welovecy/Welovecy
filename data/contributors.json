@@ -73,6 +73,103 @@
      "at": "place-fig-tree-bay"
     }
    ]
+  },
+  {
+   "slug": "andy",
+   "no": 2,
+   "name": "Andy T.",
+   "area": "East Coast Cyprus",
+   "bio": "Sunrise & sunset",
+   "ig": "Cyprussunriseandsunsets",
+   "avatar": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/1",
+   "cover": 4,
+   "joined": "2026-12-13",
+   "photos": [
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/1",
+     "w": 1179,
+     "h": 1405,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/2",
+     "w": 1179,
+     "h": 1592,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/3",
+     "w": 1179,
+     "h": 1574,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/4",
+     "w": 1179,
+     "h": 1570,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/5",
+     "w": 1179,
+     "h": 829,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/6",
+     "w": 1179,
+     "h": 1189,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/7",
+     "w": 1179,
+     "h": 1579,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/8",
+     "w": 1179,
+     "h": 607,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/9",
+     "w": 1179,
+     "h": 1726,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/10",
+     "w": 1179,
+     "h": 1151,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/11",
+     "w": 1179,
+     "h": 1466,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    },
+    {
+     "f": "/api/cimg/0f6c08a8-f62e-4b57-a627-ddfc882c4d73/12",
+     "w": 1083,
+     "h": 2048,
+     "where": "Protaras",
+     "cap": "Sunrise along the coastal path"
+    }
+   ]
   }
  ]
 }
