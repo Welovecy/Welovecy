@@ -3,6 +3,8 @@ import Link from "next/link";
 import { AppHead } from "@/components/Bits";
 import { KindIcon } from "@/components/KindIcon";
 import { getPoi, listingHref } from "@/lib/data";
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import { WS_AREAS, WS_CENTRES, WS_KITE, WS_TIPS, type WsCentre } from "@/lib/watersports";
 
@@ -51,10 +53,11 @@ export default function WaterSports() {
           {WS_AREAS.map((a) => <a key={a.id} className="capsule" href={`#h-${a.id}`}>{a.name.split(" and ")[0]}</a>)}
           <a className="capsule" href="#h-kite">Kite and windsurf</a>
         </nav>
+        <NearBar />
         {WS_AREAS.map((a) => {
           const list = WS_CENTRES.filter((c) => c.area === a.id);
           return (
-            <section key={a.id} className="ios-sec" aria-labelledby={`h-${a.id}`}>
+            <section key={a.id} className="ios-sec" aria-labelledby={`h-${a.id}`} data-near={(a.id === "latchi" ? [35.0415, 32.3933] : DEST_CENTRE[a.id as "paphos"]).join(",")}>
               <h2 id={`h-${a.id}`} className="ios-h">{a.name}</h2>
               <div className="wed-towns">{list.map((c) => <Centre key={c.i} c={c} />)}</div>
               <p className="ios-foot">{a.line}.</p>
@@ -81,6 +84,7 @@ export default function WaterSports() {
             ))}
           </ul>
         </details>
+        <NearBoot />
       </div>
     </>
   );

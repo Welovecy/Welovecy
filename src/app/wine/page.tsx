@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import { WINE_ROUTES, getDest, getPlace, placeHref } from "@/lib/data";
 import { AppHead } from "@/components/Bits";
@@ -18,11 +20,12 @@ export default function Wine() {
       <AppHead title="Wine routes" sub={`${count} wineries on the seven official routes`} crumbs={[["Home", "/"], ["Things to do", "/things"], ["Wine routes", "/wine"]]} />
       <div className="wrap ios ios-col winep">
         <p className="ios-lead">Mountain villages, family cellars and grapes you won&apos;t find anywhere else. Book tastings ahead, and pick a driver.</p>
+        <NearBar by="route" />
         {WINE_ROUTES.map((r, i) => {
           const wineries = r.wineries.map((s) => getPlace(s)).filter((p): p is NonNullable<typeof p> => !!p);
           const places = (r.places ?? []).map((s) => getPlace(s)).filter((p): p is NonNullable<typeof p> => !!p);
           return (
-            <section key={r.n} className="ios-sec" aria-labelledby={`w-${i}`}>
+            <section key={r.n} className="ios-sec" aria-labelledby={`w-${i}`} data-near={(r.ll ?? DEST_CENTRE[r.dest]).join(",")}>
               <h2 id={`w-${i}`} className="ios-h">{i + 1}. {r.n} · {getDest(r.dest)?.name}</h2>
               {wineries.length || places.length ? (
                 <ul className="ios-group has-icons">
@@ -42,6 +45,7 @@ export default function Wine() {
           );
         })}
         <p className="ios-foot">Routes from Visit Cyprus&apos;s official wine routes guide; wineries&apos; hours and tastings from their own pages, checked 3 December 2026.</p>
+        <NearBoot />
       </div>
     </>
   );

@@ -1,4 +1,6 @@
 import { KindIcon } from "@/components/KindIcon";
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -21,8 +23,10 @@ export default function HotelsNearIndex() {
         lead={`Pick your beach and see every licensed hotel and apartment within ${NEAR_KM} km, with the ones under ${WALK_KM * 1000} m from the sand first.`}
         crumbs={[["Home", "/"], ["Where to stay", "/stay"], ["Hotels near the beach"]]}
       />
+      <div className="near-col">
+      <NearBar wrap />
       {groups.map(({ d, list }) => (
-        <section key={d.id} className="wrap" aria-labelledby={`h-${d.id}`}>
+        <section key={d.id} className="wrap" aria-labelledby={`h-${d.id}`} data-near={DEST_CENTRE[d.id].join(",")}>
           <div className="sec-head"><h2 id={`h-${d.id}`}>{d.name}</h2><Link href={`/stay/${d.id}`}>All places to stay</Link></div>
           <ul className="rows" style={{ maxWidth: 760 }}>
             {list.map((b) => {
@@ -39,6 +43,8 @@ export default function HotelsNearIndex() {
           </ul>
         </section>
       ))}
+      <NearBoot />
+      </div>
     </>
   );
 }

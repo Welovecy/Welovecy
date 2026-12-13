@@ -4,6 +4,8 @@ import { AppHead } from "@/components/Bits";
 import { KindIcon } from "@/components/KindIcon";
 import { ThemeGroup } from "@/components/ThemeHub";
 import { BOATS_LIST } from "@/lib/data";
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import { ACTIVE, PARTNER_LABEL, partnerHref } from "@/lib/partners";
 
@@ -29,12 +31,13 @@ export default function BoatTrips() {
     <>
       <AppHead title="Boat trips" sub="Cruises from every harbour" crumbs={[["Home", "/"], ["Boat trips", "/boat-trips"]]} />
       <div className="wrap ios ios-col themep">
-        <p className="ios-lead">The best of Cyprus is often from the water: sea caves, turtles, a swim in a bay you can&apos;t reach by road. Pick the harbour nearest you. Most boats sail from spring to autumn, so book ahead.</p>
+        <p className="ios-lead">The best of Cyprus is often from the water: sea caves, turtles, a swim in a bay you can&apos;t reach by road. Most boats sail from spring to autumn, so book ahead.</p>
+        <NearBar by="harbour" />
         {HARBOURS.map(([h, line]) => (
-          <ThemeGroup key={h} id={h.toLowerCase()} title={h} list={BOATS_LIST.filter((r) => r.harbour === h)} v="boats" foot={line} />
+          <ThemeGroup key={h} id={h.toLowerCase()} title={h} list={BOATS_LIST.filter((r) => r.harbour === h)} v="boats" foot={line} near={BOATS_LIST.find((r) => r.harbour === h)?.ll} />
         ))}
         {partner ? (
-          <section className="ios-sec" aria-labelledby="h-napa">
+          <section className="ios-sec" aria-labelledby="h-napa" data-near={DEST_CENTRE.ayianapa.join(",")}>
             <h2 id="h-napa" className="ios-h">Ayia Napa</h2>
             <ul className="ios-group has-icons">
               <li>
@@ -49,6 +52,7 @@ export default function BoatTrips() {
           </section>
         ) : null}
         <p className="ios-foot">From each operator&apos;s own website, checked 3 December 2026. Times change with the season and the weather, so confirm when you book. We don&apos;t list prices.</p>
+        <NearBoot />
       </div>
     </>
   );

@@ -61,6 +61,16 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {};
 }
 
+/** Buses sit in one closed row under "Around here": most visitors drive, and those who don't find every time in one place. */
+function BusFold({ back, children }: { back?: boolean; children: React.ReactNode }) {
+  return (
+    <details className="dfold dfold-bus" id="by-bus">
+      <summary><span><b>By bus</b><small>{back ? "Times from the nearest stop, and the last bus back" : "Times from the nearest stop, and direct buses here"}</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary>
+      <div className="dfold-in">{children}</div>
+    </details>
+  );
+}
+
 export default async function ListingPage({ params }: P) {
   const { b, r } = find((await params).id);
   if (r) {
@@ -106,18 +116,17 @@ export default async function ListingPage({ params }: P) {
       <div className="wrap dwrap">
         {festiveFor(b.i) ? <FestiveRow id={b.i} built={cyDate()} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
-        {!stay && b.ll && !b.pr && stopNear(b.ll) ? <LeaveBy ll={b.ll} name={b.n} /> : null}
-        {!stay && b.ll && !b.pr ? <WayBack ll={b.ll} name={b.n} /> : null}
         {stay && districtsFor(b.d).length ? (
           <Link className="dcard" href={dutyHref(districtsFor(b.d)[0].id)}><b>Need a pharmacy tonight?</b><span>See the duty pharmacies near here</span><i aria-hidden="true">›</i></Link>
         ) : null}
       </div>
+      {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
+      {!stay && b.ll && !b.pr && stopNear(b.ll) ? <div className="wrap dwrap"><BusFold back><LeaveBy ll={b.ll} name={b.n} /><WayBack ll={b.ll} name={b.n} /></BusFold></div> : !stay && b.ll && !b.pr ? <div className="wrap dwrap"><WayBack ll={b.ll} name={b.n} /></div> : null}
       {stay && b.ll && !b.pr ? <BusesNear ll={b.ll} here={b.n} title="Nearest buses" /> : null}
       <div className="wrap dwrap">
         <Crumbs items={[["Home", "/"], [stay ? "Where to stay" : d.name, stay ? `/stay/${d.id}` : `/destinations/${d.id}`], [b.n]]} />
         <AskAbout name={b.n} k={stay ? "stay" : b.g === "night" ? "night" : "eat"} page={href} />
       </div>
-      {b.ll ? <div className="wrap dwrap"><Around ll={b.ll} skip={b.i} title={stay ? "Around this hotel" : "Around here"} moreHref={`${href}/around`} /></div> : null}
       <section className="wrap dwrap" aria-labelledby="h-more">
         <h2 id="h-more" className="dsec-h">More in {d.name}</h2>
         <ul className="ios-group">
@@ -189,7 +198,6 @@ function PoiView({ id }: { id: string }) {
           <p className="dnote">Listed in the official pharmacy register.{onRota(r.i) ? " It takes turns on the official duty rota." : ""} {districtsFor(r.d).length ? <Link href={dutyHref(districtsFor(r.d)[0].id)}>See tonight&apos;s duty pharmacies</Link> : null}</p>
         ) : null}
         {r.k === "health" ? <p className="dnote">In an emergency call <strong>112</strong> or <strong>199</strong>.</p> : null}
-        {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? <>{stopNear(r.ll) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></> : null}
         {isBeach ? <BeachNotes r={r} area={getDest(r.d)?.name} /> : null}
         {isBeach ? <Facilities list={r.fac ?? []} /> : null}
         {isBeach ? <WsOnBeach id={r.i} /> : null}
@@ -206,8 +214,11 @@ function PoiView({ id }: { id: string }) {
         {near ? <Link className="dcard" href={hotelsNearHref(near.slug)}><b>Hotels near {r.n}</b><span>Places to stay within an easy walk</span><i aria-hidden="true">›</i></Link> : null}
       </div>
       {r.inside?.length ? <InHotel hotelId={r.i} hotelName={r.n} place /> : null}
-      {["beach", "sight", "nature", "family", "activity"].includes(r.k) ? <div className="wrap dwrap"><AskAbout name={r.n} k={r.k as "beach"} page={href} /></div> : null}
       {r.ll ? <div className="wrap dwrap"><Around ll={r.ll} skip={r.i} title="Around here" moreHref={`${href}/around`} /></div> : null}
+      {r.ll && r.pr !== "approx" && ["beach", "sight", "nature", "family", "activity"].includes(r.k) && !r.sea ? (
+        <div className="wrap dwrap"><BusFold>{stopNear(r.ll) ? <LeaveBy ll={r.ll} name={r.n} /> : null}<DirectBuses ll={r.ll} name={r.n} /></BusFold></div>
+      ) : null}
+      {["beach", "sight", "nature", "family", "activity"].includes(r.k) ? <div className="wrap dwrap"><AskAbout name={r.n} k={r.k as "beach"} page={href} /></div> : null}
       <AboutInfo sources={src.list} reviewed={src.reviewed} reportHref={reportMail(r.n, href)} name={r.n}
         extra={isBeach ? { title: "Beach sources", list: [r.info ? { t: "Official beach page", u: r.info } : null, r.bw ? { t: "Bathing water profile (Department of Environment)", u: r.bw } : null, r.su && r.su !== r.info ? { t: "Source listing", u: r.su } : null].filter(Boolean) as { t: string; u: string }[], note: "Facilities can change by season." } : undefined} />
     </>

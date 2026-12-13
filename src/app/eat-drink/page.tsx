@@ -25,7 +25,7 @@ export default function GoingIndex() {
   const m = new Date().getUTCMonth();
   return (
     <>
-      <PageHead title="Eat and drink" lead={`${total.toLocaleString("en-GB")} restaurants, tavernas, cafés and bars from the official registers. Pick your area, then a cuisine or a night out. We show opening hours only where the place has confirmed them.`} crumbs={[["Home", "/"], ["Eat and drink"]]} />
+      <PageHead title="Eat and drink" lead={`${total.toLocaleString("en-GB")} licensed places from the official registers. Nearest to you first, or pick an area.`} crumbs={[["Home", "/"], ["Eat and drink"]]} />
       <section className="wrap pad-top eat">
         <EatAreas areas={areas} winterNow={m >= 10 || m <= 2} />
       </section>

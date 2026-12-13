@@ -1,3 +1,5 @@
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
 import { DESTINATIONS, photoFor } from "@/lib/data";
@@ -33,7 +35,11 @@ export default function MustSee() {
           {DESTINATIONS.map((d) => <a key={d.id} className="chip" href={`#ms-${d.id}`}>{SHORT[d.id] ?? d.name}</a>)}
         </div>
       </nav>
-      {DESTINATIONS.map((d) => <ListingSection key={d.id} dest={d.id} kind="sight" title={d.name} id={`ms-${d.id}`} fold={4} />)}
+      <div className="near-col">
+        <NearBar wrap />
+        {DESTINATIONS.map((d) => <ListingSection key={d.id} dest={d.id} kind="sight" title={d.name} id={`ms-${d.id}`} fold={4} near={DEST_CENTRE[d.id]} />)}
+        <NearBoot />
+      </div>
     </div>
   );
 }

@@ -2502,6 +2502,28 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .eat-all{justify-self:start}
 @media (min-width:900px){.tg{grid-template-columns:repeat(3,minmax(0,1fr))}.tg-tile .photo{--ratio:3/2!important}.tg-t strong{font-size:22px}}
 @media (prefers-reduced-motion:reduce){.eat-tabs button{transition:none}}
+/* Near me, on every list (13 Dec): one control, nearest group first */
+.near-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:44px}
+.near-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.near-bar[data-on] .near-btn{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.near-say,.near-msg{font-size:14px;color:var(--muted)}
+.near-col{display:grid}
+.near-col>*{min-width:0}
+.near-col>.near-bar{padding-block:0;margin-top:8px}
+.eat-tabs button{display:inline-flex;align-items:center;gap:6px}
+.en{display:grid;gap:16px}
+.en-hold{min-height:420px}
+.en-ask{display:grid;gap:8px;justify-items:start;padding:18px;border-radius:18px;background:var(--accent-soft)}
+.en-ask.is-quiet{padding:0;background:none}
+.en-ask .btn{display:inline-flex;align-items:center;gap:8px}
+.en-ask small,.en-msg{font-size:14px;color:var(--muted);margin:0}
+.en-f{display:flex;gap:6px;flex-wrap:wrap}
+.en-f button{min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:color var(--duration-quick) var(--ease-smooth-out),background var(--duration-quick) var(--ease-smooth-out)}
+.en-f button[aria-pressed="true"]{background:var(--accent-soft);color:var(--fg);border-color:transparent}
+.en-more{justify-self:start}
+.dfold-bus{margin-top:8px}
+.dfold-bus .dfold-in{padding-bottom:16px}
+@media (prefers-reduced-motion:reduce){.en-f button{transition:none}}
 /* Local businesses: free owner-written profiles (/local) */
 .lb-dot{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--accent-soft);color:var(--accent)}
 .lb-rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;margin:0 -16px;scrollbar-width:none}

@@ -3,28 +3,31 @@ import { useState } from "react";
 import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { SlidePill } from "./SlidePill";
+import { EatNear } from "./EatNear";
 
 export interface EatArea { id: string; name: string; total: number; href: string; winter: number; cuisines: { t: string; href: string; n: number }[]; out: { t: string; href: string; n: number }[] }
 
 /**
- * Eat and drink, one area at a time: tap an area and the page changes in place. Every area's panel is in the page
- * from the start and CSS shows the chosen one, so a phone that has a hotel set opens on that hotel's area before
- * the first paint (the small script below) and nothing moves after load.
+ * Eat and drink: "Near me" first, then one area at a time. Tap a tab and the page changes in place; every panel is
+ * in the page from the start and CSS shows the chosen one.
  */
 export function EatAreas({ areas, winterNow }: { areas: EatArea[]; winterNow: boolean }) {
-  // on the phone the small script below has already chosen the hotel's area before React wakes, so start from what the page shows
-  const [sel, setSel] = useState(() => { const a = typeof document === "undefined" ? undefined : document.getElementById("eat-areas")?.dataset.area; return a && areas.some((x) => x.id === a) ? a : areas[0].id; });
+  const [sel, setSel] = useState("near");
   const pick = (id: string) => { setSel(id); try { track("Eat area", { area: id }); } catch {} };
-  const css = areas.map((a) => `#eat-areas[data-area="${a.id}"] #eat-${a.id}{display:grid}`).join("");
-  const boot = `(function(){try{var b=JSON.parse(localStorage.getItem("wlc-base-v2")||"null"),c=document.getElementById("eat-areas");if(b&&b.area&&c&&c.querySelector('[role=tab][data-id="'+b.area+'"]')){c.dataset.area=b.area;c.querySelectorAll("[role=tab]").forEach(function(t){t.setAttribute("aria-selected",String(t.dataset.id===b.area))})}}catch(e){}})()`;
+  const css = `#eat-areas[data-area="near"] #eat-near{display:grid}` + areas.map((a) => `#eat-areas[data-area="${a.id}"] #eat-${a.id}{display:grid}`).join("");
   return (
-    <div id="eat-areas" data-area={sel} suppressHydrationWarning>
+    <div id="eat-areas" data-area={sel}>
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      <div className="eat-tabs t-pills" role="tablist" aria-label="Area">
+      <div className="eat-tabs t-pills" role="tablist" aria-label="Where">
         <SlidePill k={sel} />
-        {areas.map((a) => <button key={a.id} type="button" role="tab" data-id={a.id} aria-selected={sel === a.id} aria-controls={`eat-${a.id}`} suppressHydrationWarning onClick={() => pick(a.id)}>{a.name}</button>)}
+        <button type="button" role="tab" aria-selected={sel === "near"} aria-controls="eat-near" onClick={() => pick("near")}>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 3 10.5l7.5 3L13.5 21z" /></svg> Near me
+        </button>
+        {areas.map((a) => <button key={a.id} type="button" role="tab" aria-selected={sel === a.id} aria-controls={`eat-${a.id}`} onClick={() => pick(a.id)}>{a.name}</button>)}
       </div>
-      <script dangerouslySetInnerHTML={{ __html: boot }} />
+      <section id="eat-near" className="eat-panel" role="tabpanel" aria-label="Near me">
+        <EatNear areas={areas.map((a) => ({ id: a.id, name: a.name, href: a.href }))} />
+      </section>
       {areas.map((a) => (
         <section key={a.id} id={`eat-${a.id}`} className="eat-panel" role="tabpanel" aria-label={a.name}>
           <div className="eat-head">

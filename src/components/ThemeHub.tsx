@@ -4,10 +4,10 @@ import { getDest, listingHref } from "@/lib/data";
 import type { Poi } from "@/lib/types";
 
 /** One iOS-style group of themed records (adventure, riding, spa days), each with its glyph, town and first chips. */
-export function ThemeGroup({ id, title, list, v, foot }: { id: string; title: string; list: Poi[]; v: IconV; foot?: string }) {
+export function ThemeGroup({ id, title, list, v, foot, near }: { id: string; title: string; list: Poi[]; v: IconV; foot?: string; near?: [number, number] }) {
   if (!list.length) return null;
   return (
-    <section className="ios-sec" aria-labelledby={`h-${id}`}>
+    <section className="ios-sec" aria-labelledby={`h-${id}`} data-near={near ? near.join(",") : undefined}>
       <h2 id={`h-${id}`} className="ios-h">{title}</h2>
       <ul className="ios-group has-icons">
         {list.map((r) => (

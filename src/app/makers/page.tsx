@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AppHead } from "@/components/Bits";
 import { KindIcon } from "@/components/KindIcon";
 import { MAKERS_LIST, getPlace, listingHref, placeHref } from "@/lib/data";
+import { NearBar, NearBoot } from "@/components/NearFirst";
 import { ogMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
@@ -25,11 +26,12 @@ export default function Makers() {
       <AppHead title="Made in the village" sub="Makers and hands-on workshops" crumbs={[["Home", "/"], ["Made in the village", "/makers"]]} />
       <div className="wrap ios ios-col">
         <p className="ios-lead">Halloumi made by hand, red clay pots, Lefkara lace, honey and icons. These are the people still doing it, in the villages where it&apos;s always been done. Most work by request, so call before you drive up.</p>
+        <NearBar by="village" />
         {villages.map((v) => {
           const list = by.get(v)!;
           const pl = list[0].place ? getPlace(list[0].place) : undefined;
           return (
-            <section key={v} className="ios-sec mk-vill" aria-labelledby={`h-${list[0].i}`}>
+            <section key={v} className="ios-sec mk-vill" aria-labelledby={`h-${list[0].i}`} data-near={(list.find((r) => r.ll)?.ll ?? []).join(",") || undefined}>
               <h2 id={`h-${list[0].i}`} className="ios-h">{v}</h2>
               <ul className="ios-group has-icons">
                 {list.map((r) => (
@@ -47,6 +49,7 @@ export default function Makers() {
           );
         })}
         <p className="ios-foot">The Larnaka villages are from the Larnaka Tourism Board&apos;s list of traditional local experiences, checked 3 December 2026, with hours and phone numbers as the board publishes them. Larnaca town, Pera Orinis, Lemba, Tala and Sarama are from each maker&apos;s own website, checked 7 December 2026. We don&apos;t list prices, so ask when you book.</p>
+        <NearBoot />
       </div>
     </>
   );

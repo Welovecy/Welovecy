@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { NearBar, NearBoot } from "@/components/NearFirst";
+import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { DESTINATIONS, POIS } from "@/lib/data";
@@ -19,8 +21,9 @@ export default function Essentials() {
           <Link className="btn btn-primary" href="/pharmacies-on-duty">See tonight&apos;s duty pharmacies</Link>
         </div>
         <div className="ess-areas">
+          <NearBar />
           {DESTINATIONS.map((d) => (
-            <section key={d.id} className="ios-sec" aria-labelledby={`h-${d.id}`}>
+            <section key={d.id} className="ios-sec" aria-labelledby={`h-${d.id}`} data-near={DEST_CENTRE[d.id].join(",")}>
               <h2 id={`h-${d.id}`} className="ios-h">{d.name}</h2>
               <ul className="ios-group has-icons">
                 {ESS_KINDS.map(([k, name]) => {
@@ -39,6 +42,7 @@ export default function Essentials() {
               </ul>
             </section>
           ))}
+          <NearBoot />
         </div>
         <p className="tag" style={{ marginTop: 20 }}>In an emergency call 112 or 199.</p>
       </section>
