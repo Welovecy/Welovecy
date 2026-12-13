@@ -1,43 +1,35 @@
 ---
-title: "Power cuts by area possible this evening, 17:15 to 21:00"
-summary: "Units at the Vasilikos and Dhekelia power stations are still out. The grid operator says rotating cuts by area are likely again this evening, Wednesday 9 December, between 17:15 and 21:00, about 30 minutes for each area."
-status: developing
+title: "Power supply back to normal, no cuts needed"
+summary: "Rotating power cuts were not needed on Wednesday evening after three extra units at Dhekelia came online. The grid operator said on Thursday 10 December that, barring anything unexpected, the problem is resolved."
+status: resolved
 warning: false
 category: local
 regions: [all]
 places: []
-who: "If you're at home, in a holiday let or running a business in Cyprus this evening."
+who: "If you're at home, in a holiday let or running a business in Cyprus."
 published: "2026-12-09T17:55:00+02:00"
-updated: "2026-12-09T17:55:00+02:00"
-expires: "2026-12-09T21:00:00+02:00"
+updated: "2026-12-13T17:50:00+02:00"
+expires: "2026-12-12T00:00:00+02:00"
 sources:
-  - t: "Cyprus Mail: TSO announces further power cuts for Wednesday evening (Transmission System Operator schedule)"
-    u: "https://cyprus-mail.com/2026/12/09/tso-announces-further-power-cuts-for-wednesday-evening"
-    date: "2026-12-09"
-  - t: "Cyprus Inform: grid operator warns of rotating power cuts on Wednesday evening, 17:15 to 21:00"
-    u: "https://www.kiprinform.com/en/news/cyprus-grid-operator-warns-of-rotating-power-cuts-on-wednesday-evening-1715-to-2100/"
-    date: "2026-12-09"
-  - t: "Cyprus Mail: failures at four EAC units behind power outages (Electricity Authority of Cyprus)"
-    u: "https://cyprus-mail.com/2026/12/09/failures-at-four-eac-units-behind-power-outages"
-    date: "2026-12-09"
-  - t: "Cyprus Inform: power supply fine until midday on 9 December, evening peak uncertain (Transmission System Operator)"
-    u: "https://www.kiprinform.com/en/news/cyprus-grid-operator-power-supply-fine-until-midday-on-9-december-evening-peak-uncertain-more-cuts-possible/"
+  - t: "Cyprus Mail: power supply stabilises as additional Dhekelia units come online (Electricity Authority of Cyprus, Transmission System Operator)"
+    u: "https://cyprus-mail.com/2026/12/10/1032038"
+    date: "2026-12-10"
+  - t: "Sigmalive: EAC says four faults at Vasilikos and Dhekelia caused Tuesday's power cuts"
+    u: "https://en.sigmalive.com/eac-four-faults-at-vasilikos-and-dhekelia-caused-yesterdays-power-cuts/"
     date: "2026-12-09"
 related:
-  - t: "Weather across Cyprus"
-    h: /weather
   - t: "Pharmacies on duty tonight"
     h: /pharmacies-on-duty
-caption: "Power cuts by area are likely again tonight, 17:15 to 21:00, about 30 minutes at a time, while units at Vasilikos are repaired. Charge your phone, keep a torch handy and take the stairs this evening."
+  - t: "Know before you go"
+    h: /know-before-you-go
+caption: "Good news on the power ⚡ No cuts were needed on Wednesday evening, and the grid operator says the problem is resolved, barring anything unexpected. The biggest Vasilikos unit is still out, so spare capacity is tighter than usual."
 ---
-Several generating units at the Vasilikos and Dhekelia power stations broke down on Tuesday 8 December, and the largest Vasilikos unit is still out. The Electricity Authority of Cyprus aims to bring it back on Thursday 10 December.
+The evening power cuts that were possible on Wednesday 9 December did not happen in the end. Three smaller units at the Dhekelia power station have been running since Wednesday afternoon, and the Electricity Authority of Cyprus said that had already solved the problem.
 
-On Tuesday evening, power was cut in turn across the island between 17:44 and 20:45, no area for longer than 38 minutes. The Fire Service was called to free people from 38 stuck lifts.
+On Thursday 10 December the Transmission System Operator said things were better and that, barring anything unforeseen, the problem has been resolved. A further 60MW unit at Dhekelia was due to start on Thursday to give the grid some spare capacity, and one of the faulty units at Vasilikos was expected back around midday.
 
-For this evening, Wednesday 9 December, the Transmission System Operator says rotating cuts are likely between 17:15 and 21:00. Areas are cut by group, starting with group 16, each for about 30 minutes, then power comes back. Which streets are in which group is set out in the Electricity Authority's load-shedding plan, and the operator's website lists cuts as they happen.
-
-MPs on the House Energy Committee meet on Thursday to hear from the operator.
+The largest unit at Vasilikos, 220MW, will take longer: the aim is to have it running before next summer.
 
 ## What it means for you
 
-Until 21:00, take the stairs rather than the lift, keep your phone charged and a torch handy, and leave the washing and the oven until later. If the traffic lights are out, treat every junction as a stop. Cuts should be short, so wait half an hour before calling about a fault.
+No cuts are planned. The supply should hold through the cold evenings, but with less spare capacity than usual, so keep a torch handy and a phone charged. If cuts return, the grid operator lists the areas and times on its Electricity Interruptions page, and we will update this.

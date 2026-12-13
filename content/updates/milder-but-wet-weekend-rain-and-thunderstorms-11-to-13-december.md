@@ -1,22 +1,25 @@
 ---
-title: "Milder, but a wet weekend ahead"
-summary: "The cold spell is easing and temperatures should be back to normal for December by the weekend, around 17 to 18 degrees. Rain and isolated thunderstorms are forecast on Friday and Saturday, and Sunday could bring more."
-status: developing
+title: "Yellow warning for thunderstorms on Sunday evening"
+summary: "The Department of Meteorology has issued a yellow warning for thunderstorms across Cyprus on Sunday 13 December, from 5pm until midnight."
+status: warning
 warning: false
 category: weather
 regions: [all]
 places: []
-who: "If you have outdoor plans, a Troodos trip or a Christmas market visit this weekend."
+who: "If you're driving, heading up to Troodos or planning an evening out on Sunday."
 published: "2026-12-10T17:50:00+02:00"
-updated: "2026-12-10T17:50:00+02:00"
-expires: "2026-12-14T09:00:00+02:00"
+updated: "2026-12-13T17:50:00+02:00"
+expires: "2026-12-14T00:30:00+02:00"
 sources:
-  - t: "Cyprus Mail: cold spell to come to an end (Department of Meteorology, via the Cyprus News Agency)"
-    u: "https://cyprus-mail.com/2026/12/09/cold-spell-to-come-to-an-end"
-    date: "2026-12-09"
-  - t: "Cyprus Inform: Cyprus weather for Wednesday 9 December, with the outlook to Saturday"
-    u: "https://www.kiprinform.com/en/news/cyprus-weather-2026-12-09/"
-    date: "2026-12-09"
+  - t: "Cyprus Inform: yellow warning for thunderstorms on Sunday 13 December (Department of Meteorology warning issued 12 December, 15:48, via MeteoAlarm)"
+    u: "https://www.kiprinform.com/en/news/cyprus-weather-warning-2026-12-13/"
+    date: "2026-12-12"
+  - t: "Cyprus Mail: dense fog limits visibility in Troodos (Cyprus Police)"
+    u: "https://cyprus-mail.com/2026/12/12/dense-fog-limits-visibility-in-troodos"
+    date: "2026-12-12"
+  - t: "Cyprus Inform: main roads clear on Saturday morning, but rain and roadworks may cause problems (Cyprus Police)"
+    u: "https://www.kiprinform.com/en/news/cyprus-police-main-roads-clear-on-saturday-morning-but-rain-and-roadworks-may-cause-problems/"
+    date: "2026-12-12"
 related:
   - t: "Weather across Cyprus"
     h: /weather
@@ -24,14 +27,16 @@ related:
     h: /indoor-fun
   - t: "Plan my day"
     h: /today
-caption: "The cold is easing 🌦️ Back to about 17 to 18 degrees by the weekend, but rain and isolated thunderstorms are forecast for Friday and Saturday, and Sunday could bring more. A good weekend for a museum or a long lunch."
+caption: "Yellow warning for thunderstorms on Sunday 13 December ⛈️ It covers the whole island from 5pm until midnight. Plan outdoor things for the daytime and take care on the roads in the evening."
 ---
-The cold air that brought snow to Troodos and frost inland this week is moving away. The Department of Meteorology told the Cyprus News Agency that temperatures will rise a little each day and be back to the usual for December by the weekend, around 17 to 18 degrees inland and on the coast.
+The Department of Meteorology issued a yellow warning on Saturday afternoon for thunderstorms on Sunday 13 December. It covers the whole island and runs from 5pm until midnight.
 
-The change brings rain. Forecasters expect significant rain and isolated thunderstorms on Friday 11 and Saturday 12 December. On Sunday 13 December another spell of unsettled weather could bring more rain and storms, and the Department said it may need to issue a warning. Snow or sleet is still possible on the highest mountains.
+A yellow warning means the weather could be a nuisance or briefly dangerous in places. Storms like these can bring short bursts of heavy rain, hail and lightning, and water can gather quickly on roads and in low streets.
 
-No warning has been issued yet.
+Saturday was already wet. Police said on Saturday morning that the main roads had no serious problems, but surfaces were slippery where rain had collected overnight, and dense fog cut visibility around Troodos Square.
+
+The warning has not given rainfall amounts. The Department can extend or upgrade it, so check again before you set out.
 
 ## What it means for you
 
-Plan outdoor walks and markets for Thursday, or keep a dry backup for Friday and Saturday. If you're driving up Troodos, expect wet, slippery roads. Before heading out on Sunday, check whether the Department of Meteorology has issued a yellow warning.
+Do Sunday's outings in daylight and aim to be home or indoors by late afternoon. If you're driving in the evening, slow down and keep well back from the car in front. Don't drive through flooded roads or fords, and stay off the beach and open high ground while there's lightning about.
