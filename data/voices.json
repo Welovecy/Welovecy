@@ -1,0 +1,7 @@
+{
+  "note": "Local voices: people who run a Cyprus group, page or channel and share We Love Cyprus with it. Each is approved by Dami. Their profile sends visitors to their group; their links carry their slug so visits can be counted. Records with sample:true are made up for previews and never show on the live site (src/lib/voices.ts, checked by a test). Never an email or a phone number here.",
+  "voices": [
+    { "slug": "east-coast-forum", "name": "East Coast Forum", "kind": "Facebook group", "area": "protaras", "district": "famagusta", "link": "https://www.facebook.com/groups/example", "about": "News, questions and photos from Paralimni, Protaras and Ayia Napa, run by people who live here.", "since": "2026-12-14", "sample": true },
+    { "slug": "paphos-life", "name": "Paphos Life", "kind": "Facebook page", "area": "paphos", "district": "paphos", "link": "https://www.facebook.com/example", "about": "Daily life in Paphos: what's open, what's on and where to go this weekend.", "since": "2026-12-14", "sample": true }
+  ]
+}

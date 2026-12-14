@@ -2535,6 +2535,22 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .eat-area{display:grid;gap:22px}
 .know .dfold>summary small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .know .dfold-in{padding-bottom:18px;display:grid;gap:12px}
+/* Local voices and their share kit (preview, 14 Dec) */
+.voices{display:grid;gap:20px}
+.vo-ava{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--fg);color:var(--bg);font-weight:800;font-size:18px}
+.vo-ava.is-big{width:76px;height:76px;font-size:32px}
+.vo-head{display:grid;gap:8px;justify-items:start;padding-top:8px}
+.vo-kind{margin:4px 0 0;color:var(--muted)}
+.vo-about{margin:0 0 6px;font-size:18px;line-height:1.5}
+.vo-join{cursor:default}
+.kit{display:grid;gap:18px}
+.kit-card{display:grid;gap:10px;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.kit-card h2{margin:0;font-size:22px;letter-spacing:-.4px}
+.kit-when{margin:0;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.kit-img{width:100%;height:auto;aspect-ratio:1200/630;border-radius:12px;background:var(--surface);display:block}
+.kit-text{margin:0;padding:12px 14px;border-radius:12px;background:var(--surface);font-size:15px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere;user-select:all}
+.kit-btns{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:44px}
+.kit-done{font-size:14px;color:#1E9E5A;font-weight:600}
 /* Local businesses: free owner-written profiles (/local) */
 .lb-dot{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--accent-soft);color:var(--accent)}
 .lb-rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;margin:0 -16px;scrollbar-width:none}
