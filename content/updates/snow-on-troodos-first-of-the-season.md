@@ -1,17 +1,20 @@
 ---
-title: "17 cm of snow on Troodos, ice on the roads and a colder Tuesday"
-summary: "Snow on the Troodos peaks reached 17 cm on Monday 7 December and police say ice has formed on the mountain roads. The road from Troodos Square up to Olympus is open only to four-wheel drives and cars with snow chains. Tuesday is the coldest day of the spell."
+title: "Colder midweek, with light snow on Troodos again"
+summary: "The week starts cloudy with showers and the odd thunderstorm. Tuesday and Wednesday stay mostly cloudy, with light snow forecast on Troodos and temperatures dropping below the usual for December. Thursday should be sunny."
 status: developing
 category: weather
-regions: [troodos]
+regions: [troodos, nicosia, limassol, paphos]
 places: [troodos-square]
-who: "If you're driving up to the mountains or staying in a hill village early this week."
+who: "If you're heading up to the mountains, or planning a day outdoors, this week."
 published: "2026-12-01T17:40:00+02:00"
-updated: "2026-12-07T17:40:00+02:00"
-expires: "2026-12-09T23:59:00+02:00"
+updated: "2026-12-14T07:40:00+02:00"
+expires: "2026-12-17T23:59:00+02:00"
 image: /img/explore/feature-snow.jpg
 alt: "Deep snow under the pine trees on Troodos, with a clear blue sky"
 sources:
+  - t: "Cyprus Mail: Rain and thunderstorms, skies clear on Thursday"
+    u: "https://cyprus-mail.com/2026/12/14/rain-and-thunderstorms-skies-clear-on-thursday"
+    date: "2026-12-14"
   - t: "Sigmalive: Cyprus cold snap brings snow to lower mountain areas (Department of Meteorology bulletin)"
     u: "https://en.sigmalive.com/cyprus-cold-snap-brings-snow-to-lower-mountain-areas/"
     date: "2026-12-07"
@@ -51,18 +54,22 @@ sources:
 related:
   - t: "Snow on Troodos: how to get there and what to bring"
     h: /guides/snow-on-troodos
-  - t: "Troodos Square: trails, buses and how to get there"
-    h: /places/troodos-square
   - t: "Weather across Cyprus"
     h: /weather
-caption: "17 cm of snow on the Troodos peaks and ice on the roads ❄️ Police say the road from Troodos Square up to Olympus is for four-wheel drives and cars with chains only. Platres and Karvounas to Troodos are open, but slippery. Going up? Take it slow."
+  - t: "Indoor fun for a wet day"
+    h: /indoor-fun
+caption: "Snow is back on the Troodos forecast ❄️ Light snow on Tuesday and Wednesday as it turns colder than usual for December, then sunshine on Thursday. Thursday looks like the day to drive up."
 ---
-Snow has been falling on Troodos since Friday. By Monday morning, 7 December, there was 17 cm on the highest peaks, according to the Department of Meteorology, and police said ice had formed in several places on the mountain roads. There was dense fog too around Evrychou, Karvounas and Pedoulas.
+Monday starts cloudy, with local showers and the odd thunderstorm. Highs reach about 18C on the coast and 16C inland, and only 6C on the highest peaks.
 
-The road from Troodos Square up to Olympus is open only to four-wheel-drive vehicles and cars fitted with snow chains. The roads from Platres and from Karvounas up to Troodos are open to all traffic, but slippery in places.
+On Monday night most of the showers fall in the west. It drops to about 10C on the coast and close to freezing on the mountains, where frost may form.
 
-Monday night drops to about -3°C on the peaks, with frost up high. Tuesday is a little colder again, with light snow in the mountains, and the north wind eases from midday. Temperatures start to rise slowly from Wednesday, though light mountain snow is still possible.
+Tuesday and Wednesday stay mostly cloudy, with isolated showers, a chance of thunderstorms and light snow on Troodos. Temperatures keep falling to Wednesday, ending up below the usual for the time of year.
+
+Thursday should bring sunshine and only a few clouds.
+
+No weather warning is in force for the week so far. We will add one here if the Department of Meteorology issues it.
 
 ## What it means for you
 
-In an ordinary hire car, you can still reach Troodos Square, but stop there: the Olympus road is not for you unless you have a four-wheel drive or chains. Expect ice early on Tuesday morning. Go in daylight, drive slowly with headlights on, leave plenty of distance, and check for new police notices before you set off.
+If you want to see snow, Thursday is the day to drive up: the roads will have had time to clear and the sky should be blue. Going up on Tuesday or Wednesday, set off in daylight, expect ice early and late, and check the police road updates first. Down on the coast, keep a jacket and an umbrella handy until Thursday.
