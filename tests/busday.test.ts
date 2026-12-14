@@ -9,11 +9,12 @@ import { DEFAULT_CHOICE, TOWNS, eligible, seasonOf, visit, readShare, shareQuery
 import type { StopTimes } from "@/lib/busTimes";
 import type { StopEntry } from "@/lib/here";
 import { km } from "@/lib/geo";
+import { timetableWednesday } from "./busDate";
 
 const pool = (await poolGET().json()) as PlanPlace[];
 const stops = (await stopsGET().json()) as StopEntry[];
 const ix = reachIndex();
-const DATE = "2026-12-09"; // a Wednesday inside the timetable
+const DATE = timetableWednesday();
 const season = { ...seasonOf(12), at: new Date(`${DATE}T07:00:00Z`) };
 
 function days(from: [number, number], mins: number): BusDay[] {

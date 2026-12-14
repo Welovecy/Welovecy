@@ -3,12 +3,15 @@ vi.mock("server-only", () => ({}));
 import { cardsFrom, runTool } from "@/lib/ask/tools";
 import { planPool } from "@/lib/plannerPool";
 import { DEFAULT_CHOICE, TOWNS, makePlan, readShare, seasonOf } from "@/lib/planner";
+import { timetableWednesday } from "./busDate";
+
+const WED = timetableWednesday();
 
 type Out = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
 const ctx = { base: null, here: null };
 
 describe("Aphrodite plans a day with the planner's own rules", () => {
-  beforeAll(() => { vi.useFakeTimers({ toFake: ["Date"] }); vi.setSystemTime(new Date("2026-12-09T08:00:00Z")); }); // Wednesday, 10:00 in Cyprus
+  beforeAll(() => { vi.useFakeTimers({ toFake: ["Date"] }); vi.setSystemTime(new Date(`${WED}T08:00:00Z`)); }); // Wednesday, 10:00 in Cyprus
   afterAll(() => { vi.useRealTimers(); });
 
   it("gives the same stops as the planner page for the same choices", async () => {
@@ -50,11 +53,11 @@ describe("Aphrodite plans a day with the planner's own rules", () => {
     expect(readShare(new URL(/\]\((https:[^)]+)\)/.exec(out.how_to_answer)![1]).search)!.c.bus).toBe(true);
   });
   it("after mid-afternoon a bus day is tomorrow's, and says so", async () => {
-    vi.setSystemTime(new Date("2026-12-09T15:30:00Z"));
+    vi.setSystemTime(new Date(`${WED}T15:30:00Z`));
     const out = (await runTool("day_plan", { place: "Paphos", by_bus: true }, ctx)) as Out;
     expect(out.day).toBe("tomorrow");
     expect(out.how_to_answer).toMatch(/tomorrow/);
-    vi.setSystemTime(new Date("2026-12-09T08:00:00Z"));
+    vi.setSystemTime(new Date(`${WED}T08:00:00Z`));
   });
   it("asks where they are staying when it cannot tell, and stays out of the north", async () => {
     expect(((await runTool("day_plan", { place: "" }, ctx)) as Out).error).toMatch(/staying/);
