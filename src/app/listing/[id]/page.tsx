@@ -10,7 +10,7 @@ import type { LL } from "@/lib/types";
 import { BusesNear } from "@/components/Buses";
 import { ogMeta } from "@/lib/og";
 import { cuisineLabel } from "@/lib/going";
-import { bizLead, bizSummary, bizTitle, poiSummary, poiTitle, quietBiz, quietPoi, QUIET, where } from "@/lib/seo";
+import { bizLead, bizSummary, bizTitle, poiSummary, poiTitle, quietBiz, quietPoi, QUIET, where, hoursSpec } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -171,6 +171,7 @@ function PoiView({ id }: { id: string }) {
     address: { "@type": "PostalAddress", ...(r.a ? { streetAddress: r.a } : {}), ...(r.tw ? { addressLocality: r.tw } : {}), addressCountry: "CY" },
     ...(r.ph && /^\d{8}$/.test(String(r.ph)) ? { telephone: `+357${r.ph}` } : {}),
     ...(isBeach && r.bf ? { award: "Blue Flag 2026" } : {}),
+    ...(r.k === "market" && hoursSpec(r.hrs) ? { openingHoursSpecification: hoursSpec(r.hrs) } : {}),
   };
   const sightish = ["sight", "family", "activity", "nature"].includes(r.k);
   const chips = (isBeach
