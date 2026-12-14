@@ -78,8 +78,12 @@ export function placeTitle(p: Place): string {
   return a && !p.name.includes(a) ? `${p.name}, ${a}` : p.name;
 }
 
-/** Single pharmacy, shop and clinic pages, and "what's around" lists: useful on the site, too alike for search. */
-export const quietPoi = (r: Poi) => ["pharmacy", "market", "health", "fuel", "carhire"].includes(r.k);
+/**
+ * Clinic, petrol station and car hire pages, and "what's around" lists: useful on the site, too alike for search.
+ * Supermarkets and pharmacies are NOT quiet (14 Dec 2026): Search Console showed single supermarket pages were our
+ * most-shown pages ("lidl lakatamia", 444 showings in 28 days at position 9) while we were asking Google to drop them.
+ */
+export const quietPoi = (r: Poi) => ["health", "fuel", "carhire"].includes(r.k);
 export const QUIET = { index: false, follow: true } as const;
 /**
  * Restaurant, café and bar pages with nothing beyond the register entry (no hours yet) stay out of Google's
