@@ -2535,6 +2535,31 @@ body:has(.cf2-dock) .tabbar,body:has(.cf2-dock) .aph-fab,body:has(.pv) .aph-fab{
 .eat-area{display:grid;gap:22px}
 .know .dfold>summary small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .know .dfold-in{padding-bottom:18px;display:grid;gap:12px}
+/* Three ways to use the guide (planning, here now, living here): the boot script sets html[data-mode] before paint, CSS shows that mode's line and buttons */
+.m-plan,.m-live{display:none!important}
+html[data-mode="plan"] .m-here,html[data-mode="live"] .m-here{display:none!important}
+html[data-mode="plan"] .hask-chips.m-plan,html[data-mode="live"] .hask-chips.m-live{display:grid!important}
+/* wide screens: three and three, so no button is left alone on a second row */
+@media (min-width:900px){.vhero-ask .hask-chips{display:grid;grid-template-columns:repeat(3,max-content);justify-content:center}.vhero-ask .hask-chips>*{justify-content:center}}
+html[data-mode="plan"] span.m-plan,html[data-mode="live"] span.m-live{display:inline!important}
+.hask-mode{position:relative;display:flex;justify-content:center;gap:2px;padding:3px;border-radius:18px;background:rgba(8,20,32,.38);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);justify-self:center;max-width:100%}
+.hask-mode button{position:relative;z-index:1;height:30px;padding:0 12px;border:0;border-radius:15px;background:transparent;color:rgba(255,255,255,.82);font:600 12.5px/1 var(--body);white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color var(--duration-fast) var(--ease-smooth-out),transform var(--duration-quick) var(--ease-smooth-out)}
+.hask-mode button:active{transform:scale(.96)}
+html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm-here,html[data-mode="live"] .hask-mode .mm-live,html:not([data-mode]) .hask-mode .mm-here{background:rgba(255,255,255,.94);color:#1D1D1F}
+/* once the pill is placed it carries the highlight, and slides to the next choice */
+.hask-pill{position:absolute;top:3px;left:0;height:30px;width:0;border-radius:15px;background:rgba(255,255,255,.94);box-shadow:0 1px 6px rgba(0,0,0,.18);opacity:0;transition:transform var(--duration-medium) var(--ease-smooth-out),width var(--duration-medium) var(--ease-smooth-out)}
+.hask-mode.is-pilled .hask-pill{opacity:1}
+.hask-mode.is-pilled button{background:transparent!important}
+/* after a tap (never on arrival) the new line and buttons settle in, one after the other */
+.hask-chips.is-swap>*{animation:mode-in var(--duration-medium) var(--ease-smooth-out) both}
+.hask-chips.is-swap>:nth-child(2){animation-delay:calc(var(--duration-micro)/2)}
+.hask-chips.is-swap>:nth-child(3){animation-delay:var(--duration-micro)}
+.hask-chips.is-swap>:nth-child(4){animation-delay:calc(var(--duration-micro)*1.5)}
+.hask-chips.is-swap>:nth-child(5){animation-delay:calc(var(--duration-micro)*2)}
+.hask-chips.is-swap>:nth-child(6){animation-delay:calc(var(--duration-micro)*2.5)}
+.hask-hi span.is-swap{animation:mode-in var(--duration-medium) var(--ease-smooth-out) both}
+@keyframes mode-in{from{opacity:0;transform:translateY(var(--distance-micro));filter:blur(var(--blur-small))}}
+@media (prefers-reduced-motion:reduce){.hask-mode button,.hask-pill{transition:none}.hask-chips.is-swap>*,.hask-hi span.is-swap{animation:none}}
 /* Local voices and their share kit (preview, 14 Dec) */
 .voices{display:grid;gap:20px}
 .vo-ava{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--fg);color:var(--bg);font-weight:800;font-size:18px}
