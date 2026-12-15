@@ -7,6 +7,7 @@ import { Orb, openAphrodite } from "./Ask";
 import { intentOf } from "@/lib/answers";
 import { hotelDoor, type DoorEntry } from "@/lib/hotelDoor";
 import { baseVerb, useBase } from "@/lib/store";
+import { MODES, readMode, setMode, type Mode } from "@/lib/mode";
 
 /** Real questions she answers well, shown one at a time in the empty box. */
 const EXAMPLES = [
@@ -30,6 +31,31 @@ const CHIPS: [string, string, boolean?][] = [
   ["Plan my day", "/today"],
 ];
 
+/** Planning from home: what the trip will be like, not what is happening this minute. */
+const CHIPS_PLAN: [string, string, boolean?][] = [
+  ["Find my hotel", "/around"],
+  ["Weather by month", "/weather"],
+  ["Airport to hotel", "/guides"],
+  ["Open this winter", "/winter"],
+  ["Where to stay", "/stay"],
+  ["Things to do", "/things"],
+];
+/** Living here: the daily things, first. */
+const CHIPS_LIVE: [string, string, boolean?][] = [
+  ["Cyprus this morning", "/morning"],
+  ["Next bus near me", "/buses", true],
+  ["Pharmacies tonight", "/search?q=Pharmacy%20tonight"],
+  ["Fuel this week", "/search?q=Fuel%20this%20week"],
+  ["Island Updates", "/updates"],
+  ["On this weekend", "/search?q=On%20this%20weekend"],
+];
+const SETS: [Mode, [string, string, boolean?][]][] = [["plan", CHIPS_PLAN], ["here", CHIPS], ["live", CHIPS_LIVE]];
+const HELLO: Record<Mode, string> = {
+  plan: "I'm Aphrodite, your local guide. Tell me your hotel and I'll show you what to expect.",
+  here: "I'm Aphrodite, your local guide. Ask me about beaches, buses, food or tonight's pharmacy.",
+  live: "I'm Aphrodite. Today's pharmacies, fuel, buses and island news, all in one place.",
+};
+
 const t = (name: string, data?: Record<string, string>) => { try { track(name, data); } catch {} };
 
 /** Aphrodite at the top of the homepage: who she is, a question box and six one-tap buttons: the two live boards first (a green dot marks them), then four questions. */
@@ -47,6 +73,9 @@ export function HomeAsk() {
 
   const router = useRouter();
   const base = useBase();
+  // the page arrives already showing the right set (the boot script in the layout); this only keeps the buttons' pressed state in step
+  const [mode, setM] = useState<Mode>("here");
+  useEffect(() => setM(readMode()), []);
   const ask = (text: string, how: string) => {
     const s = text.trim();
     // an everyday question we can answer ourselves (a bus, tonight's pharmacies, fuel, a flight) goes to its answer card
@@ -69,7 +98,7 @@ export function HomeAsk() {
 
   return (
     <div className="hask">
-      <p className="hask-hi"><Orb size={44} />{base ? <span>{baseVerb(base)} <b>{base.n}</b>. <Link className="hask-base" href={base.around} onClick={() => t("Home ask", { how: "base" })}>See what&apos;s around ›</Link></span> : <span>I&apos;m Aphrodite, your local guide. Ask me about beaches, buses, food or tonight&apos;s pharmacies.</span>}</p>
+      <p className="hask-hi"><Orb size={44} />{base ? <span>{baseVerb(base)} <b>{base.n}</b>. <Link className="hask-base" href={base.around} onClick={() => t("Home ask", { how: "base" })}>See what&apos;s around ›</Link></span> : MODES.map(({ k }) => <span key={k} className={`m-${k}`}>{HELLO[k]}</span>)}</p>
       <h1 className="vhero-title">Ask Cyprus anything.</h1>
       <form className="hask-box" onSubmit={submit} role="search" aria-label="Ask Aphrodite">
         <span className="hask-field">
@@ -93,10 +122,15 @@ export function HomeAsk() {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
         </button>
       </form>
-      <div className="hask-chips">
-        {CHIPS.map(([label, full, live]) => full.startsWith("/")
-          ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{live ? <i className="hask-live" aria-hidden /> : null}{label}</Link>
-          : <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
+      {SETS.map(([k, chips]) => (
+        <div key={k} className={`hask-chips m-${k}`}>
+          {chips.map(([label, full, live]) => full.startsWith("/")
+            ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{live ? <i className="hask-live" aria-hidden /> : null}{label}</Link>
+            : <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
+        </div>
+      ))}
+      <div className="hask-mode" role="group" aria-label="How you are using the guide">
+        {MODES.map(({ k, label }) => <button key={k} type="button" className={`mm-${k}`} aria-pressed={mode === k} onClick={() => { setMode(k); setM(k); t("Mode", { to: k, from: mode }); }}>{label}</button>)}
       </div>
     </div>
   );

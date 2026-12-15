@@ -1,4 +1,5 @@
 import { ogMeta } from "@/lib/og";
+import { MODE_BOOT } from "@/lib/mode";
 import { WarningBar } from "@/components/Updates";
 import { card, liveUpdates } from "@/lib/updates";
 import type { Metadata, Viewport } from "next";
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-GB" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: MODE_BOOT }} />
         <script dangerouslySetInnerHTML={{ __html: STALE_SCRIPT }} />
         <JsonLd data={{
           "@context": "https://schema.org",
