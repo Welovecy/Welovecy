@@ -117,5 +117,28 @@
   "seen": "Posting from the restaurant this winter (its Instagram, 29 November and 2 December).",
   "by": "Claude, @hardrockcafeayianapa posts of 29 Nov, 2 Dec and 5 Dec 2026",
   "sd": "2026-12-09"
+ },
+ "cy-00759": {
+  "page": "https://www.instagram.com/edems_yard/",
+  "hours": {
+   "mon": "closed",
+   "tue": "08:00-15:00",
+   "wed": "08:00-15:00",
+   "thu": "08:00-15:00",
+   "fri": "08:00-15:00",
+   "sat": "09:15-16:45",
+   "sun": "09:15-16:45"
+  },
+  "pause": {
+   "from": "2026-12-25",
+   "to": "2027-01-04",
+   "why": "holidays",
+   "days": "25 to 28 December and 1 to 4 January"
+  },
+  "seen": "its Instagram, read 15 December, checked by We Love Cyprus",
+  "phone": "+357 99 823845",
+  "walk_in": true,
+  "by": "Dami, screenshots of @edems_yard on 15 Dec 2026: bio hours, the Holiday Calendar post, the contact button and the awards post of 7 Dec",
+  "sd": "2026-12-15"
  }
 }

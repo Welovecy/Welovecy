@@ -1,23 +1,26 @@
 {
- "note": "Venue pages: a restaurant, cafe or bar told properly. Words are ours, from a visit by We Love Cyprus and details the owner gave us; dishes come from the venue's own menu. Never a price, never opening hours and never 'open' (hours live in the records, checked). An award needs who told us or a source. Free, not advertising: a page here is not a partner page.",
+ "note": "Venue pages: a restaurant, cafe or bar told properly. Words are ours, from a visit by We Love Cyprus and details the owner gave us; dishes come from the venue's own menu. Never a price, never opening hours and never 'open' (hours live in the records, checked). An award names who gave it. Free, not advertising: a page here is not a partner page.",
  "pages": {
   "cy-00759": {
    "kind": "Brunch café",
    "title": "Edem's Yard (Eden's Yard), brunch in Larnaca",
-   "desc": "Edem's Yard, also called Eden's Yard: brunch behind a grey door near Finikoudes beach in Larnaca. What it is like inside, what to order and how to find it.",
+   "desc": "Edem's Yard, also called Eden's Yard: the brunch yard behind a grey door near Finikoudes beach in Larnaca, and winner of Favourite Brunch at The People's Eating Awards 2026. What it is like inside, what to order and how to find it.",
    "line": "Brunch behind a grey door, about three minutes' walk from Finikoudes beach (estimate).",
    "find": "37 Evanthias Pieridou Street, Larnaca. Look for the tall grey doors.",
+   "know": "No reservations. Walk in, and on Sundays expect a queue at the door.",
+   "phone": "+357 99 823845",
    "story": [
     "You could walk straight past it. On Evanthias Pieridou Street, a pair of tall grey doors in a stone frame is the only sign of Edem's Yard. Push them open and the street disappears.",
-    "Inside is a room made for long brunches: a black and white checkered floor, chandeliers, green velvet curtains and plants in every corner. The plates match the room. Pancakes arrive under a pile of grilled bacon, and the French toast comes dusted with icing sugar.",
+    "Inside is a room made for long brunches: a black and white checkered floor, chandeliers, green velvet curtains and plants in every corner. The plates match the room. Pancakes arrive under a pile of grilled bacon, and the French toast comes dusted with icing sugar. In December 2026 it took home three trophies at The People's Eating Awards, Favourite Brunch among them.",
     "Edem is the Greek word for Eden, which is why you will hear people call it Eden's Yard. Both names lead to the same door."
    ],
    "awards": {
     "list": [
-     "Best brunch",
-     "Best creative space"
+     "Favourite Brunch",
+     "The People's Choice Award",
+     "Creators' Choice Award"
     ],
-    "by": "As told to us by the owner, December 2026"
+    "by": "The People's Eating Awards by Cyprus Eats, December 2026"
    },
    "now": {
     "label": "This Christmas",
@@ -55,7 +58,7 @@
      "d": "A baked New York bagel with marinara, Philadelphia and mozzarella"
     }
    ],
-   "from": "From our visit in December 2026, the venue's own menu and details from the owner. Menus change, so treat the dishes as examples.",
+   "from": "From our visit in December 2026, the venue's own menu and its Instagram. Menus change, so treat the dishes as examples.",
    "seen": "2026-12-15"
   }
  }

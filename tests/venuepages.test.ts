@@ -28,9 +28,9 @@ describe("venue pages", () => {
       expect(p.from.length).toBeGreaterThan(20);
     }
   });
-  it("say who told us about an award, and drop a seasonal line after its last day", () => {
+  it("name who gave an award, and drop a seasonal line after its last day", () => {
     for (const p of Object.values(pages)) {
-      if (p.awards) expect(p.awards.by).toMatch(/told to us by the owner|source/i);
+      if (p.awards) { expect(p.awards.by.length).toBeGreaterThan(12); expect(p.awards.by).not.toMatch(/owner/i); }
       if (p.now) { expect(nowLine(p, p.now.until)).toBeTruthy(); expect(nowLine(p, "2099-01-01")).toBeUndefined(); }
     }
   });

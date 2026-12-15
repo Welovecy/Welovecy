@@ -1204,6 +1204,24 @@
     "u": "https://www.toakroyiali.com/"
    },
    "sd": "2026-12-09"
+  },
+  "cy-00759": {
+   "w": "https://www.instagram.com/edems_yard/",
+   "wt": "instagram",
+   "by": "name",
+   "hrs": "Monday closed, Tuesday to Friday 08:00 to 15:00, Saturday to Sunday 09:15 to 16:45",
+   "label": "its Instagram, read 15 December, checked by We Love Cyprus",
+   "pause": {
+    "to": "2027-01-04",
+    "t": "Closed for the holidays on 25 to 28 December and 1 to 4 January. Otherwise closed Monday, Tuesday to Friday 08:00 to 15:00, Saturday and Sunday 09:15 to 16:45",
+    "label": "its Instagram holiday calendar, read 15 December"
+   },
+   "src": {
+    "t": "Edem's Yard: its own Instagram",
+    "u": "https://www.instagram.com/edems_yard/"
+   },
+   "sd": "2026-12-15",
+   "hand": "not in a research batch: written by hand from data/work/venues_local.json; keep when the importer runs"
   }
  }
 }

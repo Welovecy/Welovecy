@@ -87,7 +87,9 @@ export default async function ListingPage({ params }: P) {
   const src = bizSources(b);
   const base = stay && b.ll ? { id: b.i, n: b.n, ll: b.ll, href, around: `${href}/around`, area: b.d } : undefined;
   const photo = photoFor(`biz-${b.i}`);
-  const tel = b.p ? telOf(String(b.p).split(/[,/]/)[0]) : undefined;
+  // the register's number first; a venue page may carry the one the venue publishes itself
+  const ownPhone = b.p ?? venuePage(b.i)?.phone;
+  const tel = ownPhone ? telOf(String(ownPhone).split(/[,/]/)[0]) : undefined;
   const host = b.in ? getBusiness(b.in) : undefined;
   const inside = b.at ? getPoi(b.at) : undefined;
   const m = /^(\d)\*$/.exec(b.c ?? "");
