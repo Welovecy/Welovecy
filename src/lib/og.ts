@@ -1,3 +1,4 @@
+import { venuePage } from "./venuePages";
 import { POIS, getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
 import { getLocal, whatOf } from "./local";
 import { WALK_MAX_KM, driveMinutes, km, walkMinutes } from "./geo";
@@ -198,7 +199,7 @@ export function ogFor(path: string): OgCard {
       return { title: r.n, eyebrow: `${beach ? "Beach" : poiSub(r)}${r.tw ? ` · ${r.tw}` : ""}`, img: big(photoFor(beach ? `beach-${r.i}` : `poi-${r.i}`)?.u), tint: beach ? "#2E6E8E" : "#6B5A3E", ll: r.ll, chips };
     }
     const biz = getBusiness(b);
-    if (biz) return { title: biz.n, eyebrow: bizSub(biz), img: big(photoFor(`biz-${biz.i}`)?.u), tint: biz.g === "hotel" || biz.g === "apart" ? "#3F5E7A" : "#8A4B3C", ll: biz.ll, chips: [] };
+    if (biz) return { title: biz.n, eyebrow: venuePage(biz.i)?.kind ? `${venuePage(biz.i)!.kind} · ${biz.tw}` : bizSub(biz), img: big(photoFor(`biz-${biz.i}`)?.u), tint: biz.g === "hotel" || biz.g === "apart" ? "#3F5E7A" : "#8A4B3C", ll: biz.ll, chips: venuePage(biz.i)?.awards?.list ?? [] };
   }
   if (a === "destinations" && b) {
     const d = getDest(b);

@@ -37,6 +37,8 @@ import { ContribPhotos } from "@/components/ContribCredit";
 import { BeachNotes } from "@/components/BeachNotes";
 import { slidesFor } from "@/lib/contributors";
 import { morePhotos } from "@/lib/data";
+import { venuePage } from "@/lib/venuePages";
+import { VenueStory } from "@/components/VenueStory";
 import { beachFacts } from "@/components/BeachFacts";
 import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
@@ -56,7 +58,7 @@ function find(id: string) {
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { b, r } = find((await params).id);
-  if (b) return { title: fit(bizTitle(b)), description: bizSummary(b), alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)), ...(quietBiz(b) ? { robots: QUIET } : {}) };
+  if (b) return { title: venuePage(b.i)?.title ? { absolute: `${venuePage(b.i)!.title} · We Love Cyprus` } : fit(bizTitle(b)), description: venuePage(b.i)?.desc ?? bizSummary(b), alternates: { canonical: listingHref(b.i) }, openGraph: ogMeta(listingHref(b.i)), ...(quietBiz(b) ? { robots: QUIET } : {}) };
   if (r) return { title: fit(poiTitle(r)), description: poiSummary(r), alternates: { canonical: listingHref(r.i) }, openGraph: ogMeta(listingHref(r.i)), ...(quietPoi(r) ? { robots: QUIET } : {}) };
   return {};
 }
@@ -103,9 +105,9 @@ export default async function ListingPage({ params }: P) {
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={b.ll} tint={stay ? "#3F5E7A" : "#8A4B3C"} eyebrow={bizSub(b)} title={b.n} kind={stay ? "stay" : b.g === "night" ? "night" : "eat"} more={morePhotos(`biz-${b.i}`)} />
+      <DetailHero photo={photo} ll={b.ll} tint={stay ? "#3F5E7A" : "#8A4B3C"} eyebrow={venuePage(b.i)?.kind ? `${venuePage(b.i)!.kind} · ${b.tw}` : bizSub(b)} title={b.n} kind={stay ? "stay" : b.g === "night" ? "night" : "eat"} more={morePhotos(`biz-${b.i}`)} />
       <div className="wrap dwrap">
-        {!host ? <p className="dlead">{bizLead(b)}</p> : null}
+        {!host ? <p className="dlead">{venuePage(b.i)?.line ?? bizLead(b)}</p> : null}
         {host ? <p className="dlead">{b.fl ? `${b.fl} of ` : "Inside "}<Link href={listingHref(host.i)}>{host.n}</Link></p> : null}
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />
@@ -113,6 +115,7 @@ export default async function ListingPage({ params }: P) {
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
       </div>
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
+      {venuePage(b.i) ? <div className="wrap dwrap"><VenueStory p={venuePage(b.i)!} name={b.n} today={cyDate()} /></div> : null}
       <div className="wrap dwrap">
         {festiveFor(b.i) ? <FestiveRow id={b.i} built={cyDate()} /> : null}
         <InfoList rows={bizFacts(b).filter(([l]) => l !== "Type")} />
