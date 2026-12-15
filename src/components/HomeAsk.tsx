@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { useRouter } from "next/navigation";
@@ -73,9 +73,36 @@ export function HomeAsk() {
 
   const router = useRouter();
   const base = useBase();
-  // the page arrives already showing the right set (the boot script in the layout); this only keeps the buttons' pressed state in step
-  const [mode, setM] = useState<Mode>("here");
-  useEffect(() => setM(readMode()), []);
+  // The page arrives already showing the right set (the boot script in the layout). Here the white pill behind the
+  // chosen word is placed before the first paint, and after that it slides (transitions.dev "tabs sliding").
+  const [mode, setM] = useState<Mode | null>(null);
+  const [swap, setSwap] = useState(0);
+  const bar = useRef<HTMLDivElement>(null), pill = useRef<HTMLSpanElement>(null), placed = useRef(false);
+  const lay = typeof window === "undefined" ? useEffect : useLayoutEffect;
+  lay(() => setM(readMode()), []);
+  lay(() => {
+    const b = bar.current, el = pill.current;
+    if (!b || !el || !mode) return;
+    const place = (animate: boolean) => {
+      const on = b.querySelector<HTMLElement>(".on");
+      if (!on) return;
+      if (!animate) el.style.transition = "none";
+      el.style.width = `${on.offsetWidth}px`;
+      el.style.transform = `translateX(${on.offsetLeft}px)`;
+      if (!animate) { void el.offsetWidth; el.style.transition = ""; }
+      b.classList.add("is-pilled");
+    };
+    place(placed.current);
+    placed.current = true;
+    const onResize = () => place(false);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, [mode]);
+  const choose = (k: Mode) => {
+    if (k === mode) return;
+    setMode(k); setM(k); setSwap((n) => n + 1);
+    t("Mode", { to: k, from: mode ?? "here" });
+  };
   const ask = (text: string, how: string) => {
     const s = text.trim();
     // an everyday question we can answer ourselves (a bus, tonight's pharmacies, fuel, a flight) goes to its answer card
@@ -98,7 +125,7 @@ export function HomeAsk() {
 
   return (
     <div className="hask">
-      <p className="hask-hi"><Orb size={44} />{base ? <span>{baseVerb(base)} <b>{base.n}</b>. <Link className="hask-base" href={base.around} onClick={() => t("Home ask", { how: "base" })}>See what&apos;s around ›</Link></span> : MODES.map(({ k }) => <span key={k} className={`m-${k}`}>{HELLO[k]}</span>)}</p>
+      <p className="hask-hi"><Orb size={44} />{base ? <span>{baseVerb(base)} <b>{base.n}</b>. <Link className="hask-base" href={base.around} onClick={() => t("Home ask", { how: "base" })}>See what&apos;s around ›</Link></span> : MODES.map(({ k }) => <span key={`${k}${swap}`} className={`m-${k}${swap ? " is-swap" : ""}`}>{HELLO[k]}</span>)}</p>
       <h1 className="vhero-title">Ask Cyprus anything.</h1>
       <form className="hask-box" onSubmit={submit} role="search" aria-label="Ask Aphrodite">
         <span className="hask-field">
@@ -123,14 +150,15 @@ export function HomeAsk() {
         </button>
       </form>
       {SETS.map(([k, chips]) => (
-        <div key={k} className={`hask-chips m-${k}`}>
+        <div key={`${k}${swap}`} className={`hask-chips m-${k}${swap ? " is-swap" : ""}`}>
           {chips.map(([label, full, live]) => full.startsWith("/")
             ? <Link key={label} href={full} onClick={() => t("Home ask", { how: label })}>{live ? <i className="hask-live" aria-hidden /> : null}{label}</Link>
             : <button key={label} type="button" onClick={() => ask(full, label)}>{label}</button>)}
         </div>
       ))}
-      <div className="hask-mode" role="group" aria-label="How you are using the guide">
-        {MODES.map(({ k, label }) => <button key={k} type="button" className={`mm-${k}`} aria-pressed={mode === k} onClick={() => { setMode(k); setM(k); t("Mode", { to: k, from: mode }); }}>{label}</button>)}
+      <div className="hask-mode" role="group" aria-label="How you are using the guide" ref={bar}>
+        <span className="hask-pill" ref={pill} aria-hidden="true" />
+        {MODES.map(({ k, label }) => <button key={k} type="button" className={`mm-${k}${mode === k ? " on" : ""}`} aria-pressed={mode === k} onClick={() => choose(k)}>{label}</button>)}
       </div>
     </div>
   );
