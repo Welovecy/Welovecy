@@ -35,8 +35,10 @@ jobs:
           CITY: protaras
         run: |
           mkdir -p .geo/protaras/osm
+          for try in 1 2 3 4 5; do [ -s .geo/protaras/osm/region.osm.pbf ] && break; [ $try = 1 ] || sleep 25
           for u in https://download.geofabrik.de/europe/cyprus-latest.osm.pbf https://download.openstreetmap.fr/extracts/europe/cyprus-latest.osm.pbf https://download.bbbike.org/osm/extract/planet_33.99,34.95_34.13,35.07.osm.pbf; do
             echo "trying $u"; curl -fSL --retry 2 --connect-timeout 20 -o .geo/protaras/osm/region.osm.pbf "$u" && break || rm -f .geo/protaras/osm/region.osm.pbf
+          done
           done
           if [ ! -s .geo/protaras/osm/region.osm.pbf ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
