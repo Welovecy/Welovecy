@@ -7,6 +7,7 @@ import * as THREE from 'three';
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js'; import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'; import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import './wlc.css';
 import { addPaths } from './wlc_paths.ts';
+import { LAYERS } from './live/layers.ts';
 type Route = { r: number[]; st: number };
 type Near = Record<string, [string, number, number, Route?] | null>;
 type Thing = { i: string; n: string; x: number; z: number; t: string; k: string };
@@ -116,6 +117,11 @@ async function start() {
     place(); });
   let orbit = 0;
   vBtn('Look around', () => { stop(); if (walk) return; orbit = 360; rig.flyTo({ dist: Math.min(rig.pose.dist, 520), tilt: 38 }); });
+  // Living: the real hour's light (dusk, lit windows, street lamps) and illustrative vehicles. The practical map stays the default.
+  let living = false; const note = el('div', 'wl-live', 'Living view: real time of day. Vehicles are illustrative, not live traffic.'); note.hidden = true; root.append(note);
+  const lvBtn = vBtn('Living', () => { living = !living; lvBtn.classList.toggle('on', living); note.hidden = !living; lb.clock.setLight(living ? null : 10.5);
+    const tr = LAYERS.find((l: any) => l.id === 'traffic'); if (tr) { tr.on = living; try { (lb.app as any).layerChange(); } catch { /* layer menu not built */ } }
+    try { (window as any).va?.('event', { name: 'Map3d living', data: { on: living } }); } catch { /* no analytics here */ } });
   vBtn('Street', () => { stop(); if (walk) { walk.eye = !walk.eye; return; } rig.flyTo({ dist: 240, tilt: 24 }); }); vBtn('Above', () => { stop(); if (walk) { walk.eye = false; return; } rig.flyTo({ dist: Math.max(900, rig.pose.dist), tilt: 58 }); });
 
   let y0 = 0, dy = 0, drag = false, dragged = false, sel: Thing | null = null;
