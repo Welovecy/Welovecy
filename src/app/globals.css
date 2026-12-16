@@ -2630,3 +2630,11 @@ html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm
 .lb-add h2{margin:0;font-size:22px;letter-spacing:-.4px}
 .lb-add p{margin:0;color:var(--muted)}
 @media (min-width:900px){.mo{max-width:760px}.mo-wx{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* The door to the 3D scene (first release: Protaras Riviera) */
+.see3d{display:flex;align-items:center;gap:12px;min-height:64px;margin:14px 0 4px;padding:12px 14px;border-radius:var(--r-lg);color:#fff;text-decoration:none;background:linear-gradient(120deg,#0E2A3C,#0A64A6 70%,#1C8FA6);box-shadow:0 8px 22px rgba(10,60,100,.22);transition:transform var(--duration-quick) var(--ease-smooth-out)}
+.see3d:active{transform:scale(.985)}
+.see3d-ic{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.14)}
+.see3d-t{display:grid;min-width:0;flex:1}.see3d-t b{font-size:16px;letter-spacing:-.01em}.see3d-t small{font-size:12.5px;opacity:.86;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.see3d-new{flex:none;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.18);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){.see3d{transition:none}}

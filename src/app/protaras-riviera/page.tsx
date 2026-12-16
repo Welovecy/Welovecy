@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { See3d } from "@/components/See3d";
+import { MAP3D_COUNT, map3dHome } from "@/lib/map3d";
 import Link from "next/link";
 import { Crumbs } from "@/components/Bits";
 import { DetailHero } from "@/components/Detail";
@@ -71,6 +73,10 @@ export default function ProtarasRiviera() {
             <Link key={href} href={href} className="rv-tile"><KindIcon k={k} size={36} /><span><b>{t}</b><small>{d}</small></span></Link>
           ))}
         </div>
+      </section>
+
+      <section className="wrap rv-sec">
+        <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub={`Find your hotel and walk to the beach. ${MAP3D_COUNT} hotels so far, more regions coming.`} from="riviera" />
       </section>
 
       {winter.length ? (

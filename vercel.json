@@ -4,12 +4,34 @@
   "routes": [
     {
       "src": "/(wp-.*|wordpress.*|xmlrpc\\.php|phpmyadmin.*|cgi-bin/.*|vendor/.*|\\.env.*|\\.git/.*|\\.aws/.*|config\\.php|admin\\.php)",
-      "mitigate": { "action": "deny" }
+      "mitigate": {
+        "action": "deny"
+      }
     },
     {
       "src": "/(.*)",
-      "has": [{ "type": "header", "key": "user-agent", "value": ".*(GPTBot|CCBot|Bytespider|ClaudeBot|anthropic-ai|meta-externalagent|Amazonbot|Diffbot|ImagesiftBot|omgili|PetalBot|Timpibot|img2dataset).*" }],
-      "mitigate": { "action": "deny" }
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(GPTBot|CCBot|Bytespider|ClaudeBot|anthropic-ai|meta-externalagent|Amazonbot|Diffbot|ImagesiftBot|omgili|PetalBot|Timpibot|img2dataset).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "/3d/protaras/?",
+      "dest": "/3d/protaras/index.html"
+    },
+    {
+      "src": "/city/(.+)",
+      "headers": {
+        "Content-Encoding": "gzip",
+        "Cache-Control": "public, max-age=3600"
+      },
+      "dest": "/city/$1.gz"
     }
   ]
 }

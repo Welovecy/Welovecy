@@ -1,4 +1,6 @@
 import { areaShort } from "@/lib/seo";
+import { See3d } from "@/components/See3d";
+import { map3dHome } from "@/lib/map3d";
 import { fit } from "@/lib/fit";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
@@ -103,6 +105,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div className="wrap dwrap">
           <Crumbs items={[["Home", "/"], ["Destinations", "/destinations"], [d.name]]} />
           <p className="dlead">{profile.intro}</p>
+          {d.id === "protaras" ? <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub="Find your hotel and see what is around it" from="destination" /> : null}
           <a href="#s-weather" className="wx-link"><WeatherNow d={d.id} name={d.name} compact /></a>
           <LocalityChooser d={d} profile={profile} />
           <div className="actions">
