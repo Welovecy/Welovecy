@@ -78,6 +78,7 @@ jobs:
           git config user.name "We Love Cyprus data bot"
           git config user.email "welovecy@users.noreply.github.com"
           for f in map3d/*.png; do [ -f "$f" ] && npx --yes sharp-cli -i "$f" -o "${f%.png}.jpg" -f jpeg -q 82 >/dev/null 2>&1 && rm "$f"; done || true
+          rm -rf map3d/city && cp -r lb/web/public/city map3d/city || true
           git add -f map3d
           git commit -m "3D map preview results [skip ci]" || true
           git push origin HEAD:map3d || (git pull --rebase origin map3d && git push origin HEAD:map3d)
