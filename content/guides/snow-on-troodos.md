@@ -2,7 +2,7 @@
 title: "Snow on Troodos: how to get there and what to bring"
 description: "A snow day in the Troodos mountains: roads, buses, chains, the ski slopes, what to wear and where to start. Checked against the police, the Cyprus Ski Club and Visit Cyprus."
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-16
 topic: Winter
 image: guide-troodos-snow
 quick:
@@ -14,6 +14,8 @@ cta:
   text: Troodos Square, with today's buses
   href: /places/troodos-square
 sources:
+  - t: "Cyprus Mail: Troodos nature trails to close due to snow and landslides (Department of Forests, 15 December 2026)"
+    u: https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides
   - t: "Cyprus Ski Club: lifts, piste and road report, contacts"
     u: https://www.cyprusski.com
   - t: "Cyprus Mail: snow restricts access on Troodos roads (police, 28 January 2026)"
@@ -58,6 +60,8 @@ The **Cyprus Ski Club** runs four lifts on Mount Olympos: the Zeus chairlift, th
 - A dry change of socks, water and a flask.
 
 ## Where to start
+
+**Closed for now:** on 15 December 2026 the Department of Forests closed 15 Troodos trails, including Persephone and Atalanti, until further notice, because of erosion, landslides, snow and frost. [Full list of closed trails](/updates/troodos-nature-trails-closed-until-further-notice).
 
 Park at or near [Troodos Square](/places/troodos-square). The **Persephone trail** starts 150 m south of the square (3 km, about an hour each way) and is the easiest snow walk. The **Atalanti trail** is a 14 km loop for experienced walkers; in deep snow, keep to the first part and turn back in good time. Stay on marked paths and off the ski pistes.
 

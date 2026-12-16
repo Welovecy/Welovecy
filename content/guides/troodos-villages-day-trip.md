@@ -2,17 +2,19 @@
 title: Troodos villages day trip
 description: Mountain air, stone villages and a forest walk. How to plan a day in the Troodos, from Omodos to Kakopetria.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-16
 topic: Things to do
 image: place-kakopetria
 quick:
   - "Pick two or three villages: Omodos for its big square, Platres as the mountain base, Kakopetria for its old quarter and village museums."
-  - "Add a walk: the Artemis trail is a 7 km circular route, signed off the Troodos to Prodromos road."
+  - "Add a walk when the trails are open: on 15 December 2026 the Department of Forests closed 15 of them, including Artemis, until further notice."
   - "In winter, temperatures in the mountains often drop below freezing. Check the roads."
 cta:
   text: See everything in the Troodos
   href: /destinations/troodos
 sources:
+  - t: "Cyprus Mail: Troodos nature trails to close due to snow and landslides (Department of Forests, 15 December 2026)"
+    u: https://cyprus-mail.com/2026/12/15/troodos-nature-trails-to-close-due-to-snow-and-landslides
   - t: "Visit Cyprus: Troodos area map (2024)"
     u: https://www.visitcyprus.com/wp-content/uploads/2024/04/Troodos_area_map_2024.pdf
   - t: "Visit Cyprus: Troodos map"
@@ -47,6 +49,8 @@ On the north side of the mountains, the **mountain resort** of **Kakopetria** ha
 Our tip: give each village a purpose. A square and lunch in one, a church in another, a walk in the third.
 
 ## Add a walk
+
+**Closed for now:** on 15 December 2026 the Department of Forests closed 15 Troodos trails, including both walks below, until further notice, because of erosion, landslides, snow and frost. [Full list of closed trails](/updates/troodos-nature-trails-closed-until-further-notice).
 
 - **Artemis trail:** a **7 km circular** walk around the top of the mountains, about **2.5 to 3 hours**. Follow the **signs for the Artemis Trail off the Troodos to Prodromos road**.
 - **Towards Kakopetria:** a signed trail from Kannoures finishes at **Agios Nikolaos tis Stegis**, one of the painted churches, or carries on into **Kakopetria** village.
