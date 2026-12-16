@@ -1,10 +1,10 @@
 {
   "v": 1,
   "id": "protaras",
-  "name": "Protaras",
-  "title": "Protaras in 3D",
-  "region": "Protaras, Cyprus",
-  "description": "Find your hotel in Protaras and see what is around it: the beach, the bus stop, the pharmacy. By We Love Cyprus.",
+  "name": "Protaras Riviera",
+  "title": "Protaras Riviera in 3D",
+  "region": "Protaras Riviera, Cyprus",
+  "description": "Find your hotel on the Protaras Riviera and see what is around it: the beach, the bus stop, the pharmacy. A first release by We Love Cyprus.",
   "tz": "Asia/Nicosia",
   "center": {
     "lat": 35.0125,

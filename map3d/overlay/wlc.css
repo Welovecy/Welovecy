@@ -65,3 +65,14 @@
 .wl-view button.on{background:#0A64A6;color:#fff}
 .wl-live{position:absolute;left:12px;right:118px;top:max(122px,calc(env(safe-area-inset-top) + 122px));padding:8px 11px;border-radius:12px;background:rgba(16,22,30,.78);color:#fff;font:500 11.5px/1.35 var(--w-font);pointer-events:none;backdrop-filter:blur(8px)}
 .wl.typing .wl-live{display:none}
+
+.wl-title small{display:inline-block;margin-top:12px;padding:6px 12px;border-radius:999px;background:rgba(12,22,32,.46);font:500 11.5px var(--w-font);letter-spacing:.01em;backdrop-filter:blur(8px);text-shadow:none}
+/* loading screen: the coast draws itself, the sea moves, and a quiet line says this is a first release */
+.boot h1::before{content:"WE LOVE CYPRUS · FIRST RELEASE";display:block;margin-bottom:12px;font:600 11px var(--w-font);letter-spacing:.16em;opacity:.62}
+.boot svg .sea{animation:wl-sea 5s ease-in-out infinite alternate}
+.boot .wl-waves{position:relative;width:min(280px,62vw);height:30px;margin-top:22px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+.boot .wl-waves i{position:absolute;left:0;top:0;width:200%;height:10px;background-repeat:repeat-x;background-size:56px 10px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='10'%3E%3Cpath d='M0 5 Q14 0 28 5 T56 5' fill='none' stroke='%237fd3d6' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");animation:wl-wave 2.6s linear infinite}
+.boot .wl-waves i:nth-child(2){top:10px;opacity:.6;animation-duration:3.6s;animation-direction:reverse}.boot .wl-waves i:nth-child(3){top:20px;opacity:.32;animation-duration:4.8s}
+.boot .wl-early{margin-top:16px;max-width:31ch;font:500 12px/1.45 var(--w-font);color:rgba(242,238,229,.6)}
+@keyframes wl-wave{to{transform:translateX(-56px)}}@keyframes wl-sea{from{transform:translateY(0)}to{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.boot .wl-waves i,.boot svg .sea{animation:none}}
