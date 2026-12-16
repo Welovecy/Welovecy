@@ -1,4 +1,1 @@
-{
-  "osm": "https://download.geofabrik.de/REGION-latest.osm.pbf",
-  "gtfs": []
-}
+{ "osm": "https://download.geofabrik.de/europe/cyprus-latest.osm.pbf" }

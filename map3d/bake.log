@@ -2,10 +2,14 @@
 > living-boston@0.1.0 bake
 > sh tools/bake.sh
 
-cities/protaras/bake.json still has the placeholder in "osm": put the address of an .osm.pbf extract that covers the place there (download.geofabrik.de lists them)
+downloading https://download.geofabrik.de/europe/cyprus-latest.osm.pbf
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 764 ms: Couldn't connect to server
 
-real	0m0.856s
-user	0m1.135s
-sys	0m0.331s
+real	0m1.587s
+user	0m1.133s
+sys	0m0.346s
 4.0K	web/public/city
 0
