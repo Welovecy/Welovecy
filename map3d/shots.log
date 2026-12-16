@@ -1,10 +1,10 @@
-../map3d/wide_0.png {"fps":6,"tiles":57,"mb":4,"queue":0,"pending":0,"calls":50,"tris":155458,"scale":0.8}
-../map3d/wide_1.png {"fps":8,"tiles":68,"mb":5,"queue":0,"pending":0,"calls":90,"tris":200121,"scale":0.6000000000000001}
-../map3d/wide_2.png {"fps":10,"tiles":79,"mb":6,"queue":0,"pending":0,"calls":50,"tris":78403,"scale":0.55}
-../map3d/wide_3.png {"fps":17,"tiles":84,"mb":6,"queue":0,"pending":0,"calls":27,"tris":20150,"scale":0.55}
-../map3d/wide_4.png {"fps":12,"tiles":102,"mb":7,"queue":0,"pending":0,"calls":48,"tris":269764,"scale":0.55}
-../map3d/wide_5.png {"fps":13,"tiles":146,"mb":10,"queue":0,"pending":0,"calls":65,"tris":136813,"scale":0.55}
+../map3d/wide_0.png {"fps":4,"tiles":57,"mb":4,"queue":0,"pending":0,"calls":76,"tris":217050,"scale":0.8}
+../map3d/wide_1.png {"fps":5,"tiles":66,"mb":5,"queue":0,"pending":0,"calls":89,"tris":201494,"scale":0.7000000000000001}
+../map3d/wide_2.png {"fps":8,"tiles":77,"mb":6,"queue":0,"pending":0,"calls":47,"tris":66747,"scale":0.55}
+../map3d/wide_3.png {"fps":13,"tiles":81,"mb":6,"queue":0,"pending":0,"calls":49,"tris":77770,"scale":0.55}
+../map3d/wide_4.png {"fps":10,"tiles":99,"mb":7,"queue":0,"pending":0,"calls":69,"tris":327974,"scale":0.55}
+../map3d/wide_5.png {"fps":10,"tiles":145,"mb":10,"queue":0,"pending":0,"calls":87,"tris":194433,"scale":0.55}
 Failed to load resource: the server responded with a status of 404 (Not Found)
-../map3d/phone_0.png {"fps":23,"tiles":48,"mb":3,"queue":0,"pending":0,"calls":47,"tris":154225,"scale":0.9}
-../map3d/phone_1.png {"fps":27,"tiles":52,"mb":4,"queue":0,"pending":0,"calls":51,"tris":100919,"scale":0.8}
+../map3d/phone_0.png {"fps":18,"tiles":48,"mb":3,"queue":0,"pending":0,"calls":73,"tris":215817,"scale":0.9}
+../map3d/phone_1.png {"fps":23,"tiles":52,"mb":4,"queue":0,"pending":0,"calls":73,"tris":158519,"scale":0.7000000000000001}
 Failed to load resource: the server responded with a status of 404 (Not Found)
