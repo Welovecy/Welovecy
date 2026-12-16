@@ -6,6 +6,7 @@
 import * as THREE from 'three';
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js'; import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'; import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import './wlc.css';
+import { addPaths } from './wlc_paths.ts';
 type Near = Record<string, [string, number, number, { r: number[]; st: number }?] | null>;
 type Hotel = { i: string; n: string; x: number; z: number; k: string; tw: string; near: Near };
 type Spot = { i: string; n: string; x: number; z: number };
@@ -30,6 +31,9 @@ async function start() {
     for (const s of spots.values()) if (s.t === 'beach') L.push({ n: s.n, x: s.x, z: s.z, rank: 24, cls: 'water', lo: 0, hi: 5 });
     lb.labels.set(L); };
   add(); setTimeout(add, 4000);
+  addPaths(en).catch((e) => console.warn('wlc paths', e));
+  // a planning map opens in clear morning light whatever the hour; the real sun comes back with the sun view
+  if (lb.clock) lb.clock.lightOffset = 10.5;
 
   const root = el('div', 'wl'); document.body.append(root);
   const top = el('div', 'wl-top'), bar = el('div', 'wl-bar'); bar.innerHTML = HEART;
@@ -65,9 +69,20 @@ async function start() {
   en.onFrame.push((dt: number) => { if (idle && !rig.fly) { rig.pose.az += dt * 1.6; rig.goal.az = rig.pose.az; } place(); });
 
   let y0 = 0, dy = 0, drag = false, dragged = false;
+  // Walk it: the camera follows the mapped route low and close, from the door to the place
+  let walk: { r: number[]; len: number; t: number; T: number; cum: number[] } | null = null; const walkBar = el('button', 'wl-walk') as HTMLButtonElement; walkBar.type = 'button'; walkBar.hidden = true;
+  const stopWalk = (back = true) => { if (!walk) return; walk = null; walkBar.hidden = true; root.classList.remove('walking'); if (back) { root.classList.remove('sheet-min'); rig.flyTo({ dist: 620, tilt: 50 }); } };
+  walkBar.onclick = () => stopWalk();
+  const startWalk = (r: number[], name: string) => { const cum = [0]; for (let i = 2; i + 1 < r.length; i += 2) cum.push(cum[cum.length - 1] + Math.hypot(r[i] - r[i - 2], r[i + 1] - r[i - 1])); const len = cum[cum.length - 1]; if (len < 20) return;
+    walk = { r, len, t: 0, T: Math.min(40, Math.max(10, len / 14)), cum }; walkBar.textContent = `Walking to ${name} \u00b7 tap to stop`; walkBar.hidden = false; root.classList.add('sheet-min', 'walking'); rig.fly = null; rig.follow = null; };
+  let waz = 0;
+  en.onFrame.push((dt: number) => { if (!walk) return; walk.t += dt; const u = Math.min(1, walk.t / walk.T), s = u * walk.len; let i = 1; while (i < walk.cum.length - 1 && walk.cum[i] < s) i++;
+    const f = (s - walk.cum[i - 1]) / Math.max(0.01, walk.cum[i] - walk.cum[i - 1]), x0 = walk.r[2 * i - 2], z0 = walk.r[2 * i - 1], x1 = walk.r[2 * i], z1 = walk.r[2 * i + 1];
+    const want = (Math.atan2(x1 - x0, -(z1 - z0)) * 180) / Math.PI; let da = ((((want - waz) % 360) + 540) % 360) - 180; if (walk.t === dt) { waz = want; da = 0; } waz += da * Math.min(1, dt * 2.2);
+    const pose = { x: x0 + (x1 - x0) * f, z: z0 + (z1 - z0) * f, dist: 150, az: waz, tilt: 34 }; Object.assign(rig.pose, pose); Object.assign(rig.goal, pose); if (u >= 1) setTimeout(() => stopWalk(), 1200); });
   const show = (h: Hotel) => {
     stop(); input.value = h.n; sug.hidden = true; clear.hidden = false; input.blur(); root.classList.add('has-sel'); root.classList.remove('typing');
-    pins.replaceChildren(); live = []; clearRoutes(); root.classList.remove('sheet-min'); pin(h.n, h.x, h.z, '#0A64A6', true);
+    stopWalk(false); pins.replaceChildren(); live = []; clearRoutes(); root.classList.remove('sheet-min'); pin(h.n, h.x, h.z, '#0A64A6', true);
     const head = el('button', 'wl-head') as HTMLButtonElement; head.type = 'button'; head.setAttribute('aria-label', 'Show or hide details'); head.append(el('i', 'wl-grab'), el('div', 'wl-kind', h.k + (h.tw ? ' · ' + h.tw : '')), el('h2', '', h.n));
     sheet.replaceChildren(head); let mapped = 0;
     const rows = el('div', 'wl-rows'); let fx = h.x, fz = h.z, far = 140;
@@ -76,18 +91,19 @@ async function start() {
       const rt = nr[3]; const far1 = nr[2] >= 1000 ? `${(nr[2] / 1000).toFixed(1)} km` : `${Math.round(nr[2] / 10) * 10} m`;
       const mid = el('div'); mid.append(el('b', '', s.n), el('span', '', WORD[t] + (rt ? ` · ${far1} along paths${rt.st ? ' · steps' : ''}` : ' · estimate'))); b.append(el('i'), mid, el('em', '', walk ? `${nr[1]} min walk` : far1));
       if (rt && walk) { drawRoute(rt.r.length >= 8 ? rt.r.slice(2, -2) : rt.r, COL[t]); mapped++; } /* the line starts and ends on the path itself, never across a building to its centre */
-      b.onclick = () => rig.flyTo({ x: (h.x + s.x) / 2, z: (h.z + s.z) / 2, dist: Math.max(380, Math.hypot(s.x - h.x, s.z - h.z) * 2.4) });
+      b.onclick = () => { const rr = nr[3]?.r; if (rr && rr.length >= 8 && nr[1] <= 20) startWalk(rr.slice(2, -2), s.n); else rig.flyTo({ x: (h.x + s.x) / 2, z: (h.z + s.z) / 2, dist: Math.max(380, Math.hypot(s.x - h.x, s.z - h.z) * 2.4) }); };
       rows.append(b); if (walk) { pin(s.n, s.x, s.z, COL[t]); far = Math.max(far, Math.hypot(s.x - h.x, s.z - h.z)); } }
     const btns = el('div', 'wl-btns'); const a = el('a', 'wl-btn p', 'Open hotel page') as HTMLAnchorElement; a.href = `${SITE}/listing/${h.i}?utm_source=3d&utm_medium=map&utm_campaign=protaras-3d`; a.target = '_blank'; a.rel = 'noopener';
     const a2 = el('a', 'wl-btn', 'Everything around') as HTMLAnchorElement; a2.href = `${SITE}/listing/${h.i}/around?utm_source=3d&utm_medium=map&utm_campaign=protaras-3d`; a2.target = '_blank'; a2.rel = 'noopener'; btns.append(a, a2);
-    sheet.append(rows, btns, el('p', 'wl-note', mapped ? 'Routes follow paths on OpenStreetMap at an easy pace. Check steps and crossings on the day. Building heights are estimates.' : 'Walking times are estimates from distance, not a mapped route. Building heights are estimates.'));
+    sheet.append(rows, btns, el('p', 'wl-note', mapped ? 'Tap a place to walk the route. Routes follow paths on OpenStreetMap at an easy pace. Check steps and crossings on the day. Building heights are estimates.' : 'Walking times are estimates from distance, not a mapped route. Building heights are estimates.'));
     head.onclick = () => { if (!dragged) root.classList.toggle('sheet-min'); };
     // the sheet covers the lower part of a phone, so aim a little toward the camera and the hotel sits in the clear upper half
     const dist = Math.min(1500, Math.max(520, far * 2.8)), cp = rig.cam.position, dx = cp.x - rig.pose.x, dz = cp.z - rig.pose.z, dl = Math.hypot(dx, dz) || 1, k = innerWidth < 700 ? dist * 0.13 : 0;
     rig.flyTo({ x: fx + (dx / dl) * k, z: fz + (dz / dl) * k, dist, tilt: 50 });
     try { history.replaceState(null, '', '?h=' + encodeURIComponent(h.i)); } catch { /* a link is a convenience */ }
   };
-  const reset = () => { input.value = ''; clear.hidden = true; sug.hidden = true; root.classList.remove('has-sel', 'typing', 'sheet-min'); pins.replaceChildren(); live = []; clearRoutes(); try { history.replaceState(null, '', location.pathname); } catch { /* same */ } };
+  const reset = () => { stopWalk(false); input.value = ''; clear.hidden = true; sug.hidden = true; root.classList.remove('has-sel', 'typing', 'sheet-min'); pins.replaceChildren(); live = []; clearRoutes(); try { history.replaceState(null, '', location.pathname); } catch { /* same */ } };
+  root.append(walkBar);
   clear.onclick = () => { reset(); input.focus(); };
   // swipe the card down to see the whole map, up (or tap its name) to bring it back; a tap on the map hides or shows it too
   sheet.addEventListener('pointerdown', (e) => { y0 = e.clientY; dy = 0; drag = true; dragged = false; });
@@ -97,7 +113,7 @@ async function start() {
   sheet.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, true);
   let tx = 0, ty = 0; const stage = document.getElementById('stage')!;
   stage.addEventListener('pointerdown', (e) => { tx = e.clientX; ty = e.clientY; });
-  stage.addEventListener('pointerup', (e) => { if (root.classList.contains('has-sel') && Math.hypot(e.clientX - tx, e.clientY - ty) < 6) root.classList.toggle('sheet-min'); });
+  stage.addEventListener('pointerup', (e) => { if (walk) return; if (root.classList.contains('has-sel') && Math.hypot(e.clientX - tx, e.clientY - ty) < 6) root.classList.toggle('sheet-min'); });
   input.addEventListener('focus', stop);
   input.addEventListener('input', () => { const q = fold(input.value.trim()); clear.hidden = !input.value; root.classList.toggle('typing', q.length > 0); sug.replaceChildren(); if (q.length < 2) { sug.hidden = true; return; }
     const m = hotels.filter((h) => fold(h.n).includes(q)).sort((a, b) => fold(a.n).indexOf(q) - fold(b.n).indexOf(q) || a.n.localeCompare(b.n)).slice(0, 7);

@@ -50,3 +50,6 @@
 @keyframes wlp{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.25);opacity:0}}
 @media (prefers-reduced-motion:reduce){.wl-pin.me::before{animation:none}.wl-sheet,.wl-title{transition:none}}
 .boot{background:radial-gradient(90% 70% at 50% 62%,#12384a 0,#0E1A26 60%)!important}.boot h1{font-family:"Inter Tight",var(--w-font)!important;font-weight:800!important;letter-spacing:-.03em!important}.boot p{font-family:var(--w-font)!important}.boot svg{stroke:#E8850C!important}
+
+.wl-walk{all:unset;box-sizing:border-box;position:absolute;left:50%;transform:translateX(-50%);bottom:max(98px,calc(env(safe-area-inset-bottom) + 98px));pointer-events:auto;cursor:pointer;padding:12px 18px;border-radius:24px;background:rgba(14,26,38,.86);color:#fff;font:600 14.5px var(--w-font);white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.wl.walking .wl-pin span{display:none}
