@@ -1,26 +1,10 @@
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-page.evaluate: TypeError: Cannot read properties of undefined (reading 'e')
-    at eval (eval at evaluate (:370:30), <anonymous>:1:40)
-    at UtilityScript.evaluate (<anonymous>:372:16)
-    at UtilityScript.<anonymous> (<anonymous>:1:44)
-    at /home/runner/work/Welovecy/Welovecy/lb/tools/dev/shot.mjs:10:11 {
-  log: []
-}
-
-Node.js v22.23.5
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-page.evaluate: TypeError: Cannot read properties of undefined (reading 'e')
-    at eval (eval at evaluate (:370:30), <anonymous>:1:40)
-    at UtilityScript.evaluate (<anonymous>:372:16)
-    at UtilityScript.<anonymous> (<anonymous>:1:44)
-    at /home/runner/work/Welovecy/Welovecy/lb/tools/dev/shot.mjs:10:11 {
-  log: []
-}
-
-Node.js v22.23.5
+../map3d/wide_0.png {"fps":5,"tiles":66,"mb":4,"queue":0,"pending":0,"calls":51,"tris":154380,"scale":0.8}
+../map3d/wide_1.png {"fps":7,"tiles":74,"mb":5,"queue":0,"pending":0,"calls":66,"tris":140474,"scale":0.7000000000000001}
+../map3d/wide_2.png {"fps":10,"tiles":80,"mb":6,"queue":0,"pending":0,"calls":50,"tris":71841,"scale":0.55}
+../map3d/wide_3.png {"fps":16,"tiles":84,"mb":6,"queue":0,"pending":0,"calls":26,"tris":16550,"scale":0.55}
+../map3d/wide_4.png {"fps":13,"tiles":101,"mb":7,"queue":0,"pending":0,"calls":47,"tris":257524,"scale":0.55}
+../map3d/wide_5.png {"fps":15,"tiles":144,"mb":9,"queue":0,"pending":0,"calls":62,"tris":123273,"scale":0.55}
+Failed to load resource: the server responded with a status of 404 (Not Found)
+../map3d/phone_0.png {"fps":26,"tiles":56,"mb":3,"queue":0,"pending":0,"calls":46,"tris":150625,"scale":0.9}
+../map3d/phone_1.png {"fps":30,"tiles":61,"mb":4,"queue":0,"pending":0,"calls":51,"tris":102311,"scale":0.8}
+Failed to load resource: the server responded with a status of 404 (Not Found)
