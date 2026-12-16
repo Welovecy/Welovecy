@@ -35,11 +35,12 @@ async function start() {
   addPaths(en).catch((e) => console.warn('wlc paths', e));
 
   // names on the map: hotels and beaches first, places to eat only when close; one name per spot
-  const names = () => { const L = [...(lb.labels.list ?? [])].filter((p: any) => !p.wl), seen = new Set(hotels.map((h) => fold(h.n)));
+  let base0: any[] | null = null;
+  const names = (hide: Set<string> = new Set()) => { base0 = base0 ?? [...(lb.labels.list ?? [])]; const L = base0.filter((p: any) => !p.wl), seen = new Set(hotels.map((h) => fold(h.n)));
     const keep = L.filter((p: any) => !seen.has(fold(String(p.n))) || p.cls === 'city' || p.cls === 'town' || p.cls === 'hood');
-    for (const o of all) { if (o.t === 'hotel') keep.push({ n: o.n, x: o.x, z: o.z, rank: 30, cls: 'mark', lo: 0, hi: 1.4, pad: 24, wl: 1 }); else if (o.t === 'beach') keep.push({ n: o.n, x: o.x, z: o.z, rank: 22, cls: 'water', lo: 0, hi: 5, wl: 1 }); else if (o.t === 'food') keep.push({ n: o.n, x: o.x, z: o.z, rank: 60, cls: 'st', lo: 0, hi: 0.42, pad: 10, wl: 1 }); }
+    for (const o of all) { if (hide.has(o.i)) continue; if (o.t === 'hotel') keep.push({ n: o.n, x: o.x, z: o.z, rank: 30, cls: 'mark', lo: 0, hi: 1.4, pad: 24, wl: 1 }); else if (o.t === 'beach') keep.push({ n: o.n, x: o.x, z: o.z, rank: 22, cls: 'water', lo: 0, hi: 5, wl: 1 }); else if (o.t === 'food') keep.push({ n: o.n, x: o.x, z: o.z, rank: 60, cls: 'st', lo: 0, hi: 0.42, pad: 10, wl: 1 }); }
     lb.labels.set(keep); };
-  names(); setTimeout(names, 4000);
+  names(); setTimeout(() => { base0 = null; names(); }, 4000);
 
   const root = el('div', 'wl'); document.body.append(root);
   const top = el('div', 'wl-top'), bar = el('div', 'wl-bar'); bar.innerHTML = HEART;
@@ -64,15 +65,17 @@ async function start() {
   const light = (fp: number[] | null) => { for (const o of [...glow.children]) { glow.remove(o); (o as any).geometry?.dispose?.(); } if (!fp) return;
     const P: number[] = [], C: number[] = [], I: number[] = [], top = 38, c = new THREE.Color('#2F8FE0'); let cx = 0, cz = 0; const n = fp.length / 2; for (let i = 0; i < fp.length; i += 2) { cx += fp[i] / n; cz += fp[i + 1] / n; }
     // the wall of light stands a little outside the building's own walls, so it is seen and not hidden in them
-    for (let i = 0; i + 1 < fp.length; i += 2) { const ox = fp[i] - cx, oz = fp[i + 1] - cz, ol = Math.hypot(ox, oz) || 1, x = fp[i] + (ox / ol) * 2.5, z = fp[i + 1] + (oz / ol) * 2.5, y = H(x, z) + 0.3; P.push(x, y, z, x, y + top, z); C.push(c.r, c.g, c.b, 0.62, c.r, c.g, c.b, 0); if (i) { const b = P.length / 3 - 4; I.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); } }
+    for (let i = 0; i + 1 < fp.length; i += 2) { const ox = fp[i] - cx, oz = fp[i + 1] - cz, ol = Math.hypot(ox, oz) || 1, x = fp[i] + (ox / ol) * 2.5, z = fp[i + 1] + (oz / ol) * 2.5, y = H(x, z) + 0.3; P.push(x, y, z, x, y + top, z); C.push(c.r, c.g, c.b, 0.95, c.r, c.g, c.b, 0); if (i) { const b = P.length / 3 - 4; I.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); } }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 4)); g.setIndex(I);
-    glowM = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending }); const m = new THREE.Mesh(g, glowM); m.renderOrder = 40; m.frustumCulled = false; glow.add(m); };
+    glowM = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending }); const m = new THREE.Mesh(g, glowM); m.renderOrder = 40; m.frustumCulled = false; glow.add(m);
+    const ring: number[][] = []; for (let i = 0; i + 1 < fp.length; i += 2) { const ox = fp[i] - cx, oz = fp[i + 1] - cz, ol = Math.hypot(ox, oz) || 1; ring.push([fp[i] + (ox / ol) * 2.5, fp[i + 1] + (oz / ol) * 2.5]); }
+    const foot = ribbon(dense(ring.flat(), 6), 1.1, '#0A64A6', 0.8), edge = ribbon(dense(ring.flat(), 6), 1.7, '#ffffff', 0.74); edge.renderOrder = 8; foot.renderOrder = 9; glow.add(edge, foot); };
 
   // routes: a ribbon on the ground when close, a line that stays readable from far away
   const far = new THREE.Group(), near = new THREE.Group(); en.scene.add(far, near); let routes: { t: string; r: number[]; far: THREE.Object3D[]; near: THREE.Object3D[] }[] = [], chosen = '';
-  const dense = (r: number[], step: number) => { const o: number[][] = []; for (let i = 0; i + 3 < r.length; i += 2) { const k = Math.max(1, Math.ceil(Math.hypot(r[i + 2] - r[i], r[i + 3] - r[i + 1]) / step)); for (let j = i ? 1 : 0; j <= k; j++) o.push([r[i] + ((r[i + 2] - r[i]) * j) / k, r[i + 1] + ((r[i + 3] - r[i + 1]) * j) / k]); } return o; };
-  const ribbon = (pts: number[][], w: number, col: string, lift: number) => { const P: number[] = [], I: number[] = []; for (let i = 0; i < pts.length; i++) { const a = pts[Math.max(0, i - 1)], c = pts[Math.min(pts.length - 1, i + 1)]; let nx = -(c[1] - a[1]), nz = c[0] - a[0]; const nl = Math.hypot(nx, nz) || 1; nx = (nx / nl) * w; nz = (nz / nl) * w; const [x, z] = pts[i], y = H(x, z) + lift, b = P.length / 3; P.push(x + nx, y, z + nz, x - nx, y, z - nz); if (i) I.push(b - 2, b - 1, b, b - 1, b + 1, b); }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: new THREE.Color(col), transparent: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -6, polygonOffsetUnits: -6 })); m.frustumCulled = false; return m; };
+  function dense(r: number[], step: number) { const o: number[][] = []; for (let i = 0; i + 3 < r.length; i += 2) { const k = Math.max(1, Math.ceil(Math.hypot(r[i + 2] - r[i], r[i + 3] - r[i + 1]) / step)); for (let j = i ? 1 : 0; j <= k; j++) o.push([r[i] + ((r[i + 2] - r[i]) * j) / k, r[i + 1] + ((r[i + 3] - r[i + 1]) * j) / k]); } return o; }
+  function ribbon(pts: number[][], w: number, col: string, lift: number) { const P: number[] = [], I: number[] = []; for (let i = 0; i < pts.length; i++) { const a = pts[Math.max(0, i - 1)], c = pts[Math.min(pts.length - 1, i + 1)]; let nx = -(c[1] - a[1]), nz = c[0] - a[0]; const nl = Math.hypot(nx, nz) || 1; nx = (nx / nl) * w; nz = (nz / nl) * w; const [x, z] = pts[i], y = H(x, z) + lift, b = P.length / 3; P.push(x + nx, y, z + nz, x - nx, y, z - nz); if (i) I.push(b - 2, b - 1, b, b - 1, b + 1, b); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: new THREE.Color(col), transparent: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -6, polygonOffsetUnits: -6 })); m.frustumCulled = false; return m; }
   const clearRoutes = () => { for (const g of [far, near]) for (const o of [...g.children]) { g.remove(o); (o as any).geometry?.dispose?.(); (o as any).material?.dispose?.(); } routes = []; chosen = ''; };
   const addRoute = (t: string, r: number[]) => { const pts = dense(r, 8), P: number[] = []; for (let i = 0; i + 1 < pts.length; i++) for (const q of [pts[i], pts[i + 1]]) P.push(q[0], H(q[0], q[1]) + 2.2, q[1]);
     const geo = new LineSegmentsGeometry().setPositions(P), F: THREE.Object3D[] = [], N: THREE.Object3D[] = [];
@@ -83,6 +86,7 @@ async function start() {
   // a slow turn until the visitor touches anything
   let idle = true; const stop = () => { idle = false; };
   for (const t of ['pointerdown', 'wheel', 'keydown', 'touchstart']) addEventListener(t, stop, { passive: true, capture: true });
+  document.getElementById('stage')!.addEventListener('pointerdown', () => { orbit = 0; });
 
   // Walk it: the camera follows the mapped route from the door to the place, low and close, with how far is left
   let walk: { r: number[]; len: number; t: number; T: number; cum: number[]; name: string; eye: boolean } | null = null, waz = 0;
@@ -92,13 +96,16 @@ async function start() {
     walk = { r, len, t: 0, T: Math.min(46, Math.max(12, len / 12)), cum, name, eye: false }; choose(t); nav.hidden = false; root.classList.add('sheet-min', 'walking'); rig.fly = null; rig.follow = null; };
   en.onFrame.push((dt: number) => {
     if (idle && !rig.fly && !walk) { rig.pose.az += dt * 1.6; rig.goal.az = rig.pose.az; }
-    const close = rig.pose.dist < 420; far.visible = !close; near.visible = close; if (glowM) glowM.opacity = 0.78 + 0.22 * Math.sin(performance.now() / 700);
+    if (orbit > 0 && !rig.fly && !walk) { const st = Math.min(orbit, dt * 14); orbit -= st; rig.pose.az += st; rig.goal.az = rig.pose.az; }
+    const close = rig.pose.dist < 420; far.visible = !close; near.visible = close; if (glowM) glowM.opacity = (0.78 + 0.22 * Math.sin(performance.now() / 700)) * Math.min(1, Math.max(0.12, (rig.pose.dist - 160) / 520));
     if (walk) { walk.t += dt; const u = Math.min(1, walk.t / walk.T), s = u * walk.len; let i = 1; while (i < walk.cum.length - 1 && walk.cum[i] < s) i++;
       const f = (s - walk.cum[i - 1]) / Math.max(0.01, walk.cum[i] - walk.cum[i - 1]), x0 = walk.r[2 * i - 2], z0 = walk.r[2 * i - 1], x1 = walk.r[2 * i], z1 = walk.r[2 * i + 1];
       const want = (Math.atan2(x1 - x0, -(z1 - z0)) * 180) / Math.PI; let da = ((((want - waz) % 360) + 540) % 360) - 180; if (walk.t === dt) { waz = want; da = 0; } waz += da * Math.min(1, dt * 1.8);
-      const pose = { x: x0 + (x1 - x0) * f, z: z0 + (z1 - z0) * f, dist: walk.eye ? 34 : 150, az: waz, tilt: walk.eye ? 13 : 34 }; Object.assign(rig.pose, pose); Object.assign(rig.goal, pose);
+      const pose = { x: x0 + (x1 - x0) * f, z: z0 + (z1 - z0) * f, dist: walk.eye ? 24 : 150, az: waz, tilt: walk.eye ? 10 : 34 }; Object.assign(rig.pose, pose); Object.assign(rig.goal, pose);
       const left = walk.len * (1 - u); navT.textContent = u >= 1 ? `You are at ${walk.name}` : walk.name; navS.textContent = u >= 1 ? 'Tap Stop to look around' : `${metres(left)} to go · about ${Math.max(1, Math.round(left / 80))} min on foot`; navBar.style.width = `${(u * 100).toFixed(1)}%`; }
     place(); });
+  let orbit = 0;
+  vBtn('Look around', () => { stop(); if (walk) return; orbit = 360; rig.flyTo({ dist: Math.min(rig.pose.dist, 520), tilt: 38 }); });
   vBtn('Street', () => { stop(); if (walk) { walk.eye = !walk.eye; return; } rig.flyTo({ dist: 240, tilt: 24 }); }); vBtn('Above', () => { stop(); if (walk) { walk.eye = false; return; } rig.flyTo({ dist: Math.max(900, rig.pose.dist), tilt: 58 }); });
 
   let y0 = 0, dy = 0, drag = false, dragged = false, sel: Thing | null = null;
@@ -115,10 +122,10 @@ async function start() {
       rows.append(b); if (walkable) { pin(s.n, s.x, s.z, COL[t]); reach = Math.max(reach, Math.hypot(s.x - h.x, s.z - h.z)); if (line) { addRoute(t, line); mapped++; } } }
     const btns = el('div', 'wl-btns'); btns.append(link('wl-btn p', 'Open hotel page', page(h)), link('wl-btn', 'Everything around', `${SITE}/listing/${h.i}/around${TAG}`));
     sheet.append(rows, btns, el('p', 'wl-note', (mapped ? 'Tap a place to walk the route. Routes follow paths on OpenStreetMap at an easy pace: check steps and crossings on the day. ' : 'Walking times are estimates from distance. ') + (h.fp ? '' : 'This building is not outlined on the map yet. ') + 'Building heights are estimates.'));
-    choose(''); frame(h.x, h.z, Math.min(1500, Math.max(520, reach * 2.8))); };
+    names(new Set([h.i, ...Object.values(h.near).filter((n) => n && n[1] <= 20).map((n) => n![0])])); choose(''); frame(h.x, h.z, Math.min(1500, Math.max(520, reach * 2.8))); };
   const showThing = (o: Thing) => { if (o.t === 'hotel') return show(o as Hotel); open(o); pin(o.n, o.x, o.z, COL[o.t] ?? COL.food, true); sheet.replaceChildren(head(o, o.k));
     const btns = el('div', 'wl-btns one'); btns.append(link('wl-btn p', o.t === 'stop' ? 'Bus times at this stop' : 'Open its page', page(o))); sheet.append(btns, el('p', 'wl-note', o.t === 'food' ? 'From the official register of licensed venues. We do not hold its opening hours here: check before you go.' : 'From the We Love Cyprus guide.')); frame(o.x, o.z, 420); };
-  const reset = () => { stopWalk(false); sel = null; input.value = ''; clear.hidden = true; sug.hidden = true; root.classList.remove('has-sel', 'typing', 'sheet-min'); pins.replaceChildren(); live = []; clearRoutes(); light(null); try { history.replaceState(null, '', location.pathname); } catch { /* same */ } };
+  const reset = () => { stopWalk(false); sel = null; input.value = ''; clear.hidden = true; sug.hidden = true; root.classList.remove('has-sel', 'typing', 'sheet-min'); pins.replaceChildren(); live = []; clearRoutes(); light(null); names(); try { history.replaceState(null, '', location.pathname); } catch { /* same */ } };
   clear.onclick = () => { reset(); input.focus(); };
 
   // swipe the card down to see the whole map, up (or tap its name) to bring it back

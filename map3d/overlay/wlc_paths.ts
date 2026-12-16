@@ -16,6 +16,7 @@ function texture(kind: string) {
   if (kind === 'plank') { g.fillStyle = 'rgba(60,40,20,.34)'; for (let y = 0; y < 64; y += 8) g.fillRect(0, y, 64, 1.4); g.fillStyle = 'rgba(60,40,20,.10)'; g.fillRect(20, 0, 1, 64); g.fillRect(45, 0, 1, 64); }
   if (kind === 'pave') { g.strokeStyle = 'rgba(70,60,50,.26)'; g.lineWidth = 1.2; for (let i = 0; i <= 64; i += 16) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 64); g.moveTo(0, i); g.lineTo(64, i); g.stroke(); } }
   if (kind === 'stripe') { g.fillStyle = '#4A4A4D'; g.fillRect(0, 0, 64, 64); g.fillStyle = '#F4F2EC'; g.fillRect(0, 6, 64, 20); g.fillRect(0, 38, 64, 20); }
+  if (kind === 'zebra') { g.clearRect(0, 0, 64, 64); g.fillStyle = '#F6F4EE'; g.fillRect(0, 8, 64, 30); }
   if (kind === 'tread') { g.fillStyle = 'rgba(40,36,30,.42)'; for (let y = 0; y < 64; y += 16) g.fillRect(0, y, 64, 3); }
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
 }
@@ -43,6 +44,18 @@ export async function addPaths(en: any) {
     geo.setAttribute('position', new THREE.Float32BufferAttribute(b.P, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(b.U, 2)); geo.setIndex(b.I);
     const base = new THREE.Color(look.c), m = new THREE.MeshBasicMaterial({ color: base.clone(), map: look.tex ? texture(look.tex) : null, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 });
     mats.push({ m, base, lit: lit === '1' }); const mesh = new THREE.Mesh(geo, m); mesh.renderOrder = 3; mesh.frustumCulled = false; group.add(mesh); }
+  // pavements where one is mapped on that side of the road, and striped crossings where one is mapped as marked
+  try { const rr = await fetch('/city/roads.json'); if (rr.ok) { const rd = (await rr.json()) as { pavements: number[][]; crossings: [number, number, number, number][] };
+    const P: number[] = [], U: number[] = [], I: number[] = [];
+    for (const line of rd.pavements) { const pts: number[][] = []; for (let i = 0; i + 3 < line.length; i += 2) { const k = Math.max(1, Math.ceil(Math.hypot(line[i + 2] - line[i], line[i + 3] - line[i + 1]) / 10)); for (let j = i ? 1 : 0; j <= k; j++) pts.push([line[i] + ((line[i + 2] - line[i]) * j) / k, line[i + 1] + ((line[i + 3] - line[i + 1]) * j) / k]); }
+      let along = 0; for (let i = 0; i < pts.length; i++) { const a = pts[Math.max(0, i - 1)], c = pts[Math.min(pts.length - 1, i + 1)]; let nx = -(c[1] - a[1]), nz = c[0] - a[0]; const nl = Math.hypot(nx, nz) || 1; nx = (nx / nl) * 0.95; nz = (nz / nl) * 0.95; if (i) along += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+        const [x, z] = pts[i], y = H(x, z) + 0.44, b = P.length / 3; P.push(x + nx, y, z + nz, x - nx, y, z - nz); U.push(0, along / 2.4, 0.8, along / 2.4); if (i) I.push(b - 2, b - 1, b, b - 1, b + 1, b); } }
+    if (P.length) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.setIndex(I); const base = new THREE.Color('#D8D2C6'), m = new THREE.MeshBasicMaterial({ color: base.clone(), map: texture('pave'), side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }); mats.push({ m, base, lit: false }); const mesh = new THREE.Mesh(g, m); mesh.renderOrder = 4; mesh.frustumCulled = false; group.add(mesh); }
+    const ZP: number[] = [], ZU: number[] = [], ZI: number[] = [];
+    for (const [x, z, a, half] of rd.crossings) { const dx = Math.sin(a) * 1.6, dz = Math.cos(a) * 1.6, cx = Math.cos(a) * half, cz = -Math.sin(a) * half, y = H(x, z) + 0.5, b = ZP.length / 3;
+      ZP.push(x - dx - cx, y, z - dz - cz, x + dx - cx, y, z + dz - cz, x - dx + cx, y, z - dz + cz, x + dx + cx, y, z + dz + cz); const n = Math.max(2, Math.round(half)); ZU.push(0, 0, 1, 0, 0, n, 1, n); ZI.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); }
+    if (ZP.length) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(ZP, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(ZU, 2)); g.setIndex(ZI); const base = new THREE.Color('#FFFFFF'), m = new THREE.MeshBasicMaterial({ color: base.clone(), map: texture('zebra'), transparent: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -5, polygonOffsetUnits: -5 }); mats.push({ m, base, lit: true }); const mesh = new THREE.Mesh(g, m); mesh.renderOrder = 5; mesh.frustumCulled = false; group.add(mesh); }
+  } } catch { /* the roads file is optional */ }
   // what stands beside the paths, as simple true-to-size shapes
   const things: Record<string, { g: THREE.BufferGeometry; c: string; up: number }> = { bench: { g: new THREE.BoxGeometry(1.7, 0.45, 0.5), c: '#8A6A44', up: 0.45 }, shower: { g: new THREE.CylinderGeometry(0.07, 0.07, 2.2, 6), c: '#B9C2C8', up: 1.3 },
     toilets: { g: new THREE.BoxGeometry(3, 2.6, 2.4), c: '#E4DFD4', up: 1.5 }, drinking_water: { g: new THREE.CylinderGeometry(0.16, 0.2, 1, 8), c: '#6F8FA3', up: 0.7 } };

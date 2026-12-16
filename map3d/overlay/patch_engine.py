@@ -33,5 +33,25 @@ def layers(s):
     a = "{ id: 'traffic', name: 'Ambient traffic', group: 'Moving', on: true,"
     if a not in s: assert "on: false, icon: 'car', color: '#8d8a86'" in s, "layers.ts: traffic layer moved"; return s
     return s.replace(a, "{ id: 'traffic', name: 'Ambient traffic', group: 'Moving', on: false,")  # simulated cars could be mistaken for live traffic
-edit("web/src/main.ts", main_ts); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
+def bounce(s):
+    if "CYPRUS bounce" in s: return s
+    a = "  vec3 c=lit(alb,N,vW,ao);"
+    assert a in s, "buildings.ts: lighting line moved"
+    # pale ground under strong sun throws light back into the shade: walls facing away from the sun are not grey here
+    return s.replace(a, "  /* CYPRUS bounce */ if(st!=5&&st!=6&&st!=8) ao=mix(ao,1.,.35);\n" + a + "\n  if(st!=5&&st!=6&&st!=8) c+=alb*vec3(.17,.15,.12)*(1.-clamp(up,0.,1.))*clamp(1.-uLamps,0.,1.);")
+def markings(s):
+    a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
+    if a not in s: assert "CYPRUS lines" in s, "ground.ts: road markings moved"; return s
+    s = s.replace(a, "/* CYPRUS lines: centre lines are white here, not yellow */ vec3 wl=vec3(.93,.91,.86), yl=vec3(.93,.91,.86);")
+    b = "  vec3 alb=uPal[m]; vec3 N=terrainN(vW.xz,2.1); float rough=noise(vW.xz*.011)*.6+noise(vW.xz*.0017)*.4; vec3 emit=vec3(0.); float road=0.;"
+    assert b in s, "ground.ts: albedo line moved"
+    # illustrative texture only: open ground and sand are not one flat colour, and this plain has patches of red earth
+    return s.replace(b, b + "\n  if(m==0||m==7||m==10||m==11||m==17){ float mo=noise(vW.xz*.06)*.5+noise(vW.xz*.009+7.)*.5; alb*=.87+.26*mo; if(m==0) alb=mix(alb,vec3(.70,.50,.34),smoothstep(.55,.92,noise(vW.xz*.0035+11.))*.32); if(m==7) alb*=.97+.06*noise(vW.xz*.9); }")
+def facades(s):
+    if "CYPRUS facade" in s: return s
+    a = "      if(st!=5&&px<.45&&lod>.5) alb*=1.-.18*smoothstep(wf*.5+.06,wf*.5,abs(fr.x))*smoothstep(wfh*.5+.02,wfh*.5+.10,-(fr.y-.04)+.02)*(1.-win);"
+    assert a in s, "buildings.ts: window shading moved"
+    # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
+    return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
+edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
 print("engine patched")
