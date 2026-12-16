@@ -2,7 +2,7 @@
 title: Paphos Airport to Paphos and Coral Bay
 description: Two airport buses, one change for Coral Bay, and a taxi rank outside the door. Here's which to take.
 date: 2026-11-23
-updated: 2026-12-11
+updated: 2026-12-16
 topic: Getting around
 image: place-paphos-castle
 quick:
@@ -59,6 +59,8 @@ Bus 613 goes through Timi, Achelia and Geroskipou to **Karavella station**, in t
 There's no direct bus from the airport to Coral Bay. Take **612** to Tombs of the Kings station, then **615**, which runs along Tombs of the Kings Avenue and the Chloraka to Kissonerga coast road to **Coral Bay**.
 
 The 615 is frequent: every 10 to 15 minutes during the day, and every 20 minutes on summer evenings (every 30 minutes from December to March), with the last bus leaving Tombs of the Kings at around midnight or later in summer. Allow an hour or more for the whole trip.
+
+**Landing late in winter?** From December to March the last 615 leaves Tombs of the Kings at around midnight. The 01:00 airport bus gets you to Tombs of the Kings, but the last 615 towards Coral Bay has already left, and the 23:40 is too tight to rely on. For Coral Bay after the 22:20 airport bus, book a taxi.
 
 ## Tickets
 
