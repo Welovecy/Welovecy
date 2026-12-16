@@ -17,15 +17,15 @@ dtm10f saved: (1200, 1400) min/max m: -2.3 173.4
 [   0.2] bridges 30 0
 [   0.3] overture buildings 16870 osm buildings 3916 areas 1
 [   0.4] 0 / 352 {}
-[   6.4] done {'bv': 240488, 'mv': 209589, 'trees': 38863, 'lamps': 1488, 'gbase': 278074, 'gover': 506193, 'fover': 28061, 'lv': 35013} {'g': 80, 'f': 10, 'b': 77, 'm': 77, 'l': 10, 't': 73}
+[   6.3] done {'bv': 240488, 'mv': 209589, 'trees': 38863, 'lamps': 1488, 'gbase': 278074, 'gover': 506193, 'fover': 28061, 'lv': 35013} {'g': 80, 'f': 10, 'b': 77, 'm': 77, 'l': 10, 't': 73}
 560 480 0.6216183035714286
 shapes baked: 0 rail routes, 0 bus routes
 converted 327 of 327
-city version d045482463
+city version b46498fe0c
 protaras baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
 
-real	0m22.900s
-user	0m47.621s
-sys	0m2.271s
+real	0m20.078s
+user	0m48.838s
+sys	0m2.117s
 4.5M	web/public/city
 335

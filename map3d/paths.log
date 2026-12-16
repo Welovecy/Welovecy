@@ -1,2 +1,2 @@
 {'walk:unknown': 963, 'walk:earth': 180, 'bench': 169, 'walk:paving': 86, 'walk:concrete': 75, 'crossing:unknown': 56, 'steps:unknown': 53, 'walk:wood': 43, 'shower': 40, 'walk:gravel': 29, 'cycle:unknown': 29, 'drinking_water': 27, 'toilets': 25, 'cycle:asphalt': 21, 'steps:paving': 12, 'steps:wood': 11, 'walk:asphalt': 11, 'steps:concrete': 10, 'walk:sand': 8, 'crossing:paving': 7, 'crossing:asphalt': 6, 'cycle:paving': 5, 'steps:gravel': 4, 'steps:earth': 3, 'cycle:concrete': 2} ways 1614 points 261
-{'pavement sides': 97} striped crossings 147 of 162 mapped as marked
+{'pavement sides': 97, 'wall': 51, 'fence': 30, 'hedge': 9, 'retaining_wall': 2} striped crossings 147 of 162 mapped as marked
