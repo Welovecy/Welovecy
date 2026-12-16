@@ -32,10 +32,10 @@ jobs:
           ls -la o2w | tee -a map3d/o2w.log
           run() { ( time xvfb-run -a -s "-screen 0 1700x1000x24" java -Xmx5g -cp "o2w/*:o2w/lib/*" org.osm2world.console.OSM2World "$@" ) 2>&1 | tail -25 | tee -a map3d/o2w.log; }
           run --help | head -60 || true
-          run -i strip.osm -o map3d/o2w_above.png --resolution 1600,900 --pview.pos 35.0070+34.0600+320 --pview.lookAt 35.0128+34.0590+0 || true
-          run -i strip.osm -o map3d/o2w_street.png --resolution 1600,900 --pview.pos 35.0122+34.0575+12 --pview.lookAt 35.0128+34.0592+2 || true
+          run -i strip.osm -o map3d/o2w_above.png --resolution 1600,900 --pview.pos 35.0070,34.0600,320 --pview.lookAt 35.0128,34.0590,0 || true
+          run -i strip.osm -o map3d/o2w_street.png --resolution 1600,900 --pview.pos 35.0122,34.0575,12 --pview.lookAt 35.0128,34.0592,2 || true
           run -i strip.osm -o strip.glb || true
-          ls -la strip.glb map3d/o2w_*.png 2>&1 | tee -a map3d/o2w.log
+          gzip -9 -k strip.glb; ls -la strip.glb strip.glb.gz map3d/o2w_*.png 2>&1 | tee -a map3d/o2w.log
       - name: Save results
         if: always()
         run: |
