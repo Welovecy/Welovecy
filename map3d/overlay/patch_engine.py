@@ -87,6 +87,16 @@ def fallback(s):
     # a phone that cannot run the scene is sent back to the guide: the hotel's own 'what's around' page when it came for a hotel
     s = s.replace(a, "h('span', {})").replace(c, "  document.body.append(f);")
     return s.replace(b, "location.reload(); } }, 'Try it anyway') : null, h('a', { class: 'go', style: 'margin-left:8px', href: (() => { const id = new URLSearchParams(location.search).get('h'); return id ? '/listing/' + encodeURIComponent(id) + '/around' : '/protaras-riviera'; })() }, 'Open the guide instead')));")
+def entry(s):
+    if "wlc-3d" in s: return s
+    a = "</div>\n<noscript>"
+    assert a in s and "<style>" in s, "index.html: loading screen moved"
+    # one product, not two: the browser cross-fades from the site page into this one (same-origin view transition), the loading
+    # screen wears a still of this very scene at the camera's starting point (day or dusk by the Cyprus clock), so the real scene
+    # fades in over its own picture, and a hotel's name is on the screen from the first frame (handed over by the door on the site)
+    s = s.replace("<style>", "<style>@view-transition{navigation:auto}", 1)
+    js = "<script>(function(){try{var b=document.querySelector('.boot'),h=+new Date().toLocaleString('en-GB',{timeZone:'Asia/Nicosia',hour:'numeric',hour12:false});b.style.backgroundImage='linear-gradient(rgba(12,20,28,.30),rgba(12,20,28,.74)),url(/3d/protaras/'+(h>=7&&h<16?'day':'dusk')+'.jpg)';var s=JSON.parse(sessionStorage.getItem('wlc-3d')||'null'),id=new URLSearchParams(location.search).get('h');if(s&&s.n&&id&&s.id===id)b.querySelector('h1').textContent=s.n;}catch(e){}})();</script>"
+    return s.replace(a, "</div>\n" + js + "\n<noscript>", 1)
 def markings(s):
     a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
     if a not in s: assert "CYPRUS lines" in s, "ground.ts: road markings moved"; return s
@@ -101,5 +111,5 @@ def facades(s):
     assert a in s, "buildings.ts: window shading moved"
     # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
     return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
-edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/src/engine/water.ts", water)
+edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/water.ts", water)
 print("engine patched")

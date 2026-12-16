@@ -44,8 +44,13 @@ async function start() {
     lb.labels.set(keep); };
   names(); setTimeout(() => { base0 = null; names(); }, 4000);
 
-  const root = el('div', 'wl'); document.body.append(root);
+  const root = el('div', 'wl pre'); document.body.append(root);
+  // the controls arrive once the scene is showing, not on top of the loading screen
+  { const t0 = performance.now(), iv = setInterval(() => { const b = document.querySelector('.boot'); if (!b || b.classList.contains('out') || performance.now() - t0 > 20000) { clearInterval(iv); setTimeout(() => root.classList.remove('pre'), 500); } }, 120); }
   const top = el('div', 'wl-top'), bar = el('div', 'wl-bar'); bar.innerHTML = HEART;
+  // the heart is the way home: back to the page you came from (the browser restores its place), or to the Riviera page
+  { const back = el('button', 'wl-back') as HTMLButtonElement; back.type = 'button'; back.setAttribute('aria-label', 'Back to We Love Cyprus'); back.append(bar.firstElementChild!); bar.prepend(back);
+    back.addEventListener('click', () => { let same = false; try { same = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch { /* no referrer */ } if (same && history.length > 1) history.back(); else location.href = '/protaras-riviera'; }); }
   const input = el('input') as HTMLInputElement; input.type = 'search'; input.placeholder = 'Find your hotel'; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Find your hotel, a beach or a place to eat');
   const clear = el('button', 'wl-x', '×') as HTMLButtonElement; clear.type = 'button'; clear.setAttribute('aria-label', 'Clear'); clear.hidden = true;
   const sug = el('ul', 'wl-sug'); sug.hidden = true; bar.append(input, clear); top.append(bar, sug);
@@ -167,7 +172,10 @@ async function start() {
     for (const o of m) { const li = el('li'), b = el('button') as HTMLButtonElement; b.type = 'button'; b.append(el('span', '', o.n), el('small', '', o.k)); b.onclick = () => showThing(o); li.append(b); sug.append(li); }
     sug.hidden = false; });
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') (sug.querySelector('button:not([disabled])') as HTMLButtonElement | null)?.click(); });
-  const want = new URLSearchParams(location.search).get('h'), first = want && things.get(want); if (first) setTimeout(() => showThing(first), 600);
+  let want = new URLSearchParams(location.search).get('h');
+  // no hotel in the link: open on the hotel this phone already chose on the site, if the scene holds it (read on the phone, sent nowhere)
+  if (!want) try { const b = JSON.parse(localStorage.getItem('wlc-base-v2') || 'null'); if (b && b.id && things.get(b.id)) want = b.id; } catch { /* nothing saved */ }
+  const first = want && things.get(want); if (first) setTimeout(() => showThing(first), 600);
   (window as any).wlc = { hotels, things, show, showThing, reset, startWalk };
 }
 const wait = setInterval(() => { const lb = (window as any).lb; if (lb?.fallback) clearInterval(wait); else if (lb?.e?.city?.meta && lb.labels) { clearInterval(wait); start().catch((e) => console.warn('wlc layer', e)); } }, 200);

@@ -76,3 +76,12 @@
 .boot .wl-early{margin-top:16px;max-width:31ch;font:500 12px/1.45 var(--w-font);color:rgba(242,238,229,.6)}
 @keyframes wl-wave{to{transform:translateX(-56px)}}@keyframes wl-sea{from{transform:translateY(0)}to{transform:translateY(3px)}}
 @media (prefers-reduced-motion:reduce){.boot .wl-waves i,.boot svg .sea{animation:none}}
+
+/* arrival: controls fade in after the scene shows, one after the other */
+.wl>*{transition:opacity .6s ease}.wl>.wl-view{transition-delay:.15s}.wl>.wl-title{transition-delay:.3s}.wl>.wl-live{transition-delay:.45s}
+.wl.pre>*{opacity:0;pointer-events:none!important}
+.wl-back{display:grid;place-items:center;flex:none;width:34px;height:34px;margin-left:-4px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
+.wl-back:active{background:rgba(10,100,166,.1)}
+.boot{background-color:#0f1a23;background-size:cover;background-position:center}
+.boot h1{font:700 clamp(30px,8vw,44px)/1.05 var(--w-font);letter-spacing:-.02em;text-wrap:balance;max-width:14ch;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){.wl>*{transition:none}}
