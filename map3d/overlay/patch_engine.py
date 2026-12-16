@@ -39,6 +39,25 @@ def bounce(s):
     assert a in s, "buildings.ts: lighting line moved"
     # pale ground under strong sun throws light back into the shade: walls facing away from the sun are not grey here
     return s.replace(a, "  /* CYPRUS bounce */ if(st!=5&&st!=6&&st!=8) ao=mix(ao,1.,.35);\n" + a + "\n  if(st!=5&&st!=6&&st!=8) c+=alb*vec3(.17,.15,.12)*(1.-clamp(up,0.,1.))*clamp(1.-uLamps,0.,1.);")
+def kerbs(s):
+    if "CYPRUS kerb" in s: return s
+    a = "    alb*=.94+.1*noise(vW.xz*.021);"
+    assert a in s, "ground.ts: road shading moved"
+    # close-range detail, drawn by how large a pixel is on the ground, so it costs nothing from afar: asphalt grain, and a pale kerb stone
+    # along the true edge of every carriageway (the edge is surveyed; the stone itself is illustrative)
+    return s.replace(a, a + "\n    /* CYPRUS kerb */ { float near=smoothstep(.5,.08,px); alb*=1.-.10*near*(noise(vW.xz*2.3)-.5)-.06*near*(noise(vW.xz*9.)-.5); if(m>=29&&m<=32){ float k=band(abs(d),hw-.14,.13,aa)*smoothstep(1.1,.25,px); alb=mix(alb,vec3(.80,.78,.73),k*.9); alb*=1.-.22*band(abs(d),hw-.36,.08,aa)*smoothstep(.6,.15,px); } }")
+def trees(s):
+    if "CYPRUS crown" in s: return s
+    a = "  float ao=mix(.42,1.,smoothstep(.05,.85,vY));"
+    assert a in s, "trees.ts: shading moved"
+    b = "  if(con){ float t=clamp((p.y-.12)/.88,0.,1.); p.xz*=mix(1.25,.18,t)*.62; rad*=.85; H*=1.08; }"
+    assert b in s, "trees.ts: conifer shape moved"
+    # illustrative: the dark 'conifer' share of trees becomes the slim Mediterranean cypress instead of a northern fir;
+    # crowns get clumps of leaf and shade, a ragged leafy outline up close, and a brown trunk
+    s = s.replace(b, "  if(con){ float t=clamp((p.y-.12)/.88,0.,1.); p.xz*=mix(.78,.16,t*t)*.40; rad*=.85; H*=1.45; }")
+    s = s.replace("fragmentShader: FRAG, alphaToCoverage: true });", "fragmentShader: FRAG, alphaToCoverage: true, side: THREE.DoubleSide });")
+    assert "side: THREE.DoubleSide" in s, "trees.ts: material line moved"
+    return s.replace(a, "  /* CYPRUS crown */ float tpx=length(dFdx(vW)); bool trunk=vLp.y<.27&&length(vLp.xz)<.13;\n  if(!trunk){ float lf=sin(vLp.x*47.+vR*50.)*sin(vLp.y*53.+vLp.z*43.)+.7*sin(vLp.z*97.+vLp.x*31.)*sin(vLp.y*89.+vR*9.)+.4*sin(vLp.x*171.+vLp.y*140.)*sin(vLp.z*163.); if(tpx<.22&&lf>mix(1.2,.62,smoothstep(.22,.04,tpx))) discard; g*=.80+.30*sin(vLp.x*9.+vR*30.)*sin(vLp.y*11.+vLp.z*8.); g=mix(g,g*vec3(1.28,1.24,.95),smoothstep(.55,.95,vLp.y)*.5); if(!gl_FrontFacing) g*=.5; } else g=vec3(.27,.20,.14);\n" + a)
 def markings(s):
     a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
     if a not in s: assert "CYPRUS lines" in s, "ground.ts: road markings moved"; return s
@@ -53,5 +72,5 @@ def facades(s):
     assert a in s, "buildings.ts: window shading moved"
     # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
     return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
-edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
+edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
 print("engine patched")

@@ -55,6 +55,15 @@ export async function addPaths(en: any) {
     for (const [x, z, a, half] of rd.crossings) { const dx = Math.sin(a) * 1.6, dz = Math.cos(a) * 1.6, cx = Math.cos(a) * half, cz = -Math.sin(a) * half, y = H(x, z) + 0.5, b = ZP.length / 3;
       ZP.push(x - dx - cx, y, z - dz - cz, x + dx - cx, y, z + dz - cz, x - dx + cx, y, z - dz + cz, x + dx + cx, y, z + dz + cz); const n = Math.max(2, Math.round(half)); ZU.push(0, 0, 1, 0, 0, n, 1, n); ZI.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); }
     if (ZP.length) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(ZP, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(ZU, 2)); g.setIndex(ZI); const base = new THREE.Color('#FFFFFF'), m = new THREE.MeshBasicMaterial({ color: base.clone(), map: texture('zebra'), transparent: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -5, polygonOffsetUnits: -5 }); mats.push({ m, base, lit: true }); const mesh = new THREE.Mesh(g, m); mesh.renderOrder = 5; mesh.frustumCulled = false; group.add(mesh); }
+    // walls, fences and hedges where mapped; height as mapped, else a typical one (an estimate). Close range only.
+    const bars = (rd as any).barriers as [number, number | null, number[]][] | undefined;
+    if (bars?.length) for (const kind of [0, 1, 2]) { const BP: number[] = [], BI: number[] = [];
+      for (const [k, hgt, line] of bars) { if (k !== kind) continue; const h = hgt ?? [1.1, 1.3, 1.2][k], t = [0.12, 0.03, 0.4][k];
+        for (let i = 0; i + 3 < line.length; i += 2) { const ax = line[i], az = line[i + 1], bx = line[i + 2], bz = line[i + 3]; let nx = -(bz - az), nz = bx - ax; const nl = Math.hypot(nx, nz) || 1; nx = (nx / nl) * t; nz = (nz / nl) * t; const ya = H(ax, az) + 0.3, yb = H(bx, bz) + 0.3, b = BP.length / 3;
+          BP.push(ax + nx, ya, az + nz, bx + nx, yb, bz + nz, ax + nx, ya + h, az + nz, bx + nx, yb + h, bz + nz, ax - nx, ya, az - nz, bx - nx, yb, bz - nz, ax - nx, ya + h, az - nz, bx - nx, yb + h, bz - nz);
+          BI.push(b, b + 1, b + 2, b + 1, b + 3, b + 2, b + 4, b + 6, b + 5, b + 5, b + 6, b + 7, b + 2, b + 3, b + 6, b + 3, b + 7, b + 6); } }
+      if (!BP.length) continue; const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(BP, 3)); g.setIndex(BI); const base = new THREE.Color(['#E4DCCB', '#8E8A80', '#4E6B33'][kind]);
+      const m = new THREE.MeshBasicMaterial({ color: base.clone(), side: THREE.DoubleSide, transparent: kind === 1, opacity: kind === 1 ? 0.55 : 1 }); mats.push({ m, base, lit: false }); const mesh = new THREE.Mesh(g, m); mesh.frustumCulled = false; near.add(mesh); }
   } } catch { /* the roads file is optional */ }
   // what stands beside the paths, as simple true-to-size shapes
   const things: Record<string, { g: THREE.BufferGeometry; c: string; up: number }> = { bench: { g: new THREE.BoxGeometry(1.7, 0.45, 0.5), c: '#8A6A44', up: 0.45 }, shower: { g: new THREE.CylinderGeometry(0.07, 0.07, 2.2, 6), c: '#B9C2C8', up: 1.3 },

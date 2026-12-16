@@ -1,7 +1,8 @@
 """Pavements and crossings beside the roads, for our detail layer. Usage: python roads.py <area.osm.pbf> <meta.json> <out roads.json>
 A pavement is drawn only where OpenStreetMap records one on that side of that road (sidewalk=both/left/right or sidewalk:left/right/both=yes).
 A striped crossing is drawn only where a crossing is mapped as marked, zebra, uncontrolled or signalled. Road width comes from the mapped
-width or lane count where present; otherwise a typical width for that class of road, which is an estimate."""
+width or lane count where present; otherwise a typical width for that class of road, which is an estimate.
+Walls, fences and hedges are drawn where mapped; their height is the mapped height or a typical one (an estimate)."""
 import sys, json, math, osmium, collections
 pbf, meta_p, out = sys.argv[1:4]
 m = json.load(open(meta_p)); lat0, lon0, mLat, mLon = m["lat0"], m["lon0"], m["mLat"], m["mLon"]
@@ -10,7 +11,7 @@ HALF = {"motorway": 5.5, "trunk": 4.6, "primary": 3.8, "secondary": 3.6, "tertia
 def num(v):
     try: return float(str(v).split()[0].replace(",", "."))
     except Exception: return None
-cross, side, ways_of, stats = {}, [], collections.defaultdict(list), collections.Counter()
+cross, side, bars, ways_of, stats = {}, [], [], collections.defaultdict(list), collections.Counter()
 MARKED = {"marked", "zebra", "uncontrolled", "traffic_signals"}
 class H(osmium.SimpleHandler):
     def node(self, n):
@@ -18,6 +19,14 @@ class H(osmium.SimpleHandler):
         if t.get("highway") == "crossing" and (t.get("crossing") in MARKED or t.get("crossing:markings") in ("zebra", "yes", "lines", "dashes")): cross[n.id] = ((n.location.lon - lon0) * mLon, -(n.location.lat - lat0) * mLat)
     def way(self, w):
         t = w.tags; hw = (t.get("highway") or "").replace("_link", "")
+        if t.get("barrier") in ("wall", "fence", "hedge", "retaining_wall") and not w.is_closed() or t.get("barrier") in ("wall", "hedge") :
+            line = []
+            for nd in w.nodes:
+                if nd.location.valid():
+                    x, z = (nd.location.lon - lon0) * mLon, -(nd.location.lat - lat0) * mLat
+                    if x0 < x < x1 and -n1 < z < -n0: line += [round(x, 1), round(z, 1)]
+            if len(line) >= 4: bars.append([{"wall": 0, "retaining_wall": 0, "fence": 1, "hedge": 2}[t["barrier"]], num(t.get("height")), line]); stats[t["barrier"]] += 1
+            return
         if hw not in HALF or t.get("tunnel") == "yes": return
         pts = [((nd.location.lon - lon0) * mLon, -(nd.location.lat - lat0) * mLat, nd.ref) for nd in w.nodes if nd.location.valid()]
         pts = [p for p in pts if x0 < p[0] < x1 and -n1 < p[1] < -n0]
@@ -36,5 +45,5 @@ class H(osmium.SimpleHandler):
             side.append(line); stats["pavement sides"] += 1
 H().apply_file(pbf, locations=True)
 zebra = [[round(cross[k][0], 1), round(cross[k][1], 1), round(v[0][0], 3), round(v[0][1], 1)] for k, v in ways_of.items()]
-json.dump({"v": 1, "pavements": side, "crossings": zebra}, open(out, "w"), separators=(",", ":"))
+json.dump({"v": 1, "pavements": side, "crossings": zebra, "barriers": bars}, open(out, "w"), separators=(",", ":"))
 print(dict(stats), "striped crossings", len(zebra), "of", len(cross), "mapped as marked")
