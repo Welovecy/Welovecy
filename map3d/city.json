@@ -1,0 +1,86 @@
+{
+  "v": 1,
+  "id": "protaras",
+  "name": "Protaras",
+  "title": "Living Protaras",
+  "region": "Protaras",
+  "description": "A miniature Protaras that runs on the real city's data.",
+  "tz": "Asia/Nicosia",
+  "center": {
+    "lat": 35.0125,
+    "lon": 34.0575
+  },
+  "bounds": {
+    "south": 34.9585,
+    "west": 33.9917,
+    "north": 35.0665,
+    "east": 34.1233
+  },
+  "air": {
+    "lat": 34.88,
+    "lon": 33.62,
+    "nm": 40
+  },
+  "airport": {
+    "icao": "LCLK",
+    "iata": "LCA",
+    "name": "Larnaca",
+    "lat": 34.8751,
+    "lon": 33.6249,
+    "groundM": 2,
+    "geoidM": 0,
+    "runways": [
+      [
+        "04",
+        34.864185,
+        33.612255,
+        "22",
+        34.883202,
+        33.635498
+      ]
+    ]
+  },
+  "view": {
+    "open": {
+      "x": 0,
+      "z": 600,
+      "dist": 5200,
+      "az": 20,
+      "tilt": 30
+    },
+    "openPhone": {
+      "x": 0,
+      "z": 600,
+      "dist": 6800,
+      "az": 20,
+      "tilt": 32
+    }
+  },
+  "places": [
+    [
+      "Centre",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 4500,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Whole city",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 13200,
+        "az": 0,
+        "tilt": 50
+      }
+    ]
+  ],
+  "text": {
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  },
+  "units": "metric",
+  "seasons": "evergreen"
+}

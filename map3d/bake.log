@@ -1,0 +1,11 @@
+
+> living-boston@0.1.0 bake
+> sh tools/bake.sh
+
+cities/protaras/bake.json still has the placeholder in "osm": put the address of an .osm.pbf extract that covers the place there (download.geofabrik.de lists them)
+
+real	0m0.856s
+user	0m1.135s
+sys	0m0.331s
+4.0K	web/public/city
+0

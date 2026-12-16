@@ -1,0 +1,6 @@
+
+> living-boston@0.1.0 start
+> NODE_ENV=production tsx server/src/main.ts
+
+2026-12-16T10:51:35Z info 11 adapters, 11 registry records
+2026-12-16T10:51:35Z info Living Protaras server on http://localhost:8787
