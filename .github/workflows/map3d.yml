@@ -28,7 +28,8 @@ jobs:
           npm run new-city -- protaras "Protaras" 35.0125 34.0575 6 2>&1 | tee ../map3d/new_city.log
           node -e "const f='cities/protaras/city.json',c=JSON.parse(require('fs').readFileSync(f));c.units='metric';c.seasons='evergreen';require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
           echo '{ "osm": "https://download.geofabrik.de/europe/cyprus-latest.osm.pbf" }' > cities/protaras/bake.json
-          cp cities/protaras/city.json cities/protaras/bake.json ../map3d/
+          [ -f ../map3d/city.json ] && grep -q 'Protaras in 3D' ../map3d/city.json && cp ../map3d/city.json cities/protaras/city.json || cp cities/protaras/city.json ../map3d/
+          cp cities/protaras/bake.json ../map3d/
       - name: Bake the map
         working-directory: lb
         env:
@@ -52,6 +53,11 @@ jobs:
           ( time npm run bake ) 2>&1 | tee ../map3d/bake.log | tail -40
           du -sh web/public/city | tee -a ../map3d/bake.log
           find web/public/city -type f | wc -l | tee -a ../map3d/bake.log
+      - name: Our layer and walking routes
+        run: |
+          python3 map3d/overlay/build_layer.py . lb/web/public/city/meta.json lb/web/public/city/wlc.json | tee map3d/layer.log
+          lb/.geo/venv-world/bin/python map3d/overlay/routes.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/wlc.json | tee map3d/routes.log
+          python3 map3d/overlay/patch_engine.py lb && cp map3d/overlay/wlc.ts map3d/overlay/wlc.css lb/web/src/
       - name: Build and take screenshots
         working-directory: lb
         env:
