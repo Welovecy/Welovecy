@@ -2,14 +2,14 @@
 > living-boston@0.1.0 start
 > NODE_ENV=production tsx server/src/main.ts
 
-2026-12-16T12:53:34Z info 11 adapters, 11 registry records
-2026-12-16T12:53:34Z info Protaras in 3D server on http://localhost:8787
-2026-12-16T12:53:56Z warn [jpl-close-approaches] The operation was aborted due to timeout (failure 1, retry in 135s)
-2026-12-16T12:56:12Z warn [jpl-close-approaches] HTTP 502 ssd-api.jpl.nasa.gov: <html>
+2026-12-16T13:00:43Z info 11 adapters, 11 registry records
+2026-12-16T13:00:43Z info Protaras in 3D server on http://localhost:8787
+2026-12-16T13:01:05Z warn [jpl-close-approaches] The operation was aborted due to timeout (failure 1, retry in 142s)
+2026-12-16T13:03:27Z warn [jpl-close-approaches] HTTP 502 ssd-api.jpl.nasa.gov: <html>
 <head><title>502 Bad Gateway</title></head>
 <body>
 <center><h1>502 Bad Gateway</h1></center>
 <hr><center>nginx</center>
 </body>
 </html>
- (failure 2, retry in 202s)
+ (failure 2, retry in 236s)
