@@ -78,6 +78,15 @@ def loader(s):
     a = "<h1>%CITY_TITLE%</h1><p>Laying out the streets</p>"
     assert a in s, "index.html: loading screen moved"
     return s.replace(a, a + '<div class="wl-waves" aria-hidden="true"><i></i><i></i><i></i></div><div class="wl-early">An early release. We are still improving it, and more regions are on the way.</div>')
+def fallback(s):
+    if "Open the guide instead" in s: return s
+    a = "h('video', { src: '/media/preview.mp4', poster: '/media/poster.jpg', autoplay: true, muted: true, loop: true, playsInline: true })"
+    b = "location.reload(); } }, 'Try it anyway') : null));"
+    c = "  f.querySelector('video')!.muted = true; document.body.append(f);"
+    assert a in s and b in s and c in s, "main.ts: fallback moved"
+    # a phone that cannot run the scene is sent back to the guide: the hotel's own 'what's around' page when it came for a hotel
+    s = s.replace(a, "h('span', {})").replace(c, "  document.body.append(f);")
+    return s.replace(b, "location.reload(); } }, 'Try it anyway') : null, h('a', { class: 'go', style: 'margin-left:8px', href: (() => { const id = new URLSearchParams(location.search).get('h'); return id ? '/listing/' + encodeURIComponent(id) + '/around' : '/protaras-riviera'; })() }, 'Open the guide instead')));")
 def markings(s):
     a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
     if a not in s: assert "CYPRUS lines" in s, "ground.ts: road markings moved"; return s
@@ -92,5 +101,5 @@ def facades(s):
     assert a in s, "buildings.ts: window shading moved"
     # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
     return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
-edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/engine/water.ts", water)
+edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/src/engine/water.ts", water)
 print("engine patched")
