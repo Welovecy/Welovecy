@@ -27,6 +27,7 @@ jobs:
         run: |
           npm run new-city -- protaras "Protaras" 35.0125 34.0575 6 2>&1 | tee ../map3d/new_city.log
           node -e "const f='cities/protaras/city.json',c=JSON.parse(require('fs').readFileSync(f));c.units='metric';c.seasons='evergreen';require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
+          echo '{ "osm": "https://download.geofabrik.de/europe/cyprus-latest.osm.pbf" }' > cities/protaras/bake.json
           cp cities/protaras/city.json cities/protaras/bake.json ../map3d/
       - name: Bake the map
         working-directory: lb
