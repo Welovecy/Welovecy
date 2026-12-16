@@ -75,7 +75,7 @@ async function start() {
       const walk = nr[1] <= 20; const b = el('button', 'wl-row') as HTMLButtonElement; b.type = 'button'; b.style.setProperty('--c', COL[t]);
       const rt = nr[3]; const far1 = nr[2] >= 1000 ? `${(nr[2] / 1000).toFixed(1)} km` : `${Math.round(nr[2] / 10) * 10} m`;
       const mid = el('div'); mid.append(el('b', '', s.n), el('span', '', WORD[t] + (rt ? ` · ${far1} along paths${rt.st ? ' · steps' : ''}` : ' · estimate'))); b.append(el('i'), mid, el('em', '', walk ? `${nr[1]} min walk` : far1));
-      if (rt && walk) { drawRoute(rt.r, COL[t]); mapped++; }
+      if (rt && walk) { drawRoute(rt.r.length >= 8 ? rt.r.slice(2, -2) : rt.r, COL[t]); mapped++; } /* the line starts and ends on the path itself, never across a building to its centre */
       b.onclick = () => rig.flyTo({ x: (h.x + s.x) / 2, z: (h.z + s.z) / 2, dist: Math.max(380, Math.hypot(s.x - h.x, s.z - h.z) * 2.4) });
       rows.append(b); if (walk) { pin(s.n, s.x, s.z, COL[t]); far = Math.max(far, Math.hypot(s.x - h.x, s.z - h.z)); } }
     const btns = el('div', 'wl-btns'); const a = el('a', 'wl-btn p', 'Open hotel page') as HTMLAnchorElement; a.href = `${SITE}/listing/${h.i}?utm_source=3d&utm_medium=map&utm_campaign=protaras-3d`; a.target = '_blank'; a.rel = 'noopener';
@@ -91,7 +91,7 @@ async function start() {
   clear.onclick = () => { reset(); input.focus(); };
   // swipe the card down to see the whole map, up (or tap its name) to bring it back; a tap on the map hides or shows it too
   sheet.addEventListener('pointerdown', (e) => { y0 = e.clientY; dy = 0; drag = true; dragged = false; });
-  addEventListener('pointermove', (e) => { if (!drag) return; dy = e.clientY - y0; if (Math.abs(dy) > 8) { dragged = true; const min = root.classList.contains('sheet-min'); sheet.style.transition = 'none'; sheet.style.transform = min ? `translateY(calc(100% - 86px + ${Math.min(0, dy)}px))` : `translateY(${Math.max(0, dy)}px)`; } });
+  addEventListener('pointermove', (e) => { if (!drag) return; dy = e.clientY - y0; if (Math.abs(dy) > 8) { dragged = true; const min = root.classList.contains('sheet-min'); sheet.style.transition = 'none'; sheet.style.transform = min ? `translateY(calc(100% - 80px + ${Math.min(0, dy)}px))` : `translateY(${Math.max(0, dy)}px)`; } });
   const drop = () => { if (!drag) return; drag = false; sheet.style.transition = ''; sheet.style.transform = ''; if (dragged) { if (dy > 40) root.classList.add('sheet-min'); else if (dy < -40) root.classList.remove('sheet-min'); setTimeout(() => (dragged = false), 0); } };
   addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
   sheet.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, true);
