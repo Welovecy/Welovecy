@@ -1,0 +1,69 @@
+name: 3D map preview (Protaras)
+# Research only. Builds a 3D scene of Protaras with the open-source Living Boston engine (MIT) from
+# OpenStreetMap, Overture and open elevation data, and saves screenshots to this branch. Nothing here is deployed.
+on:
+  push:
+    branches: ["map3d"]
+    paths: ["map3d/run.txt", ".github/workflows/map3d.yml"]
+permissions:
+  contents: write
+jobs:
+  bake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Get the engine and uv
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          git clone --depth 1 https://github.com/RealMithrandir/living-boston lb
+          cd lb && git rev-parse HEAD > ../map3d/engine_commit.txt && npm ci
+      - name: Make the place
+        working-directory: lb
+        run: |
+          npm run new-city -- protaras "Protaras" 35.0125 34.0575 6 2>&1 | tee ../map3d/new_city.log
+          node -e "const f='cities/protaras/city.json',c=JSON.parse(require('fs').readFileSync(f));c.units='metric';c.seasons='evergreen';require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
+          cp cities/protaras/city.json cities/protaras/bake.json ../map3d/
+      - name: Bake the map
+        working-directory: lb
+        env:
+          CITY: protaras
+        run: |
+          ( time npm run bake ) 2>&1 | tee ../map3d/bake.log | tail -40
+          du -sh web/public/city | tee -a ../map3d/bake.log
+          find web/public/city -type f | wc -l | tee -a ../map3d/bake.log
+      - name: Build and take screenshots
+        working-directory: lb
+        env:
+          CITY: protaras
+        run: |
+          sed -i "s/return 'software';/return 'mini';/" web/src/engine/device.ts
+          npm run build 2>&1 | tail -5
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          sudo apt-get install -y xvfb >/dev/null 2>&1
+          (npm start > ../map3d/server.log 2>&1 &) ; sleep 12
+          P="0,0,700,30,50|0,0,1800,200,45|0,0,5000,0,35|0,-2100,900,40,50|0,2100,900,40,50|-3000,0,1500,60,45"
+          xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/wide.png "$P" "" 1600 900 http://localhost:8787/ 2>&1 | tee ../map3d/shots.log || true
+          xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/phone.png "0,0,700,30,50|0,0,1800,200,45" "" 390 844 http://localhost:8787/ 2>&1 | tee -a ../map3d/shots.log || true
+      - name: Pack the tiles
+        if: always()
+        run: tar -czf tiles.tgz -C lb/web/public city || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: protaras-tiles
+          path: tiles.tgz
+          retention-days: 14
+      - name: Save results to this branch
+        if: always()
+        run: |
+          git config user.name "We Love Cyprus data bot"
+          git config user.email "welovecy@users.noreply.github.com"
+          for f in map3d/*.png; do [ -f "$f" ] && npx --yes sharp-cli -i "$f" -o "${f%.png}.jpg" -f jpeg -q 82 >/dev/null 2>&1 && rm "$f"; done || true
+          git add -f map3d
+          git commit -m "3D map preview results [skip ci]" || true
+          git push origin HEAD:map3d || (git pull --rebase origin map3d && git push origin HEAD:map3d)
