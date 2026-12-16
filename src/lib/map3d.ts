@@ -10,3 +10,5 @@ export function map3dFor(id: string): string | null { return IDS.has(id) ? `${M.
 /** The scene opened on the whole coast. */
 export function map3dHome(): string { return `${M.path}?${TAG}`; }
 export const MAP3D_COUNT = IDS.size;
+/** What the door warms up before the tap: the page and its two small files first, the engine only on a good connection. */
+export const MAP3D_WARM = { page: M.path as string, meta: "/city/meta.json", js: (M as { js?: string }).js ?? "", css: (M as { css?: string }).css ?? "" };

@@ -26,10 +26,24 @@
       "dest": "/3d/protaras/index.html"
     },
     {
+      "src": "/3d/protaras/(day|dusk)\\.jpg",
+      "headers": {
+        "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000"
+      },
+      "continue": true
+    },
+    {
+      "src": "/assets/(.+)",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      },
+      "continue": true
+    },
+    {
       "src": "/city/(.+)",
       "headers": {
         "Content-Encoding": "gzip",
-        "Cache-Control": "public, max-age=3600"
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
       },
       "dest": "/city/$1.gz"
     }

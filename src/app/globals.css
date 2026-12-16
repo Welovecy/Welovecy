@@ -2638,3 +2638,10 @@ html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm
 .see3d-t{display:grid;min-width:0;flex:1}.see3d-t b{font-size:16px;letter-spacing:-.01em}.see3d-t small{font-size:12.5px;opacity:.86;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .see3d-new{flex:none;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.18);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){.see3d{transition:none}}
+
+/* The cover that carries a tap on the 3D door into the scene's own loading screen (same picture, same words, same place on screen) */
+.see3d-cover{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;gap:12px;padding:0 24px;text-align:center;color:#f2eee5;background:#0f1a23 center/cover no-repeat;opacity:0;transition:opacity var(--duration-fast) var(--ease-smooth-out)}
+.see3d-cover.on{opacity:1}
+.see3d-cover small{font-size:11px;font-weight:600;letter-spacing:.16em;opacity:.62}
+.see3d-cover b{max-width:14ch;font-size:clamp(30px,8vw,44px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){.see3d-cover{transition:none}}

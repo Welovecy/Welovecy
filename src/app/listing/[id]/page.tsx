@@ -116,7 +116,7 @@ export default async function ListingPage({ params }: P) {
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
-        {map3dFor(b.i) ? <See3d href={map3dFor(b.i)!} title="See it in 3D" sub={`${b.n} and what is around it`} from="listing" /> : null}
+        {map3dFor(b.i) ? <See3d href={map3dFor(b.i)!} title="See it in 3D" sub={`${b.n} and what is around it`} from="listing" id={b.i} name={b.n} /> : null}
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
       </div>
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { See3d } from "./See3d";
+import { map3dFor } from "@/lib/map3d";
 import type { LL } from "@/lib/types";
 import type { Base } from "@/lib/store";
 import { aroundData } from "@/lib/views";
@@ -36,6 +38,7 @@ export function AroundPage({ ll, name, sub, back, skip, stay, start }: Props) {
         </div>
       </div>
       {stay ? <InHotel hotelId={stay.id} hotelName={name} /> : null}
+      {stay && map3dFor(stay.id) ? <div className="wrap"><See3d href={map3dFor(stay.id)!} title="See it in 3D" sub={`${name} and what is around it`} from="around" id={stay.id} name={name} /></div> : null}
       <section className="wrap" aria-labelledby="h-ess" style={{ paddingBottom: 24 }}>
         <h2 id="h-ess" style={{ fontSize: 28, marginBottom: 16 }}>Closest to {name}</h2>
         <EssentialsGrid items={a.essentials} area={a.dest} areaName={dest?.name ?? ""} busHref="#buses" />
