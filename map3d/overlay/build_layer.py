@@ -21,7 +21,8 @@ def pick(rows, ok):
         if not ll or not ok(r) or not inside(ll) or not in_republic(ll): continue
         x, n = xy(ll); o.append({"i": r["i"], "n": r["n"], "x": x, "n_": n})
     return o
-hotels = [dict(h, k=("Hotel" if g == "hotel" else "Apartments"), tw=tw) for g in ("hotel", "apart") for h, tw in [(h, None) for h in pick([b for b in biz if b.get("g") == g and b.get("pr") != "area"], lambda r: True)]]
+cls = {b["i"]: (b.get("l") or ("Hotel" if b.get("g") == "hotel" else "Apartments")) for b in biz}  # the licence class as the official register writes it
+hotels = [dict(h, k=cls[h["i"]]) for h in pick([b for b in biz if b.get("g") in ("hotel", "apart") and b.get("pr") != "area"], lambda r: True)]
 tw = {b["i"]: b.get("tw") for b in biz}
 for h in hotels: h["tw"] = tw.get(h["i"]) or ""
 sets = {"beach": pick(pois, lambda r: r.get("k") == "beach"), "stop": pick(bus["stops"], lambda r: True),
@@ -33,5 +34,7 @@ def near(h, rows):
     return [best["i"], max(1, round(d / 80)), round(d)]
 for h in hotels: h["near"] = {k: near(h, v) for k, v in sets.items()}
 pack = lambda rows, extra=(): [[r["i"], r["n"], r["x"], -r["n_"], *[r[e] for e in extra]] for r in rows]
-json.dump({"v": 1, "hotels": pack(hotels, ("k", "tw", "near")), **{k: pack(v) for k, v in sets.items()}}, open(out, "w"), ensure_ascii=False, separators=(",", ":"))
-print({"hotels": len(hotels), **{k: len(v) for k, v in sets.items()}})
+KIND = {"eat": "Restaurant", "cafe": "Café", "night": "Bar"}
+food = [dict(r, k=KIND[b["g"]]) for b in biz if b.get("g") in KIND and b.get("pr") not in ("area", "approx") for r in pick([b], lambda r: True)]
+json.dump({"v": 1, "hotels": pack(hotels, ("k", "tw", "near")), "food": pack(food, ("k",)), **{k: pack(v) for k, v in sets.items()}}, open(out, "w"), ensure_ascii=False, separators=(",", ":"))
+print({"hotels": len(hotels), "food": len(food), **{k: len(v) for k, v in sets.items()}})

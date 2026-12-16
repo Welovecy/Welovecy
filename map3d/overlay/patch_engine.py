@@ -21,5 +21,17 @@ def water(s):
     a = "vec3 wc=mix(vec3(.100,.200,.205),vec3(.040,.118,.150),smoothstep(0.,.13,sd)); wc=mix(wc,vec3(.020,.066,.104),smoothstep(.2,1.,sd));"
     if a not in s: assert "CYPRUS" in s, "water.ts: colours moved"; return s
     return s.replace(a, "/* CYPRUS: turquoise shallows to a deep Mediterranean blue */ vec3 wc=mix(vec3(.085,.330,.345),vec3(.035,.205,.300),smoothstep(0.,.13,sd)); wc=mix(wc,vec3(.016,.095,.195),smoothstep(.2,1.,sd));")
-edit("web/src/main.ts", main_ts); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
+def ground(s):
+    if "CYPRUS" in s: return s
+    new = {"land": "#d6c39a", "park": "#9fb56d", "wood": "#7f9a5c", "grass": "#b2bd7a", "pitch": "#7fae60", "golf": "#93b866", "beach": "#efdca6", "rock": "#bcab8e", "residential": "#dcd2bb", "commercial": "#e2d7c4",
+           "parking": "#c2bcaf", "plaza": "#e4d7bd", "scrub": "#98a468", "reserve": "#93a868", "pool": "#35b4d8", "sidewalk": "#d2cabb", "footpath": "#dccfb4", "service": "#aaa498", "street": "#918e89", "avenue": "#86837f", "pier": "#b08c5e"}
+    import re
+    for k, v in new.items():
+        pat = re.compile(r"\['" + k + r"', '#[0-9a-fA-F]{6}'\]"); assert pat.search(s), "ground.ts: no colour for " + k; s = pat.sub("['" + k + "', '" + v + "']", s, 1)
+    return s.replace("const PAL: [string, string][] = [", "/* CYPRUS ground: warm earth, golden sand, bright pools, dry greens */ const PAL: [string, string][] = [", 1)
+def layers(s):
+    a = "{ id: 'traffic', name: 'Ambient traffic', group: 'Moving', on: true,"
+    if a not in s: assert "on: false, icon: 'car', color: '#8d8a86'" in s, "layers.ts: traffic layer moved"; return s
+    return s.replace(a, "{ id: 'traffic', name: 'Ambient traffic', group: 'Moving', on: false,")  # simulated cars could be mistaken for live traffic
+edit("web/src/main.ts", main_ts); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
 print("engine patched")
