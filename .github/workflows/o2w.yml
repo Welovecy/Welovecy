@@ -1,0 +1,46 @@
+name: OSM2World comparison (research)
+# Renders the Fig Tree Bay strip with OSM2World from our saved map extract, for a side-by-side with our own scene. Nothing is deployed.
+on:
+  push:
+    branches: ["map3d"]
+    paths: ["map3d/o2w_run.txt", ".github/workflows/o2w.yml"]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - name: Get OSM2World
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool xvfb unzip maven >/dev/null
+          mkdir o2w && cd o2w
+          for u in https://osm2world.org/download/files/latest/OSM2World-latest-bin.zip https://osm2world.org/download/files/latest/OSM2World-latest.zip; do
+            echo "trying $u" | tee -a ../map3d/o2w.log; curl -fsSL --connect-timeout 20 -o o2w.zip "$u" && unzip -q o2w.zip && break || rm -f o2w.zip
+          done
+          if ! ls *.jar */*.jar >/dev/null 2>&1; then
+            echo "building from source" | tee -a ../map3d/o2w.log
+            git clone --depth 1 https://github.com/tordanik/OSM2World src && cd src && git rev-parse HEAD | tee -a ../../map3d/o2w.log && mvn -q -DskipTests package 2>&1 | tail -15 | tee -a ../../map3d/o2w.log; cd ..
+          fi
+          find . -name "*.jar" -size +1M | head -20 | tee -a ../map3d/o2w.log
+      - name: Render the strip
+        run: |
+          osmium extract -b 34.0520,35.0080,34.0660,35.0190 map3d/protaras.osm.pbf -o strip.osm --overwrite && ls -la strip.osm | tee -a map3d/o2w.log
+          JAR=$(find o2w -name "*.jar" -size +1M | grep -iv "sources\|javadoc\|original" | xargs ls -S | head -1); echo "jar: $JAR" | tee -a map3d/o2w.log
+          DIR=$(dirname "$JAR")
+          run() { ( time xvfb-run -a -s "-screen 0 1700x1000x24" java -Xmx5g -jar "$JAR" "$@" ) 2>&1 | tail -25 | tee -a map3d/o2w.log; }
+          run --help | head -60 || true
+          run -i strip.osm -o map3d/o2w_above.png --resolution 1600,900 --pview.pos 35.0070+34.0600+320 --pview.lookAt 35.0128+34.0590+0 || true
+          run -i strip.osm -o map3d/o2w_street.png --resolution 1600,900 --pview.pos 35.0122+34.0575+12 --pview.lookAt 35.0128+34.0592+2 || true
+          run -i strip.osm -o strip.glb || true
+          ls -la strip.glb map3d/o2w_*.png 2>&1 | tee -a map3d/o2w.log
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "We Love Cyprus data bot"; git config user.email "welovecy@users.noreply.github.com"
+          for f in map3d/o2w_*.png; do [ -f "$f" ] && npx --yes sharp-cli -i "$f" -o "${f%.png}.jpg" -f jpeg -q 84 >/dev/null 2>&1 && rm "$f"; done || true
+          git add -f map3d/o2w* && git commit -m "OSM2World comparison results [skip ci]" || true
+          git push origin HEAD:map3d || (git pull --rebase origin map3d && git push origin HEAD:map3d)
