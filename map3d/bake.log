@@ -5,11 +5,11 @@
 downloading https://download.geofabrik.de/europe/cyprus-latest.osm.pbf
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-curl: (7) Failed to connect to download.geofabrik.de port 443 after 764 ms: Couldn't connect to server
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 733 ms: Couldn't connect to server
 
-real	0m1.587s
-user	0m1.133s
-sys	0m0.346s
+real	0m1.642s
+user	0m1.158s
+sys	0m0.322s
 4.0K	web/public/city
 0
