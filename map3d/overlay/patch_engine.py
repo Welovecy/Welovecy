@@ -58,6 +58,21 @@ def trees(s):
     s = s.replace("fragmentShader: FRAG, alphaToCoverage: true });", "fragmentShader: FRAG, alphaToCoverage: true, side: THREE.DoubleSide });")
     assert "side: THREE.DoubleSide" in s, "trees.ts: material line moved"
     return s.replace(a, "  /* CYPRUS crown */ float tpx=length(dFdx(vW)); bool trunk=vLp.y<.27&&length(vLp.xz)<.13;\n  if(!trunk){ float lf=sin(vLp.x*47.+vR*50.)*sin(vLp.y*53.+vLp.z*43.)+.7*sin(vLp.z*97.+vLp.x*31.)*sin(vLp.y*89.+vR*9.)+.4*sin(vLp.x*171.+vLp.y*140.)*sin(vLp.z*163.); if(tpx<.22&&lf>mix(1.2,.62,smoothstep(.22,.04,tpx))) discard; g*=.80+.30*sin(vLp.x*9.+vR*30.)*sin(vLp.y*11.+vLp.z*8.); g=mix(g,g*vec3(1.28,1.24,.95),smoothstep(.55,.95,vLp.y)*.5); if(!gl_FrontFacing) g*=.5; } else g=vec3(.27,.20,.14);\n" + a)
+def shore(s):
+    if "CYPRUS shore" in s: return s
+    a = "    c+=(vec3(.8)*foam*.22+vec3(.75)*cap)*(uSunCol*.19+uSkyCol*.6);"
+    assert a in s, "water.ts: foam line moved"
+    # illustrative coast: pale sand showing through the shallows, lines of surf rolling in and breaking, and lace of foam on the waterline.
+    # dm is metres from the shore (from the baked shore map, about 7 m a step, so the bands are soft, not surveyed depth)
+    return s.replace(a, a + """
+    /* CYPRUS shore */ { float dm=sd*1800.; vec3 lite=uSunCol*.62+uSkyCol*.78; float shal=smoothstep(60.,5.,dm);
+      c=mix(c,vec3(.30,.70,.68)*lite,shal*.50); c=mix(c,vec3(.74,.80,.66)*lite,smoothstep(14.,0.,dm)*.42);
+      c+=shal*.05*smoothstep(4.,.6,px)*noise(vW.xz*.31+vec2(uTime*.02,-uTime*.015))*uSunCol;
+      float n1=noise(vW.xz*.012)*2.2+noise(vW.xz*.05)*.5; float w=fract(dm/11.+uTime*.085+n1); float grow=smoothstep(58.,10.,dm)*smoothstep(0.,6.,dm);
+      float crest=smoothstep(0.,.06,w)*smoothstep(.30,.07,w); float lace=smoothstep(.35,.7,noise(vW.xz*.22+vec2(uTime*.03,0.))*.6+noise(vW.xz*.9)*.4);
+      float surf=crest*grow*mix(.45,1.,lace)*smoothstep(11.,1.2,px);
+      float reach=4.5+3.*sin(uTime*.55+n1*6.); float swash=smoothstep(reach,reach-3.5,dm)*mix(.55,1.,lace); swash=max(swash,smoothstep(2.2,0.,dm)*.8)*smoothstep(26.,2.,px);
+      c=mix(c,vec3(.97,.98,.96)*lite,clamp(max(surf*.85,swash*.9),0.,1.)); }""")
 def markings(s):
     a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
     if a not in s: assert "CYPRUS lines" in s, "ground.ts: road markings moved"; return s
@@ -72,5 +87,5 @@ def facades(s):
     assert a in s, "buildings.ts: window shading moved"
     # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
     return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
-edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", water)
+edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/src/engine/water.ts", water)
 print("engine patched")

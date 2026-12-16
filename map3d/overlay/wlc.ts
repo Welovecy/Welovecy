@@ -32,7 +32,7 @@ async function start() {
   for (const s of d.food ?? []) things.set(s[0], { i: s[0], n: s[1], x: s[2], z: s[3], t: 'food', k: s[4] });
   const all = [...things.values()];
   const page = (o: Thing) => (o.t === 'stop' ? `${SITE}/buses/stop/${o.i}${TAG}` : `${SITE}/listing/${o.i}${TAG}`);
-  if (lb.clock) lb.clock.lightOffset = 10.5; // a planning map opens in clear morning light whatever the hour
+  // Living is the default (Dami, 16 Dec): the real hour's light. The Living button switches to a clear-morning planning view.
   addPaths(en).catch((e) => console.warn('wlc paths', e));
 
   // names on the map: hotels and beaches first, places to eat only when close; one name per spot
@@ -108,7 +108,7 @@ async function start() {
     if (idle && !rig.fly && !walk) { rig.pose.az += dt * 1.6; rig.goal.az = rig.pose.az; }
     if (orbit > 0 && !rig.fly && !walk) { const st = Math.min(orbit, dt * 14); orbit -= st; rig.pose.az += st; rig.goal.az = rig.pose.az; }
     guideU.uW.value = Math.min(0.62, Math.max(0.11, rig.pose.dist * 0.0042)); guideU.uT.value = (performance.now() / 1000) * 0.9;
-    const close = rig.pose.dist < 420; far.visible = !close; near.visible = close; if (glowM) glowM.opacity = (0.78 + 0.22 * Math.sin(performance.now() / 700)) * Math.min(1, Math.max(0.12, (rig.pose.dist - 160) / 520));
+    const close = rig.pose.dist < 420; far.visible = !close; near.visible = close; if (glowM) glowM.opacity = (0.78 + 0.22 * Math.sin(performance.now() / 700)) * Math.min(1, Math.max(0.12, (rig.pose.dist - 160) / 520)) * (1 - 0.6 * Math.min(1, (en.night ?? 0) * 1.7));
     if (walk) { walk.t += dt; const u = Math.min(1, walk.t / walk.T), s = u * walk.len; let i = 1; while (i < walk.cum.length - 1 && walk.cum[i] < s) i++;
       const f = (s - walk.cum[i - 1]) / Math.max(0.01, walk.cum[i] - walk.cum[i - 1]), x0 = walk.r[2 * i - 2], z0 = walk.r[2 * i - 1], x1 = walk.r[2 * i], z1 = walk.r[2 * i + 1];
       const want = (Math.atan2(x1 - x0, -(z1 - z0)) * 180) / Math.PI; let da = ((((want - waz) % 360) + 540) % 360) - 180; if (walk.t === dt) { waz = want; da = 0; } waz += da * Math.min(1, dt * 1.8);
@@ -118,10 +118,10 @@ async function start() {
   let orbit = 0;
   vBtn('Look around', () => { stop(); if (walk) return; orbit = 360; rig.flyTo({ dist: Math.min(rig.pose.dist, 520), tilt: 38 }); });
   // Living: the real hour's light (dusk, lit windows, street lamps) and illustrative vehicles. The practical map stays the default.
-  let living = false; const note = el('div', 'wl-live', 'Living view: real time of day. Vehicles are illustrative, not live traffic.'); note.hidden = true; root.append(note);
-  const lvBtn = vBtn('Living', () => { living = !living; lvBtn.classList.toggle('on', living); note.hidden = !living; lb.clock.setLight(living ? null : 10.5);
-    const tr = LAYERS.find((l: any) => l.id === 'traffic'); if (tr) { tr.on = living; try { (lb.app as any).layerChange(); } catch { /* layer menu not built */ } }
-    try { (window as any).va?.('event', { name: 'Map3d living', data: { on: living } }); } catch { /* no analytics here */ } });
+  let living = true; const note = el('div', 'wl-live', 'Living view: real time of day. Vehicles and planting are illustrative, not live or surveyed.'); root.append(note); let noteT = setTimeout(() => { note.hidden = true; }, 9000);
+  const setTraffic = (on: boolean) => { const tr = LAYERS.find((l: any) => l.id === 'traffic'); if (tr) { tr.on = on; try { (lb.app as any).layerChange(); } catch { /* layer menu not built */ } } }; setTraffic(true); setTimeout(() => setTraffic(living), 3000);
+  const lvBtn = vBtn('Living', () => { living = !living; lvBtn.classList.toggle('on', living); note.hidden = !living; clearTimeout(noteT); if (living) noteT = setTimeout(() => { note.hidden = true; }, 9000); lb.clock.setLight(living ? null : 10.5); setTraffic(living);
+    try { (window as any).va?.('event', { name: 'Map3d living', data: { on: living } }); } catch { /* no analytics here */ } }); lvBtn.classList.add('on');
   vBtn('Street', () => { stop(); if (walk) { walk.eye = !walk.eye; return; } rig.flyTo({ dist: 240, tilt: 24 }); }); vBtn('Above', () => { stop(); if (walk) { walk.eye = false; return; } rig.flyTo({ dist: Math.max(900, rig.pose.dist), tilt: 58 }); });
 
   let y0 = 0, dy = 0, drag = false, dragged = false, sel: Thing | null = null;

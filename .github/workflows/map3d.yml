@@ -66,6 +66,8 @@ jobs:
           lb/.geo/venv-world/bin/python map3d/overlay/footprints.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/wlc.json | tee map3d/footprints.log
           lb/.geo/venv-world/bin/python map3d/overlay/paths.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/paths.json | tee map3d/paths.log
           lb/.geo/venv-world/bin/python map3d/overlay/roads.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/roads.json | tee -a map3d/paths.log
+          lb/.geo/venv-world/bin/python -m pip install -q shapely
+          lb/.geo/venv-world/bin/python map3d/overlay/plants.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/plants.json | tee -a map3d/paths.log
           python3 map3d/overlay/patch_engine.py lb && cp map3d/overlay/*.ts map3d/overlay/wlc.css lb/web/src/
       - name: Build and take screenshots
         working-directory: lb
