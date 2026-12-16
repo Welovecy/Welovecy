@@ -4,6 +4,6 @@
 
 cities/protaras/ written: 34.9585..35.0665 N, 33.9917..34.1233 E, time zone Asia/Nicosia
  - airport: Larnaca International Airport (LCLK), 42 km away, 1 runways. "geoidM" is 0: look up the geoid height there for exact aircraft heights.
- - the OpenStreetMap extract lookup failed (fetch failed): put the address of one that covers the place in bake.json "osm" (download.geofabrik.de lists them by region).
+ - map: the OpenStreetMap extract for Cyprus, from Geofabrik. Check it in bake.json.
  - the airport is outside the bounds: widen them if you want it drawn.
 next: CITY=protaras npm run bake, then CITY=protaras npm run dev. The guide is docs/NEW_CITY.md.
