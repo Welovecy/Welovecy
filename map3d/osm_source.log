@@ -1,3 +1,5 @@
-total 8
-drwxr-xr-x 2 runner runner 4096 Dec 16 12:58 .
-drwxr-xr-x 3 runner runner 4096 Dec 16 12:58 ..
+total 37172
+drwxr-xr-x 2 runner runner     4096 Dec 16 13:05 .
+drwxr-xr-x 3 runner runner     4096 Dec 16 13:05 ..
+-rw-r--r-- 1 runner runner 38054285 Dec 16 13:06 region.osm.pbf
+-rw-r--r-- 1 runner runner 1037111 Dec 16 13:06 ../map3d/protaras.osm.pbf
