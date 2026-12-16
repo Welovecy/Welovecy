@@ -36,20 +36,26 @@ jobs:
           CITY: protaras
         run: |
           mkdir -p .geo/protaras/osm
+          # our own copy of the area, saved the last time a download worked, so a refused mirror no longer stops the build
+          [ -s ../map3d/protaras.osm.pbf ] && cp ../map3d/protaras.osm.pbf .geo/protaras/osm/region.osm.pbf && echo "using the saved extract" | tee ../map3d/osm_try.log
           for try in 1 2 3 4 5; do [ -s .geo/protaras/osm/region.osm.pbf ] && break; [ $try = 1 ] || sleep 25
           for u in https://download.geofabrik.de/europe/cyprus-latest.osm.pbf https://download.openstreetmap.fr/extracts/europe/cyprus-latest.osm.pbf https://download.bbbike.org/osm/extract/planet_33.99,34.95_34.13,35.07.osm.pbf; do
-            echo "trying $u"; curl -fSL --retry 2 --connect-timeout 20 -o .geo/protaras/osm/region.osm.pbf "$u" && break || rm -f .geo/protaras/osm/region.osm.pbf
+            echo "trying $u" | tee -a ../map3d/osm_try.log; curl -4 -fSL --retry 2 --connect-timeout 20 -A "welovecy-map-research (hello@welovecy.com)" -o .geo/protaras/osm/region.osm.pbf "$u" && break || rm -f .geo/protaras/osm/region.osm.pbf
           done
           done
           if [ ! -s .geo/protaras/osm/region.osm.pbf ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
             Q='[out:xml][timeout:300];(node(34.9585,33.9917,35.0665,34.1233);way(34.9585,33.9917,35.0665,34.1233);relation(34.9585,33.9917,35.0665,34.1233););(._;>;);out meta;'
             for h in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter; do
-              echo "trying $h"; curl -fsSL --retry 2 --max-time 400 --data-urlencode "data=$Q" -o region.osm "$h" && [ -s region.osm ] && break
+              echo "trying $h" | tee -a ../map3d/osm_try.log; curl -4 -fsSL --retry 2 --max-time 400 -A "welovecy-map-research (hello@welovecy.com)" --data-urlencode "data=$Q" -o region.osm "$h" && [ -s region.osm ] && break
             done
             ls -la region.osm && osmium cat region.osm -o .geo/protaras/osm/region.osm.pbf && osmium fileinfo -e .geo/protaras/osm/region.osm.pbf | grep -i "number of" || true
           fi
           ls -la .geo/protaras/osm | tee ../map3d/osm_source.log
+          if [ -s .geo/protaras/osm/region.osm.pbf ] && [ ! -s ../map3d/protaras.osm.pbf ]; then
+            command -v osmium >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool; }
+            osmium extract -b 33.975,34.945,34.140,35.080 .geo/protaras/osm/region.osm.pbf -o ../map3d/protaras.osm.pbf --overwrite && ls -la ../map3d/protaras.osm.pbf | tee -a ../map3d/osm_source.log
+          fi
           ( time npm run bake ) 2>&1 | tee ../map3d/bake.log | tail -40
           du -sh web/public/city | tee -a ../map3d/bake.log
           find web/public/city -type f | wc -l | tee -a ../map3d/bake.log
