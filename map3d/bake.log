@@ -2,31 +2,14 @@
 > living-boston@0.1.0 bake
 > sh tools/bake.sh
 
-overture release 2026-11-18.0
-overture clipped ok
-clip extent lon 33.981..34.086 lat 34.957..35.075; frame 33.9917..34.1233 34.9585..35.0665
-16870 buildings inside the frame
-5000000 8 {'road': 1570, 'rail': 0, 'area': 260, 'water': 13, 'waterway': 2, 'pier': 3, 'tree': 107, 'lamp': 28, 'place': 4, 'poi': 317, 'runway': 0, 'barrier': 10, 'named_building': 161, 'osm_building': 1023, 'part': 0}
-{'road': 6006, 'rail': 0, 'area': 1262, 'water': 21, 'waterway': 35, 'pier': 6, 'tree': 107, 'lamp': 28, 'place': 4, 'poi': 414, 'runway': 0, 'barrier': 54, 'named_building': 404, 'osm_building': 3917, 'part': 1} 18
-fetching 16 Terrarium z13 tiles for 1400x1200 grid
-dtm10f saved: (1200, 1400) min/max m: -2.3 173.4
-[   0.1] water 5 18 piers 5
-[   0.2] height grid (385, 449) 1.125 173.375
-[   0.2] tidal inland polys 0 []
-[   0.2] areas 1229
-[   0.2] roads 5977 rails 0 runways 0
-[   0.2] bridges 30 0
-[   0.2] overture buildings 16870 osm buildings 3917 areas 1
-[   0.3] 0 / 352 {}
-[   4.7] done {'bv': 240488, 'mv': 209589, 'trees': 38845, 'lamps': 1488, 'gbase': 278074, 'gover': 506196, 'fover': 28061, 'lv': 35013} {'g': 80, 'f': 10, 'b': 77, 'm': 77, 'l': 10, 't': 73}
-560 480 0.6216183035714286
-shapes baked: 0 rail routes, 0 bus routes
-converted 327 of 327
-city version 38ccce548e
-protaras baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
+downloading https://download.geofabrik.de/europe/cyprus-latest.osm.pbf
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 732 ms: Couldn't connect to server
 
-real	0m37.610s
-user	0m54.794s
-sys	0m3.337s
-4.5M	web/public/city
-335
+real	0m1.623s
+user	0m1.172s
+sys	0m0.340s
+4.0K	web/public/city
+0

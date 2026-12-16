@@ -2,7 +2,13 @@
 > living-boston@0.1.0 start
 > NODE_ENV=production tsx server/src/main.ts
 
-2026-12-16T11:08:27Z info 11 adapters, 11 registry records
-2026-12-16T11:08:27Z info Living Protaras server on http://localhost:8787
-2026-12-16T11:08:39Z warn [weather-now] fetch failed (failure 1, retry in 107s)
-2026-12-16T11:08:50Z warn [jpl-close-approaches] The operation was aborted due to timeout (failure 1, retry in 110s)
+2026-12-16T11:18:22Z info 11 adapters, 11 registry records
+2026-12-16T11:18:22Z info Living Protaras server on http://localhost:8787
+2026-12-16T11:18:24Z warn [jpl-close-approaches] HTTP 502 ssd-api.jpl.nasa.gov: <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+ (failure 1, retry in 132s)
