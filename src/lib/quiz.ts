@@ -187,6 +187,48 @@ export function readStore(raw: string | null): Store {
   try { const s = raw ? JSON.parse(raw) : null; return s && s.v === 2 ? { ...emptyStore(), ...s, daily: { ...emptyStore().daily, ...s.daily } } : emptyStore(); } catch { return emptyStore(); }
 }
 
+// ---------- taking progress to another browser ----------
+/**
+ * Facebook opens links in its own browser, which keeps its storage apart from Safari, Chrome and the installed app
+ * (checked on Dami's iPhone, 17 Dec 2026). A progress link carries the numbers across: scores, streak and badges only,
+ * nothing about the person. Read strictly: anything out of range or unknown is dropped.
+ */
+const b64 = (t: string) => btoa(t).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64 = (t: string) => atob(t.replace(/-/g, "+").replace(/_/g, "/"));
+export function packStore(s: Store): string {
+  return b64(JSON.stringify([2, s.plays, s.answered, s.right, s.best, s.cats, s.done, s.badges, s.daily.last, s.daily.streak, s.daily.longest, s.daily.answers.map((x) => (x ? 1 : 0)).join("")]));
+}
+const int = (v: unknown, max: number) => (typeof v === "number" && Number.isInteger(v) && v >= 0 && v <= max ? v : 0);
+export function unpackStore(code: string): Store | null {
+  try {
+    if (!/^[A-Za-z0-9_-]{8,2400}$/.test(code)) return null;
+    const a = JSON.parse(unb64(code));
+    if (!Array.isArray(a) || a[0] !== 2) return null;
+    const s = emptyStore(), obj = (v: unknown) => (v && typeof v === "object" && !Array.isArray(v) ? (v as Record<string, unknown>) : {});
+    s.plays = int(a[1], 1e5); s.answered = int(a[2], 1e6); s.right = Math.min(int(a[3], 1e6), s.answered);
+    for (const [k, v] of Object.entries(obj(a[4]))) { const r = readResultKey(k); if (r) s.best[k] = int(v, r.n); }
+    for (const [k, v] of Object.entries(obj(a[5]))) if (k in CATS && Array.isArray(v)) { const t = int(v[1], 1e5); s.cats[k] = [Math.min(int(v[0], 1e5), t), t]; }
+    for (const [k, v] of Object.entries(obj(a[6]))) if (k in MODES) s.done[k] = int(v, 1e5);
+    s.badges = BADGES.map((b) => b.id).filter((id) => Array.isArray(a[7]) && a[7].includes(id));
+    s.daily.last = int(a[8], 1e5); s.daily.streak = int(a[9], 5000); s.daily.longest = Math.max(int(a[10], 5000), s.daily.streak);
+    s.daily.answers = /^[01]{10}$/.test(String(a[11])) ? String(a[11]).split("").map((x) => x === "1") : [];
+    return s;
+  } catch { return null; }
+}
+/** Two records of the same person joined: the higher of each number, every badge, and the daily record that is further on. */
+export function mergeStores(mine: Store, other: Store): Store {
+  const s: Store = JSON.parse(JSON.stringify(mine));
+  s.plays = Math.max(mine.plays, other.plays);
+  if (other.answered > mine.answered) { s.answered = other.answered; s.right = other.right; s.cats = { ...other.cats }; }
+  for (const [k, v] of Object.entries(other.best)) s.best[k] = Math.max(s.best[k] ?? 0, v);
+  for (const [k, v] of Object.entries(other.done)) s.done[k] = Math.max(s.done[k] ?? 0, v);
+  s.badges = BADGES.map((b) => b.id).filter((id) => mine.badges.includes(id) || other.badges.includes(id));
+  const ahead = other.daily.last > mine.daily.last || (other.daily.last === mine.daily.last && other.daily.streak > mine.daily.streak);
+  if (ahead) s.daily = { ...other.daily, answers: [...other.daily.answers] };
+  s.daily.longest = Math.max(mine.daily.longest, other.daily.longest, s.daily.streak);
+  return s;
+}
+
 // ---------- Which Cyprus resort matches you? A personality quiz: no right answers, nothing scored as knowledge. ----------
 export const RESORTS: Record<string, { name: string; line: string; href: string }> = {
   ayianapa: { name: "Ayia Napa", line: "Beach by day, music by night. You came to have a good time and you're not sorry.", href: "/destinations/ayianapa" },

@@ -3,7 +3,7 @@ import bank from "@data/quiz.json";
 import { readSuggestion } from "../src/lib/quizSuggest";
 import {
   BADGES, FIRST_DAY, MODES, MODE_IDS, RESORTS, RESORT_QS, RESULT_KEYS, cyDay, dailySet, edition, emptyStore, grid, liveStreak, playedToday, readResultKey,
-  readStore, record, resortFor, resultFor, resultKey, roundSet, shareText, untilMidnight, type QItem,
+  readStore, record, resortFor, mergeStores, packStore, unpackStore, resultFor, resultKey, roundSet, shareText, untilMidnight, type QItem,
 } from "../src/lib/quiz";
 
 const BANK = bank as QItem[];
@@ -122,5 +122,34 @@ describe("a suggested question", () => {
     expect("error" in readSuggestion({ q: "short", a: "x" }, "", "s")).toBe(true);
     const anon = readSuggestion({ q: "What is the old name of this street?", a: "Ermou", credit: "yes" }, "", "s");
     expect("doc" in anon && anon.doc.credit).toBe(false);
+  });
+});
+
+describe("taking progress to another browser", () => {
+  it("carries scores, streak and badges, and nothing else", () => {
+    const d = dailySet(BANK, FIRST_DAY);
+    let s = record(emptyStore(), { mode: "daily", qs: d, answers: played(d, 9), day: FIRST_DAY }).store;
+    s = record(s, { mode: "daily", qs: d, answers: played(d, 7), day: FIRST_DAY + 1 }).store;
+    const code = packStore(s), back = unpackStore(code)!;
+    expect(code).toMatch(/^[A-Za-z0-9_-]+$/); expect(code.length).toBeLessThan(900);
+    expect(back.daily).toEqual(s.daily); expect(back.best).toEqual(s.best); expect(back.badges).toEqual(s.badges); expect(back.cats).toEqual(s.cats);
+    expect(back.seen).toEqual([]);
+  });
+  it("refuses a link that is not ours and drops anything out of range", () => {
+    expect(unpackStore("hello")).toBeNull(); expect(unpackStore("<script>")).toBeNull(); expect(unpackStore(btoa("[1,2,3]"))).toBeNull();
+    const fake = btoa(JSON.stringify([2, 5, 10, 99, { daily: 400, nope: 3 }, { food: [50, 2], hack: [1, 1] }, { pub: 2, x: 1 }, ["honorary", "made-up"], 20800, 99999, 3, "111"])).replace(/=+$/, "");
+    const s = unpackStore(fake)!;
+    expect(s.right).toBe(10); expect(s.best).toEqual({ daily: 0 }); expect(s.cats).toEqual({ food: [2, 2] }); expect(s.done).toEqual({ pub: 2 });
+    expect(s.badges).toEqual(["honorary"]); expect(s.daily.streak).toBe(0); expect(s.daily.answers).toEqual([]);
+  });
+  it("joins two records without losing a streak or a badge", () => {
+    const d = dailySet(BANK, FIRST_DAY);
+    const fb = record(record(emptyStore(), { mode: "daily", qs: d, answers: played(d, 9), day: FIRST_DAY }).store, { mode: "daily", qs: d, answers: played(d, 6), day: FIRST_DAY + 1 }).store;
+    const fun = roundSet(BANK, { mode: "cypriot", seed: 3 });
+    const safari = record(emptyStore(), { mode: "cypriot", qs: fun, answers: played(fun, 10) }).store;
+    const m = mergeStores(safari, unpackStore(packStore(fb))!);
+    expect(m.daily.streak).toBe(2); expect(m.best.daily).toBe(9); expect(m.best.cypriot).toBe(10);
+    expect(m.badges).toContain("siga"); expect(m.badges).toContain("rookie");
+    expect(mergeStores(m, emptyStore())).toEqual(m);
   });
 });
