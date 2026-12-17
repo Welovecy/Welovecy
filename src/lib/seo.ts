@@ -24,10 +24,22 @@ export function bizKind(b: Business): string {
   return [s, lower(b.l || (isStay(b) ? "Place to stay" : "Restaurant"))].filter(Boolean).join(" ");
 }
 
+/** The first phone number on the record: the register's field sometimes carries a second number or a person's first name. */
+export const firstPhone = (b: Business) => (/\+?\d[\d ]{6,}\d/.exec(String(b.p ?? "")) ?? [""])[0].trim();
+const exactPin = (b: Business) => !!b.ll && !b.pr;
+
 export function bizTitle(b: Business): string {
   // "Vokolida Andros Restaurant, Zygi" rather than "..., restaurant in Zygi"
-  const kind = bizKind(b), last = kind.split(" ").pop() ?? "";
-  return new RegExp(`\\b${last}\\b`, "i").test(b.n) && !stars(b.c) ? `${b.n}, ${where(b.tw, b.d)}` : `${b.n}, ${kind} in ${where(b.tw, b.d)}`;
+  const kind = bizKind(b), last = kind.split(" ").pop() ?? "", w = where(b.tw, b.d);
+  const base = new RegExp(`\\b${last}\\b`, "i").test(b.n) && !stars(b.c) ? `${b.n}, ${w}` : `${b.n}, ${kind} in ${w}`;
+  if (isStay(b)) return base;
+  // Search Console, 17 Dec 2026: a restaurant's own name is our most common search, at position 8 to 12 with almost no
+  // clicks. People want to ring it or find it, so the title says which of those the page holds, and nothing it does not.
+  const tel = firstPhone(b), pin = exactPin(b);
+  const ends = tel && pin ? ["phone, address and directions", "phone and directions"] : tel ? ["phone and address"] : pin ? ["address and directions"] : [];
+  const place = b.n.toLowerCase().includes(w.toLowerCase()) ? b.n : `${b.n}, ${w}`;
+  for (const e of ends) if (`${place}: ${e}`.length <= 60) return `${place}: ${e}`;
+  return base;
 }
 
 /** The nearest public beach to a point, with an estimated walk or drive. */
@@ -49,8 +61,7 @@ export function bizSummary(b: Business): string {
   const street = b.a ? b.a.replace(/\s*\d{4}\b.*$/, "").replace(/,\s*$/, "") : "";
   const registered = !b.i.startsWith("wlc-") && !b.x && !b.in;
   let s = `${b.n}: ${kind} in ${where(b.tw, b.d)}${street ? `, ${street}` : ""}.`;
-  // the first number only: the register's phone field sometimes carries a second number or a person's first name
-  const tel = (/\+?\d[\d ]{6,}\d/.exec(String(b.p ?? "")) ?? [""])[0].trim();
+  const tel = firstPhone(b);
   if (tel && !isStay(b)) s += ` Phone ${tel}.`;
   if (registered) s += " Listed in the Deputy Ministry of Tourism register.";
   const sea = isStay(b) && b.ll && !b.pr ? nearestBeach(b.ll) : undefined;
@@ -135,11 +146,12 @@ export function placeTitle(p: Place): string {
 export const quietPoi = (r: Poi) => ["health", "fuel", "carhire"].includes(r.k);
 export const QUIET = { index: false, follow: true } as const;
 /**
- * Restaurant, café and bar pages with nothing beyond the register entry (no hours yet) stay out of Google's
- * index until we hold more about them: hundreds of near-identical pages make search engines trust the whole site less.
- * They stay on the site, in search and in Aphrodite.
+ * Restaurant, café and bar pages stay out of Google's index when they hold nothing a searcher can act on.
+ * Since 17 Dec 2026 a page with a phone number and an exact pin is indexed: Search Console showed these pages were
+ * most of what Google shows for us (a venue's own name, position 8 to 12) while we were asking Google to drop them,
+ * the same mistake as the supermarkets. Pages with neither hours nor both of those stay quiet, on the site and in Aphrodite.
  */
-export const quietBiz = (b: Business) => !isStay(b) && !b.hrs;
+export const quietBiz = (b: Business) => !isStay(b) && !b.hrs && !(firstPhone(b) && exactPin(b));
 
 /** The opening line on the page itself: friendlier than the search description, same facts. */
 export function bizLead(b: Business): string {

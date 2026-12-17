@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { POIS, BUSINESSES } from "../src/lib/data";
-import { bizSummary, hoursLine, hoursSpec, marketName, poiSummary, poiTitle } from "../src/lib/seo";
+import { bizSummary, bizTitle, firstPhone, quietBiz, hoursLine, hoursSpec, marketName, poiSummary, poiTitle } from "../src/lib/seo";
 
 const lidl = POIS.find((r) => r.i === "sup-00791")!;
 
@@ -38,5 +38,18 @@ describe("search titles answer the name search", () => {
     for (const x of BUSINESSES) expect(bizSummary(x)).not.toMatch(/Phone [^.]*[A-Za-zΑ-ω]/);
     const hotel = BUSINESSES.find((b) => b.i === "cy-00011")!;
     expect(bizSummary(hotel)).not.toContain("Phone");
+  });
+  it("says in a restaurant's title only what its page holds, and indexes it only then", () => {
+    const stay = (b: (typeof BUSINESSES)[number]) => b.g === "hotel" || b.g === "apart";
+    expect(bizTitle(BUSINESSES.find((b) => b.i === "cy-02076")!)).toBe("Bonanza Bar & Grill, Dali: phone, address and directions");
+    for (const b of BUSINESSES) {
+      const t = bizTitle(b), exact = !!b.ll && !b.pr;
+      expect(t).toContain(b.n);
+      if (stay(b)) { expect(t).not.toMatch(/phone|directions/); expect(quietBiz(b)).toBe(false); continue; }
+      if (!firstPhone(b)) expect(t).not.toMatch(/phone/);
+      if (!exact) expect(t).not.toMatch(/directions/);
+      if (/: (phone|address)/.test(t)) expect(t.length).toBeLessThanOrEqual(60);
+      if (!b.hrs) expect(quietBiz(b)).toBe(!(firstPhone(b) && exact));
+    }
   });
 });

@@ -5,7 +5,7 @@ import { AppHead } from "@/components/Bits";
 import { FlightBoard } from "@/components/FlightBoard";
 
 export const metadata: Metadata = {
-  title: "Flights at Larnaca and Paphos: live arrivals and departures",
+  title: "Flight status at Larnaca and Paphos: live arrivals, departures",
   description: "Live arrivals and departures at Larnaca and Paphos airports: delays, cancellations, gates and baggage belts where the airports publish them. Find your flight by number or city.",
   alternates: { canonical: "/flights" },
 };

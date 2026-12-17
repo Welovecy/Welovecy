@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!g) return {};
   return {
     title: g.title,
-    description: `${g.list.length} licensed ${g.short.toLowerCase()} places in ${areaName(g.area)}, from the official register. Sorted by distance from the centre or your neighbourhood, with walking times and directions.`,
+    description: `${g.kind === "type" ? `${g.list.length} licensed ${g.short.toLowerCase()} in ${areaName(g.area)}` : `${g.title}: ${g.list.length} licensed places`}, from the official register. Sorted by distance from the centre or your neighbourhood, with walking times and directions.`,
     openGraph: ogMeta(goingHref(g.area, g.slug)), alternates: { canonical: goingHref(g.area, g.slug) },
   };
 }
