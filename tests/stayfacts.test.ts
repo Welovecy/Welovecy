@@ -11,6 +11,8 @@ describe("what a hotel says about itself", () => {
     for (const [id, f] of Object.entries(facts)) {
       expect(["hotel", "apart"], id).toContain(stays.get(id));
       for (const v of Object.values(f) as { src: string; on: string }[]) { expect(v.src, id).toMatch(/^https:\/\//); expect(v.on, id).toMatch(/^\d{4}-\d\d-\d\d$/); expect(new URL(v.src).hostname, id).not.toMatch(/(^|\.)(booking\.com|expedia\.[a-z.]+|tripadvisor\.[a-z.]+|hotels\.com|tui\.[a-z.]+|jet2holidays\.com)$/i); }
+      const li = f.adults?.listed;
+      if (li) { expect(f.adults!.only, id).toBe("hotel"); expect(li.by.length, id).toBeGreaterThan(0); for (const b of li.by) { expect(b.url, id).toMatch(/^https:\/\//); expect(b.name.length, id).toBeGreaterThan(2); } expect(li.on, id).toMatch(/^\d{4}-\d\d-\d\d$/); expect(li.min, id).toBeGreaterThanOrEqual(12); expect(li.min, id).toBeLessThanOrEqual(21); }
       if (f.adults?.min !== undefined) { expect(f.adults.min, id).toBeGreaterThanOrEqual(12); expect(f.adults.min, id).toBeLessThanOrEqual(21); }
     }
   });
@@ -19,5 +21,12 @@ describe("what a hotel says about itself", () => {
     expect(part.label).toBe("Adults-only area"); expect(part.text).toContain("the rest of the hotel takes families");
     const noAge = stayLines({ adults: { only: "hotel", src: "https://x.test", on: "2026-12-17" } })[0];
     expect(noAge.text).toContain("does not state a minimum age"); expect(noAge.text).not.toMatch(/\d/);
+  });
+  it("shows an age from travel sites as theirs, with the sites named, and never as the hotel's word", () => {
+    const lines = stayLines({ adults: { only: "hotel", src: "https://x.test", on: "2026-12-17", listed: { min: 16, by: [{ name: "Expedia", url: "https://e.test" }], on: "2026-12-17" } } });
+    expect(lines[0].text).not.toMatch(/\d/);
+    const age = lines.find((l) => l.k === "age")!;
+    expect(age.text).toContain("Travel sites list"); expect(age.text).toContain("Confirm with the hotel"); expect(age.sites?.[0].name).toBe("Expedia");
+    expect(stayLines({ adults: { only: "part", part: "A wing", src: "https://x.test", on: "2026-12-17", listed: { min: 16, by: [{ name: "Expedia", url: "https://e.test" }], on: "2026-12-17" } } }).some((l) => l.k === "age")).toBe(false);
   });
 });
