@@ -1,4 +1,6 @@
 import { AddToDay } from "@/components/AddToDay";
+import { StayFactsRows } from "@/components/StayFactsRows";
+import { PlanStay } from "@/components/PlanStay";
 import { See3d } from "@/components/See3d";
 import { map3dFor } from "@/lib/map3d";
 import { planPool } from "@/lib/plannerPool";
@@ -116,8 +118,10 @@ export default async function ListingPage({ params }: P) {
         {inside ? <p className="dlead">Inside <Link href={listingHref(inside.i)}>{inside.n}</Link></p> : null}
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
+        {stay ? <StayFactsRows id={b.i} /> : null}
         {map3dFor(b.i) ? <See3d href={map3dFor(b.i)!} title="See it in 3D" sub={`${b.n} and what is around it`} from="listing" id={b.i} name={b.n} /> : null}
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
+        {stay ? <PlanStay name={b.n} dest={d.id} destName={d.name} around={b.ll ? `${href}/around` : undefined} /> : null}
       </div>
       {stay ? <InHotel hotelId={b.i} hotelName={b.n} /> : null}
       {venuePage(b.i) ? <div className="wrap dwrap"><VenueStory p={venuePage(b.i)!} name={b.n} today={cyDate()} /></div> : null}

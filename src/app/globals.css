@@ -2645,3 +2645,12 @@ html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm
 .see3d-cover small{font-size:11px;font-weight:600;letter-spacing:.16em;opacity:.62}
 .see3d-cover b{max-width:14ch;font-size:clamp(30px,8vw,44px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){.see3d-cover{transition:none}}
+
+/* "Planning a stay here?" on hotel pages: only in the planning mode (a clock outside Cyprus, or the visitor's own choice) */
+.plan-stay{display:none;margin-top:18px}
+html[data-mode="plan"] .plan-stay{display:block}
+
+/* What a hotel says about who it is for (adults only, children's club…), each with its source */
+.stay-facts{display:grid;gap:10px;margin:14px 0 4px}
+.stay-facts p{display:grid;gap:2px;margin:0;padding:12px 14px;border-radius:var(--r-md);background:var(--card);border:1px solid var(--line)}
+.stay-facts b{font-size:15px}.stay-facts span{font-size:14.5px}.stay-facts small{font-size:12px;color:var(--muted)}

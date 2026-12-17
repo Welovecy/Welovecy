@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SendWhatsApp } from "./SendWhatsApp";
 import { See3d } from "./See3d";
 import { map3dFor } from "@/lib/map3d";
 import type { LL } from "@/lib/types";
@@ -34,6 +35,7 @@ export function AroundPage({ ll, name, sub, back, skip, stay, start }: Props) {
             {stay ? <StayHere base={stay} /> : start ? <StartHere base={start} /> : null}
             <a className={`btn ${stay || start ? "btn-ghost" : "btn-primary"}`} href={directionsTo(ll)} target="_blank" rel="noopener noreferrer">Get directions</a>
             <Link className="btn btn-ghost" href={back}>{stay ? "Hotel details" : "About this place"}</Link>
+            {stay ? <SendWhatsApp kind="around" label="Send to your group" text={`What's around ${name}: the beach, shops, buses and pharmacy.`} /> : null}
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SendWhatsApp } from "@/components/SendWhatsApp";
 import { ogMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -51,6 +52,7 @@ export default async function DutyDistrict({ params }: P) {
           {DISTRICTS.map((x) => <Link key={x.id} className="chip stay-chip" href={dutyHref(x.id)} aria-current={x.id === d.id ? "page" : undefined}>{x.name}</Link>)}
         </div>
       </PageHead>
+      <div className="wrap actions"><SendWhatsApp kind="pharmacy" text={`Pharmacies on duty tonight in ${d.name}.`} /></div>
       <GreekHop to={`/el/pharmacies-on-duty/${d.id}`} />
       <DutyView district={d.id} />
     </>

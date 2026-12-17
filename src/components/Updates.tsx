@@ -81,6 +81,10 @@ export function ShareUpdate({ slug, title, caption }: { slug: string; title: str
     <div className="up-share">
       <button type="button" className="btn btn-primary" onClick={share}>Share</button>
       <button type="button" className="btn btn-ghost" onClick={() => {
+        t("Update share", { slug, how: "whatsapp" });
+        window.open(`https://wa.me/?text=${encodeURIComponent(`${title} ${shareUrl(abs(), "wa-updates")}`)}`, "_blank", "noopener,noreferrer");
+      }}>WhatsApp</button>
+      <button type="button" className="btn btn-ghost" onClick={() => {
         t("Update share", { slug, how: "facebook" });
         window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(abs()))}`, "_blank", "noopener,noreferrer,width=640,height=560");
       }}>Facebook</button>

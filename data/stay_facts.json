@@ -1,0 +1,94 @@
+{
+ "note": "What a place to stay says about itself, read from its own website or its hotel group's (by: group). One entry per business id; shape in src/lib/stayFacts.ts. Unknown is left out: no minimum age was stated on any page read on 17 Dec 2026, so none is recorded. Held, wording not clear enough to call adults only: Athena Royal Beach (its site lists 'adults only holidays' under 'ideal for'), Asimina Suites ('adult focused'). Not read (site did not load for our check): The King Jason Protaras, Napa Plaza, Aliathon, Leptos Coral Beach, Napa Mermaid, Elysium, Annabelle. Re-read every entry before each season.",
+ "facts": {
+  "cy-02994": {
+   "adults": {
+    "only": "hotel",
+    "src": "https://www.pioneer-cbh.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-00013": {
+   "adults": {
+    "only": "hotel",
+    "src": "https://www.amarandehotel.com",
+    "on": "2026-12-17"
+   }
+  },
+  "wlc-0005": {
+   "adults": {
+    "only": "hotel",
+    "src": "https://napasuites.com/",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-02933": {
+   "adults": {
+    "only": "hotel",
+    "couples": true,
+    "src": "https://www.amavihotel.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-02986": {
+   "adults": {
+    "only": "hotel",
+    "by": "group",
+    "src": "https://www.louisphaethonbeach.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-03012": {
+   "adults": {
+    "only": "hotel",
+    "by": "group",
+    "src": "https://www.louisphaethonbeach.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-00011": {
+   "adults": {
+    "only": "part",
+    "part": "The Deluxe wing",
+    "src": "https://www.adams.com.cy",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-00353": {
+   "kidsClub": {
+    "ages": "4 to 11",
+    "months": "in July and August",
+    "src": "https://www.grecianpark.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-02857": {
+   "waterPlay": {
+    "what": "A waterpark at the hotel",
+    "src": "https://www.louisphaethonbeach.com",
+    "on": "2026-12-17"
+   },
+   "allInclusive": {
+    "offered": true,
+    "src": "https://www.louisphaethonbeach.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-00052": {
+   "allInclusive": {
+    "offered": true,
+    "by": "group",
+    "src": "https://www.kanikahotels.com",
+    "on": "2026-12-17"
+   }
+  },
+  "cy-02990": {
+   "allInclusive": {
+    "offered": true,
+    "by": "group",
+    "src": "https://www.kanikahotels.com",
+    "on": "2026-12-17"
+   }
+  }
+ }
+}
