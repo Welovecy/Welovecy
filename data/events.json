@@ -784,6 +784,24 @@
    "checked": "2026-12-01"
   },
   {
+   "id": "new-years-eve-larnaca-2026",
+   "name": "New Year's Eve on Finikoudes, Larnaca",
+   "type": "christmas",
+   "status": "confirmed",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "23:00 to 01:00",
+   "town": "Larnaca",
+   "district": "larnaca",
+   "venue": "Finikoudes seafront",
+   "desc": "A free party on the seafront with a DJ and fireworks at midnight. From the Larnaca Tourism Development Company's Christmas calendar; the programme may change.",
+   "price": "Free",
+   "source": "https://dialogos.com.cy/christoygenna-sti-larnaka-poy-kai-pote-tha-pragmatopoiithoyn-oles-oi-eortastikes-ekdiloseis/",
+   "sourceName": "Dialogos: Christmas in Larnaca (calendar of the Larnaca Tourism Development Company, in Greek)",
+   "guide": "/guides/christmas-new-year-and-epiphany-in-cyprus",
+   "checked": "2026-12-16"
+  },
+  {
    "id": "epiphany-2027",
    "name": "Epiphany: the cross thrown into the sea",
    "type": "festival",

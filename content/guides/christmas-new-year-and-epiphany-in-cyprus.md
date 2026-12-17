@@ -2,7 +2,7 @@
 title: "Christmas, New Year and Epiphany in Cyprus 2026 to 2027"
 description: "What's on from Christmas Eve to Epiphany, what closes on each day, where New Year's Eve happens, and where to watch the cross thrown into the sea on 6 January."
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-17
 topic: Winter
 image: place-limassol-old-port
 quick:
@@ -30,6 +30,8 @@ sources:
     u: https://cyprus-mail.com/cyprus-in-december-weather-christmas-whats-open-and-is-it-worth-it
   - t: "Cyprus Mail: the complete guide to Cyprus' Christmas markets (1 December 2026)"
     u: https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets
+  - t: "Dialogos: Christmas in Larnaca, where and when (calendar of the Larnaca Tourism Development Company, 5 December 2026, in Greek)"
+    u: https://dialogos.com.cy/christoygenna-sti-larnaka-poy-kai-pote-tha-pragmatopoiithoyn-oles-oi-eortastikes-ekdiloseis/
 related:
   - cyprus-in-winter
   - cyprus-public-holidays-2027
@@ -67,7 +69,11 @@ Every date is on [Christmas markets and villages](/christmas-markets).
 
 Every big town puts on a free night in its centre, with live music and a countdown to midnight. The Deputy Ministry of Tourism lists the Christmas and New Year festivities of Nicosia, Limassol, Larnaca, Paphos, Ayia Napa and Paralimni. Each municipality publishes its own programme in December, and we add them here as they come out.
 
-To give you an idea, last year Limassol held its night in **Grigoris Afxentiou Square**, with a show from 21:30, a concert from 23:00 to 01:00 and the countdown just before midnight. Nicosia has stopped using fireworks at its municipal events and puts on **drone displays** instead. The city says loud fireworks can distress older people, babies, people with autism and people with PTSD.
+Announced so far for 31 December 2026:
+
+- **Larnaca:** a free party on the **Finikoudes** seafront from 23:00 to 01:00, with a DJ and fireworks at midnight. It's in the Larnaca Tourism Development Company's calendar, and the programme may change.
+
+To give you an idea of the others, last year Limassol held its night in **Grigoris Afxentiou Square**, with a show from 21:30, a concert from 23:00 to 01:00 and the countdown just before midnight. Nicosia has stopped using fireworks at its municipal events and puts on **drone displays** instead. The city says loud fireworks can distress older people, babies, people with autism and people with PTSD.
 
 Shops close by 18:00, so get anything you need for the night before then. Many restaurants and hotels run their own New Year's Eve dinners, and most need booking.
 
