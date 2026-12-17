@@ -34,3 +34,19 @@ describe("cards made from our data", () => {
     for (const x of c.chips) expect(x).toMatch(/€\d\.\d{3}$/);
   });
 });
+
+import { daysBucket, gapBucket } from "../src/lib/campaign";
+describe("shares and coming back", () => {
+  it("counts a shared link as the share campaign, by the kind of page", () => {
+    expect(campaignOf("?utm_source=share&utm_medium=updates")).toEqual({ name: "share", from: "updates" });
+    expect(campaignOf("?utm_source=share")).toEqual({ name: "share", from: "other" });
+    expect(campaignOf("?utm_source=facebook&utm_medium=group&utm_campaign=hotel")).toEqual({ name: "hotel", from: "facebook" });
+  });
+  it("groups visit days and gaps coarsely", () => {
+    expect([1, 2, 3, 4, 7, 8, 40].map(daysBucket)).toEqual(["first", "2-3", "2-3", "4-7", "4-7", "8+", "8+"]);
+    expect(gapBucket(null, "2026-12-17")).toBe("new");
+    expect(gapBucket("2026-12-16", "2026-12-17")).toBe("next day");
+    expect(gapBucket("2026-12-11", "2026-12-17")).toBe("within a week");
+    expect(gapBucket("2026-11-01", "2026-12-17")).toBe("longer");
+  });
+});
