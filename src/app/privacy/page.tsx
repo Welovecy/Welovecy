@@ -24,6 +24,8 @@ export default function Privacy() {
         <h2 id="business">If you tell us about your business</h2>
         <p>The business form asks for the business&apos;s name, what it does, its area, phone, website, reviews page, how it is set up, an optional company or licence number, opening hours, a few lines about it and optional photos. It also asks for your own name, role, email and, if you like, a mobile number. Photos are made smaller and saved again in your browser before they&apos;re sent, which leaves out the camera&apos;s location data. Everything is kept in private storage until a person has checked it.</p>
         <p>Once approved, the business&apos;s details and photos can show on its page. Your own name, email and mobile are never shown; we use them only to reply, to check you speak for the business, and, if you ticked the box, to tell you about being featured. Ask us to correct or remove anything at any time, at <a href={`mailto:${EMAIL_HELLO}`}>{EMAIL_HELLO}</a>.</p>
+        <h2 id="quiz">The Quiz Club</h2>
+        <p>You can play every quiz without an account. Your scores, streak and badges are kept on your own phone, in the browser, and are never sent to us. We count how many quizzes are started and finished, the score, and which questions are missed most, with no name or contact detail attached. If you suggest a question, we keep the question, your answer, where you say it comes from and, if you give it, your first name. Nothing is published until we have checked it, and your first name is shown only if you ticked the box.</p>
         <h2>If you email us</h2>
         <p>We keep your message and address to reply and for our records. We don&apos;t add you to any mailing list without asking.</p>
         <h2>Your rights</h2>

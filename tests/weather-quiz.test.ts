@@ -13,9 +13,9 @@ describe("quiz bank", () => {
     const ids = new Set<string>();
     for (const q of quiz) {
       expect(ids.has(q.id)).toBe(false); ids.add(q.id);
-      expect(q.o.length).toBe(4);
-      expect(q.a).toBeGreaterThanOrEqual(0); expect(q.a).toBeLessThan(4);
-      expect(new Set(q.o).size).toBe(4);
+      expect(q.o.length).toBe(q.k === "tf" ? 2 : 4);
+      expect(q.a).toBeGreaterThanOrEqual(0); expect(q.a).toBeLessThan(q.o.length);
+      expect(new Set(q.o).size).toBe(q.o.length);
       const h = q.href.split("#")[0];
       if (h.startsWith("/places/")) expect(slugs.has(h.slice(8)), h).toBe(true);
       for (const s of [q.q, q.why, ...q.o]) { expect(s).not.toMatch(/—/); expect(s).not.toMatch(/north(ern)? cyprus|kyrenia|famagusta(?! gate)|occupied/i); }

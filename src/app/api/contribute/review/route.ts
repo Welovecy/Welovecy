@@ -6,6 +6,7 @@ import { LIMITS } from "@/lib/contributorLimits";
  * Submissions waiting for review, for the team only. It answers only on our *.vercel.app addresses,
  * which Vercel keeps behind team sign-in (deployment protection); on welovecy.com it is a 404.
  * ?file=submissions/<sid>/<n>.jpg returns one photo, base64 in JSON when &b64=1.
+ * ?kind=quiz lists the quiz questions visitors suggested from /quiz/suggest (stored under quiz/).
  * ?kind=business lists what business owners sent from /list-your-business (stored under business/); &sheet=<sid> works there too.
  */
 export const runtime = "nodejs";
@@ -18,7 +19,8 @@ export async function GET(req: Request) {
   const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(":")[0];
   if (!OK_HOST.test(host)) return new Response("Not found", { status: 404 });
   const u = new URL(req.url);
-  const root = u.searchParams.get("kind") === "business" ? "business" : "submissions";
+  const kind = u.searchParams.get("kind");
+  const root = kind === "business" ? "business" : kind === "quiz" ? "quiz" : "submissions";
   // one contact sheet of a submission's photos, numbered, small enough to look at; plus each photo's size
   const sheet = u.searchParams.get("sheet");
   if (sheet) {

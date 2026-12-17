@@ -41,20 +41,28 @@ describe("quiz", () => {
     const ids = new Set<string>();
     for (const q of quiz) {
       expect(ids.has(q.id), q.id).toBe(false); ids.add(q.id);
-      expect(q.o).toHaveLength(4);
-      expect(new Set(q.o).size).toBe(4);
-      expect(q.a).toBeGreaterThanOrEqual(0); expect(q.a).toBeLessThan(4);
+      expect(q.o).toHaveLength(q.k === "tf" ? 2 : 4);
+      expect(new Set(q.o).size).toBe(q.o.length);
+      expect(q.a).toBeGreaterThanOrEqual(0); expect(q.a).toBeLessThan(q.o.length);
       const [p, slug] = q.href.split("#")[0].split("/").filter(Boolean);
       if (p === "places") expect(getPlace(slug), q.href).toBeTruthy();
       else if (p === "destinations" && slug) expect(DESTINATIONS.some((d) => d.id === slug), q.href).toBe(true);
       else expect(PAGES.has("/" + p), q.href).toBe(true);
     }
-    expect(quiz.length).toBeGreaterThanOrEqual(20);
+    expect(quiz.length).toBeGreaterThanOrEqual(200);
+  });
+  it("gives every factual question a source and the day it was checked; only jokes go without", () => {
+    for (const q of quiz as { id: string; k: string; src?: { t: string; u: string }; on?: string }[]) {
+      if (q.k === "fun") { expect(q.src, q.id).toBeUndefined(); continue; }
+      expect(q.src?.u, q.id).toMatch(/^https:\/\//);
+      expect(q.src?.t.length, q.id).toBeGreaterThan(3);
+      expect(q.on, q.id).toMatch(/^20\d\d-\d\d-\d\d$/);
+    }
   });
   it("follows the copy rules", () => {
     const text = JSON.stringify(quiz);
     expect(text).not.toMatch(/—/);
-    expect(text).not.toMatch(/north cyprus|northern cyprus|trnc|kyrenia|famagusta(?! gate)/i);
+    expect(text).not.toMatch(/north cyprus|northern cyprus|trnc|kyrenia|famagusta(?![ _-]gate)/i);
   });
 });
 

@@ -1,3 +1,4 @@
+import { MODES, readResultKey, resultFor, type ModeId } from "@/lib/quiz";
 import { venuePage } from "./venuePages";
 import { POIS, getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
 import { getLocal, whatOf } from "./local";
@@ -65,7 +66,8 @@ const SECTIONS: Record<string, Omit<OgCard, "tint"> & { tint?: string }> = {
   "/things": { title: "Things to do in Cyprus", eyebrow: "Family days, nature and activities", chips: [] },
   "/unesco": { title: "UNESCO World Heritage in Cyprus", eyebrow: "Paphos, Choirokoitia and the painted churches", img: photoFor("place-choirokoitia")?.u, chips: [] },
   "/wine": { title: "Cyprus wine routes", eyebrow: "Villages, wineries and Commandaria", chips: [] },
-  "/quiz": { title: "How well do you know Cyprus?", eyebrow: "The We Love Cyprus quiz", chips: [] },
+  "/quiz": { title: "How well do you know Cyprus?", eyebrow: "Quiz Club · a new challenge every day", tint: "#0A64A6", chips: ["Ten questions", "New at midnight", "Free, no sign-up"] },
+  "/quiz/resort": { title: "Which Cyprus resort are you?", eyebrow: "Quiz Club · six questions, no wrong answers", tint: "#B26A00", chips: [] },
   "/essentials": { title: "Cyprus essentials", eyebrow: "Pharmacies, clinics, supermarkets and petrol", chips: [] },
   "/distances": { title: "How far is it?", eyebrow: "Airport to resort, by road", chips: [] },
   "/practical": { title: "Help numbers and taxi fares", eyebrow: "112 and 199 are free from any phone", chips: [] },
@@ -95,6 +97,16 @@ export function ogFor(path: string): OgCard {
       tint: "#9A5B13",
       chips: [`Unleaded ${e(w.fuels.u95.avg)}`, `Diesel ${e(w.fuels.diesel.avg)}`, `Heating oil ${e(w.fuels.heating.avg)}`],
     };
+  }
+  if (seg[0] === "quiz" && seg.length >= 2) {
+    // Quiz Club: one card per quiz, and one per quiz and score for shared results. Only fixed words and a number in range.
+    if (seg[1] === "r" && seg.length === 4) {
+      const k = readResultKey(seg[2]), sc = /^\d{1,2}$/.test(seg[3]) ? +seg[3] : -1;
+      if (k && sc >= 0 && sc <= k.n) { const m = MODES[k.mode]; return { title: `${sc} out of ${k.n}. Can you beat it?`, eyebrow: m.name, tint: m.tint, chips: [resultFor(k.mode, sc, k.n).title, "welovecy.com/quiz"] }; }
+      return BRAND;
+    }
+    const m = seg.length === 2 ? MODES[seg[1] as ModeId] : undefined;
+    if (m) return { title: m.name, eyebrow: "Quiz Club · We Love Cyprus", tint: m.tint, chips: [`${m.id === "trivia" ? "5, 10 or 20" : m.n} questions`, m.fun ? "Just for fun" : "Free, no sign-up"] };
   }
   if (SECTIONS[p]) return { tint: "#2E6E8E", ...SECTIONS[p], img: big(SECTIONS[p].img) };
   if (p === "/beaches/blue-flag") return { title: "Blue Flag beaches in Cyprus", eyebrow: `${blueFlag().length} beaches · 2026`, img: photoFor("place-nissi")?.u, tint: "#2E6E8E", chips: ["Blue Flag 2026", "By area"] };

@@ -1,25 +1,20 @@
 import type { Metadata } from "next";
 import { ogMeta } from "@/lib/og";
-import { Crumbs } from "@/components/Bits";
-import { Quiz } from "@/components/Quiz";
+import { PageHead } from "@/components/Bits";
+import { QuizHub } from "@/components/QuizClub";
 
 export const metadata: Metadata = {
   openGraph: ogMeta("/quiz"),
-  title: "How well do you know Cyprus? Take the quiz",
-  description: "Ten quick questions about Cyprus: beaches, food, history and the things every visitor should know. Share your score and see if your friends can beat it.",
+  title: "Cyprus Quiz Club: a new daily challenge and more",
+  description: "How well do you know Cyprus? Ten new questions every day, the same for everyone, plus a pub quiz, fact or fiction, guess the place and more. Free, no sign-up.",
+  alternates: { canonical: "/quiz" },
 };
 
 export default function QuizPage() {
   return (
     <>
-      <div className="wrap hero">
-        <Crumbs items={[["Home", "/"], ["Quiz"]]} />
-        <h1 className="h-hero" style={{ marginTop: 16 }}>How well do you know Cyprus?</h1>
-        <p className="lead">Ten questions. No pressure. A fresh set every time you play.</p>
-      </div>
-      <section className="wrap" aria-label="Quiz">
-        <Quiz />
-      </section>
+      <PageHead title="Quiz Club" lead="How well do you really know Cyprus? Ten new questions every day." crumbs={[["Home", "/"], ["Explore", "/explore"], ["Quiz Club"]]} />
+      <section className="wrap qz-wrap" aria-label="Quizzes"><QuizHub /></section>
     </>
   );
 }

@@ -1,6 +1,9 @@
 [
  {
   "id": "aphrodite",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 1,
   "q": "Which goddess is said to have been born from the sea at Petra tou Romiou?",
   "o": [
    "Aphrodite",
@@ -9,348 +12,548 @@
    "Hera"
   ],
   "a": 0,
-  "why": "Legend says Aphrodite rose from the waves at this rock on the Paphos coast, which is why it's also called Aphrodite's Rock.",
+  "why": "Legend says Aphrodite rose from the sea foam at this rock on the Paphos coast, which is why it's also called Aphrodite's Rock.",
   "href": "/places/aphrodite-rock",
-  "link": "Aphrodite's Rock"
+  "link": "Aphrodite's Rock",
+  "src": {
+   "t": "Visit Cyprus: Birthplace of Aphrodite, Petra tou Romiou",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "drive",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
   "q": "Which side of the road do you drive on in Cyprus?",
   "o": [
    "Left",
    "Right",
-   "Either, it depends on the town",
-   "Right, except on motorways"
+   "Left in towns, right on motorways",
+   "Either, it's quiet"
   ],
   "a": 0,
-  "why": "Cyprus drives on the left, like the UK. Hire cars usually have red number plates so locals know to give you a little extra room.",
-  "href": "/practical",
-  "link": "Practical tips"
+  "why": "Cyprus drives on the left, like the UK. Distances and speed limits are in kilometres.",
+  "href": "/guides",
+  "link": "Driving in Cyprus",
+  "src": {
+   "t": "Visit Cyprus: transportation",
+   "u": "https://www.visitcyprus.com/useful-info/transportation/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "plug",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
   "q": "Which plug will you need for your phone charger?",
   "o": [
    "The UK three-pin plug",
    "The European two-pin plug",
-   "The US flat-pin plug",
-   "The Australian plug"
+   "The American flat-pin plug",
+   "A special Cyprus plug"
   ],
   "a": 0,
-  "why": "Cyprus uses the same three-pin sockets as the UK, so visitors from Britain don't need an adapter.",
+  "why": "Sockets take three square pins, the same as the UK, on a 230 volt supply.",
   "href": "/practical",
-  "link": "Practical tips"
+  "link": "Practical info",
+  "src": {
+   "t": "Ministry of Health: practical information",
+   "u": "https://www.moh.gov.cy/moh/phs/phs2012/phs2012.nsf/34AF00122E789E0AC225795D00413E76/%24file/Practical%20Info%20CMDh%20Presidency%20Meeting.pdf"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "euro",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
   "q": "What currency do you pay with in Cyprus?",
   "o": [
    "Euro",
-   "Cypriot pound",
+   "Cyprus pound",
    "Drachma",
-   "Lira"
+   "British pound"
   ],
   "a": 0,
-  "why": "Cyprus switched from the Cypriot pound to the euro on 1 January 2008.",
+  "why": "Cyprus uses the euro, and major cards are accepted in most places.",
   "href": "/practical",
-  "link": "Practical tips"
+  "link": "Practical info",
+  "src": {
+   "t": "Ministry of Health: practical information",
+   "u": "https://www.moh.gov.cy/moh/phs/phs2012/phs2012.nsf/34AF00122E789E0AC225795D00413E76/%24file/Practical%20Info%20CMDh%20Presidency%20Meeting.pdf"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "emergency",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
   "q": "What number do you call in an emergency?",
   "o": [
-   "112 or 199",
-   "999 only",
+   "112",
+   "999",
    "911",
    "100"
   ],
   "a": 0,
-  "why": "Both 112 and 199 reach the emergency services, free from any phone.",
-  "href": "/practical#emergency",
-  "link": "Emergency numbers"
+  "why": "112 reaches police, ambulance and fire, and the call is free.",
+  "href": "/practical",
+  "link": "Practical info",
+  "src": {
+   "t": "Ministry of Health: practical information",
+   "u": "https://www.moh.gov.cy/moh/phs/phs2012/phs2012.nsf/34AF00122E789E0AC225795D00413E76/%24file/Practical%20Info%20CMDh%20Presidency%20Meeting.pdf"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "halloumi",
-  "q": "Halloumi is famous for doing what on the grill?",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Halloumi is traditionally stored in salt with which herb?",
   "o": [
-   "Holding its shape instead of melting",
-   "Turning blue",
-   "Melting into a sauce",
-   "Puffing up like bread"
+   "Mint",
+   "Oregano",
+   "Basil",
+   "Thyme"
   ],
   "a": 0,
-  "why": "Halloumi has a high melting point, so it browns on the grill and squeaks when you bite it.",
-  "href": "/stories",
-  "link": "Food stories"
+  "why": "The island's own cheese is traditionally kept in salt with mint. Try it grilled.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: halloumi cheese",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "olympus",
+  "k": "fact",
+  "cat": "nature",
+  "d": 1,
   "q": "What is the highest mountain in Cyprus?",
   "o": [
    "Mount Olympus",
+   "Mount Athos",
    "Mount Ida",
-   "Stavrovouni",
-   "Mount Athos"
+   "Stavrovouni"
   ],
   "a": 0,
-  "why": "Mount Olympus in the Troodos range rises to 1,952 metres. In winter there's enough snow up there to ski.",
+  "why": "Mount Olympus in the Troodos range is the highest point on the island, and in winter there's a ski area up there.",
   "href": "/destinations/troodos",
-  "link": "Troodos"
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus Ski Club",
+   "u": "https://www.cyprusski.com/?page=0"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "ski",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 1,
   "q": "Can you go skiing in Cyprus?",
   "o": [
    "Yes, on Mount Olympus in winter",
    "No, it never snows",
-   "Only on artificial indoor slopes",
-   "Only in Paphos"
+   "Only on artificial slopes",
+   "Only by helicopter"
   ],
   "a": 0,
-  "why": "The Troodos mountains get snow most winters, and there are ski lifts on Mount Olympus.",
+  "why": "The season on Mount Olympus usually runs from early January to the end of March, depending on the snow.",
   "href": "/destinations/troodos",
-  "link": "Troodos"
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus Ski Club",
+   "u": "https://www.cyprusski.com/?page=0"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "commandaria",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
   "q": "Commandaria is one of the oldest named wines in the world. What kind of wine is it?",
   "o": [
    "A sweet dessert wine",
-   "A sparkling rosé",
    "A dry white",
-   "A red table wine"
+   "A sparkling rosé",
+   "A light red"
   ],
   "a": 0,
-  "why": "Commandaria is a sweet wine made from sun-dried grapes in villages on the slopes above Limassol.",
+  "why": "Commandaria is a sweet dessert wine, named during the crusades in the 12th century.",
   "href": "/wine",
-  "link": "Wine routes"
+  "link": "Wine routes",
+  "src": {
+   "t": "Visit Cyprus: Commandaria",
+   "u": "https://www.visitcyprus.com/?p=469942"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "churches",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
   "q": "How many painted churches in the Troodos mountains are on the UNESCO World Heritage list?",
   "o": [
    "Ten",
    "Three",
-   "Twenty",
+   "Twenty-five",
    "One"
   ],
   "a": 0,
-  "why": "Ten churches and monasteries, many with simple barn-like roofs hiding remarkable painted interiors.",
+  "why": "The Painted Churches in the Troodos Region are one World Heritage Site made up of ten monuments.",
   "href": "/unesco",
-  "link": "UNESCO World Heritage"
+  "link": "UNESCO sites",
+  "src": {
+   "t": "UNESCO: Painted Churches in the Troodos Region",
+   "u": "https://whc.unesco.org/en/list/351/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "choirokoitia",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
   "q": "Choirokoitia, a UNESCO site between Larnaca and Limassol, is a village from which age?",
   "o": [
    "The Neolithic, the late Stone Age",
-   "The Roman era",
+   "The Roman Empire",
    "The Middle Ages",
    "The Bronze Age"
   ],
   "a": 0,
-  "why": "People lived in Choirokoitia's round stone houses around 9,000 years ago.",
+  "why": "It is a Neolithic settlement, with round stone houses rebuilt near the entrance to show how people lived.",
   "href": "/places/choirokoitia",
-  "link": "Choirokoitia"
+  "link": "Choirokoitia",
+  "src": {
+   "t": "Visit Cyprus: Choirokoitia Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/choirokoitia-archaeological-site-neolithic-settlement/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "mosaics",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 1,
   "q": "Kato Paphos Archaeological Park is best known for its…",
   "o": [
    "Roman floor mosaics",
-   "Ancient pyramids",
-   "Viking longships",
-   "Medieval stained glass"
+   "Egyptian pyramids",
+   "Viking ships",
+   "Medieval tapestries"
   ],
   "a": 0,
-  "why": "The Roman villas at Kato Paphos have some of the finest floor mosaics in the Mediterranean.",
+  "why": "Four Roman villas here have mosaic floors with scenes from Greek myth.",
   "href": "/places/kato-paphos",
-  "link": "Kato Paphos"
+  "link": "Kato Paphos",
+  "src": {
+   "t": "Visit Cyprus: Archaeological Park of Kato Pafos",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "tombs",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
   "q": "At the Tombs of the Kings in Paphos, who was actually buried there?",
   "o": [
    "Wealthy officials and aristocrats, not kings",
-   "Every king of Cyprus",
+   "The kings of Cyprus",
    "Roman emperors",
    "Crusader knights"
   ],
   "a": 0,
-  "why": "The name comes from how grand the rock-cut tombs are. The people buried there were high-ranking officials and nobles.",
+  "why": "No kings: the name comes from how grand the rock-cut tombs are.",
   "href": "/places/tombs-kings",
-  "link": "Tombs of the Kings"
+  "link": "Tombs of the Kings",
+  "src": {
+   "t": "Visit Cyprus: Tombs of the Kings",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "nissi",
-  "q": "Which Ayia Napa beach has a small island you can wade across to?",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 1,
+  "q": "Which Ayia Napa beach has a small islet you can reach over a sandbar?",
   "o": [
    "Nissi Beach",
    "Fig Tree Bay",
-   "Konnos Bay",
-   "Makronissos"
+   "Coral Bay",
+   "Mackenzie Beach"
   ],
   "a": 0,
-  "why": "Nissi means island in Greek. On calm days you can walk across the sandbank to it.",
+  "why": "In calm seas you can cross the sandbar to the small islet.",
   "href": "/places/nissi",
-  "link": "Nissi Beach"
+  "link": "Nissi Beach",
+  "src": {
+   "t": "Visit Cyprus: Nissi Beach (Blue Flag)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "figtree",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 1,
   "q": "How did Fig Tree Bay in Protaras get its name?",
   "o": [
-   "From a fig tree that has stood near the beach for centuries",
-   "From the fig farms that once covered the town",
-   "From a ship called The Fig Tree",
-   "From the shape of the bay"
+   "From a fig tree that has stood there for centuries",
+   "From a fig-shaped rock",
+   "From a fig market",
+   "From its first hotel"
   ],
   "a": 0,
-  "why": "The bay is named after a fig tree said to have grown by the beach for centuries.",
+  "why": "A fig tree has stood by the beach since the 17th century.",
   "href": "/places/fig-tree-bay",
-  "link": "Fig Tree Bay"
+  "link": "Fig Tree Bay",
+  "src": {
+   "t": "Visit Cyprus: Protaras Beach, Fig Tree Bay (Blue Flag)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "capegreco",
+  "k": "fact",
+  "cat": "nature",
+  "d": 1,
   "q": "What is Cape Greco best known for?",
   "o": [
-   "Sea caves, cliffs and clear water",
-   "A long sandy beach",
-   "A theme park",
-   "A ski slope"
+   "Sea cliffs, caves and clear water",
+   "Ski slopes",
+   "Vineyards",
+   "A medieval castle"
   ],
   "a": 0,
-  "why": "The headland between Ayia Napa and Protaras is a national forest park with sea caves and a natural rock arch.",
+  "why": "It is a protected headland of sea cliffs and caves, with marked trails across it.",
   "href": "/places/cape-greco",
-  "link": "Cape Greco"
+  "link": "Cape Greco",
+  "src": {
+   "t": "Visit Cyprus: Cape Gkreko National Forest Park",
+   "u": "https://www.visitcyprus.com/?p=469481"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "flamingos",
+  "k": "fact",
+  "cat": "nature",
+  "d": 1,
   "q": "Which birds turn Larnaca Salt Lake pink in winter?",
   "o": [
    "Flamingos",
    "Pelicans",
-   "Parrots",
+   "Herons",
    "Swans"
   ],
   "a": 0,
-  "why": "Thousands of flamingos spend the winter on the lake, usually from around November to March.",
+  "why": "Thousands of flamingos spend the winter here, roughly November to March.",
   "href": "/places/salt-lake",
-  "link": "Larnaca Salt Lake"
+  "link": "Larnaca Salt Lake",
+  "src": {
+   "t": "Visit Cyprus: Larnaka Salt Lake",
+   "u": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "lazarus",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 1,
   "q": "Which saint is the famous church in the centre of Larnaca named after?",
   "o": [
    "Saint Lazarus",
-   "Saint Nicholas",
-   "Saint George",
-   "Saint Paul"
+   "Saint Paul",
+   "Saint Barnabas",
+   "Saint George"
   ],
   "a": 0,
-  "why": "Tradition says Lazarus lived in Larnaca after leaving Bethany, and the church of Agios Lazaros stands over his tomb.",
+  "why": "The church was built over the tomb of Saint Lazarus, which you can still see under the sanctuary.",
   "href": "/places/st-lazarus",
-  "link": "Agios Lazaros"
+  "link": "Church of Saint Lazarus",
+  "src": {
+   "t": "Visit Cyprus: Agios Lazaros Church",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "lefkara",
+  "k": "fact",
+  "cat": "villages",
+  "d": 1,
   "q": "Lefkara village is famous for which handmade craft?",
   "o": [
    "Lace embroidery",
-   "Glass blowing",
    "Pottery",
-   "Leather sandals"
+   "Glass blowing",
+   "Carpet weaving"
   ],
   "a": 0,
-  "why": "Lefkaritika lace is made by hand in the village. Legend has it Leonardo da Vinci bought a piece for Milan Cathedral.",
+  "why": "Lefkaritika lace is still made in the village, and you can watch it being done.",
   "href": "/places/lefkara",
-  "link": "Lefkara"
+  "link": "Lefkara",
+  "src": {
+   "t": "Visit Cyprus: Lefkara village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "turtles",
+  "k": "fact",
+  "cat": "nature",
+  "d": 1,
   "q": "Which animals come ashore to nest on the beaches of the Akamas, around Lara Bay?",
   "o": [
    "Sea turtles",
    "Seals",
    "Penguins",
-   "Crocodiles"
+   "Flamingos"
   ],
   "a": 0,
-  "why": "Green and loggerhead turtles nest at Lara Bay in summer, and the beaches are protected for them.",
+  "why": "Lara and Toxeftra are turtle nesting beaches, with summer rules to protect the nests.",
   "href": "/destinations/akamas",
-  "link": "Akamas"
+  "link": "Akamas",
+  "src": {
+   "t": "Cyprus Mail, 16 May 2025: turtle nesting rules",
+   "u": "https://cyprus-mail.com/2025/05/16/sea-turtles-nesting-public-urged-to-be-considerate"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "mouflon",
+  "k": "fact",
+  "cat": "nature",
+  "d": 2,
   "q": "Which wild sheep is the national animal of Cyprus?",
   "o": [
    "The mouflon",
    "The ibex",
-   "The alpaca",
+   "The chamois",
    "The bighorn"
   ],
   "a": 0,
-  "why": "The shy mouflon lives in the Paphos Forest, and you'll see it on Cypriot coins.",
+  "why": "The Cyprus mouflon is found only on the island, in the mountains of the Paphos district.",
   "href": "/destinations/troodos",
-  "link": "Troodos"
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus mouflon (summary)",
+   "u": "https://en.wikipedia.org/wiki/Cyprus_mouflon"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "kalimera",
+  "k": "fact",
+  "cat": "words",
+  "d": 1,
   "q": "A Cypriot says “Kalimera!” as you arrive for breakfast. What does it mean?",
   "o": [
    "Good morning",
+   "Good night",
    "Cheers",
-   "Thank you",
-   "Welcome"
+   "Goodbye"
   ],
   "a": 0,
-  "why": "Kalimera is good morning. Thank you is efcharistó, and cheers is yiamas.",
-  "href": "/practical",
-  "link": "Practical tips"
+  "why": "Kalimera is good morning. A few words go a long way here.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: languages and religions",
+   "u": "https://www.visitcyprus.com/useful-info/languages-religions/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "coffee",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
   "q": "Ordering a Cyprus coffee “metrio” gets you…",
   "o": [
-   "A medium-sweet coffee",
-   "A large coffee",
-   "A coffee with milk",
-   "An iced coffee"
+   "One teaspoon of sugar",
+   "No sugar at all",
+   "Milk on the side",
+   "A double measure"
   ],
   "a": 0,
-  "why": "Sketo is no sugar, metrio is medium sweet and glykis is sweet.",
-  "href": "/practical",
-  "link": "Practical tips"
+  "why": "Sketo is plain, metrio has one teaspoon of sugar and glyki has two.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: Cyprus coffee",
+   "u": "https://visitcyprus.com/?p=469936"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "kleftiko",
+  "k": "fact",
+  "cat": "food",
+  "d": 1,
   "q": "What is kleftiko?",
   "o": [
-   "Lamb slow-cooked in a sealed oven",
+   "Slow-cooked lamb",
+   "A grilled cheese",
    "A honey pastry",
-   "A cheese pie",
    "A fish soup"
   ],
   "a": 0,
-  "why": "Kleftiko is lamb cooked slowly for hours, traditionally in a clay oven sealed with dough.",
-  "href": "/stories",
-  "link": "Food stories"
+  "why": "Kleftiko is lamb cooked slowly until it falls off the bone.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "meze",
+  "k": "fact",
+  "cat": "food",
+  "d": 1,
   "q": "If you order a meze in a Cypriot taverna, what arrives?",
   "o": [
-   "Lots of small dishes, one after another",
-   "One big platter of grilled fish",
-   "A single bowl of soup",
-   "A dessert sampler"
+   "Many small dishes, in waves",
+   "One large platter",
+   "A soup and a salad",
+   "A dessert trolley"
   ],
   "a": 0,
-  "why": "A meze can run to 20 or more dishes, so pace yourself.",
-  "href": "/stories",
-  "link": "Food stories"
+  "why": "A meze is a meal of many small dishes shared round the table. It usually begins with olives and dips.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "island",
+  "k": "fact",
+  "cat": "general",
+  "d": 2,
   "q": "Cyprus is the Mediterranean's third largest island. Which two are bigger?",
   "o": [
    "Sicily and Sardinia",
@@ -359,36 +562,4236 @@
    "Mallorca and Crete"
   ],
   "a": 0,
-  "why": "Only Sicily and Sardinia are bigger.",
+  "why": "Only Sicily and Sardinia are larger.",
   "href": "/destinations",
-  "link": "All destinations"
+  "link": "Where to go",
+  "src": {
+   "t": "Republic of Cyprus: Cyprus, did you know that...",
+   "u": "https://publications.gov.cy/assets/user/publications/2024/2024_202/HTML/6/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "kolossi",
-  "q": "Kolossi Castle near Limassol was run by which order of knights?",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Kolossi Castle near Limassol was headquarters of which order of knights after 1291?",
   "o": [
-   "The Knights Hospitaller",
-   "The Knights of the Round Table",
+   "The Knights of St John",
    "The Teutonic Knights",
-   "The Samurai"
+   "The Knights of the Garter",
+   "The Knights of Santiago"
   ],
   "a": 0,
-  "why": "The Knights Hospitaller ran a large estate here, and Commandaria wine takes its name from their Grand Commandery.",
+  "why": "The Knights of St John made it their headquarters, and the Templars held it for a time.",
   "href": "/places/kolossi-castle",
-  "link": "Kolossi Castle"
+  "link": "Kolossi Castle",
+  "src": {
+   "t": "Visit Cyprus: Kolossi Medieval Castle",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/"
+  },
+  "on": "2026-12-17"
  },
  {
   "id": "kourion",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 1,
   "q": "What is the star sight at ancient Kourion, on the cliffs west of Limassol?",
   "o": [
-   "A Greco-Roman theatre overlooking the sea",
-   "A Viking fort",
+   "A theatre still used for performances",
    "A lighthouse",
-   "A Venetian palace"
+   "A waterfall",
+   "A pyramid"
   ],
   "a": 0,
-  "why": "The restored theatre still hosts summer concerts and plays, with the sea as the backdrop.",
+  "why": "The theatre was built in the 2nd century BC and still hosts summer performances.",
   "href": "/places/kourion",
-  "link": "Kourion"
+  "link": "Kourion",
+  "src": {
+   "t": "Visit Cyprus: Kourion Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kourion-century",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "The theatre at Kourion was first built in which century?",
+  "o": [
+   "The 2nd century BC",
+   "The 5th century BC",
+   "The 1st century AD",
+   "The 4th century AD"
+  ],
+  "a": 0,
+  "why": "Built in the 2nd century BC and extended in the 2nd century AD.",
+  "href": "/places/kourion",
+  "link": "Kourion",
+  "src": {
+   "t": "Visit Cyprus: Kourion Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "eustolios",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Which house at Kourion has 5th-century mosaics and its own bath complex?",
+  "o": [
+   "The House of Eustolios",
+   "The House of Dionysos",
+   "The House of Leda",
+   "The House of Aion"
+  ],
+  "a": 0,
+  "why": "The House of Eustolios has four mosaic panels and baths under a roof.",
+  "href": "/places/kourion",
+  "link": "Kourion",
+  "src": {
+   "t": "Visit Cyprus: Kourion Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "paphos-villas",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Which of these is NOT one of the mosaic villas in Kato Paphos Archaeological Park?",
+  "o": [
+   "The House of Eustolios",
+   "The House of Dionysos",
+   "The House of Theseus",
+   "The House of Orpheus"
+  ],
+  "a": 0,
+  "why": "Eustolios is at Kourion. Paphos has the houses of Dionysos, Theseus, Aion and Orpheus.",
+  "href": "/places/kato-paphos",
+  "link": "Kato Paphos",
+  "src": {
+   "t": "Visit Cyprus: Archaeological Park of Kato Pafos",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "paphos-unesco",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "In which year did Paphos join the UNESCO World Heritage list?",
+  "o": [
+   "1980",
+   "1998",
+   "1960",
+   "2004"
+  ],
+  "a": 0,
+  "why": "Paphos was inscribed in 1980.",
+  "href": "/unesco",
+  "link": "UNESCO sites",
+  "src": {
+   "t": "Visit Cyprus: Archaeological Park of Kato Pafos",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "choirokoitia-unesco",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Choirokoitia has been a UNESCO World Heritage Site since…",
+  "o": [
+   "1998",
+   "1980",
+   "1974",
+   "2009"
+  ],
+  "a": 0,
+  "why": "The Neolithic settlement was listed in 1998.",
+  "href": "/unesco",
+  "link": "UNESCO sites",
+  "src": {
+   "t": "Visit Cyprus: Choirokoitia Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/choirokoitia-archaeological-site-neolithic-settlement/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "saranta",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Saranta Kolones, the ruined castle in Kato Paphos, means…",
+  "o": [
+   "Forty Columns",
+   "Seven Towers",
+   "A Hundred Steps",
+   "Three Gates"
+  ],
+  "a": 0,
+  "why": "Saranta Kolones is the Forty Columns castle, inside the archaeological park.",
+  "href": "/places/kato-paphos",
+  "link": "Kato Paphos",
+  "src": {
+   "t": "Visit Cyprus: Archaeological Park of Kato Pafos",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "paphos-castle",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "What did the British use Paphos Castle for until 1935?",
+  "o": [
+   "A salt store",
+   "A customs house",
+   "A lighthouse",
+   "A wine cellar"
+  ],
+  "a": 0,
+  "why": "The harbour fort that guarded Paphos ended up storing salt.",
+  "href": "/places/paphos-castle",
+  "link": "Paphos Castle",
+  "src": {
+   "t": "Visit Cyprus: Pafos (Paphos) Castle",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-castle/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lefkara-unesco",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Lefkara lace has been on which UNESCO list since 2009?",
+  "o": [
+   "Intangible Cultural Heritage",
+   "World Heritage Sites",
+   "Memory of the World",
+   "Creative Cities"
+  ],
+  "a": 0,
+  "why": "Lefkaritika lace was added to the list of Intangible Cultural Heritage in 2009.",
+  "href": "/places/lefkara",
+  "link": "Lefkara",
+  "src": {
+   "t": "Visit Cyprus: Lefkara village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lefkara-silver",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Besides lace, which craft has Lefkara been known for since Venetian times?",
+  "o": [
+   "Silver filigree",
+   "Pottery",
+   "Basket weaving",
+   "Glass blowing"
+  ],
+  "a": 0,
+  "why": "Silver filigree has been made in Lefkara since Venetian times.",
+  "href": "/places/lefkara",
+  "link": "Lefkara",
+  "src": {
+   "t": "Visit Cyprus: Lefkara village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "brine",
+  "k": "fact",
+  "cat": "nature",
+  "d": 2,
+  "q": "What do the flamingos at Larnaca Salt Lake come to feed on?",
+  "o": [
+   "Brine shrimp",
+   "Small fish",
+   "Seaweed",
+   "Olives"
+  ],
+  "a": 0,
+  "why": "They feed on the brine shrimp in the salty water.",
+  "href": "/places/salt-lake",
+  "link": "Larnaca Salt Lake",
+  "src": {
+   "t": "Visit Cyprus: Larnaka Salt Lake",
+   "u": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kamares",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "The nature trail at Larnaca Salt Lake leads to which old landmark?",
+  "o": [
+   "The Kamares aqueduct",
+   "Kolossi Castle",
+   "The Famagusta Gate",
+   "Kourion theatre"
+  ],
+  "a": 0,
+  "why": "A 4 km trail runs to the old Kamares aqueduct.",
+  "href": "/places/salt-lake",
+  "link": "Larnaca Salt Lake",
+  "src": {
+   "t": "Visit Cyprus: Larnaka Salt Lake",
+   "u": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "hala-lake",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Hala Sultan Tekke stands on the shore of which lake?",
+  "o": [
+   "Larnaca Salt Lake",
+   "Akrotiri Salt Lake",
+   "Kouris reservoir",
+   "Paralimni Lake"
+  ],
+  "a": 0,
+  "why": "The mosque sits on the west shore of Larnaca Salt Lake.",
+  "href": "/places/hala-sultan",
+  "link": "Hala Sultan Tekke",
+  "src": {
+   "t": "Visit Cyprus: Hala Sultan Tekke",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "umm-haram",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Whose tomb is at Hala Sultan Tekke?",
+  "o": [
+   "Umm Haram",
+   "Saint Helena",
+   "Queen Berengaria",
+   "Archbishop Makarios III"
+  ],
+  "a": 0,
+  "why": "Umm Haram died here in the 7th century.",
+  "href": "/places/hala-sultan",
+  "link": "Hala Sultan Tekke",
+  "src": {
+   "t": "Visit Cyprus: Hala Sultan Tekke",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "leo",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Which Byzantine emperor built the church of Saint Lazarus in Larnaca?",
+  "o": [
+   "Leo VI",
+   "Justinian",
+   "Constantine the Great",
+   "Alexios I Komnenos"
+  ],
+  "a": 0,
+  "why": "Emperor Leo VI built it in the 9th century over the saint's tomb.",
+  "href": "/places/st-lazarus",
+  "link": "Church of Saint Lazarus",
+  "src": {
+   "t": "Visit Cyprus: Agios Lazaros Church",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "finikoudes",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 1,
+  "q": "What lines the promenade at Finikoudes Beach in Larnaca?",
+  "o": [
+   "Palm trees",
+   "Pine trees",
+   "Olive trees",
+   "Fig trees"
+  ],
+  "a": 0,
+  "why": "Finikoudes is 600 metres of sand along a palm-lined promenade.",
+  "href": "/places/finikoudes",
+  "link": "Finikoudes",
+  "src": {
+   "t": "Visit Cyprus: Foinikoudes Beach (Blue Flag)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/foinikoudes-beach-blue-flag/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "sugar-mill",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "What stands in ruins beside Kolossi Castle?",
+  "o": [
+   "A 14th-century sugar mill",
+   "A Roman bath",
+   "A lighthouse",
+   "A windmill"
+  ],
+  "a": 0,
+  "why": "The ruins of the sugar mill stand next to the castle.",
+  "href": "/places/kolossi-castle",
+  "link": "Kolossi Castle",
+  "src": {
+   "t": "Visit Cyprus: Kolossi Medieval Castle",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "apollo",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Which god was worshipped as the protector of ancient Kourion?",
+  "o": [
+   "Apollo Hylates",
+   "Zeus",
+   "Poseidon",
+   "Dionysos"
+  ],
+  "a": 0,
+  "why": "His sanctuary near Kourion was in use from the 8th century BC to the 4th century AD.",
+  "href": "/places/apollo-hylates",
+  "link": "Sanctuary of Apollo Hylates",
+  "src": {
+   "t": "Visit Cyprus: Sanctuary of Apollon Hylates",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/sanctuary-of-apollon-hylates/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "louvre",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "A giant stone vessel from ancient Amathous is now in which museum?",
+  "o": [
+   "The Louvre",
+   "The British Museum",
+   "The Vatican Museums",
+   "The Acropolis Museum"
+  ],
+  "a": 0,
+  "why": "The original is in the Louvre, and a replica stands on the site.",
+  "href": "/places/amathous",
+  "link": "Amathous",
+  "src": {
+   "t": "Visit Cyprus: Amathous Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kition-ships",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "What is etched into the walls by the ancient harbour at Kition?",
+  "o": [
+   "Ships",
+   "Fish",
+   "Horses",
+   "Olive trees"
+  ],
+  "a": 0,
+  "why": "Ancient ship drawings survive on the walls near the old harbour.",
+  "href": "/places/kition",
+  "link": "Kition",
+  "src": {
+   "t": "Visit Cyprus: Kition Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kition-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "phoenicians",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Which seafaring people built a temple at Kition in the 9th century BC?",
+  "o": [
+   "The Phoenicians",
+   "The Vikings",
+   "The Venetians",
+   "The Normans"
+  ],
+  "a": 0,
+  "why": "The Phoenicians built the Temple of Aphrodite-Astarte.",
+  "href": "/places/kition",
+  "link": "Kition",
+  "src": {
+   "t": "Visit Cyprus: Kition Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kition-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tenta",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "The Neolithic site of Kalavasos-Tenta is sheltered by what?",
+  "o": [
+   "A modern cone-shaped roof",
+   "A glass dome",
+   "An olive grove",
+   "A stone vault"
+  ],
+  "a": 0,
+  "why": "The cone-shaped roof was built as a landmark in its own right.",
+  "href": "/places/kalavasos-tenta",
+  "link": "Kalavasos-Tenta",
+  "src": {
+   "t": "Visit Cyprus: Kalavasos-Tenta Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/kalavasos-tenta-archaeological-site-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kykkos-icon",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Kykkos Monastery's famous icon of the Virgin is attributed to which saint?",
+  "o": [
+   "Saint Luke",
+   "Saint Paul",
+   "Saint Barnabas",
+   "Saint Lazarus"
+  ],
+  "a": 0,
+  "why": "The icon is attributed to Saint Luke and kept in a tortoiseshell and mother-of-pearl shrine.",
+  "href": "/places/kykkos",
+  "link": "Kykkos Monastery",
+  "src": {
+   "t": "Visit Cyprus: Kykkos Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "makarios",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Which first President of Cyprus served as a novice at Kykkos Monastery?",
+  "o": [
+   "Archbishop Makarios III",
+   "Glafcos Clerides",
+   "Spyros Kyprianou",
+   "George Vassiliou"
+  ],
+  "a": 0,
+  "why": "Makarios III was a novice at Kykkos before becoming Archbishop and President.",
+  "href": "/places/kykkos",
+  "link": "Kykkos Monastery",
+  "src": {
+   "t": "Visit Cyprus: Kykkos Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "helena",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "By tradition, who founded Stavrovouni Monastery in the 4th century?",
+  "o": [
+   "Saint Helena",
+   "Saint Barnabas",
+   "Saint Neophytos",
+   "Emperor Leo VI"
+  ],
+  "a": 0,
+  "why": "Tradition says Saint Helena left a piece of the Holy Cross here.",
+  "href": "/places/stavrovouni",
+  "link": "Stavrovouni",
+  "src": {
+   "t": "Visit Cyprus: Stavrovouni Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/stavrovouni-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "machairas",
+  "k": "fact",
+  "cat": "words",
+  "d": 3,
+  "q": "Machairas Monastery takes its name from the Greek word for…",
+  "o": [
+   "Knife",
+   "Honey",
+   "Mountain",
+   "Cave"
+  ],
+  "a": 0,
+  "why": "Machairi is the Greek for knife.",
+  "href": "/places/machairas",
+  "link": "Machairas Monastery",
+  "src": {
+   "t": "Visit Cyprus: Machairas Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/machairas-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "enkleistra",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "What is the Enkleistra at Agios Neophytos Monastery, near Paphos?",
+  "o": [
+   "The saint's cave cell, with frescoes",
+   "A bell tower",
+   "A wine cellar",
+   "A walled garden"
+  ],
+  "a": 0,
+  "why": "Neophytos lived in the cave cell, which has frescoes from the 12th to 15th centuries.",
+  "href": "/places/agios-neophytos",
+  "link": "Agios Neophytos",
+  "src": {
+   "t": "Visit Cyprus: Agios Neophytos Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-neophytos-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "caledonia",
+  "k": "fact",
+  "cat": "nature",
+  "d": 2,
+  "q": "Which waterfall near Platres is one of the highest in Cyprus?",
+  "o": [
+   "Caledonia",
+   "Chantara",
+   "Kremiotis",
+   "Adonis"
+  ],
+  "a": 0,
+  "why": "Caledonia waterfall is said to be named after Scottish or English visitors in 1878.",
+  "href": "/places/platres",
+  "link": "Platres",
+  "src": {
+   "t": "Visit Cyprus: Platres village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/platres-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "seferis",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "Which Greek poet wrote about Platres in one of his best-known poems?",
+  "o": [
+   "Giorgos Seferis",
+   "Constantine Cavafy",
+   "Odysseas Elytis",
+   "Lord Byron"
+  ],
+  "a": 0,
+  "why": "Platres appears in one of Seferis's best-known poems.",
+  "href": "/places/platres",
+  "link": "Platres",
+  "src": {
+   "t": "Visit Cyprus: Platres village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/platres-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "mylos",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "The Mylos tis Gonias in Kakopetria, working since 1754, is a…",
+  "o": [
+   "Watermill",
+   "Wine press",
+   "Olive press",
+   "Bakery"
+  ],
+  "a": 0,
+  "why": "The watermill ground grain from 1754 and was restored in 1980.",
+  "href": "/places/kakopetria",
+  "link": "Kakopetria",
+  "src": {
+   "t": "Visit Cyprus: Kakopetria village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/kakopetria-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "stegis",
+  "k": "fact",
+  "cat": "words",
+  "d": 2,
+  "q": "The painted church of Agios Nikolaos tis Stegis is named after its…",
+  "o": [
+   "Steep timber roof",
+   "Bell tower",
+   "Holy spring",
+   "Founder"
+  ],
+  "a": 0,
+  "why": "The 11th-century domed church was later given a steep timber roof, which gives it its name.",
+  "href": "/places/agios-nikolaos-tis-stegis",
+  "link": "Agios Nikolaos tis Stegis",
+  "src": {
+   "t": "Visit Cyprus: Agios Nikolaos tis Stegis Church",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-nikolaos-tis-stegis-church/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "venetian-bridge",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "Who built the stone bridge at Kalopanagiotis in the 16th century?",
+  "o": [
+   "The Venetians",
+   "The Ottomans",
+   "The British",
+   "The Romans"
+  ],
+  "a": 0,
+  "why": "The Venetian bridge was long the only way across to the monastery.",
+  "href": "/places/kalopanagiotis",
+  "link": "Kalopanagiotis",
+  "src": {
+   "t": "Visit Cyprus: Kalopanagiotis village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/kalopanagiotis-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lampadistis",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "The UNESCO-listed monastery of Agios Ioannis Lampadistis is in which village?",
+  "o": [
+   "Kalopanagiotis",
+   "Kakopetria",
+   "Omodos",
+   "Lefkara"
+  ],
+  "a": 0,
+  "why": "It stands across the river from Kalopanagiotis, in the Marathasa Valley.",
+  "href": "/places/kalopanagiotis",
+  "link": "Kalopanagiotis",
+  "src": {
+   "t": "Visit Cyprus: Kalopanagiotis village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/kalopanagiotis-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "asinou",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Panagia Asinou, one of the painted churches, was built in which year?",
+  "o": [
+   "1099",
+   "1192",
+   "1474",
+   "1502"
+  ],
+  "a": 0,
+  "why": "It was built in 1099 as a monastery church.",
+  "href": "/places/panagia-asinou",
+  "link": "Panagia Asinou",
+  "src": {
+   "t": "Visit Cyprus: Panagia Asinou Church",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/panagia-asinou-church/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "agiasmati",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "What makes the church of Stavros tou Agiasmati unique in Cyprus?",
+  "o": [
+   "A porch round all four sides",
+   "Two bell towers",
+   "A round nave",
+   "A glass floor"
+  ],
+  "a": 0,
+  "why": "Its porch runs round all four sides of the church.",
+  "href": "/places/stavros-tou-agiasmati",
+  "link": "Stavros tou Agiasmati",
+  "src": {
+   "t": "Visit Cyprus: Timios Stavros tou Agiasmati Church",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/stavros-tou-agiasmati-church/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "savorgnano",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Who designed Nicosia's Famagusta Gate in 1567?",
+  "o": [
+   "Giulio Savorgnano",
+   "Leonardo da Vinci",
+   "Andrea Palladio",
+   "Michelangelo"
+  ],
+  "a": 0,
+  "why": "Savorgnano designed it as part of the Venetian walls. It was first called Porta Giuliana.",
+  "href": "/places/famagusta-gate",
+  "link": "Famagusta Gate",
+  "src": {
+   "t": "Visit Cyprus: Famagusta Gate (Pyli Ammochostou)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "laiki",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Laiki Geitonia in Nicosia is…",
+  "o": [
+   "A restored old neighbourhood inside the walls",
+   "A fishing harbour",
+   "A hilltop monastery",
+   "A covered market"
+  ],
+  "a": 0,
+  "why": "Its 18th-century houses were restored as homes, shops, tavernas and workshops.",
+  "href": "/places/laiki-geitonia",
+  "link": "Laiki Geitonia",
+  "src": {
+   "t": "Visit Cyprus: Laiki Geitonia",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/laiki-geitonia-traditional-neighbourhood/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "avgas",
+  "k": "fact",
+  "cat": "nature",
+  "d": 3,
+  "q": "The Avakas Gorge trail in the Akamas follows which river?",
+  "o": [
+   "The Avgas",
+   "The Diarizos",
+   "The Kouris",
+   "The Pedieos"
+  ],
+  "a": 0,
+  "why": "The 1.2 km trail follows the Avgas, and the last stretch runs in the stream itself.",
+  "href": "/places/avakas-gorge",
+  "link": "Avakas Gorge",
+  "src": {
+   "t": "Visit Cyprus: Avakas Gorge nature trail",
+   "u": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "adonis",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "In legend, who stopped to drink at the Baths of Aphrodite and fell for the goddess?",
+  "o": [
+   "Adonis",
+   "Apollo",
+   "Hercules",
+   "Odysseus"
+  ],
+  "a": 0,
+  "why": "Legend says Adonis was out hunting when he stopped at the grotto.",
+  "href": "/places/baths-of-aphrodite",
+  "link": "Baths of Aphrodite",
+  "src": {
+   "t": "Visit Cyprus: Baths of Aphrodite",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/baths-of-aphrodite/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "three-times",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 2,
+  "q": "Folk belief says swimming round Aphrodite's Rock how many times brings luck, youth and love?",
+  "o": [
+   "Three times",
+   "Once",
+   "Seven times",
+   "Ten times"
+  ],
+  "a": 0,
+  "why": "Three times round the rock, according to the folk belief.",
+  "href": "/places/aphrodite-rock",
+  "link": "Aphrodite's Rock",
+  "src": {
+   "t": "Visit Cyprus: Birthplace of Aphrodite, Petra tou Romiou",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "digenis",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "A later legend says which Byzantine hero threw the rocks at Petra tou Romiou to hold off raiders?",
+  "o": [
+   "Digenis Akritas",
+   "Alexander the Great",
+   "Richard the Lionheart",
+   "Saint George"
+  ],
+  "a": 0,
+  "why": "That legend is where the name Petra tou Romiou, the Rock of the Greek, comes from.",
+  "href": "/places/aphrodite-rock",
+  "link": "Aphrodite's Rock",
+  "src": {
+   "t": "Visit Cyprus: Birthplace of Aphrodite, Petra tou Romiou",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "napa-church",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 2,
+  "q": "What is unusual about the church at Ayia Napa Monastery?",
+  "o": [
+   "It is partly underground, cut into the rock",
+   "It has no roof",
+   "It is perfectly round",
+   "It stands on an islet"
+  ],
+  "a": 0,
+  "why": "The monastery was built around 1500, and its church is partly cut into the rock.",
+  "href": "/places/napa-monastery",
+  "link": "Ayia Napa Monastery",
+  "src": {
+   "t": "Visit Cyprus: Agia Napa Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "sycamore",
+  "k": "fact",
+  "cat": "nature",
+  "d": 3,
+  "q": "The tree in front of Ayia Napa Monastery, said to be over 600 years old, is a…",
+  "o": [
+   "Sycamore",
+   "Olive",
+   "Fig",
+   "Carob"
+  ],
+  "a": 0,
+  "why": "The old sycamore stands in front of the monastery.",
+  "href": "/places/napa-monastery",
+  "link": "Ayia Napa Monastery",
+  "src": {
+   "t": "Visit Cyprus: Agia Napa Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "steps",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "How many steps lead up to the chapel of Profitis Ilias in Protaras?",
+  "o": [
+   "156",
+   "56",
+   "256",
+   "365"
+  ],
+  "a": 0,
+  "why": "156 steps climb the rock to the chapel.",
+  "href": "/places/profitis-ilias",
+  "link": "Profitis Ilias",
+  "src": {
+   "t": "Cyprus Alive: Church of Profitis Elias, Protaras",
+   "u": "https://www.cyprusalive.com/location/church-of-profitis-elias-protaras"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "strawberry",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Deryneia holds a festival every two years for which fruit?",
+  "o": [
+   "Strawberries",
+   "Watermelons",
+   "Oranges",
+   "Figs"
+  ],
+  "a": 0,
+  "why": "The Strawberry Festival comes with fresh strawberries, jam, juice and ice cream.",
+  "href": "/places/deryneia",
+  "link": "Deryneia",
+  "src": {
+   "t": "Visit Cyprus: Deryneia village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/deryneia-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "makronissos",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "How many rock-cut tombs are on the headland beside Makronissos Beach?",
+  "o": [
+   "19",
+   "3",
+   "50",
+   "120"
+  ],
+  "a": 0,
+  "why": "There are 19 tombs from the Hellenistic and Roman periods.",
+  "href": "/places/makronissos-tombs",
+  "link": "Makronissos tombs",
+  "src": {
+   "t": "Visit Cyprus: Makronissos Tombs",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "konnos",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 2,
+  "q": "Konnos Bay sits at the edge of which protected headland?",
+  "o": [
+   "Cape Greco",
+   "The Akamas",
+   "Cape Gata",
+   "Cape Kiti"
+  ],
+  "a": 0,
+  "why": "The sheltered cove is about 4 km east of the centre of Ayia Napa, at the edge of Cape Greco.",
+  "href": "/places/konnos",
+  "link": "Konnos Bay",
+  "src": {
+   "t": "Visit Cyprus: Konnos Bay (Blue Flag)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "latchi",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 2,
+  "q": "Boat trips to the Blue Lagoon usually start from which harbour?",
+  "o": [
+   "Latchi",
+   "Paphos",
+   "Limassol Old Port",
+   "Zygi"
+  ],
+  "a": 0,
+  "why": "Boats from Latchi take about 30 to 45 minutes along the Akamas coast.",
+  "href": "/places/latchi-harbour",
+  "link": "Latchi harbour",
+  "src": {
+   "t": "Visit Cyprus: Fishing shelters and small harbours",
+   "u": "https://www.visitcyprus.com/?p=470875"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "old-port",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Limassol's Old Port was the city's main port until the New Port opened in…",
+  "o": [
+   "1973",
+   "1881",
+   "1960",
+   "1990"
+  ],
+  "a": 0,
+  "why": "Since the 1980s the Old Port has been for small boats and fishing.",
+  "href": "/places/limassol-old-port",
+  "link": "Limassol Old Port",
+  "src": {
+   "t": "Limassol Tourism Development and Promotion Company: City route",
+   "u": "https://www.limassoltourism.com/city-route-limassol/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kornos",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Kornos village is known for which handmade craft?",
+  "o": [
+   "Clay pottery",
+   "Lace",
+   "Silver filigree",
+   "Basket weaving"
+  ],
+  "a": 0,
+  "why": "Handmade clay pottery is still made in Kornos.",
+  "href": "/places/kornos",
+  "link": "Kornos",
+  "src": {
+   "t": "Visit Cyprus: Kornos village",
+   "u": "https://www.visitcyprus.com/?p=472682"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "vavla",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "What is a main living in the tiny stone village of Vavla?",
+  "o": [
+   "Beekeeping",
+   "Fishing",
+   "Lace making",
+   "Salt gathering"
+  ],
+  "a": 0,
+  "why": "Fewer than 100 people live in Vavla, and its honey comes from thyme and wildflowers.",
+  "href": "/places/vavla",
+  "link": "Vavla",
+  "src": {
+   "t": "Visit Cyprus: Vavla village",
+   "u": "https://www.visitcyprus.com/?p=472652"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kato-drys",
+  "k": "fact",
+  "cat": "words",
+  "d": 3,
+  "q": "The village name Kato Drys means…",
+  "o": [
+   "Lower oak",
+   "Old bridge",
+   "Dry river",
+   "High rock"
+  ],
+  "a": 0,
+  "why": "Kato Drys means lower oak. The village goes back to Byzantine times.",
+  "href": "/places/kato-drys",
+  "link": "Kato Drys",
+  "src": {
+   "t": "Visit Cyprus: Kato Drys village",
+   "u": "https://www.visitcyprus.com/?p=472688"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "trooditissa",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "Couples hoping for a child traditionally pray to the icon at which Troodos monastery?",
+  "o": [
+   "Trooditissa",
+   "Kykkos",
+   "Machairas",
+   "Stavrovouni"
+  ],
+  "a": 0,
+  "why": "The silver-leaf icon of the Virgin at Trooditissa is the one.",
+  "href": "/places/trooditissa",
+  "link": "Trooditissa",
+  "src": {
+   "t": "Visit Cyprus: Trooditissa Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/trooditissa-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kouklia",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "The ancient Sanctuary of Aphrodite at Palaipafos is in which village?",
+  "o": [
+   "Kouklia",
+   "Geroskipou",
+   "Pegeia",
+   "Lemba"
+  ],
+  "a": 0,
+  "why": "The sanctuary at Kouklia was a place of worship from the 12th century BC.",
+  "href": "/places/palaipafos",
+  "link": "Palaipafos",
+  "src": {
+   "t": "Visit Cyprus: Palaipafos, Kouklia Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/palaipafos-kouklia-archaeological-site-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "omodos",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Omodos holds its big Holy Cross fair on which date?",
+  "o": [
+   "14 September",
+   "15 August",
+   "1 October",
+   "6 January"
+  ],
+  "a": 0,
+  "why": "The fair fills the cobbled square every 14 September.",
+  "href": "/places/timios-stavros-omodos",
+  "link": "Omodos",
+  "src": {
+   "t": "Visit Cyprus: Omodos",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/omodos-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "agros",
+  "k": "fact",
+  "cat": "villages",
+  "d": 2,
+  "q": "Agros, in the Pitsilia hills, is known for growing and distilling…",
+  "o": [
+   "Roses",
+   "Lavender",
+   "Oranges",
+   "Saffron"
+  ],
+  "a": 0,
+  "why": "You can watch rose oil being distilled in Agros.",
+  "href": "/know-before-you-go",
+  "link": "Villages worth a stop",
+  "src": {
+   "t": "Visit Cyprus: Agros",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/agros-village-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "fikardou",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "Which whole village was declared an ancient monument in 1978?",
+  "o": [
+   "Fikardou",
+   "Lefkara",
+   "Omodos",
+   "Kakopetria"
+  ],
+  "a": 0,
+  "why": "Fikardou has two house museums of rural life.",
+  "href": "/know-before-you-go",
+  "link": "Villages worth a stop",
+  "src": {
+   "t": "Visit Cyprus: Fikardou",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pissouri",
+  "k": "fact",
+  "cat": "villages",
+  "d": 3,
+  "q": "Pissouri is known for halloumi and which sweet grape?",
+  "o": [
+   "Sultana",
+   "Xynisteri",
+   "Maratheftiko",
+   "Mavro"
+  ],
+  "a": 0,
+  "why": "The hillside village is known for halloumi and sweet sultana grapes.",
+  "href": "/know-before-you-go",
+  "link": "Villages worth a stop",
+  "src": {
+   "t": "Visit Cyprus: Pissouri",
+   "u": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/pissouri-village-2/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "richard",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Which English king conquered Cyprus in 1191 and sold it to the Knights Templar?",
+  "o": [
+   "Richard the Lionheart",
+   "Henry VIII",
+   "King John",
+   "Edward I"
+  ],
+  "a": 0,
+  "why": "Richard took the island in 1191 and sold it on within a year.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "republic",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "On which date in 1960 was the Republic of Cyprus proclaimed?",
+  "o": [
+   "16 August",
+   "1 October",
+   "25 March",
+   "1 April"
+  ],
+  "a": 0,
+  "why": "The Republic was proclaimed on 16 August 1960. Independence Day is marked on 1 October.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "eu",
+  "k": "fact",
+  "cat": "general",
+  "d": 1,
+  "q": "In which year did Cyprus join the European Union?",
+  "o": [
+   "2004",
+   "1995",
+   "2008",
+   "2013"
+  ],
+  "a": 0,
+  "why": "Cyprus joined on 1 May 2004.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "walls",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Who built the great walls around old Nicosia?",
+  "o": [
+   "The Venetians",
+   "The Romans",
+   "The Ottomans",
+   "The British"
+  ],
+  "a": 0,
+  "why": "Venice ruled from 1489 to 1571 and built the great walls.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lusignan",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "The Lusignans, who ruled Cyprus from 1192 to 1489, were…",
+  "o": [
+   "Frankish kings",
+   "Venetian merchants",
+   "Byzantine emperors",
+   "Ottoman governors"
+  ],
+  "a": 0,
+  "why": "Three centuries of Frankish kings followed Richard the Lionheart.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "british",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "In which year did Cyprus pass to Britain?",
+  "o": [
+   "1878",
+   "1914",
+   "1925",
+   "1945"
+  ],
+  "a": 0,
+  "why": "British rule ran from 1878 to 1960.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "paul",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "Who brought Christianity to Cyprus in 45 AD?",
+  "o": [
+   "Paul and Barnabas",
+   "Peter and Andrew",
+   "Luke and Mark",
+   "Lazarus and Helena"
+  ],
+  "a": 0,
+  "why": "Paul and Barnabas came in the Roman period.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "copper",
+  "k": "fact",
+  "cat": "history",
+  "d": 2,
+  "q": "Which metal did Cyprus work and trade across the eastern Mediterranean in the Bronze Age?",
+  "o": [
+   "Copper",
+   "Gold",
+   "Tin",
+   "Iron"
+  ],
+  "a": 0,
+  "why": "Copper mining began on a small scale even earlier, around 3900 BC.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "ptolemies",
+  "k": "fact",
+  "cat": "history",
+  "d": 3,
+  "q": "After Alexander the Great, which dynasty ruled Cyprus?",
+  "o": [
+   "The Ptolemies",
+   "The Seleucids",
+   "The Caesars",
+   "The Komnenoi"
+  ],
+  "a": 0,
+  "why": "The Ptolemies ruled from 310 to 30 BC.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "gmt",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
+  "q": "In winter, Cyprus time is how far ahead of GMT?",
+  "o": [
+   "Two hours",
+   "One hour",
+   "Three hours",
+   "It's the same"
+  ],
+  "a": 0,
+  "why": "Cyprus is on GMT+2, and the clocks go forward an hour in summer.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: time and working hours",
+   "u": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "alcohol",
+  "k": "fact",
+  "cat": "practical",
+  "d": 1,
+  "q": "How old must you be to buy alcohol in Cyprus?",
+  "o": [
+   "18",
+   "16",
+   "17",
+   "21"
+  ],
+  "a": 0,
+  "why": "You must be 18 to buy or be served alcohol.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Business in Cyprus: alcoholic drinks trade",
+   "u": "https://www.businessincyprus.gov.cy/business-sectors/alcoholic-drinks-trade/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "cat-grave",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 2,
+  "q": "The oldest known grave of a person buried with a cat was found near Limassol. Roughly how old is it?",
+  "o": [
+   "About 9,500 years",
+   "About 950 years",
+   "About 2,500 years",
+   "About 5,000 years"
+  ],
+  "a": 0,
+  "why": "It was found at Shillourokambos. Cats aren't native, so people brought them.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "National Geographic: Oldest known pet cat? 9,500-year-old burial found on Cyprus",
+   "u": "https://www.nationalgeographic.com/animals/article/oldest-known-pet-cat-9500-year-old-burial-found-on-cyprus"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "cat-cape",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "Saint Nicholas of the Cats is a convent on which cape?",
+  "o": [
+   "Cape Gata",
+   "Cape Greco",
+   "Cape Kiti",
+   "Cape Aspro"
+  ],
+  "a": 0,
+  "why": "Tradition says cats were brought to fight snakes in Saint Helena's time.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Agios Nikolaos ton Gaton Convent",
+   "u": "https://www.visitcyprus.com/?p=469129"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "bathing",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 2,
+  "q": "In the 2025 EU report, how many of Cyprus's 123 monitored bathing sites were rated excellent?",
+  "o": [
+   "All 123",
+   "About 100",
+   "About 80",
+   "About 60"
+  ],
+  "a": 0,
+  "why": "Every one of the 123 monitored sites was rated excellent.",
+  "href": "/beaches",
+  "link": "Beaches",
+  "src": {
+   "t": "Cyprus Mail, 16 Jun 2026: all bathing waters excellent",
+   "u": "https://cyprus-mail.com/2026/06/16/all-cyprus-bathing-waters-rated-excellent-in-2025"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lara-rule",
+  "k": "fact",
+  "cat": "beaches",
+  "d": 2,
+  "q": "On the turtle beaches of Lara, what is banned all year round?",
+  "o": [
+   "Driving on the sand",
+   "Swimming",
+   "Walking",
+   "Taking photos"
+  ],
+  "a": 0,
+  "why": "In summer there are also no umbrellas, sunbeds or tents.",
+  "href": "/destinations/akamas",
+  "link": "Akamas",
+  "src": {
+   "t": "Cyprus Mail, 16 May 2025: turtle nesting rules",
+   "u": "https://cyprus-mail.com/2025/05/16/sea-turtles-nesting-public-urged-to-be-considerate"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "efharisto",
+  "k": "fact",
+  "cat": "words",
+  "d": 1,
+  "q": "“Efharisto” means…",
+  "o": [
+   "Thank you",
+   "Please",
+   "Hello",
+   "Goodbye"
+  ],
+  "a": 0,
+  "why": "Efharisto is thank you.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: languages and religions",
+   "u": "https://www.visitcyprus.com/useful-info/languages-religions/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "parakalo",
+  "k": "fact",
+  "cat": "words",
+  "d": 1,
+  "q": "“Parakalo” means…",
+  "o": [
+   "Please",
+   "Thank you",
+   "Good night",
+   "Cheers"
+  ],
+  "a": 0,
+  "why": "Parakalo is please.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: languages and religions",
+   "u": "https://www.visitcyprus.com/useful-info/languages-religions/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "yiasas",
+  "k": "fact",
+  "cat": "words",
+  "d": 1,
+  "q": "“Yia sas” is a way to say…",
+  "o": [
+   "Hello",
+   "Sorry",
+   "How much?",
+   "Good morning"
+  ],
+  "a": 0,
+  "why": "Yia sas is hello.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: languages and religions",
+   "u": "https://www.visitcyprus.com/useful-info/languages-religions/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "church-dress",
+  "k": "fact",
+  "cat": "life",
+  "d": 1,
+  "q": "Visiting a church or monastery, what should be covered?",
+  "o": [
+   "Shoulders and knees",
+   "Your head only",
+   "Your hands",
+   "Nothing in particular"
+  ],
+  "a": 0,
+  "why": "Dress modestly, with shoulders and knees covered.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Cyprus Mail: customs and useful words",
+   "u": "https://cyprus-mail.com/2025/12/16/essential-tips-customs-and-useful-words-for-cyprus-visitors"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "trains",
+  "k": "fact",
+  "cat": "general",
+  "d": 1,
+  "q": "How many railway lines does Cyprus have today?",
+  "o": [
+   "None",
+   "One, along the coast",
+   "Two",
+   "A metro in Nicosia"
+  ],
+  "a": 0,
+  "why": "Cyprus has no trains or metro. Buses run within towns, between towns and out to the villages.",
+  "href": "/buses",
+  "link": "Buses",
+  "src": {
+   "t": "Visit Cyprus: transportation",
+   "u": "https://www.visitcyprus.com/useful-info/transportation/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "kataklysmos",
+  "k": "fact",
+  "cat": "life",
+  "d": 2,
+  "q": "Kataklysmos, the Festival of the Flood, falls on…",
+  "o": [
+   "Pentecost Monday",
+   "Easter Monday",
+   "15 August",
+   "New Year's Day"
+  ],
+  "a": 0,
+  "why": "It is Pentecost Monday, and a public holiday.",
+  "href": "/guides",
+  "link": "Green Monday and Kataklysmos",
+  "src": {
+   "t": "Central Bank of Cyprus: bank holidays 2027",
+   "u": "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "epiphany",
+  "k": "fact",
+  "cat": "life",
+  "d": 2,
+  "q": "On Epiphany morning, what is thrown into the sea for swimmers to bring back?",
+  "o": [
+   "A cross",
+   "A wreath",
+   "Coins",
+   "A loaf of bread"
+  ],
+  "a": 0,
+  "why": "Processions walk from the church to the sea, and swimmers dive for the cross.",
+  "href": "/guides",
+  "link": "Christmas, New Year and Epiphany",
+  "src": {
+   "t": "Visit Cyprus: time, working hours and holidays (holidays, shop hours on 24 and 31 December)",
+   "u": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "cyprus-museum",
+  "k": "fact",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "The Cyprus Museum in Nicosia is the island's main museum of…",
+  "o": [
+   "Archaeology",
+   "Modern art",
+   "Seafaring",
+   "Folk costume"
+  ],
+  "a": 0,
+  "why": "It is the island's main archaeology museum.",
+  "href": "/places/cyprus-museum",
+  "link": "Cyprus Museum",
+  "src": {
+   "t": "Visit Cyprus: Cyprus Museum",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lifts",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 3,
+  "q": "How many ski lifts does the Cyprus Ski Club list on Mount Olympus?",
+  "o": [
+   "Four",
+   "One",
+   "Two",
+   "Nine"
+  ],
+  "a": 0,
+  "why": "Four lifts, running when there's enough snow.",
+  "href": "/destinations/troodos",
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus Ski Club",
+   "u": "https://www.cyprusski.com/?page=0"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "ski-season",
+  "k": "fact",
+  "cat": "nature",
+  "d": 2,
+  "q": "When does the ski season on Mount Olympus usually run?",
+  "o": [
+   "Early January to the end of March",
+   "October to December",
+   "All year",
+   "Only in February"
+  ],
+  "a": 0,
+  "why": "It depends on the snow, but January to March is usual.",
+  "href": "/destinations/troodos",
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus Ski Club",
+   "u": "https://www.cyprusski.com/?page=0"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "lountza",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "What is lountza?",
+  "o": [
+   "Cured pork loin",
+   "A sesame dip",
+   "An Easter pastry",
+   "A lamb stew"
+  ],
+  "a": 0,
+  "why": "Lountza is cured pork loin, often served with halloumi.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tarama",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Taramosalata is a dip made with…",
+  "o": [
+   "Fish roe",
+   "Chickpeas",
+   "Aubergine",
+   "Yoghurt"
+  ],
+  "a": 0,
+  "why": "It is made with fish roe, worth knowing if you have an allergy.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "skordalia",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Skordalia is a dip of potato and…",
+  "o": [
+   "Garlic",
+   "Lemon",
+   "Olives",
+   "Sesame"
+  ],
+  "a": 0,
+  "why": "Potato and garlic.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tahini",
+  "k": "fact",
+  "cat": "food",
+  "d": 1,
+  "q": "Tahini, on every meze table, is made from…",
+  "o": [
+   "Sesame",
+   "Chickpeas",
+   "Almonds",
+   "Yoghurt"
+  ],
+  "a": 0,
+  "why": "Tahini is a sesame dip.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "flaounes",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Flaounes are cheese pastries baked for which celebration?",
+  "o": [
+   "Easter",
+   "Christmas",
+   "Green Monday",
+   "Kataklysmos"
+  ],
+  "a": 0,
+  "why": "Look out for flaounes at Easter.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "elliopittes",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Elliopittes are little pies filled with…",
+  "o": [
+   "Olives",
+   "Cheese",
+   "Spinach",
+   "Minced lamb"
+  ],
+  "a": 0,
+  "why": "Elliopittes are olive pies.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: mezedes",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/mezedes/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "sketo",
+  "k": "fact",
+  "cat": "food",
+  "d": 2,
+  "q": "Order a Cyprus coffee “sketo” and it comes…",
+  "o": [
+   "Plain, with no sugar",
+   "Extra sweet",
+   "With cold milk",
+   "Over ice"
+  ],
+  "a": 0,
+  "why": "Sketo is plain. Metrio has one teaspoon of sugar, glyki has two.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: Cyprus coffee",
+   "u": "https://visitcyprus.com/?p=469936"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "coffee-water",
+  "k": "fact",
+  "cat": "food",
+  "d": 1,
+  "q": "A Cyprus coffee is traditionally served with a glass of…",
+  "o": [
+   "Water",
+   "Milk",
+   "Brandy",
+   "Orange juice"
+  ],
+  "a": 0,
+  "why": "It is strong, and it comes with a glass of water.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: Cyprus coffee",
+   "u": "https://visitcyprus.com/?p=469936"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "commandaria-king",
+  "k": "fact",
+  "cat": "surprise",
+  "d": 2,
+  "q": "Who is said to have called Commandaria “the wine of kings and the king of wines”?",
+  "o": [
+   "Richard the Lionheart",
+   "Napoleon",
+   "Julius Caesar",
+   "Winston Churchill"
+  ],
+  "a": 0,
+  "why": "The line is credited to Richard the Lionheart.",
+  "href": "/wine",
+  "link": "Wine routes",
+  "src": {
+   "t": "Republic of Cyprus: Cyprus, did you know that...",
+   "u": "https://publications.gov.cy/assets/user/publications/2024/2024_202/HTML/18/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "commandaria-grapes",
+  "k": "fact",
+  "cat": "food",
+  "d": 3,
+  "q": "Commandaria is made from sun-dried grapes of which two local varieties?",
+  "o": [
+   "Xynisteri and Mavro",
+   "Merlot and Shiraz",
+   "Maratheftiko and Promara",
+   "Muscat and Grenache"
+  ],
+  "a": 0,
+  "why": "Xynisteri is the white grape and Mavro the red.",
+  "href": "/wine",
+  "link": "Wine routes",
+  "src": {
+   "t": "Republic of Cyprus: Cyprus, did you know that...",
+   "u": "https://publications.gov.cy/assets/user/publications/2024/2024_202/HTML/18/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "agrino",
+  "k": "fact",
+  "cat": "words",
+  "d": 3,
+  "q": "What do Cypriots call the mouflon?",
+  "o": [
+   "Agrino",
+   "Gaidouri",
+   "Kouneli",
+   "Aetos"
+  ],
+  "a": 0,
+  "why": "The wild sheep is called agrino on the island.",
+  "href": "/destinations/troodos",
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus mouflon (summary)",
+   "u": "https://en.wikipedia.org/wiki/Cyprus_mouflon"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-trains",
+  "k": "tf",
+  "cat": "general",
+  "d": 1,
+  "q": "Cyprus has no trains and no metro.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "True. Buses do the work, within towns and between them.",
+  "href": "/buses",
+  "link": "Buses",
+  "src": {
+   "t": "Visit Cyprus: transportation",
+   "u": "https://www.visitcyprus.com/useful-info/transportation/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-schengen",
+  "k": "tf",
+  "cat": "practical",
+  "d": 2,
+  "q": "Cyprus is in the Schengen area.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "Not yet. Days in Cyprus don't count towards the Schengen 90 days.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "GOV.UK: Cyprus entry requirements",
+   "u": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-milk",
+  "k": "tf",
+  "cat": "food",
+  "d": 2,
+  "q": "Cyprus coffee is traditionally served with milk.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "Milk is never added. It comes with a glass of water.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: Cyprus coffee",
+   "u": "https://visitcyprus.com/?p=469936"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-kings",
+  "k": "tf",
+  "cat": "history",
+  "d": 1,
+  "q": "Kings are buried in the Tombs of the Kings in Paphos.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "No kings. The tombs are simply grand enough to deserve the name.",
+  "href": "/places/tombs-kings",
+  "link": "Tombs of the Kings",
+  "src": {
+   "t": "Visit Cyprus: Tombs of the Kings",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-ski",
+  "k": "tf",
+  "cat": "surprise",
+  "d": 1,
+  "q": "You can ski in Cyprus.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "On Mount Olympus, usually from January to the end of March.",
+  "href": "/destinations/troodos",
+  "link": "Troodos",
+  "src": {
+   "t": "Cyprus Ski Club",
+   "u": "https://www.cyprusski.com/?page=0"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-lagoon",
+  "k": "tf",
+  "cat": "beaches",
+  "d": 2,
+  "q": "The Blue Lagoon in the Akamas has a beach bar and sunbeds.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "Nothing on shore: no bar, toilets, shade or sunbeds. Bring what you need.",
+  "href": "/places/akamas-blue-lagoon",
+  "link": "Blue Lagoon",
+  "src": {
+   "t": "Cyprus Mail: Blue Lagoon, where it is and how to get there (October 2026)",
+   "u": "https://cyprus-mail.com/blue-lagoon-cyprus-where-it-is-how-to-get-there-and-what-to-expect"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-flamingos",
+  "k": "tf",
+  "cat": "nature",
+  "d": 1,
+  "q": "Flamingos spend the summer at Larnaca Salt Lake.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "They come for the winter, roughly November to March.",
+  "href": "/places/salt-lake",
+  "link": "Larnaca Salt Lake",
+  "src": {
+   "t": "Visit Cyprus: Larnaka Salt Lake",
+   "u": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-churches",
+  "k": "tf",
+  "cat": "history",
+  "d": 2,
+  "q": "The ten painted churches of Troodos count as one single UNESCO World Heritage Site.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "One site, ten monuments.",
+  "href": "/unesco",
+  "link": "UNESCO sites",
+  "src": {
+   "t": "UNESCO: Painted Churches in the Troodos Region",
+   "u": "https://whc.unesco.org/en/list/351/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-mint",
+  "k": "tf",
+  "cat": "food",
+  "d": 2,
+  "q": "Halloumi is traditionally stored in salt with mint.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "That's the traditional way to keep it.",
+  "href": "/guides",
+  "link": "Cypriot food and meze",
+  "src": {
+   "t": "Visit Cyprus: halloumi cheese",
+   "u": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-underground",
+  "k": "tf",
+  "cat": "surprise",
+  "d": 2,
+  "q": "The church at Ayia Napa Monastery is partly underground.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "It is cut into the rock.",
+  "href": "/places/napa-monastery",
+  "link": "Ayia Napa Monastery",
+  "src": {
+   "t": "Visit Cyprus: Agia Napa Monastery",
+   "u": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-eu",
+  "k": "tf",
+  "cat": "general",
+  "d": 1,
+  "q": "Cyprus joined the European Union in 2004.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "On 1 May 2004.",
+  "href": "/cyprus-history",
+  "link": "Cyprus history",
+  "src": {
+   "t": "Deputy Ministry of Tourism: Cyprus, 11,000 years of history and civilisation",
+   "u": "https://www.visitcyprus.com/wp-content/uploads/files/11000%20YEARS/11000_YEARS_ENG_WEB_15_10_2021_AMENDED.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-plug",
+  "k": "tf",
+  "cat": "practical",
+  "d": 1,
+  "q": "Cyprus uses the same three-pin plug as the UK.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "Three square pins, 230 volts.",
+  "href": "/practical",
+  "link": "Practical info",
+  "src": {
+   "t": "Ministry of Health: practical information",
+   "u": "https://www.moh.gov.cy/moh/phs/phs2012/phs2012.nsf/34AF00122E789E0AC225795D00413E76/%24file/Practical%20Info%20CMDh%20Presidency%20Meeting.pdf"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-right",
+  "k": "tf",
+  "cat": "practical",
+  "d": 1,
+  "q": "In Cyprus you drive on the right.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "On the left, like the UK.",
+  "href": "/guides",
+  "link": "Driving in Cyprus",
+  "src": {
+   "t": "Visit Cyprus: transportation",
+   "u": "https://www.visitcyprus.com/useful-info/transportation/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-lace",
+  "k": "tf",
+  "cat": "villages",
+  "d": 2,
+  "q": "Lefkara lace is on UNESCO's list of Intangible Cultural Heritage.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "Since 2009.",
+  "href": "/places/lefkara",
+  "link": "Lefkara",
+  "src": {
+   "t": "Visit Cyprus: Lefkara village",
+   "u": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-cats",
+  "k": "tf",
+  "cat": "surprise",
+  "d": 2,
+  "q": "Cats are native to Cyprus.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "People brought them, at least 9,500 years ago.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "National Geographic: Oldest known pet cat? 9,500-year-old burial found on Cyprus",
+   "u": "https://www.nationalgeographic.com/animals/article/oldest-known-pet-cat-9500-year-old-burial-found-on-cyprus"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-smoking",
+  "k": "tf",
+  "cat": "practical",
+  "d": 2,
+  "q": "Smoking is allowed inside bars in Cyprus.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "It is banned indoors. Terraces and outdoors are fine.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Cyprus Mail, 2 Aug 2024: smoking fines",
+   "u": "https://cyprus-mail.com/2024/08/02/smoking-fines-add-e1-5m-to-state-coffers-over-last-decade"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-scooter",
+  "k": "tf",
+  "cat": "practical",
+  "d": 2,
+  "q": "E-scooter riders in Cyprus must wear a helmet.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "A fastened helmet, and riders must be 17 or over.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Politis, 19 May 2026: e-scooter age 17",
+   "u": "https://en.politis.com.cy/news/1006295/cyprus-sets-minimum-age-for-e-scooter-use-at-17-years"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-mosque",
+  "k": "tf",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "The mosque at Hala Sultan Tekke is still in use.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "It was built in stages from 1760 to 1817 and is still used.",
+  "href": "/places/hala-sultan",
+  "link": "Hala Sultan Tekke",
+  "src": {
+   "t": "Visit Cyprus: Hala Sultan Tekke",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-theatre",
+  "k": "tf",
+  "cat": "landmarks",
+  "d": 1,
+  "q": "The ancient theatre at Kourion is still used for performances.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "Summer performances are still held there.",
+  "href": "/places/kourion",
+  "link": "Kourion",
+  "src": {
+   "t": "Visit Cyprus: Kourion Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kourion-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-lara",
+  "k": "tf",
+  "cat": "beaches",
+  "d": 2,
+  "q": "In winter you may drive on the sand at Lara turtle beach.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "Driving on the sand is banned all year.",
+  "href": "/destinations/akamas",
+  "link": "Akamas",
+  "src": {
+   "t": "Cyprus Mail, 16 May 2025: turtle nesting rules",
+   "u": "https://cyprus-mail.com/2025/05/16/sea-turtles-nesting-public-urged-to-be-considerate"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-time",
+  "k": "tf",
+  "cat": "practical",
+  "d": 1,
+  "q": "Cyprus keeps the same time as the UK.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "Cyprus is two hours ahead of GMT.",
+  "href": "/know-before-you-go",
+  "link": "Know before you go",
+  "src": {
+   "t": "Visit Cyprus: time and working hours",
+   "u": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-fig",
+  "k": "tf",
+  "cat": "beaches",
+  "d": 1,
+  "q": "Fig Tree Bay is named after a real fig tree.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "It has stood by the beach since the 17th century.",
+  "href": "/places/fig-tree-bay",
+  "link": "Fig Tree Bay",
+  "src": {
+   "t": "Visit Cyprus: Protaras Beach, Fig Tree Bay (Blue Flag)",
+   "u": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-road",
+  "k": "tf",
+  "cat": "beaches",
+  "d": 2,
+  "q": "You can drive an ordinary car to the Blue Lagoon.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "There's no road for ordinary cars. Boats go from Latchi.",
+  "href": "/places/akamas-blue-lagoon",
+  "link": "Blue Lagoon",
+  "src": {
+   "t": "Cyprus Mail: Blue Lagoon, where it is and how to get there (October 2026)",
+   "u": "https://cyprus-mail.com/blue-lagoon-cyprus-where-it-is-how-to-get-there-and-what-to-expect"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "tf-vessel",
+  "k": "tf",
+  "cat": "surprise",
+  "d": 3,
+  "q": "A giant stone vessel from Amathous sits in the Louvre.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "why": "A replica stands on the site near Limassol.",
+  "href": "/places/amathous",
+  "link": "Amathous",
+  "src": {
+   "t": "Visit Cyprus: Amathous Archaeological Site",
+   "u": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "fun-siga",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "Someone in Cyprus tells you “siga siga”. What are they telling you?",
+  "o": [
+   "Slowly, slowly. There's no rush",
+   "Hurry up, we're late",
+   "Turn left at the church",
+   "The bill, please"
+  ],
+  "a": 0,
+  "why": "Siga siga: slowly, slowly. Less a phrase than a way of life.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-five",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "Your Cypriot friend says they'll be there in five minutes. What should you do?",
+  "o": [
+   "Put the kettle on. You have time",
+   "Wait by the door with your shoes on",
+   "Call to check they're all right",
+   "Start walking to meet them"
+  ],
+  "a": 0,
+  "why": "Island minutes are generous. So is the welcome when they arrive.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-coffee",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "You've been invited round for “a coffee”. What should you expect?",
+  "o": [
+   "Coffee, cake, fruit, and possibly dinner",
+   "One coffee, then home",
+   "A glass of water",
+   "A business meeting"
+  ],
+  "a": 0,
+  "why": "Nobody leaves a Cypriot home hungry. Nobody.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-meze",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "The meze has reached dish twelve and you're full. What happens next?",
+  "o": [
+   "More dishes arrive",
+   "The bill arrives",
+   "Everyone goes home",
+   "Dessert, and only dessert"
+  ],
+  "a": 0,
+  "why": "The best dishes often come later. Pace yourself.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-winter",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "It's 18 degrees in January. Who's wearing the big coat?",
+  "o": [
+   "The local. The visitor is in shorts",
+   "The visitor. The local is in shorts",
+   "Nobody",
+   "Everybody"
+  ],
+  "a": 0,
+  "why": "You can tell how long someone has lived here by their January wardrobe.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-summer",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "How do you know it's properly summer in Cyprus?",
+  "o": [
+   "The steering wheel is too hot to hold",
+   "The swallows have arrived",
+   "The clocks change",
+   "Someone mentions it"
+  ],
+  "a": 0,
+  "why": "Park in the shade. Any shade. Even if it's a long walk.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-lemons",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "A neighbour hands you a bag over the fence. What's in it?",
+  "o": [
+   "More lemons than you can use in a month",
+   "Their post",
+   "A bill",
+   "Nothing, it's a mistake"
+  ],
+  "a": 0,
+  "why": "Lemons, oranges, a cucumber the size of your arm. Say thank you and hand back the bag full next week.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-ela",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "Someone answers the phone with “ela”. What do they mean?",
+  "o": [
+   "Hello, come on, go on. It does everything",
+   "Goodbye",
+   "Wrong number",
+   "I'm busy"
+  ],
+  "a": 0,
+  "why": "Ela is the Swiss army knife of Cyprus Greek.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-directions",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "You ask for directions in a village. What do you get?",
+  "o": [
+   "Directions, a life story and an offer of coffee",
+   "A map",
+   "A shrug",
+   "A taxi number"
+  ],
+  "a": 0,
+  "why": "Allow an extra twenty minutes. It's worth it.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-souvla",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "The souvla is “nearly ready”. How long have you got?",
+  "o": [
+   "Long enough for another round of dips",
+   "Thirty seconds",
+   "Exactly five minutes",
+   "It was ready an hour ago"
+  ],
+  "a": 0,
+  "why": "Good souvla can't be hurried. See also: siga siga.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-rain",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "It rains for ten minutes in October. What does the island do?",
+  "o": [
+   "Talks about nothing else all day",
+   "Carries on as normal",
+   "Goes to the beach",
+   "Cancels summer"
+  ],
+  "a": 0,
+  "why": "The first rain is an event. Photos will be posted.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "fun-yiamas",
+  "k": "fun",
+  "cat": "life",
+  "d": 1,
+  "q": "Glasses are raised and someone says “Yiamas!”. You…",
+  "o": [
+   "Raise yours and say it back",
+   "Check your watch",
+   "Ask for the menu",
+   "Stand up"
+  ],
+  "a": 0,
+  "why": "Yiamas: to our health. Eye contact is good form.",
+  "href": "/living-in-cyprus",
+  "link": "Living in Cyprus"
+ },
+ {
+  "id": "pic-agia-moni",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Paphos_March_2013_504_%2810126977154%29.jpg/1280px-Paphos_March_2013_504_%2810126977154%29.jpg",
+  "o": [
+   "Agia Moni Monastery",
+   "Timios Stavros Monastery, Omodos",
+   "Nissi Beach",
+   "Makronissos Tombs"
+  ],
+  "a": 0,
+  "why": "This is Agia Moni Monastery.",
+  "href": "/places/agia-moni",
+  "link": "Agia Moni Monastery",
+  "src": {
+   "t": "Photo: Alan Samuel from Cardiff, Wales, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Paphos_March_2013_504_(10126977154).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-agios-georgios-pegeia",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Agios_Georgios_Pegeia_Cyprus_02.jpg/1280px-Agios_Georgios_Pegeia_Cyprus_02.jpg",
+  "o": [
+   "Agios Georgios Archaeological Site",
+   "Famagusta Gate",
+   "Cape Greco",
+   "Ayia Napa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Agios Georgios Archaeological Site.",
+  "href": "/places/agios-georgios-pegeia",
+  "link": "Agios Georgios Archaeological Site",
+  "src": {
+   "t": "Photo: Nikodem Nijaki, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Agios_Georgios_Pegeia_Cyprus_02.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-agios-ioannis-lampadistis",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Kalopanagiotis_Kloster_Agios_Ioannis_Lampadistis_Klosterhof_1.jpg/1280px-Kalopanagiotis_Kloster_Agios_Ioannis_Lampadistis_Klosterhof_1.jpg",
+  "o": [
+   "Agios Ioannis Lampadistis Monastery",
+   "Larnaca Salt Lake",
+   "Blue Lagoon, Akamas",
+   "Cyprus Museum"
+  ],
+  "a": 0,
+  "why": "This is Agios Ioannis Lampadistis Monastery.",
+  "href": "/places/agios-ioannis-lampadistis",
+  "link": "Agios Ioannis Lampadistis Monastery",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Kloster_Agios_Ioannis_Lampadistis_Klosterhof_1.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-agios-neophytos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Church_of_Agios_Neophytos_Monastery_%281%29.jpg/1280px-Church_of_Agios_Neophytos_Monastery_%281%29.jpg",
+  "o": [
+   "Agios Neophytos Monastery",
+   "Tochni",
+   "Archangelos Michael Church, Pedoulas",
+   "Timios Stavros Monastery, Omodos"
+  ],
+  "a": 0,
+  "why": "This is Agios Neophytos Monastery.",
+  "href": "/places/agios-neophytos",
+  "link": "Agios Neophytos Monastery",
+  "src": {
+   "t": "Photo: Chris06, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Church_of_Agios_Neophytos_Monastery_%281%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-agios-nikolaos-tis-stegis",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Agios_Nikolaos_tis_Stegis.JPG/1280px-Agios_Nikolaos_tis_Stegis.JPG",
+  "o": [
+   "Agios Nikolaos tis Stegis",
+   "Idalion Archaeological Site",
+   "Kolossi Castle",
+   "Ayia Napa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Agios Nikolaos tis Stegis.",
+  "href": "/places/agios-nikolaos-tis-stegis",
+  "link": "Agios Nikolaos tis Stegis",
+  "src": {
+   "t": "Photo: Coranton, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Agios_Nikolaos_tis_Stegis.JPG"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-akamas-blue-lagoon",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Akamas-blue-lagoon.jpg/1280px-Akamas-blue-lagoon.jpg",
+  "o": [
+   "Blue Lagoon, Akamas",
+   "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori",
+   "Laiki Geitonia",
+   "Panagia Phorviotissa (Asinou)"
+  ],
+  "a": 0,
+  "why": "This is Blue Lagoon, Akamas.",
+  "href": "/places/akamas-blue-lagoon",
+  "link": "Blue Lagoon, Akamas",
+  "src": {
+   "t": "Photo: Mboesch, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Akamas-blue-lagoon.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-amathous",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Amathus_%28Cyprus%29_11.jpg/1280px-Amathus_%28Cyprus%29_11.jpg",
+  "o": [
+   "Amathous Archaeological Site",
+   "Panagia Podithou",
+   "Latchi Harbour",
+   "Archangelos Michael Church, Pedoulas"
+  ],
+  "a": 0,
+  "why": "This is Amathous Archaeological Site.",
+  "href": "/places/amathous",
+  "link": "Amathous Archaeological Site",
+  "src": {
+   "t": "Photo: Bayreuth2009, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Amathus_%28Cyprus%29_11.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-aphrodite-rock",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Petra_tou_romiou_3.jpg/1280px-Petra_tou_romiou_3.jpg",
+  "o": [
+   "Aphrodite's Rock",
+   "Kykkos Monastery",
+   "Limassol Old Port",
+   "Lefkara"
+  ],
+  "a": 0,
+  "why": "This is Aphrodite's Rock.",
+  "href": "/places/aphrodite-rock",
+  "link": "Aphrodite's Rock",
+  "src": {
+   "t": "Photo: Anton Zelenov, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Petra_tou_romiou_3.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-apollo-hylates",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Apollo_Hylates_Temple%2C_Episkopi%2C_Cyprus_%281%29.jpg/1280px-Apollo_Hylates_Temple%2C_Episkopi%2C_Cyprus_%281%29.jpg",
+  "o": [
+   "Sanctuary of Apollo Hylates",
+   "Kalopanagiotis",
+   "Tamassos Archaeological Site",
+   "Agia Moni Monastery"
+  ],
+  "a": 0,
+  "why": "This is Sanctuary of Apollo Hylates.",
+  "href": "/places/apollo-hylates",
+  "link": "Sanctuary of Apollo Hylates",
+  "src": {
+   "t": "Photo: Mercy, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Apollo_Hylates_Temple%2C_Episkopi%2C_Cyprus_%281%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-archangelos-michael-pedoulas",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Iglesia_del_Arc%C3%A1ngel_Miguel%2C_Pedoulas%2C_Chipre%2C_2021-12-13%2C_DD_05-07_HDR.jpg/1280px-Iglesia_del_Arc%C3%A1ngel_Miguel%2C_Pedoulas%2C_Chipre%2C_2021-12-13%2C_DD_05-07_HDR.jpg",
+  "o": [
+   "Archangelos Michael Church, Pedoulas",
+   "Fig Tree Bay",
+   "Tombs of the Kings",
+   "Chrysorrogiatissa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Archangelos Michael Church, Pedoulas.",
+  "href": "/places/archangelos-michael-pedoulas",
+  "link": "Archangelos Michael Church, Pedoulas",
+  "src": {
+   "t": "Photo: Diego Delso, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Iglesia_del_Arc%C3%A1ngel_Miguel%2C_Pedoulas%2C_Chipre%2C_2021-12-13%2C_DD_05-07_HDR.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-avakas-gorge",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Avakas_Gorge_kz12.jpg/1280px-Avakas_Gorge_kz12.jpg",
+  "o": [
+   "Avakas Gorge",
+   "Idalion Archaeological Site",
+   "Agios Nikolaos tis Stegis",
+   "Famagusta Gate"
+  ],
+  "a": 0,
+  "why": "This is Avakas Gorge.",
+  "href": "/places/avakas-gorge",
+  "link": "Avakas Gorge",
+  "src": {
+   "t": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Avakas_Gorge_kz12.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-ayia-sotira-palaichori",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Palaichori_Kirche_Agia_Sotira_Nordseite_3.jpg/1280px-Palaichori_Kirche_Agia_Sotira_Nordseite_3.jpg",
+  "o": [
+   "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori",
+   "Palaipafos and the Sanctuary of Aphrodite",
+   "Choirokoitia",
+   "Church of Saint Lazarus"
+  ],
+  "a": 0,
+  "why": "This is Metamorfosis tou Sotiros (Ayia Sotira), Palaichori.",
+  "href": "/places/ayia-sotira-palaichori",
+  "link": "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Palaichori_Kirche_Agia_Sotira_Nordseite_3.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-baths-of-aphrodite",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bad_der_Aphrodite_Zypern.jpg/1280px-Bad_der_Aphrodite_Zypern.jpg",
+  "o": [
+   "Baths of Aphrodite",
+   "Kolossi Castle",
+   "Kato Paphos Archaeological Park",
+   "Kalavasos-Tenta"
+  ],
+  "a": 0,
+  "why": "This is Baths of Aphrodite.",
+  "href": "/places/baths-of-aphrodite",
+  "link": "Baths of Aphrodite",
+  "src": {
+   "t": "Photo: McGregger, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bad_der_Aphrodite_Zypern.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-cape-greco",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cape_Greco_view_1.jpg/1280px-Cape_Greco_view_1.jpg",
+  "o": [
+   "Cape Greco",
+   "Finikoudes",
+   "Choirokoitia",
+   "Konnos Bay"
+  ],
+  "a": 0,
+  "why": "This is Cape Greco.",
+  "href": "/places/cape-greco",
+  "link": "Cape Greco",
+  "src": {
+   "t": "Photo: kallerna, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cape_Greco_view_1.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-choirokoitia",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Choirokoitia.jpg/1280px-Choirokoitia.jpg",
+  "o": [
+   "Choirokoitia",
+   "Profitis Ilias Chapel",
+   "Aphrodite's Rock",
+   "Tsiakkas Winery"
+  ],
+  "a": 0,
+  "why": "This is Choirokoitia.",
+  "href": "/places/choirokoitia",
+  "link": "Choirokoitia",
+  "src": {
+   "t": "Photo: Klaus D. Peter, Wiehl, Germany, CC BY 3.0 de",
+   "u": "https://commons.wikimedia.org/wiki/File:Choirokoitia.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-chrysorrogiatissa",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/180Zypern_Panagia_Chrysorrogiatissa_%2813904619999%29.jpg/1280px-180Zypern_Panagia_Chrysorrogiatissa_%2813904619999%29.jpg",
+  "o": [
+   "Chrysorrogiatissa Monastery",
+   "Panagia tou Moutoulla",
+   "Tamassos Archaeological Site",
+   "Konnos Bay"
+  ],
+  "a": 0,
+  "why": "This is Chrysorrogiatissa Monastery.",
+  "href": "/places/chrysorrogiatissa",
+  "link": "Chrysorrogiatissa Monastery",
+  "src": {
+   "t": "Photo: Rüdiger Stehn from Kiel, Deutschland, CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:180Zypern_Panagia_Chrysorrogiatissa_(13904619999).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-cyprus-museum",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cyprus_Archaeological_Museum_exterior_Nicosia_Republic_of_Cyprus.jpg/1280px-Cyprus_Archaeological_Museum_exterior_Nicosia_Republic_of_Cyprus.jpg",
+  "o": [
+   "Cyprus Museum",
+   "Kalopanagiotis",
+   "Makronissos Beach",
+   "Latchi Harbour"
+  ],
+  "a": 0,
+  "why": "This is Cyprus Museum.",
+  "href": "/places/cyprus-museum",
+  "link": "Cyprus Museum",
+  "src": {
+   "t": "Photo: NicosiaRepublicCyprus, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cyprus_Archaeological_Museum_exterior_Nicosia_Republic_of_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-famagusta-gate",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Famagusta_gate_in_Nicosia_Republic_of_Cyprus.jpg/1280px-Famagusta_gate_in_Nicosia_Republic_of_Cyprus.jpg",
+  "o": [
+   "Famagusta Gate",
+   "Agios Nikolaos tis Stegis",
+   "Ayia Napa Sea Caves",
+   "Larnaca Salt Lake"
+  ],
+  "a": 0,
+  "why": "This is Famagusta Gate.",
+  "href": "/places/famagusta-gate",
+  "link": "Famagusta Gate",
+  "src": {
+   "t": "Photo: AncientNicosia, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Famagusta_gate_in_Nicosia_Republic_of_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-fig-tree-bay",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Fig_Tree_beach_Protaras_%2829851923968%29.jpg/1280px-Fig_Tree_beach_Protaras_%2829851923968%29.jpg",
+  "o": [
+   "Fig Tree Bay",
+   "Choirokoitia",
+   "Chrysorrogiatissa Monastery",
+   "Makronissos Beach"
+  ],
+  "a": 0,
+  "why": "This is Fig Tree Bay.",
+  "href": "/places/fig-tree-bay",
+  "link": "Fig Tree Bay",
+  "src": {
+   "t": "Photo: dronepicr, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fig_Tree_beach_Protaras_(29851923968).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-finikoudes",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Larnaca_01-2017_img15_Finikoudes.jpg/1280px-Larnaca_01-2017_img15_Finikoudes.jpg",
+  "o": [
+   "Finikoudes",
+   "Maa-Palaiokastro",
+   "Agia Moni Monastery",
+   "Konnos Bay"
+  ],
+  "a": 0,
+  "why": "This is Finikoudes.",
+  "href": "/places/finikoudes",
+  "link": "Finikoudes",
+  "src": {
+   "t": "Photo: A.Savin, Free Art License",
+   "u": "https://commons.wikimedia.org/wiki/File:Larnaca_01-2017_img15_Finikoudes.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-hala-sultan",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Larnaca_01-2017_img30_Salt_Lake.jpg/1280px-Larnaca_01-2017_img30_Salt_Lake.jpg",
+  "o": [
+   "Hala Sultan Tekke",
+   "Kato Paphos Archaeological Park",
+   "Kykkos Monastery",
+   "Famagusta Gate"
+  ],
+  "a": 0,
+  "why": "This is Hala Sultan Tekke.",
+  "href": "/places/hala-sultan",
+  "link": "Hala Sultan Tekke",
+  "src": {
+   "t": "Photo: A.Savin, Free Art License",
+   "u": "https://commons.wikimedia.org/wiki/File:Larnaca_01-2017_img30_Salt_Lake.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-idalion",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Idalion.jpg/1280px-Idalion.jpg",
+  "o": [
+   "Idalion Archaeological Site",
+   "Profitis Ilias Chapel",
+   "Love Bridge",
+   "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori"
+  ],
+  "a": 0,
+  "why": "This is Idalion Archaeological Site.",
+  "href": "/places/idalion",
+  "link": "Idalion Archaeological Site",
+  "src": {
+   "t": "Photo: Rjdeadly, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Idalion.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kakopetria",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/View_of_Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg/1280px-View_of_Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg",
+  "o": [
+   "Kakopetria Old Village",
+   "Cape Greco",
+   "Ayia Napa Sea Caves",
+   "Machairas Monastery"
+  ],
+  "a": 0,
+  "why": "This is Kakopetria Old Village.",
+  "href": "/places/kakopetria",
+  "link": "Kakopetria Old Village",
+  "src": {
+   "t": "Photo: Petros3, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:View_of_Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kalavasos-tenta",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Different_points_of_view_%2842076690562%29_%28cropped%29.jpg/1280px-Different_points_of_view_%2842076690562%29_%28cropped%29.jpg",
+  "o": [
+   "Kalavasos-Tenta",
+   "Kykkos Monastery",
+   "Tamassos Archaeological Site",
+   "Fig Tree Bay"
+  ],
+  "a": 0,
+  "why": "This is Kalavasos-Tenta.",
+  "href": "/places/kalavasos-tenta",
+  "link": "Kalavasos-Tenta",
+  "src": {
+   "t": "Photo: Rolf Dietrich Brecher, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Different_points_of_view_%2842076690562%29_%28cropped%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kalopanagiotis",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg/1280px-Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg",
+  "o": [
+   "Kalopanagiotis",
+   "Choirokoitia",
+   "Ancient Kition",
+   "Fig Tree Bay"
+  ],
+  "a": 0,
+  "why": "This is Kalopanagiotis.",
+  "href": "/places/kalopanagiotis",
+  "link": "Kalopanagiotis",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kato-paphos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mosaics_in_the_House_of_Dionysus_%28IV%29_%285030885600%29.jpg/1280px-Mosaics_in_the_House_of_Dionysus_%28IV%29_%285030885600%29.jpg",
+  "o": [
+   "Kato Paphos Archaeological Park",
+   "Idalion Archaeological Site",
+   "Limassol Old Port",
+   "Sanctuary of Apollo Hylates"
+  ],
+  "a": 0,
+  "why": "This is Kato Paphos Archaeological Park.",
+  "href": "/places/kato-paphos",
+  "link": "Kato Paphos Archaeological Park",
+  "src": {
+   "t": "Photo: Institute for the Study of the Ancient World, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Mosaics_in_the_House_of_Dionysus_(IV)_(5030885600).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kition",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Excavations_of_Kition%2C_Larnaca.jpg/1280px-Excavations_of_Kition%2C_Larnaca.jpg",
+  "o": [
+   "Ancient Kition",
+   "Kykkos Monastery",
+   "Makronissos Beach",
+   "Cyprus Museum"
+  ],
+  "a": 0,
+  "why": "This is Ancient Kition.",
+  "href": "/places/kition",
+  "link": "Ancient Kition",
+  "src": {
+   "t": "Photo: Josef Moser, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Excavations_of_Kition%2C_Larnaca.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kolossi-castle",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Castillo_de_Kolossi%2C_Chipre%2C_2021-12-14%2C_DD_07.jpg/1280px-Castillo_de_Kolossi%2C_Chipre%2C_2021-12-14%2C_DD_07.jpg",
+  "o": [
+   "Kolossi Castle",
+   "Agios Ioannis Lampadistis Monastery",
+   "Makronissos Tombs",
+   "Panagia Podithou"
+  ],
+  "a": 0,
+  "why": "This is Kolossi Castle.",
+  "href": "/places/kolossi-castle",
+  "link": "Kolossi Castle",
+  "src": {
+   "t": "Photo: Diego Delso, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Castillo_de_Kolossi%2C_Chipre%2C_2021-12-14%2C_DD_07.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-konnos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "/img/own/konnos-aerial.jpg",
+  "o": [
+   "Konnos Bay",
+   "Platres",
+   "Trooditissa Monastery",
+   "Kykkos Monastery"
+  ],
+  "a": 0,
+  "why": "This is Konnos Bay.",
+  "href": "/places/konnos",
+  "link": "Konnos Bay",
+  "src": {
+   "t": "Photo: The One Experience, Our own photography",
+   "u": "https://www.welovecy.com/credits"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kourion",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Theatre_Kourion_Cyprus.jpg/1280px-Theatre_Kourion_Cyprus.jpg",
+  "o": [
+   "Kourion Archaeological Site",
+   "Panagia tou Araka",
+   "Agios Georgios Archaeological Site",
+   "Kalavasos-Tenta"
+  ],
+  "a": 0,
+  "why": "This is Kourion Archaeological Site.",
+  "href": "/places/kourion",
+  "link": "Kourion Archaeological Site",
+  "src": {
+   "t": "Photo: Unknown author, Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Theatre_Kourion_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-kykkos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kykkos_Monastery_Courtyard_2.JPG/1280px-Kykkos_Monastery_Courtyard_2.JPG",
+  "o": [
+   "Kykkos Monastery",
+   "Tombs of the Kings",
+   "Machairas Monastery",
+   "Avakas Gorge"
+  ],
+  "a": 0,
+  "why": "This is Kykkos Monastery.",
+  "href": "/places/kykkos",
+  "link": "Kykkos Monastery",
+  "src": {
+   "t": "Photo: Julian Nyča, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kykkos_Monastery_Courtyard_2.JPG"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-laiki-geitonia",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Laiki_Geitonia_-_panoramio_%283%29.jpg/1280px-Laiki_Geitonia_-_panoramio_%283%29.jpg",
+  "o": [
+   "Laiki Geitonia",
+   "Hala Sultan Tekke",
+   "Love Bridge",
+   "Chrysorrogiatissa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Laiki Geitonia.",
+  "href": "/places/laiki-geitonia",
+  "link": "Laiki Geitonia",
+  "src": {
+   "t": "Photo: Georgy Papantoniou, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Laiki_Geitonia_-_panoramio_%283%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-latchi-harbour",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Marina_Latchi_-_panoramio.jpg/1280px-Marina_Latchi_-_panoramio.jpg",
+  "o": [
+   "Latchi Harbour",
+   "Stavros tou Agiasmati",
+   "Timios Stavros Church, Pelendri",
+   "Konnos Bay"
+  ],
+  "a": 0,
+  "why": "This is Latchi Harbour.",
+  "href": "/places/latchi-harbour",
+  "link": "Latchi Harbour",
+  "src": {
+   "t": "Photo: bobo3033, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marina_Latchi_-_panoramio.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-lefkara",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lefkara_-_Street.jpg/1280px-Lefkara_-_Street.jpg",
+  "o": [
+   "Lefkara",
+   "Timios Stavros Church, Pelendri",
+   "Machairas Monastery",
+   "Agios Nikolaos tis Stegis"
+  ],
+  "a": 0,
+  "why": "This is Lefkara.",
+  "href": "/places/lefkara",
+  "link": "Lefkara",
+  "src": {
+   "t": "Photo: Frank Deiwick, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lefkara_-_Street.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-limassol-old-port",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Limassol_Old_Port_Regeneration_Works.JPG/1280px-Limassol_Old_Port_Regeneration_Works.JPG",
+  "o": [
+   "Limassol Old Port",
+   "Love Bridge",
+   "Larnaca Salt Lake",
+   "Church of Saint Lazarus"
+  ],
+  "a": 0,
+  "why": "This is Limassol Old Port.",
+  "href": "/places/limassol-old-port",
+  "link": "Limassol Old Port",
+  "src": {
+   "t": "Photo: Tech bro, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Limassol_Old_Port_Regeneration_Works.JPG"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-love-bridge",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "/img/own/love-bridge.jpg",
+  "o": [
+   "Love Bridge",
+   "Latchi Harbour",
+   "Maa-Palaiokastro",
+   "Profitis Ilias Chapel"
+  ],
+  "a": 0,
+  "why": "This is Love Bridge.",
+  "href": "/places/love-bridge",
+  "link": "Love Bridge",
+  "src": {
+   "t": "Photo: The One Experience, Our own photography",
+   "u": "https://www.welovecy.com/credits"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-maa-palaiokastro",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Maa_-_Palaiokastro_-_panoramio.jpg/1280px-Maa_-_Palaiokastro_-_panoramio.jpg",
+  "o": [
+   "Maa-Palaiokastro",
+   "Nissi Beach",
+   "Platres",
+   "Amathous Archaeological Site"
+  ],
+  "a": 0,
+  "why": "This is Maa-Palaiokastro.",
+  "href": "/places/maa-palaiokastro",
+  "link": "Maa-Palaiokastro",
+  "src": {
+   "t": "Photo: Wojciech Biegun, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Maa_-_Palaiokastro_-_panoramio.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-machairas",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2014-10-18_Machairas_Monastery.jpg/1280px-2014-10-18_Machairas_Monastery.jpg",
+  "o": [
+   "Machairas Monastery",
+   "Avakas Gorge",
+   "Latchi Harbour",
+   "Agios Ioannis Lampadistis Monastery"
+  ],
+  "a": 0,
+  "why": "This is Machairas Monastery.",
+  "href": "/places/machairas",
+  "link": "Machairas Monastery",
+  "src": {
+   "t": "Photo: Maxeras, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:2014-10-18_Machairas_Monastery.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-makronissos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/03_Cyprus_beach_-_Makronissos_Beach_in_Ayia_Napa_-_sandy_Cyprus_beach_-_Zypern_Urlaubsgebiet.jpg/1280px-03_Cyprus_beach_-_Makronissos_Beach_in_Ayia_Napa_-_sandy_Cyprus_beach_-_Zypern_Urlaubsgebiet.jpg",
+  "o": [
+   "Makronissos Beach",
+   "Avakas Gorge",
+   "Platres",
+   "Tamassos Archaeological Site"
+  ],
+  "a": 0,
+  "why": "This is Makronissos Beach.",
+  "href": "/places/makronissos",
+  "link": "Makronissos Beach",
+  "src": {
+   "t": "Photo: Marek Ślusarczyk (Tupungato), CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:03_Cyprus_beach_-_Makronissos_Beach_in_Ayia_Napa_-_sandy_Cyprus_beach_-_Zypern_Urlaubsgebiet.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-makronissos-tombs",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Makronissos_Tombs_in_Ayia_Napa_17.JPG/1280px-Makronissos_Tombs_in_Ayia_Napa_17.JPG",
+  "o": [
+   "Makronissos Tombs",
+   "Paphos Harbour and Castle",
+   "Agios Nikolaos tis Stegis",
+   "Kakopetria Old Village"
+  ],
+  "a": 0,
+  "why": "This is Makronissos Tombs.",
+  "href": "/places/makronissos-tombs",
+  "link": "Makronissos Tombs",
+  "src": {
+   "t": "Photo: Claus Ableiter, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Makronissos_Tombs_in_Ayia_Napa_17.JPG"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-napa-monastery",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Agia_%28Ayia%29_Napa_Monastery_%2804%29.jpg/1280px-Agia_%28Ayia%29_Napa_Monastery_%2804%29.jpg",
+  "o": [
+   "Ayia Napa Monastery",
+   "Sanctuary of Apollo Hylates",
+   "Latchi Harbour",
+   "Laiki Geitonia"
+  ],
+  "a": 0,
+  "why": "This is Ayia Napa Monastery.",
+  "href": "/places/napa-monastery",
+  "link": "Ayia Napa Monastery",
+  "src": {
+   "t": "Photo: Bayreuth2009, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Agia_(Ayia)_Napa_Monastery_(04).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-nissi",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nissi_Beach_20180401_img14.jpg/1280px-Nissi_Beach_20180401_img14.jpg",
+  "o": [
+   "Nissi Beach",
+   "Kalavasos-Tenta",
+   "Timios Stavros Monastery, Omodos",
+   "Metamorfosis tou Sotiros (Ayia Sotira), Palaichori"
+  ],
+  "a": 0,
+  "why": "This is Nissi Beach.",
+  "href": "/places/nissi",
+  "link": "Nissi Beach",
+  "src": {
+   "t": "Photo: Héctor Ochoa, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nissi_Beach_20180401_img14.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-palaipafos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Royal_Manor_and_Palaepaphos%2C_Kouklia%2C_Cyprus.jpg/1280px-Royal_Manor_and_Palaepaphos%2C_Kouklia%2C_Cyprus.jpg",
+  "o": [
+   "Palaipafos and the Sanctuary of Aphrodite",
+   "Fig Tree Bay",
+   "Nissi Beach",
+   "Ayia Napa Sea Caves"
+  ],
+  "a": 0,
+  "why": "This is Palaipafos and the Sanctuary of Aphrodite.",
+  "href": "/places/palaipafos",
+  "link": "Palaipafos and the Sanctuary of Aphrodite",
+  "src": {
+   "t": "Photo: Karel Frydrýšek, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Royal_Manor_and_Palaepaphos%2C_Kouklia%2C_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-panagia-asinou",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nikitari_Kirche_Panagia_Asinou_Nordseite.jpg/1280px-Nikitari_Kirche_Panagia_Asinou_Nordseite.jpg",
+  "o": [
+   "Panagia Phorviotissa (Asinou)",
+   "Idalion Archaeological Site",
+   "Makronissos Beach",
+   "Profitis Ilias Chapel"
+  ],
+  "a": 0,
+  "why": "This is Panagia Phorviotissa (Asinou).",
+  "href": "/places/panagia-asinou",
+  "link": "Panagia Phorviotissa (Asinou)",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nikitari_Kirche_Panagia_Asinou_Nordseite.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-panagia-podithou",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Panagia_Podithou_2.jpg/1280px-Panagia_Podithou_2.jpg",
+  "o": [
+   "Panagia Podithou",
+   "Ayia Napa Monastery",
+   "Laiki Geitonia",
+   "Avakas Gorge"
+  ],
+  "a": 0,
+  "why": "This is Panagia Podithou.",
+  "href": "/places/panagia-podithou",
+  "link": "Panagia Podithou",
+  "src": {
+   "t": "Photo: Daryona, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Panagia_Podithou_2.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-panagia-tou-araka",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagoudera_Kirche_Panagia_tou_Arakou_1.jpg/1280px-Lagoudera_Kirche_Panagia_tou_Arakou_1.jpg",
+  "o": [
+   "Panagia tou Araka",
+   "Finikoudes",
+   "Timios Stavros Monastery, Omodos",
+   "Ayia Napa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Panagia tou Araka.",
+  "href": "/places/panagia-tou-araka",
+  "link": "Panagia tou Araka",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lagoudera_Kirche_Panagia_tou_Arakou_1.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-panagia-tou-moutoulla",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%C3%89glise_Panagia_Tou_Moutoulla_Ange.jpg/1280px-%C3%89glise_Panagia_Tou_Moutoulla_Ange.jpg",
+  "o": [
+   "Panagia tou Moutoulla",
+   "Agios Neophytos Monastery",
+   "Baths of Aphrodite",
+   "Ayia Napa Monastery"
+  ],
+  "a": 0,
+  "why": "This is Panagia tou Moutoulla.",
+  "href": "/places/panagia-tou-moutoulla",
+  "link": "Panagia tou Moutoulla",
+  "src": {
+   "t": "Photo: Croquemort Nestor, CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Panagia_Tou_Moutoulla_Ange.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-paphos-castle",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Paphos_Harbour_Castle.jpg/1280px-Paphos_Harbour_Castle.jpg",
+  "o": [
+   "Paphos Harbour and Castle",
+   "Panagia tou Araka",
+   "Tsiakkas Winery",
+   "Choirokoitia"
+  ],
+  "a": 0,
+  "why": "This is Paphos Harbour and Castle.",
+  "href": "/places/paphos-castle",
+  "link": "Paphos Harbour and Castle",
+  "src": {
+   "t": "Photo: Mriana Agbaria, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Paphos_Harbour_Castle.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-platres",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Platres_village_%28Cyprus%29.JPG/1280px-Platres_village_%28Cyprus%29.JPG",
+  "o": [
+   "Platres",
+   "Latchi Harbour",
+   "Maa-Palaiokastro",
+   "Hala Sultan Tekke"
+  ],
+  "a": 0,
+  "why": "This is Platres.",
+  "href": "/places/platres",
+  "link": "Platres",
+  "src": {
+   "t": "Photo: AlekosCY, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Platres_village_%28Cyprus%29.JPG"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-profitis-ilias",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg/1280px-Church_of_Profitis_Ilias%2C_Protaras%2C_Cyprus.jpg",
+  "o": [
+   "Profitis Ilias Chapel",
+   "Limassol Old Port",
+   "Kato Paphos Archaeological Park",
+   "Kolossi Castle"
+  ],
+  "a": 0,
+  "why": "This is Profitis Ilias Chapel.",
+  "href": "/places/profitis-ilias",
+  "link": "Profitis Ilias Chapel",
+  "src": {
+   "t": "Photo: Ssu, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Church_of_Profitis_Ilias,_Protaras,_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-salt-lake",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Larnaca_Salt_Lake_with_Flamingos_%2832533135635%29.jpg/1280px-Larnaca_Salt_Lake_with_Flamingos_%2832533135635%29.jpg",
+  "o": [
+   "Larnaca Salt Lake",
+   "Trooditissa Monastery",
+   "Troodos Square",
+   "Maa-Palaiokastro"
+  ],
+  "a": 0,
+  "why": "This is Larnaca Salt Lake.",
+  "href": "/places/salt-lake",
+  "link": "Larnaca Salt Lake",
+  "src": {
+   "t": "Photo: Amanda Slater, CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Larnaca_Salt_Lake_with_Flamingos_(32533135635).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-sea-caves",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/3",
+  "o": [
+   "Ayia Napa Sea Caves",
+   "Agios Neophytos Monastery",
+   "Kalopanagiotis",
+   "Panagia tou Araka"
+  ],
+  "a": 0,
+  "why": "This is Ayia Napa Sea Caves.",
+  "href": "/places/sea-caves",
+  "link": "Ayia Napa Sea Caves",
+  "src": {
+   "t": "Photo: Pearl A., Founding Contributor, With the contributor's permission",
+   "u": "https://www.welovecy.com/credits"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-st-lazarus",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cyprus-lazarus-church_hg.jpg/1280px-Cyprus-lazarus-church_hg.jpg",
+  "o": [
+   "Church of Saint Lazarus",
+   "Kourion Archaeological Site",
+   "Machairas Monastery",
+   "Archangelos Michael Church, Pedoulas"
+  ],
+  "a": 0,
+  "why": "This is Church of Saint Lazarus.",
+  "href": "/places/st-lazarus",
+  "link": "Church of Saint Lazarus",
+  "src": {
+   "t": "Photo: Hannes Grobe, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cyprus-lazarus-church_hg.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-stavros-tou-agiasmati",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Chypre_Stavros_Tou_Ayasmati_-_panoramio.jpg/1280px-Chypre_Stavros_Tou_Ayasmati_-_panoramio.jpg",
+  "o": [
+   "Stavros tou Agiasmati",
+   "Aphrodite's Rock",
+   "Agia Moni Monastery",
+   "Makronissos Beach"
+  ],
+  "a": 0,
+  "why": "This is Stavros tou Agiasmati.",
+  "href": "/places/stavros-tou-agiasmati",
+  "link": "Stavros tou Agiasmati",
+  "src": {
+   "t": "Photo: René Boulay, CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chypre_Stavros_Tou_Ayasmati_-_panoramio.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-stavrovouni",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cyprus_-_walk_to_Stavrovouni_Monastery_%286%29.jpg/1280px-Cyprus_-_walk_to_Stavrovouni_Monastery_%286%29.jpg",
+  "o": [
+   "Stavrovouni Monastery",
+   "Agia Moni Monastery",
+   "Panagia Podithou",
+   "Panagia Phorviotissa (Asinou)"
+  ],
+  "a": 0,
+  "why": "This is Stavrovouni Monastery.",
+  "href": "/places/stavrovouni",
+  "link": "Stavrovouni Monastery",
+  "src": {
+   "t": "Photo: Mike Finn, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cyprus_-_walk_to_Stavrovouni_Monastery_%286%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-tamassos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tamassos_Royal_tomb_1.jpg/1280px-Tamassos_Royal_tomb_1.jpg",
+  "o": [
+   "Tamassos Archaeological Site",
+   "Kalopanagiotis",
+   "Church of Saint Lazarus",
+   "Paphos Harbour and Castle"
+  ],
+  "a": 0,
+  "why": "This is Tamassos Archaeological Site.",
+  "href": "/places/tamassos",
+  "link": "Tamassos Archaeological Site",
+  "src": {
+   "t": "Photo: Rjdeadly, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tamassos_Royal_tomb_1.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-timios-stavros-omodos",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Monastery_of_Stavros_%28Omodos%29_%281%29.jpg/1280px-Monastery_of_Stavros_%28Omodos%29_%281%29.jpg",
+  "o": [
+   "Timios Stavros Monastery, Omodos",
+   "Cape Greco",
+   "Panagia Podithou",
+   "Kykkos Monastery"
+  ],
+  "a": 0,
+  "why": "This is Timios Stavros Monastery, Omodos.",
+  "href": "/places/timios-stavros-omodos",
+  "link": "Timios Stavros Monastery, Omodos",
+  "src": {
+   "t": "Photo: Mercy, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Monastery_of_Stavros_%28Omodos%29_%281%29.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-timios-stavros-pelendri",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Church_of_Timios_Stavros_%28Holy_Cross%29_in_Pelendri_06.jpg/1280px-Church_of_Timios_Stavros_%28Holy_Cross%29_in_Pelendri_06.jpg",
+  "o": [
+   "Timios Stavros Church, Pelendri",
+   "Timios Stavros Monastery, Omodos",
+   "Chrysorrogiatissa Monastery",
+   "Cape Greco"
+  ],
+  "a": 0,
+  "why": "This is Timios Stavros Church, Pelendri.",
+  "href": "/places/timios-stavros-pelendri",
+  "link": "Timios Stavros Church, Pelendri",
+  "src": {
+   "t": "Photo: Xaris333, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Church_of_Timios_Stavros_%28Holy_Cross%29_in_Pelendri_06.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-tochni",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "/api/cimg/2588c4a4-e70e-47ba-a9ca-2f0263746bc8/1",
+  "o": [
+   "Tochni",
+   "Konnos Bay",
+   "Chrysorrogiatissa Monastery",
+   "Panagia tou Araka"
+  ],
+  "a": 0,
+  "why": "This is Tochni.",
+  "href": "/places/tochni",
+  "link": "Tochni",
+  "src": {
+   "t": "Photo: Pearl A., Founding Contributor, With the contributor's permission",
+   "u": "https://www.welovecy.com/credits"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-tombs-kings",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tombs_of_the_Kings%2C_Paphos%2C_Cyprus.jpg/1280px-Tombs_of_the_Kings%2C_Paphos%2C_Cyprus.jpg",
+  "o": [
+   "Tombs of the Kings",
+   "Church of Saint Lazarus",
+   "Kalopanagiotis",
+   "Fig Tree Bay"
+  ],
+  "a": 0,
+  "why": "This is Tombs of the Kings.",
+  "href": "/places/tombs-kings",
+  "link": "Tombs of the Kings",
+  "src": {
+   "t": "Photo: Seainme, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_Kings,_Paphos,_Cyprus.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-trooditissa",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Platres_Kloster_Trooditissa_Katholikon_Fassade.jpg/1280px-Platres_Kloster_Trooditissa_Katholikon_Fassade.jpg",
+  "o": [
+   "Trooditissa Monastery",
+   "Kato Paphos Archaeological Park",
+   "Konnos Bay",
+   "Avakas Gorge"
+  ],
+  "a": 0,
+  "why": "This is Trooditissa Monastery.",
+  "href": "/places/trooditissa",
+  "link": "Trooditissa Monastery",
+  "src": {
+   "t": "Photo: Zairon, CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Platres_Kloster_Trooditissa_Katholikon_Fassade.jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-troodos-square",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Troodos%2C_Cyprus_-_panoramio_%2834%29.jpg/1280px-Troodos%2C_Cyprus_-_panoramio_%2834%29.jpg",
+  "o": [
+   "Troodos Square",
+   "Church of Saint Lazarus",
+   "Famagusta Gate",
+   "Konnos Bay"
+  ],
+  "a": 0,
+  "why": "This is Troodos Square.",
+  "href": "/places/troodos-square",
+  "link": "Troodos Square",
+  "src": {
+   "t": "Photo: Mandic Milan, CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Troodos,_Cyprus_-_panoramio_(34).jpg"
+  },
+  "on": "2026-12-17"
+ },
+ {
+  "id": "pic-tsiakkas-winery",
+  "k": "pic",
+  "cat": "landmarks",
+  "d": 2,
+  "q": "Where in Cyprus is this?",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg/1280px-Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg",
+  "o": [
+   "Tsiakkas Winery",
+   "Maa-Palaiokastro",
+   "Lefkara",
+   "Church of Saint Lazarus"
+  ],
+  "a": 0,
+  "why": "This is Tsiakkas Winery.",
+  "href": "/places/tsiakkas-winery",
+  "link": "Tsiakkas Winery",
+  "src": {
+   "t": "Photo: GOC53, CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Vignoble_de_Palendria_suivant_les_courbes_de_niveau.jpg"
+  },
+  "on": "2026-12-17"
  }
 ]
