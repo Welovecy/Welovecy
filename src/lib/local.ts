@@ -20,8 +20,10 @@ export interface LocalBiz {
   about: string;
   photos: { f: string; wh: number[] }[];
   added: string;
-  /** the submission it came from, for our records */
+  /** the submission it came from, for our records; empty when we wrote the profile ourselves from `src` */
   sid: string;
+  /** a profile we wrote from the business's own website (Dami asked for it): the page then says so, with the day we read it, and never "in their words" */
+  src?: { t: string; u: string; on: string };
   /** an advertising partner's deeper page: always labelled, never ranked above a free profile */
   partner?: LocalPartner;
 }

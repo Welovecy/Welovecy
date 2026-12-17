@@ -1,5 +1,5 @@
 {
- "note": "Local businesses: free profiles from /list-your-business, each approved by Dami on the review desk. Every fact is the owner's own (src owner); we add nothing. Never emails, never the sender's name.",
+ "note": "Local businesses: free profiles from /list-your-business, each approved by Dami on the review desk. Every fact is the owner's own (src owner); we add nothing. Never emails, never the sender's name. A record with `src` is one we wrote ourselves from the business's own website at Dami's request (first: VIP GYM Paralimni, 17 Dec 2026): facts only from that page, no photos until the business gives them, and the page says where the details came from.",
  "list": [
   {
    "slug": "wax-studio-cyprus",
@@ -132,6 +132,27 @@
    "photos": [],
    "added": "2026-12-17",
    "sid": "1a6c105f-75d0-4eef-b33c-e9674d22e482"
+  },
+  {
+   "slug": "vip-gym-paralimni",
+   "n": "VIP GYM Paralimni",
+   "kind": "Activity or day out",
+   "what": "Gym",
+   "area": "Paralimni",
+   "d": "protaras",
+   "phone": "+357 77 776525",
+   "web": "https://vipgymparalimni.life/",
+   "reviews": "",
+   "hours": "Monday to Friday 06:00 to 22:00, Saturday 07:00 to 18:00, Sunday 08:00 to 14:00",
+   "about": "A full-service gym on 1st April Avenue in Paralimni. Weights, a functional and turf zone, a cardio zone and a class studio, with personal training and group classes every day: Body Pump, Body Attack, BodyCombat, kickboxing, pilates, core, functional training and aerial hammock. Changing rooms have lockers and private showers, and reception has a shop. Visitors can ask reception about a day pass. English and Greek are spoken at the front desk. Bring training shoes, and ID for a locker.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "",
+   "src": {
+    "t": "VIP GYM Paralimni",
+    "u": "https://vipgymparalimni.life/",
+    "on": "2026-12-17"
+   }
   }
  ]
 }

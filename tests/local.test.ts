@@ -15,7 +15,7 @@ describe("local businesses", () => {
       expect(b.phone || b.web).toBeTruthy();
       if (b.web) expect(b.web).toMatch(/^https:\/\//);
       if (b.reviews) expect(b.reviews).toMatch(/^https:\/\//);
-      expect(b.sid).toMatch(/^[0-9a-f-]{36}$/);
+      if (b.src) { expect(b.sid).toBe(""); expect(b.src.u).toMatch(/^https:\/\//); expect(b.src.on).toMatch(/^\d{4}-\d\d-\d\d$/); expect(b.about).not.toMatch(/€|\bbest\b|\bopen now\b/i); } else expect(b.sid).toMatch(/^[0-9a-f-]{36}$/);
     }
   });
   it("a free profile shows at most three photos, and every one is a file we host", () => {

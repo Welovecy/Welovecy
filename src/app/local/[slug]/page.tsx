@@ -45,7 +45,7 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
           {b.web ? <a className="btn btn-ghost" href={b.web} target="_blank" rel="noopener noreferrer">{hostOf(b.web)} ↗</a> : null}
         </div>
         <section className="ios-sec" aria-labelledby="lb-about">
-          <h2 id="lb-about" className="ios-h">In their words</h2>
+          <h2 id="lb-about" className="ios-h">{b.src ? "What you'll find" : "In their words"}</h2>
           <p className="lb-about">{b.about}</p>
           {pt?.story?.map((t, i) => <p key={i} className="lb-about">{t}</p>)}
         </section>
@@ -82,11 +82,11 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
           <dl className="ios-group lb-facts">
             <div><dt>What they do</dt><dd>{what}</dd></div>
             <div><dt>Where</dt><dd>{b.area}</dd></div>
-            {b.hours ? <div><dt>Hours, as they gave them</dt><dd>{b.hours}. Call to check before you go.</dd></div> : null}
+            {b.hours ? <div><dt>{b.src ? "Hours, as on their website" : "Hours, as they gave them"}</dt><dd>{b.hours}. Call to check before you go.</dd></div> : null}
             {b.reviews ? <div><dt>Reviews</dt><dd><a href={b.reviews} target="_blank" rel="noopener noreferrer">See their reviews page ↗</a></dd></div> : null}
           </dl>
         </section>
-        <p className="ios-foot">{pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
+        <p className="ios-foot">{pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : b.src ? `Details from the business's own website, read on ${addedText(b.src.on)}.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
         <p className="lb-own"><Link prefetch={false} href="/list-your-business">Run this business? Update your page ›</Link></p>
         <p className="lb-own"><Link prefetch={false} href="/local">All local businesses ›</Link></p>
       </div>
