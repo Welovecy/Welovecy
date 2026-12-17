@@ -16,6 +16,8 @@ export interface LocalBiz {
   area: string; d?: string;
   /** where it is, when the business or Dami has given us its own map pin: a Directions button, nothing else (no "what's around") */
   ll?: [number, number];
+  /** a landmark line for finding it or its bus stop, from local knowledge (Dami) */
+  find?: string;
   phone: string; web: string; reviews: string;
   /** as the owner wrote them: shown as text, never read as open or closed */
   hours: string;

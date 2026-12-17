@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { AppHead } from "@/components/Bits";
 import { ogMeta } from "@/lib/og";
 import { ShareButton } from "@/components/ShareButton";
-import { directionsTo } from "@/lib/geo";
+import { directionsTo, km, walkMinutes } from "@/lib/geo";
+import { BUS } from "@/lib/data";
 import { LOCAL, addedText, getLocal, hostOf, localHref, photosOf, telHref, whatOf } from "@/lib/local";
 
 export const dynamicParams = false;
@@ -26,6 +27,8 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
   const b = getLocal((await params).slug);
   if (!b) notFound();
   const what = whatOf(b);
+  const near = b.ll ? BUS.stops.map((t) => ({ t, d: km(b.ll!, t.ll) })).sort((x, y) => x.d - y.d)[0] : undefined;
+  const stop = near && near.d <= 0.8 ? { i: near.t.i, n: near.t.n, d: near.d, routes: near.t.rk.map((k) => k.split("|")[1]).sort((x, y) => parseInt(x) - parseInt(y) || x.localeCompare(y)) } : undefined;
   const photos = photosOf(b), pt = b.partner;
   const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", name: b.n, description: b.about, telephone: b.phone || undefined, url: b.web || undefined, areaServed: b.area, address: { "@type": "PostalAddress", addressLocality: b.area, addressCountry: "CY" }, image: photos.map((p) => `https://www.welovecy.com${p.f}`) };
   return (
@@ -88,6 +91,15 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
             {b.reviews ? <div><dt>Reviews</dt><dd><a href={b.reviews} target="_blank" rel="noopener noreferrer">See their reviews page ↗</a></dd></div> : null}
           </dl>
         </section>
+        {stop ? (
+          <section className="ios-sec" aria-labelledby="lb-get">
+            <h2 id="lb-get" className="ios-h">Getting here</h2>
+            <div className="ios-group">
+              <Link prefetch={false} className="ios-row" href={`/buses/stop/${stop.i}`}><span className="ios-row-t"><strong>By bus: {stop.n}</strong><span>About {walkMinutes(stop.d)} min walk from the stop (estimate). Buses {stop.routes.join(", ")}.{b.find ? ` ${b.find}` : ""}</span></span><span className="ios-chev" aria-hidden="true">›</span></Link>
+              <a className="ios-row" href={directionsTo(b.ll!)} target="_blank" rel="noopener noreferrer" data-ev="Map"><span className="ios-row-t"><strong>By car or taxi</strong><span>Open directions from where you are.</span></span><span className="ios-chev" aria-hidden="true">›</span></a>
+            </div>
+          </section>
+        ) : null}
         <p className="ios-foot">{pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : b.src ? `Details from the business's own website, read on ${addedText(b.src.on)}.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
         <p className="lb-own"><Link prefetch={false} href="/list-your-business">Run this business? Update your page ›</Link></p>
         <p className="lb-own"><Link prefetch={false} href="/local">All local businesses ›</Link></p>

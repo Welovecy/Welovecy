@@ -144,8 +144,30 @@
    "web": "https://vipgymparalimni.life/",
    "reviews": "",
    "hours": "Monday to Friday 06:00 to 22:00, Saturday 07:00 to 18:00, Sunday 08:00 to 14:00",
-   "about": "A full-service gym on 1st April Avenue in Paralimni. Weights, a functional and turf zone, a cardio zone and a class studio, with personal training and group classes every day: Body Pump, Body Attack, BodyCombat, kickboxing, pilates, core, functional training and aerial hammock. Changing rooms have lockers and private showers, and reception has a shop. Visitors can ask reception about a day pass. English and Greek are spoken at the front desk. Bring training shoes, and ID for a locker.",
-   "photos": [],
+   "about": "A full-service gym on 1st April Avenue in Paralimni, for members and for visitors on a day pass.",
+   "photos": [
+    {
+     "f": "/img/local/vip-gym/5689.jpg",
+     "wh": [
+      1225,
+      1400
+     ]
+    },
+    {
+     "f": "/img/local/vip-gym/5676.jpg",
+     "wh": [
+      1257,
+      1400
+     ]
+    },
+    {
+     "f": "/img/local/vip-gym/5697.jpg",
+     "wh": [
+      1257,
+      1400
+     ]
+    }
+   ],
    "added": "2026-12-17",
    "sid": "",
    "src": {
@@ -156,7 +178,69 @@
    "ll": [
     35.044329,
     33.976846
-   ]
+   ],
+   "find": "The nearest bus stop is opposite Platon and in front of Bambina.",
+   "partner": {
+    "since": "2027-01-01",
+    "story": [
+     "VIP GYM Paralimni is a full-service gym on 1st April Avenue: free weights, a functional and turf zone with rigs and sleds, a cardio zone and a mirrored class studio.",
+     "Group classes run every day, from Body Pump and BodyCombat to kickboxing, pilates and aerial hammock, and personal training is available.",
+     "On holiday or new to the island? Visitors are welcome. Ask reception about a day pass, bring training shoes, and ID for a locker. English and Greek are spoken at the front desk."
+    ],
+    "gallery": [
+     {
+      "f": "/img/local/vip-gym/5704.jpg",
+      "wh": [
+       1183,
+       1400
+      ]
+     },
+     {
+      "f": "/img/local/vip-gym/5691.jpg",
+      "wh": [
+       1120,
+       1400
+      ]
+     },
+     {
+      "f": "/img/local/vip-gym/5675.jpg",
+      "wh": [
+       1213,
+       1400
+      ]
+     },
+     {
+      "f": "/img/local/vip-gym/5701.jpg",
+      "wh": [
+       948,
+       1400
+      ]
+     },
+     {
+      "f": "/img/local/vip-gym/5673.jpg",
+      "wh": [
+       1320,
+       1347
+      ]
+     }
+    ],
+    "offers": [
+     {
+      "t": "Day pass for visitors",
+      "d": "Walk in and ask reception. Show their visitor page for short-stay rates.",
+      "href": "https://vipgymparalimni.life/"
+     },
+     {
+      "t": "Group classes, every day",
+      "d": "Body Pump, Body Attack, BodyCombat, kickboxing, pilates, core and aerial hammock.",
+      "href": "https://www.vipgym.com.cy/timetables/"
+     },
+     {
+      "t": "Personal training",
+      "d": "One to one, by arrangement with the gym."
+     }
+    ]
+   }
   }
  ]
 }
