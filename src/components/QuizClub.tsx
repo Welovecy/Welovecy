@@ -79,13 +79,15 @@ export function QuizHub() {
 
       <h2 className="qz-h">Quick round</h2>
       <div className="qz-quick">
+        <span className="qz-pick-l">Questions</span>
         <div className="qz-pick" role="group" aria-label="How many questions">
-          {ROUNDS.map((x) => <button key={x} type="button" className={n === x ? "on" : ""} aria-pressed={n === x} onClick={() => setN(x)}>{x} questions</button>)}
+          {ROUNDS.map((x) => <button key={x} type="button" className={n === x ? "on" : ""} aria-pressed={n === x} aria-label={`${x} questions`} onClick={() => setN(x)}>{x}</button>)}
         </div>
+        <span className="qz-pick-l">Level</span>
         <div className="qz-pick" role="group" aria-label="How hard">
           {LEVELS.map(([l, name]) => <button key={l} type="button" className={level === l ? "on" : ""} aria-pressed={level === l} onClick={() => setLevel(l)}>{name}</button>)}
         </div>
-        <Link className="btn btn-primary qz-go" href={`/quiz/trivia?n=${n}${level ? `&l=${level}` : ""}`}>Start</Link>
+        <Link className="btn btn-primary qz-go" href={`/quiz/trivia?n=${n}${level ? `&l=${level}` : ""}`}>Start a quick round</Link>
       </div>
 
       <h2 className="qz-h">Your Cyprus</h2>
