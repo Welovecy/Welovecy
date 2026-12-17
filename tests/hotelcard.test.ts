@@ -9,7 +9,7 @@ describe("the share card for a hotel's around page", () => {
     for (const b of stays.slice(0, 200)) {
       const c = ogFor(`/listing/${b.i}/around`);
       expect(c.title).toBe(`What's around ${b.n}`);
-      for (const chip of c.chips) expect(chip).toMatch(/^(Beach|Supermarket|Bus stop) about \d+ min (walk|drive)$/);
+      for (const chip of c.chips) expect(chip).toMatch(/^((Beach|Supermarket|Bus stop) about \d+ min (walk|drive)|By the sea)$/);
       expect(c.chips.filter((x) => x.startsWith("Supermarket")).every((x) => x.endsWith("walk"))).toBe(true);
     }
   });

@@ -14,14 +14,18 @@ export interface LocalBiz {
   /** what it does in two or three words, when the kind is "Something else" */
   what?: string;
   area: string; d?: string;
+  /** where it is, when the business or Dami has given us its own map pin: a Directions button, nothing else (no "what's around") */
+  ll?: [number, number];
   phone: string; web: string; reviews: string;
   /** as the owner wrote them: shown as text, never read as open or closed */
   hours: string;
   about: string;
   photos: { f: string; wh: number[] }[];
   added: string;
-  /** the submission it came from, for our records */
+  /** the submission it came from, for our records; empty when we wrote the profile ourselves from `src` */
   sid: string;
+  /** a profile we wrote from the business's own website (Dami asked for it): the page then says so, with the day we read it, and never "in their words" */
+  src?: { t: string; u: string; on: string };
   /** an advertising partner's deeper page: always labelled, never ranked above a free profile */
   partner?: LocalPartner;
 }
@@ -43,7 +47,7 @@ export const isPartner = (b: LocalBiz) => Boolean(b.partner);
 export const photosOf = (b: LocalBiz) => [...b.photos, ...(b.partner?.gallery ?? [])];
 export const localHref = (slug: string) => `/local/${slug}`;
 export const getLocal = (slug: string) => LOCAL.find((b) => b.slug === slug);
-export const whatOf = (b: LocalBiz) => (b.kind === "Something else" ? b.what || "Local business" : b.kind);
+export const whatOf = (b: LocalBiz) => b.what || (b.kind === "Something else" ? "Local business" : b.kind); // their own two or three words win: a kind like "Car hire, taxi or transfers" would promise more than a car hire office does
 /** Businesses grouped under the heading visitors would look for, biggest group first, names in order. */
 export function localGroups(): [string, LocalBiz[]][] {
   const m = new Map<string, LocalBiz[]>();

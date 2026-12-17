@@ -21,6 +21,8 @@ export interface Destination {
 export interface Source { t: string; u: string }
 
 export interface Place {
+  /** A street address for directions when we hold no trustworthy pin yet (the page then shows no map). */
+  addr?: string;
   slug: string;
   name: string;
   dest: DestId;

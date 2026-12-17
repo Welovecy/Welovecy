@@ -118,8 +118,9 @@ describe("visitor guide and profiles", () => {
   it("pins every guide place inside the Republic, with a known area", () => {
     const g = PLACES.filter((p) => p.how || p.loc);
     expect(g.length).toBeGreaterThan(60);
-    expect(g.filter((p) => !p.ll).map((p) => p.slug)).toEqual([]);
-    expect(g.filter((p) => !inRepublic(p.ll!)).map((p) => p.slug)).toEqual([]);
+    // A place with no trustworthy pin yet carries a street address instead and shows no map.
+    expect(g.filter((p) => !p.ll && !p.addr).map((p) => p.slug)).toEqual([]);
+    expect(g.filter((p) => p.ll && !inRepublic(p.ll)).map((p) => p.slug)).toEqual([]);
   });
   it("has unique place slugs", () => {
     const s = PLACES.map((p) => p.slug);

@@ -1,5 +1,5 @@
 {
- "note": "Local businesses: free profiles from /list-your-business, each approved by Dami on the review desk. Every fact is the owner's own (src owner); we add nothing. Never emails, never the sender's name.",
+ "note": "Local businesses: free profiles from /list-your-business, each approved by Dami on the review desk. Every fact is the owner's own (src owner); we add nothing. Never emails, never the sender's name. A record with `src` is one we wrote ourselves from the business's own website at Dami's request (first: VIP GYM Paralimni, 17 Dec 2026): facts only from that page, no photos until the business gives them, and the page says where the details came from.",
  "list": [
   {
    "slug": "wax-studio-cyprus",
@@ -69,6 +69,94 @@
    "photos": [],
    "added": "2026-12-13",
    "sid": "c9d1f577-3d30-4aff-80cb-4319050a601c"
+  },
+  {
+   "slug": "maximus-property-management",
+   "n": "MAXIMUS Property Management Paphos",
+   "kind": "Home or property services",
+   "area": "Peyia, Paphos",
+   "d": "paphos",
+   "phone": "+357 96 331064",
+   "web": "https://maximuscyprus.com/en",
+   "reviews": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJmWRexoOEIKMROGNTTthraRA",
+   "hours": "",
+   "about": "Based in Peyia, we manage holiday lets and long-term rentals in Paphos and Peyia. We handle bookings, guest arrivals, tenant enquiries, cleaning and repairs. We also help owners furnish and prepare their homes for letting. We work in English and Hebrew.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "e659128e-2879-47de-8f37-710df131db37"
+  },
+  {
+   "slug": "mas-cars",
+   "n": "MAS CARS",
+   "kind": "Car hire, taxi or transfers",
+   "what": "Car hire",
+   "area": "Pareklisia, Limassol",
+   "d": "limassol",
+   "phone": "+357 99 927387",
+   "web": "https://mascars.co/",
+   "reviews": "https://maps.app.goo.gl/PwfkmZWJxxYgBJx89",
+   "hours": "Daily 09:00–18:00",
+   "about": "MAS CARS offers short-term and monthly car hire in Cyprus. Our office is at Mihail Georgalla 1, Shop 2, Pareklisia, in the Limassol district. Choose from compact cars, hybrids and SUVs with automatic transmission.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "2ed88b9a-531f-46a9-a4b2-b83091f2e45e"
+  },
+  {
+   "slug": "cyprus-transport",
+   "n": "Cyprus Transport",
+   "kind": "Something else",
+   "what": "Online bus journey planner",
+   "area": "Online, across Cyprus",
+   "d": "limassol",
+   "phone": "+357 99452433",
+   "web": "https://cyprustransport.com.cy/",
+   "reviews": "",
+   "hours": "",
+   "about": "Cyprus Transport is an independent, free bus journey planner for residents and visitors. Find nearby stops, check timetables and airport connections, and see buses on a live map where real-time data is available.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "9b0f69b9-35ca-4118-8ddc-43f555988507"
+  },
+  {
+   "slug": "onlybarbers-cyprus",
+   "n": "OnlyBarbers Cyprus",
+   "kind": "Something else",
+   "what": "Online guide to barbers",
+   "area": "Online, across Cyprus",
+   "d": "limassol",
+   "phone": "",
+   "web": "https://onlybarbers.com.cy/",
+   "reviews": "",
+   "hours": "",
+   "about": "OnlyBarbers Cyprus is an independent online guide to barbering across the Republic of Cyprus. Residents and visitors can find barbershops by city and browse barbering courses, suppliers and industry news. Based in Limassol and available island-wide online; this is not a walk-in barbershop.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "1a6c105f-75d0-4eef-b33c-e9674d22e482"
+  },
+  {
+   "slug": "vip-gym-paralimni",
+   "n": "VIP GYM Paralimni",
+   "kind": "Activity or day out",
+   "what": "Gym",
+   "area": "Paralimni",
+   "d": "protaras",
+   "phone": "+357 77 776525",
+   "web": "https://vipgymparalimni.life/",
+   "reviews": "",
+   "hours": "Monday to Friday 06:00 to 22:00, Saturday 07:00 to 18:00, Sunday 08:00 to 14:00",
+   "about": "A full-service gym on 1st April Avenue in Paralimni. Weights, a functional and turf zone, a cardio zone and a class studio, with personal training and group classes every day: Body Pump, Body Attack, BodyCombat, kickboxing, pilates, core, functional training and aerial hammock. Changing rooms have lockers and private showers, and reception has a shop. Visitors can ask reception about a day pass. English and Greek are spoken at the front desk. Bring training shoes, and ID for a locker.",
+   "photos": [],
+   "added": "2026-12-17",
+   "sid": "",
+   "src": {
+    "t": "VIP GYM Paralimni",
+    "u": "https://vipgymparalimni.life/",
+    "on": "2026-12-17"
+   },
+   "ll": [
+    35.044329,
+    33.976846
+   ]
   }
  ]
 }

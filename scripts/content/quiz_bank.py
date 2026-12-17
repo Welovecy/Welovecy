@@ -223,7 +223,7 @@ fun("fun-yiamas", "Glasses are raised and someone says “Yiamas!”. You…", [
 
 # ---------- Guess where: photos we are licensed to show (data/images.json) ----------
 rnd = random.Random(1712)
-pics = sorted(k[6:] for k in IMAGES if k.startswith("place-") and "." not in k and k[6:] in NAME and IMAGES[k].get("u"))
+pics = sorted(k[6:] for k in IMAGES if k.startswith("place-") and "." not in k and k[6:] in NAME and IMAGES[k].get("u") and IMAGES[k].get("l") != "Courtesy of the venue")  # a venue's own photos are for its page, not a guessing game
 for s in pics:
     im = IMAGES["place-" + s]
     same = [x for x in pics if x != s and DEST.get(x) != DEST.get(s)] or [x for x in pics if x != s]

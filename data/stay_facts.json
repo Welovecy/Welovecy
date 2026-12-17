@@ -1,18 +1,42 @@
 {
- "note": "What a place to stay says about itself, read from its own website or its hotel group's (by: group). One entry per business id; shape in src/lib/stayFacts.ts. Unknown is left out: no minimum age was stated on any page read on 17 Dec 2026, so none is recorded. Held, wording not clear enough to call adults only: Athena Royal Beach (its site lists 'adults only holidays' under 'ideal for'), Asimina Suites ('adult focused'). Not read (site did not load for our check): The King Jason Protaras, Napa Plaza, Aliathon, Leptos Coral Beach, Napa Mermaid, Elysium, Annabelle. Re-read every entry before each season.",
+ "note": "What a place to stay says about itself, read from its own website or its hotel group's (by: group). One entry per business id; shape in src/lib/stayFacts.ts. Unknown is left out: no hotel stated a minimum age on its own page read on 17 Dec 2026, so `min` is recorded for none. `adults.listed` is a separate layer (Dami, 17 Dec 2026): the minimum guest age that travel and booking sites list, recorded only where every site read agrees, shown as theirs with 'confirm with the hotel', never as the hotel's own word. King Jason Paphos has none because the sites disagree (17 or 18). Held, wording not clear enough to call adults only: Athena Royal Beach (its site lists 'adults only holidays' under 'ideal for'), Asimina Suites ('adult focused'). Not read (site did not load for our check): The King Jason Protaras, Napa Plaza, Aliathon, Leptos Coral Beach, Napa Mermaid, Elysium, Annabelle. Re-read every entry before each season.",
  "facts": {
   "cy-02994": {
    "adults": {
     "only": "hotel",
     "src": "https://www.pioneer-cbh.com",
-    "on": "2026-12-17"
+    "on": "2026-12-17",
+    "listed": {
+     "min": 16,
+     "by": [
+      {
+       "name": "Expedia",
+       "url": "https://www.expedia.com/Paphos-Hotels-Constantinou-Bros-Pioneer-Beach-Hotel.h1482694.Hotel-Information"
+      },
+      {
+       "name": "TUI Blue",
+       "url": "https://www.tui-blue.com/en/en/hotels/tui-blue-pioneer-beach"
+      }
+     ],
+     "on": "2026-12-17"
+    }
    }
   },
   "cy-00013": {
    "adults": {
     "only": "hotel",
     "src": "https://www.amarandehotel.com",
-    "on": "2026-12-17"
+    "on": "2026-12-17",
+    "listed": {
+     "min": 16,
+     "by": [
+      {
+       "name": "Hotels.com",
+       "url": "https://uk.hotels.com/ho224088/amarande-adults-only-ayia-napa-cyprus"
+      }
+     ],
+     "on": "2026-12-17"
+    }
    }
   },
   "wlc-0005": {
@@ -27,7 +51,21 @@
     "only": "hotel",
     "couples": true,
     "src": "https://www.amavihotel.com",
-    "on": "2026-12-17"
+    "on": "2026-12-17",
+    "listed": {
+     "min": 18,
+     "by": [
+      {
+       "name": "Kuoni",
+       "url": "https://www.kuoni.co.uk/destinations/europe/cyprus/hotels/amavi-hotel/"
+      },
+      {
+       "name": "Booking.com",
+       "url": "https://www.booking.com/hotel/cy/amavi.en-gb.html"
+      }
+     ],
+     "on": "2026-12-17"
+    }
    }
   },
   "cy-02986": {
@@ -35,7 +73,21 @@
     "only": "hotel",
     "by": "group",
     "src": "https://www.louisphaethonbeach.com",
-    "on": "2026-12-17"
+    "on": "2026-12-17",
+    "listed": {
+     "min": 16,
+     "by": [
+      {
+       "name": "Expedia",
+       "url": "https://www.expedia.com/Paphos-Hotels-The-Ivi-Mare-Designed-For-Adults.h26779788.Hotel-Information"
+      },
+      {
+       "name": "Jet2holidays",
+       "url": "https://www.jet2holidays.com/cyprus/cyprus-paphos-airport/paphos-resort/ivi-mare-by-louis-hotels"
+      }
+     ],
+     "on": "2026-12-17"
+    }
    }
   },
   "cy-03012": {
