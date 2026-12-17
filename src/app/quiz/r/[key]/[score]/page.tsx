@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { key, score } = await params, r = read(key, score);
   if (!r) return {};
   const t = `${r.score} out of ${r.n} on ${r.m.name}. Can you beat it?`;
-  return { title: t, description: `${resultFor(r.mode, r.score, r.n).title}. Play the same quiz on We Love Cyprus: free, no sign-up.`, robots: { index: false, follow: true }, alternates: { canonical: `/quiz/${r.mode}` }, openGraph: ogMeta(`/quiz/r/${key}/${r.score}`, t) };
+  return { title: t, description: `${resultFor(r.mode, r.score, r.n).title}. Play the same quiz on We Love Cyprus: free, no sign-up.`, robots: { index: false, follow: true }, openGraph: { ...ogMeta(`/quiz/r/${key}/${r.score}`, t), title: t, url: `/quiz/r/${key}/${r.score}` } };
 }
 export default async function SharedResult({ params }: P) {
   const { key, score } = await params, r = read(key, score);
