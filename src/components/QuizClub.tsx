@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import bank from "@data/quiz.json";
 import { shareUrl } from "@/lib/share";
 import {
-  BADGES, CATS, MODES, RESORTS, RESORT_QS, ROUNDS, STORE_KEY, cyDay, dailySet, edition, emptyStore, liveStreak, playedToday, readStore, record,
+  BADGES, CATS, MODES, RESORTS, RESORT_QS, ROUNDS, STORE_KEY, cyDay, dailySet, edition, emptyStore, liveStreak, mergeStores, packStore, playedToday, readStore, record, unpackStore,
   resortFor, resultFor, resultKey, roundSet, shareText, untilMidnight,
   type Badge, type ModeId, type QItem, type Store,
 } from "@/lib/quiz";
@@ -32,19 +32,63 @@ function Squares({ answers }: { answers: boolean[] }) {
   return <div className="qz-squares" role="img" aria-label={`${right} right out of ${answers.length}`}>{answers.map((a, i) => <i key={i} className={a ? "ok" : "no"} />)}</div>;
 }
 
+/**
+ * Progress lives in this browser only, and Facebook's own browser is a different one from Safari, Chrome or the
+ * home-screen app. This carries the numbers across with a link: nothing personal in it, only scores, streak and badges.
+ */
+function TakeWithYou({ store }: { store: Store | null }) {
+  const [inApp, setInApp] = useState(false);
+  const [ios, setIos] = useState(false);
+  const [said, setSaid] = useState("");
+  useEffect(() => { const ua = navigator.userAgent; setInApp(/FBAN|FBAV|FB_IAB|Instagram/i.test(ua)); setIos(/iPhone|iPad|iPod/i.test(ua)); }, []);
+  if (!store || !store.plays) return null;
+  const url = `${SITE}/quiz?take=${packStore(store)}`;
+  const copy = async () => {
+    ev("Quiz take", { how: "copy" });
+    try { await navigator.clipboard.writeText(url); setSaid(inApp ? "Copied. Open Safari or Chrome and paste it in the address bar." : "Copied. Open it on the other phone or browser."); } catch { setSaid("Copy didn't work here."); }
+  };
+  const open = () => {
+    ev("Quiz take", { how: "open" });
+    // ask the phone for its own browser; if nothing happens, the copy button still works
+    window.location.href = ios ? `x-safari-${url}` : `intent://${url.replace(/^https:\/\//, "")}#Intent;scheme=https;end`;
+    setTimeout(() => setSaid("If nothing opened, tap Copy my progress link and paste it into your browser."), 1500);
+  };
+  return (
+    <div className="qz-take">
+      <p><strong>{inApp ? "You're playing inside Facebook." : "Changing phone or browser?"}</strong> {inApp ? "Your streak is kept here, but not in Safari, Chrome or the home-screen app. Take it with you:" : "Your progress stays in this browser. Take it with you:"}</p>
+      <div className="qz-take-b">
+        {inApp ? <button type="button" className="btn btn-ghost" onClick={open}>Open in my browser</button> : null}
+        <button type="button" className="btn btn-ghost" onClick={copy}>Copy my progress link</button>
+      </div>
+      <p className="qz-said" aria-live="polite">{said}</p>
+    </div>
+  );
+}
+
 // ---------------------------------------------------------------- the hub
 export function QuizHub() {
   const [s, setS] = useState<Store | null>(null);
   const [day, setDay] = useState(0);
   const [n, setN] = useState<number>(10);
   const [level, setLevel] = useState<0 | 1 | 2 | 3>(0);
-  useEffect(() => { setS(load()); setDay(cyDay()); }, []);
+  const [took, setTook] = useState(false);
+  useEffect(() => {
+    let mine = load();
+    const u = new URL(window.location.href), code = u.searchParams.get("take");
+    if (code) {
+      const other = unpackStore(code);
+      if (other) { mine = mergeStores(mine, other); save(mine); setTook(true); ev("Quiz take", { how: "arrive" }); }
+      u.searchParams.delete("take"); window.history.replaceState(null, "", u.pathname + (u.search || ""));
+    }
+    setS(mine); setDay(cyDay());
+  }, []);
   const done = !!s && playedToday(s, day);
   const streak = s ? liveStreak(s, day) : 0;
   const acc = s && s.answered ? Math.round((s.right / s.answered) * 100) : null;
   const others = (["pub", "fiction", "where", "expert", "cypriot"] as ModeId[]).map((id) => MODES[id]);
   return (
     <div className="qz">
+      {took ? <p className="qz-took" role="status">Your progress is here now: streak, scores and badges.</p> : null}
       <Link href="/quiz/daily" className={`qz-daily${done ? " is-done" : ""}`} onClick={() => ev("Quiz open", { mode: "daily", from: "hub" })}>
         <span className="qz-eyebrow">{day ? `Today · No. ${edition(day)}` : "Today"}{streak > 1 ? ` · ${streak} days in a row` : ""}</span>
         <strong className="qz-daily-t">The Daily Cyprus Challenge</strong>
@@ -102,6 +146,7 @@ export function QuizHub() {
           <li key={b.id} className={got ? "got" : ""}><span className="qz-badge-i" aria-hidden="true">{got ? "★" : "☆"}</span><span><strong>{b.name}</strong><span>{got ? "Earned" : b.how}</span></span></li>
         ); })}
       </ul>
+      <TakeWithYou store={s} />
       <p className="qz-note">Your progress stays on this phone. No account, nothing to sign up for. Every factual question is checked against a source, shown with its answer.</p>
       <Link className="ios-row qz-suggest" href="/quiz/suggest"><span className="ios-row-t"><strong>Suggest a question</strong><span>Know something about Cyprus we should ask?</span></span><span className="ios-chev" aria-hidden="true">›</span></Link>
     </div>
@@ -233,6 +278,9 @@ function Result({ mode, setup, answers, earned, store, again, said, setSaid }: {
       setSaid("Saved to your downloads.");
     } catch { setSaid("The picture didn't load. Try Copy result instead."); }
   };
+  // up to three places to go next: the questions missed first, each place once
+  const missed = setup.qs.slice(0, n).filter((q, k) => !answers[k] && q.k !== "fun");
+  const next = [...missed, ...setup.qs.slice(0, n).filter((q, k) => answers[k] && q.k !== "fun")].filter((q, k, all) => all.findIndex((x) => x.href === q.href) === k && !["/guides", "/practical", "/know-before-you-go", "/cyprus-history"].includes(q.href)).slice(0, 3);
   const C = 2 * Math.PI * 52;
   return (
     <div className="qz-play qz-done">
@@ -258,6 +306,19 @@ function Result({ mode, setup, answers, earned, store, again, said, setSaid }: {
         <p className="qz-said" aria-live="polite">{said}</p>
         {mode === "daily" ? <p className="qz-nextday">Next ten in <Countdown /></p> : null}
       </div>
+      {next.length ? (
+        <div className="qz-nextup">
+          <h3 className="qz-h">{missed.length ? "The ones that got away" : "From today's questions"}</h3>
+          <div className="ios-group">
+            {next.map((q) => (
+              <Link key={q.id} className="ios-row" href={q.href} onClick={() => ev("Quiz link", { id: q.id, from: "result" })}>
+                <span className="ios-row-t"><strong>{q.link}</strong><span>{q.k === "pic" ? q.why : `${q.o[q.a]}. ${q.why}`}</span></span><span className="ios-chev" aria-hidden="true">›</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      ) : null}
+      {mode === "daily" ? <TakeWithYou store={store} /> : null}
       <div className="qz-after">
         {again ? <button type="button" className="btn btn-ghost" onClick={again}>Play again, new questions</button> : <Link className="btn btn-ghost" href="/quiz/trivia?n=10">Keep going: a quick round</Link>}
         <Link className="btn btn-ghost" href="/quiz">All quizzes</Link>
