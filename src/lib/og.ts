@@ -1,4 +1,5 @@
 import { MODES, readResultKey, resultFor, type ModeId } from "@/lib/quiz";
+import { seaMetres } from "./sea";
 import { venuePage } from "./venuePages";
 import { POIS, getBusiness, getDest, getPlace, getPoi, photoFor, bizSub, poiSub } from "./data";
 import { getLocal, whatOf } from "./local";
@@ -198,7 +199,8 @@ export function ogFor(path: string): OgCard {
       const stop = BUS.stops.map((t) => km(ll, t.ll)).sort((p, q) => p - q)[0];
       const beach = near("beach"), shop = near("market");
       // a beach only when one we list is a short walk: many hotels sit on a stretch of shore we have no listing for, and a long walk or a drive to the nearest listed beach would read as if the hotel were far from the sea
-      const chips = [beach !== undefined && beach <= WALK_MAX_KM && walkMinutes(beach) <= BEACH_CHIP_MIN ? `Beach ${far(beach)}` : "", shop !== undefined && shop <= WALK_MAX_KM ? `Supermarket ${far(shop)}` : "" /* only when one we hold is within a walk: we do not map every shop, so a drive would mislead */, stop !== undefined && stop <= WALK_MAX_KM ? `Bus stop ${far(stop)}` : ""].filter(Boolean);
+      const byBeach = beach !== undefined && beach <= WALK_MAX_KM && walkMinutes(beach) <= BEACH_CHIP_MIN;
+      const chips = [byBeach ? `Beach ${far(beach!)}` : seaMetres(x.i) !== undefined ? "By the sea" /* its pin is within 150 m of the mapped shore; never a beach claim */ : "", shop !== undefined && shop <= WALK_MAX_KM ? `Supermarket ${far(shop)}` : "" /* only when one we hold is within a walk: we do not map every shop, so a drive would mislead */, stop !== undefined && stop <= WALK_MAX_KM ? `Bus stop ${far(stop)}` : ""].filter(Boolean);
       const d = getDest(x.d);
       return { title: `What's around ${x.n}`, eyebrow: `${d ? `${d.name} · ` : ""}Beaches, food, shops and buses`, tint: "#3F5E7A", ll, chips };
     }
