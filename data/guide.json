@@ -1643,7 +1643,11 @@
      "u": "https://pyrgoswinery.com/"
     }
    ],
-   "addr": "45A Livadion Street, Pyrgos, Limassol, Cyprus"
+   "addr": "45A Livadion Street, Pyrgos, Limassol, Cyprus",
+   "ll": [
+    34.732958,
+    33.178167
+   ]
   }
  ],
  "enrich": {

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { AppHead } from "@/components/Bits";
 import { ogMeta } from "@/lib/og";
 import { ShareButton } from "@/components/ShareButton";
+import { directionsTo } from "@/lib/geo";
 import { LOCAL, addedText, getLocal, hostOf, localHref, photosOf, telHref, whatOf } from "@/lib/local";
 
 export const dynamicParams = false;
@@ -42,6 +43,7 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
         ) : null}
         <div className="lb-btns">
           {b.phone ? <a className="btn btn-primary" href={telHref(b.phone)}>Call {b.phone}</a> : null}
+          {b.ll ? <a className="btn btn-ghost" href={directionsTo(b.ll)} target="_blank" rel="noopener noreferrer" data-ev="Map">Directions</a> : null}
           {b.web ? <a className="btn btn-ghost" href={b.web} target="_blank" rel="noopener noreferrer">{hostOf(b.web)} ↗</a> : null}
         </div>
         <section className="ios-sec" aria-labelledby="lb-about">

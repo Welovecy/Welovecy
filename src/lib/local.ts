@@ -14,6 +14,8 @@ export interface LocalBiz {
   /** what it does in two or three words, when the kind is "Something else" */
   what?: string;
   area: string; d?: string;
+  /** where it is, when the business or Dami has given us its own map pin: a Directions button, nothing else (no "what's around") */
+  ll?: [number, number];
   phone: string; web: string; reviews: string;
   /** as the owner wrote them: shown as text, never read as open or closed */
   hours: string;

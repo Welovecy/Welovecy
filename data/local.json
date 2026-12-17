@@ -152,7 +152,11 @@
     "t": "VIP GYM Paralimni",
     "u": "https://vipgymparalimni.life/",
     "on": "2026-12-17"
-   }
+   },
+   "ll": [
+    35.044329,
+    33.976846
+   ]
   }
  ]
 }
