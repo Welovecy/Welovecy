@@ -2647,10 +2647,10 @@ html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm
 @media (prefers-reduced-motion:reduce){.see3d-cover{transition:none}}
 
 /* "Planning a stay here?" on hotel pages: only in the planning mode (a clock outside Cyprus, or the visitor's own choice) */
-.plan-stay{display:none;margin-top:18px}
+.plan-stay{display:none;margin:0;padding-block:0}
 html[data-mode="plan"] .plan-stay{display:block}
 
 /* What a hotel says about who it is for (adults only, children's club…), each with its source */
-.stay-facts{display:grid;gap:10px;margin:14px 0 4px}
+.stay-facts{display:grid;gap:10px;margin:0;padding-block:0}
 .stay-facts p{display:grid;gap:2px;margin:0;padding:12px 14px;border-radius:var(--r-md);background:var(--card);border:1px solid var(--line)}
 .stay-facts b{font-size:15px}.stay-facts span{font-size:14.5px}.stay-facts small{font-size:12px;color:var(--muted)}
