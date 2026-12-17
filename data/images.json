@@ -1305,5 +1305,23 @@
   "a": "The One Experience",
   "l": "Our own photography",
   "t": "The Christmas tree at Edem's Yard, with green velvet curtains and a checkered floor"
+ },
+ "place-pyrgos-boutique-winery": {
+  "u": "/img/venues/pyrgos-winery/arch.jpg",
+  "a": "Pyrgos Boutique Winery | Aroma Land Estate",
+  "l": "Courtesy of the venue",
+  "t": "A stone path under arches of flowering jasmine at Pyrgos Boutique Winery"
+ },
+ "place-pyrgos-boutique-winery.2": {
+  "u": "/img/venues/pyrgos-winery/garden.jpg",
+  "a": "Pyrgos Boutique Winery | Aroma Land Estate",
+  "l": "Courtesy of the venue",
+  "t": "Barrel tables under olive trees in the garden at Pyrgos Boutique Winery"
+ },
+ "place-pyrgos-boutique-winery.3": {
+  "u": "/img/venues/pyrgos-winery/evening.jpg",
+  "a": "Pyrgos Boutique Winery | Aroma Land Estate",
+  "l": "Courtesy of the venue",
+  "t": "A barrel table under string lights in the garden in the evening"
  }
 }

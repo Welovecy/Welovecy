@@ -318,6 +318,9 @@ function Result({ mode, setup, answers, earned, store, again, said, setSaid }: {
           </div>
         </div>
       ) : null}
+      {mode === "daily" ? (
+        <Link className="dcard qz-more" href="/quiz/fiction" onClick={() => ev("Quiz link", { id: "fiction", from: "nudge" })}><b>One more? Fact or Fiction</b><span>True or false, and quicker than the daily ten</span><i aria-hidden="true">›</i></Link>
+      ) : null}
       {mode === "daily" ? <TakeWithYou store={store} /> : null}
       <div className="qz-after">
         {again ? <button type="button" className="btn btn-ghost" onClick={again}>Play again, new questions</button> : <Link className="btn btn-ghost" href="/quiz/trivia?n=10">Keep going: a quick round</Link>}

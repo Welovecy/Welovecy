@@ -2652,6 +2652,56 @@
      "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
     }
    ]
+  },
+  "pyrgos-boutique-winery": {
+   "why": "The family started the estate to share the wines, aromatic plants and traditions of the village.",
+   "features": [
+    "A guided tasting of Cypriot wines.",
+    "A visit that also explores the aromatic herb garden.",
+    "Private and group visits, arranged separately."
+   ],
+   "practical": [
+    [
+     "Booking",
+     "By advance booking only. There are no walk-in hours.",
+     false
+    ],
+    [
+     "Phone",
+     "+357 99 232534",
+     false
+    ],
+    [
+     "Address",
+     "45A Livadion Street, Pyrgos, Limassol",
+     false
+    ],
+    [
+     "Website",
+     "pyrgoswinery.com",
+     false
+    ]
+   ],
+   "offers": [
+    {
+     "n": "Guided tasting",
+     "line": "Cypriot wines, with a guide"
+    },
+    {
+     "n": "Tasting and garden visit",
+     "line": "The tasting, plus the aromatic herb garden"
+    },
+    {
+     "n": "Private and group visits",
+     "line": "Arranged separately with the winery"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Pyrgos Boutique Winery: details and photos from the owner, 16 December 2026",
+     "u": "https://pyrgoswinery.com/"
+    }
+   ]
   }
  }
 }

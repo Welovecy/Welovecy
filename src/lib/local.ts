@@ -43,7 +43,7 @@ export const isPartner = (b: LocalBiz) => Boolean(b.partner);
 export const photosOf = (b: LocalBiz) => [...b.photos, ...(b.partner?.gallery ?? [])];
 export const localHref = (slug: string) => `/local/${slug}`;
 export const getLocal = (slug: string) => LOCAL.find((b) => b.slug === slug);
-export const whatOf = (b: LocalBiz) => (b.kind === "Something else" ? b.what || "Local business" : b.kind);
+export const whatOf = (b: LocalBiz) => b.what || (b.kind === "Something else" ? "Local business" : b.kind); // their own two or three words win: a kind like "Car hire, taxi or transfers" would promise more than a car hire office does
 /** Businesses grouped under the heading visitors would look for, biggest group first, names in order. */
 export function localGroups(): [string, LocalBiz[]][] {
   const m = new Map<string, LocalBiz[]>();

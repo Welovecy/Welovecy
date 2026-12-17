@@ -3,7 +3,7 @@ import Link from "next/link";
 import { NearBar, NearBoot } from "@/components/NearFirst";
 import { DEST_CENTRE } from "@/lib/centres";
 import { ogMeta } from "@/lib/og";
-import { WINE_ROUTES, getDest, getPlace, placeHref } from "@/lib/data";
+import { PLACES, WINE_ROUTES, getDest, getPlace, placeHref } from "@/lib/data";
 import { AppHead } from "@/components/Bits";
 import { KindIcon } from "@/components/KindIcon";
 import { searchMaps } from "@/lib/geo";
@@ -14,7 +14,9 @@ export const metadata: Metadata = {
 };
 
 export default function Wine() {
-  const count = new Set(WINE_ROUTES.flatMap((r) => r.wineries)).size;
+  const onRoute = new Set(WINE_ROUTES.flatMap((r) => r.wineries));
+  const count = onRoute.size;
+  const off = PLACES.filter((p) => p.cat === "Winery" && !onRoute.has(p.slug));
   return (
     <>
       <AppHead title="Wine routes" sub={`${count} wineries on the seven official routes`} crumbs={[["Home", "/"], ["Things to do", "/things"], ["Wine routes", "/wine"]]} />
@@ -44,6 +46,23 @@ export default function Wine() {
             </section>
           );
         })}
+        {off.length ? (
+          <section className="ios-sec" aria-labelledby="w-off">
+            <h2 id="w-off" className="ios-h">Away from the routes</h2>
+            <ul className="ios-group has-icons">
+              {off.map((p) => (
+                <li key={p.slug}>
+                  <Link prefetch={false} className="ios-row" href={placeHref(p.slug)}>
+                    <KindIcon k="eat" size={40} wine />
+                    <span className="ios-row-t"><strong>{p.name}</strong><span>{[p.loc, p.offers?.length ? `${p.offers.length} ${p.offers.length === 1 ? "way" : "ways"} to visit` : ""].filter(Boolean).join(" · ")}</span></span>
+                    <span className="ios-chev" aria-hidden="true">›</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="ios-foot">Wineries that are not on one of the seven official routes. Details from each winery.</p>
+          </section>
+        ) : null}
         <p className="ios-foot">Routes from Visit Cyprus&apos;s official wine routes guide; wineries&apos; hours and tastings from their own pages, checked 3 December 2026.</p>
         <NearBoot />
       </div>

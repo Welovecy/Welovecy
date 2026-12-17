@@ -1623,6 +1623,27 @@
      "u": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
     }
    ]
+  },
+  {
+   "slug": "pyrgos-boutique-winery",
+   "name": "Pyrgos Boutique Winery",
+   "dest": "limassol",
+   "cat": "Winery",
+   "tint": "#7A4B5A",
+   "interests": [
+    "food"
+   ],
+   "loc": "Pyrgos, Limassol",
+   "intro": "A small family winery and aromatic herb garden in Pyrgos, Limassol. Visits are by advance booking only.",
+   "how": "The estate is at 45A Livadion Street in Pyrgos, in the Limassol district.",
+   "before": "Book before you go: there are no walk-in hours. Ask through the winery's website or by phone.",
+   "sources": [
+    {
+     "t": "Pyrgos Boutique Winery: details and photos from the owner, 16 December 2026",
+     "u": "https://pyrgoswinery.com/"
+    }
+   ],
+   "addr": "45A Livadion Street, Pyrgos, Limassol, Cyprus"
   }
  ],
  "enrich": {

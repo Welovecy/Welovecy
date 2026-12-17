@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { absolute } from "@/lib/site";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { PLACES, PLACE_BEACH, getDest, getPlace, linkedToPlace, photoFor, placeHref } from "@/lib/data";
+import { PLACES, PLACE_BEACH, getDest, getPlace, linkedToPlace, morePhotos, photoFor, placeHref } from "@/lib/data";
 import { reportMail } from "@/components/MapNote";
 import { DetailHero, InfoList, Facilities, Around, AboutInfo } from "@/components/Detail";
 import { ActionBar, FromYou } from "@/components/DetailClient";
@@ -24,7 +24,7 @@ import { SeasonBanner } from "@/components/Season";
 import { cyMonth } from "@/lib/season";
 import { Crumbs } from "@/components/Bits";
 import { beachFacts } from "@/components/BeachFacts";
-import { directionsTo } from "@/lib/geo";
+import { directionsTo, searchMaps } from "@/lib/geo";
 import Link from "next/link";
 import { hotelsNearFor, hotelsNearHref } from "@/lib/hotelsNear";
 import { UnescoBadge, UNESCO_NAMES, localityOf } from "@/components/Guide";
@@ -75,7 +75,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
   return (
     <>
       <JsonLd data={ld} />
-      <DetailHero photo={photo} ll={p.ll} tint={p.tint} eyebrow={`${p.cat} · ${p.loc ?? d.name}`} title={p.name} chips={chips} kind={beach ? "beach" : "sight"} more={slidesFor(p.name, `place-${p.slug}`, beach ? `beach-${beach.i}` : "")} />
+      <DetailHero photo={photo} ll={p.ll} tint={p.tint} eyebrow={`${p.cat} · ${p.loc ?? d.name}`} title={p.name} chips={chips} kind={beach ? "beach" : "sight"} more={[...morePhotos(`place-${p.slug}`), ...slidesFor(p.name, `place-${p.slug}`, beach ? `beach-${beach.i}` : "")]} />
       <div className="wrap dwrap">
         <Crumbs items={crumbs} />
         {p.unesco ? <UnescoBadge id={p.unesco} /> : null}
@@ -88,7 +88,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           </div>
         ) : null}
         <SeasonBanner k={`place-${p.slug}`} built={cyMonth()} />
-        <ActionBar dir={p.ll ? directionsTo(p.ll) : undefined} around={p.ll ? `${href}/around` : undefined} save={{ key: href, n: p.name, href, sub: `${p.cat} · ${d.name}` }} ask={`Tell me about ${p.name}`} />
+        <ActionBar dir={p.ll ? directionsTo(p.ll) : p.addr ? searchMaps(p.addr) : undefined} around={p.ll ? `${href}/around` : undefined} save={{ key: href, n: p.name, href, sub: `${p.cat} · ${d.name}` }} ask={`Tell me about ${p.name}`} />
         {PLAN_IDS.has(`pl-${p.slug}`) ? <AddToDay id={`pl-${p.slug}`} name={p.name} /> : null}
         {p.ll ? <FromYou ll={p.ll} /> : null}
         <ContribPhotos keys={[`place-${p.slug}`, beach ? `beach-${beach.i}` : ""]} name={p.name} />
