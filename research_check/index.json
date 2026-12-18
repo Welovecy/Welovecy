@@ -1,56 +1,66 @@
 {
- "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf": {
-  "url": "https://pasyxe.com/christmasoffers/THE%20FESTIVE%20SEASON%20-%20HILTON%20NICOSIA.pdf",
-  "file": "text/efc618e126cd.txt",
+ "https://www.visitcyprus.com/wp-content/uploads/2015/12/Cyprus_Venice_Cultural_Routes_2011_EN.pdf": {
+  "url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/Cyprus_Venice_Cultural_Routes_2011_EN.pdf",
+  "file": "text/756e36b48d75.txt",
   "status": 200,
   "type": "application/pdf",
   "pages": [
-   "efc618e126cd-01.jpg",
-   "efc618e126cd-02.jpg",
-   "efc618e126cd-03.jpg",
-   "efc618e126cd-04.jpg",
-   "efc618e126cd-05.jpg",
-   "efc618e126cd-06.jpg",
-   "efc618e126cd-07.jpg",
-   "efc618e126cd-08.jpg",
-   "efc618e126cd-09.jpg",
-   "efc618e126cd-10.jpg",
-   "efc618e126cd-11.jpg",
-   "efc618e126cd-12.jpg",
-   "efc618e126cd-13.jpg"
+   "756e36b48d75-009.jpg",
+   "756e36b48d75-010.jpg",
+   "756e36b48d75-011.jpg",
+   "756e36b48d75-012.jpg",
+   "756e36b48d75-013.jpg",
+   "756e36b48d75-014.jpg",
+   "756e36b48d75-015.jpg",
+   "756e36b48d75-016.jpg",
+   "756e36b48d75-017.jpg",
+   "756e36b48d75-018.jpg",
+   "756e36b48d75-019.jpg",
+   "756e36b48d75-020.jpg",
+   "756e36b48d75-021.jpg",
+   "756e36b48d75-022.jpg",
+   "756e36b48d75-023.jpg",
+   "756e36b48d75-024.jpg"
   ],
-  "chars": 13
+  "chars": 1641267
  },
- "render:https://tacobell.com.cy/locations/": {
-  "url": "https://tacobell.com.cy/locations/",
-  "file": "text/4b595833ac65.txt",
-  "rendered": true,
-  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://tacobell.com.cy/locations/\nCall log:\n  - navigating to \"https://tacobell.com.cy/locations/\", waiting until \"domcontentloaded\"\n"
+ "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf": {
+  "url": "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+  "file": "text/1e646f4b28f2.txt",
+  "status": 200,
+  "type": "application/pdf",
+  "pages": [
+   "1e646f4b28f2-009.jpg",
+   "1e646f4b28f2-010.jpg",
+   "1e646f4b28f2-011.jpg",
+   "1e646f4b28f2-012.jpg",
+   "1e646f4b28f2-013.jpg",
+   "1e646f4b28f2-014.jpg",
+   "1e646f4b28f2-015.jpg",
+   "1e646f4b28f2-016.jpg",
+   "1e646f4b28f2-017.jpg",
+   "1e646f4b28f2-018.jpg",
+   "1e646f4b28f2-019.jpg",
+   "1e646f4b28f2-020.jpg",
+   "1e646f4b28f2-021.jpg",
+   "1e646f4b28f2-022.jpg",
+   "1e646f4b28f2-023.jpg",
+   "1e646f4b28f2-024.jpg"
+  ],
+  "chars": 239114
  },
- "render:https://arabica-coffeehouse.web.app": {
-  "url": "https://arabica-coffeehouse.web.app",
-  "file": "text/39ff2493c89a.txt",
-  "rendered": true,
-  "status": 404,
-  "final": "https://arabica-coffeehouse.web.app/",
-  "imgs": [],
-  "links": [],
-  "social": [],
-  "more": [],
-  "chars": 299
- },
- "render:https://www.visitcyprus.com/?p=469003": {
-  "url": "https://www.visitcyprus.com/?p=469003",
-  "file": "text/307d055a42d1.txt",
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/",
+  "file": "text/acd388a570ea.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hamam-omeriye/",
+  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/",
   "imgs": [
    "https://cdn-cookieyes.com/assets/images/revisit.svg",
    "https://cdn-cookieyes.com/assets/images/close.svg",
    "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
    "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/086218b2ac4369b7cefd2acbee0be8b1.jpg"
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/28b8f12309e9ac4afaade20e5d04ffc2.jpg"
   ],
   "links": [
    "tel:+35722691100"
@@ -59,20 +69,20 @@
    "https://www.facebook.com/VisitCyprus.cy/",
    "https://www.instagram.com/visitcypruscom/"
   ],
-  "chars": 2899
+  "chars": 3399
  },
- "render:https://visitcyprus.com/?p=468640": {
-  "url": "https://visitcyprus.com/?p=468640",
-  "file": "text/a0fb4f4402ec.txt",
+ "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/",
+  "file": "text/3ee99812e8d5.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-classic-motorcycle-museum/",
+  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/",
   "imgs": [
    "https://cdn-cookieyes.com/assets/images/revisit.svg",
    "https://cdn-cookieyes.com/assets/images/close.svg",
    "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
    "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/8da476f72f06a276b1f930cdb28c21f1.jpg"
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/144aba6c568fde2fce1a77afef2ebf5c.jpg"
   ],
   "links": [
    "tel:+35722691100"
@@ -81,69 +91,225 @@
    "https://www.facebook.com/VisitCyprus.cy/",
    "https://www.instagram.com/visitcypruscom/"
   ],
-  "chars": 3039
+  "chars": 3348
  },
- "render:https://paul-cy.com/locations/": {
-  "url": "https://paul-cy.com/locations/",
-  "file": "text/75a6cb49ff6c.txt",
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/",
+  "file": "text/c6eb7287ba33.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://paul-cy.com/locations/",
+  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/",
   "imgs": [
-   "https://paul-cy.com/wp-content/uploads/2026/12/paul-logo-opt.svg"
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/4047dc2f08c422a43c6430815243ead6.jpg"
   ],
   "links": [
-   "tel:+357%2022%20051066",
-   "tel:%20+357%2022%20029377",
-   "tel:+357%2022%20000210",
-   "tel:+357%2025%20000210",
-   "tel:+357%2024%20000000",
-   "tel:+357%2026021324"
+   "tel:+35722691100"
   ],
   "social": [
-   "https://www.facebook.com/PAUL1889.Cyprus/",
-   "https://www.instagram.com/paulcyprus/?hl=en"
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
   ],
-  "chars": 868
+  "chars": 4183
  },
- "render:https://clockcafe.com.cy/locations": {
-  "url": "https://clockcafe.com.cy/locations",
-  "file": "text/6b62d7b1bdaa.txt",
+ "render:https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
+  "file": "text/d2c854f6689b.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://clockcafe.com.cy/locations",
+  "final": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
   "imgs": [
-   "https://cdn.b3web.xyz/web/clockcafelimassol/optimizedlogo.png1590143660.png",
-   "https://b3website.com/img/2764.png",
-   "https://b3website.com/img/logoSmall.png",
-   "https://b3.my/images/optimizedempty-basket.jpg1500026787.jpg"
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/ca9456ad89fef6c66a71b99b32dfe05e.jpg"
   ],
   "links": [
-   "tel:+35725342280",
-   "tel:+35725366166",
-   "tel:+35725728181",
-   "tel:+35725333380",
-   "tel:+35725333143",
-   "tel:+357 25342277",
-   "tel:+35725323292",
-   "tel:+357 25336663",
-   "tel:0035724660028",
-   "tel:25221132",
-   "tel:+35725715071",
-   "tel:25 353 637",
-   "tel:+357 25727276",
-   "tel:+357 23740700",
-   "tel:+357 25375700",
-   "tel:70009191",
-   "tel:25373232",
-   "tel:25212191",
-   "tel:25747476",
-   "tel:25 253252"
+   "tel:+35722691100"
   ],
   "social": [
-   "https://www.facebook.com/TheClockCafe/",
-   "https://www.instagram.com/clockcafecy/"
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
   ],
-  "chars": 4220
+  "chars": 2583
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/",
+  "file": "text/77ef68529d4c.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/23f6a067599ae98276b159b7685c0abf.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 2136
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
+  "file": "text/34423a0e722f.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/f8a458e18503c86603dc02339a944feb.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 4516
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/",
+  "file": "text/470f8ea6d31a.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/92c3523de61d06eebdc515f2babb64b9.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 2666
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/",
+  "file": "text/f9048ed3f73d.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/e303e2027514497aaa0603a129a3eb42.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 2982
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/",
+  "file": "text/08e2de16ab16.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/ae265ec8d02add74bcb0f72e47ec001b.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 4016
+ },
+ "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/": {
+  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
+  "file": "text/b9ba7d06f6eb.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/7539a1b30386b8951ffea14c91e802dc.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 3348
+ },
+ "render:https://www.visitcyprus.com/useful-info/time-working-hours-holidays/": {
+  "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/",
+  "file": "text/0d37717e4f2e.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 5677
+ },
+ "render:https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/": {
+  "url": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/",
+  "file": "text/093292cc0b84.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
+   "https://www.visitcyprus.com/wp-content/uploads/2015/11/d043ec6f29e114ac52b8083afc5702cc.jpg"
+  ],
+  "links": [
+   "tel:+35722691100"
+  ],
+  "social": [
+   "https://www.facebook.com/VisitCyprus.cy/",
+   "https://www.instagram.com/visitcypruscom/"
+  ],
+  "chars": 2819
  }
 }
