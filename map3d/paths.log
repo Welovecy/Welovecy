@@ -1,2 +1,3 @@
 {'walk:unknown': 1367, 'walk:paving': 334, 'bench': 186, 'walk:concrete': 174, 'crossing:unknown': 123, 'walk:earth': 98, 'walk:gravel': 84, 'cycle:unknown': 73, 'steps:unknown': 64, 'crossing:asphalt': 56, 'walk:asphalt': 42, 'toilets': 37, 'steps:concrete': 35, 'walk:wood': 27, 'drinking_water': 21, 'steps:paving': 20, 'crossing:paving': 19, 'walk:sand': 17, 'shower': 14, 'cycle:asphalt': 14, 'steps:wood': 10, 'cycle:concrete': 8, 'steps:earth': 7, 'cycle:paving': 7, 'cycle:gravel': 2, 'crossing:concrete': 1} ways 2582 points 258
-{'pavement sides': 924, 'wall': 118, 'fence': 89, 'hedge': 14, 'retaining_wall': 14} striped crossings 347 of 3915 mapped as marked
+{'pavement sides': 924, 'wall': 118, 'fence': 89, 'hedge': 14, 'retaining_wall': 14} striped crossings 347 of 392 mapped as marked
+{'seafront palms': 1000, 'pool palms': 703, 'shrubs': 1189} total 2892
