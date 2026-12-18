@@ -66,7 +66,7 @@ jobs:
           lb/.geo/venv-world/bin/python map3d/overlay/footprints.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/wlc.json | tee map3d/footprints.log
           lb/.geo/venv-world/bin/python map3d/overlay/paths.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/paths.json | tee map3d/paths.log
           lb/.geo/venv-world/bin/python map3d/overlay/roads.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/roads.json | tee -a map3d/paths.log
-          lb/.geo/venv-world/bin/python -m pip install -q shapely
+          lb/.geo/venv-world/bin/python -m pip install -q shapely 2>/dev/null || uv pip install -q --python lb/.geo/venv-world/bin/python shapely
           lb/.geo/venv-world/bin/python map3d/overlay/plants.py lb/.geo/protaras/osm/region.osm.pbf lb/web/public/city/meta.json lb/web/public/city/plants.json | tee -a map3d/paths.log
           python3 map3d/overlay/patch_engine.py lb && cp map3d/overlay/*.ts map3d/overlay/wlc.css lb/web/src/
       - name: Build and take screenshots
@@ -82,6 +82,7 @@ jobs:
           P="0,0,700,30,50|0,0,1800,200,45|0,0,5000,0,35|0,-2100,900,40,50|0,2100,900,40,50|-3000,0,1500,60,45"
           xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/wide.png "$P" "" 1600 900 http://localhost:8787/ 2>&1 | tee ../map3d/shots.log || true
           xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/phone.png "0,0,700,30,50|0,0,1800,200,45" "" 390 844 http://localhost:8787/ 2>&1 | tee -a ../map3d/shots.log || true
+          cp ../map3d/overlay/taptest.mjs tools/dev/ && xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/taptest.mjs http://localhost:8787/ 2>&1 | tee ../map3d/taptest.log || true
       - name: Pack the tiles
         if: always()
         run: tar -czf tiles.tgz -C lb/web/public city || true
