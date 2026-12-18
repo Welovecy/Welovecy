@@ -20,6 +20,7 @@ await p.close();
 p = await b.newPage({ viewport: { width: 390, height: 844 } }); await p.goto(url, { waitUntil: 'commit' }); await ready(p);
 await p.waitForTimeout(9000); await p.mouse.click(195, 700); await p.waitForTimeout(500); // let the opening move finish, and one touch to stop the slow turn
 await p.evaluate(() => (window.lb.e.rig.follow = null, window.lb.e.rig.snap({ x: 640, z: 5050, dist: 1800, az: 200, tilt: 35 }))); await p.waitForTimeout(3000);
+console.log('at the tap point:', await p.evaluate(() => { const e = document.elementFromPoint(195, 250); return { el: e ? e.tagName + '#' + e.id + '.' + String(e.className).slice(0, 60) : null, inStage: !!e && !!e.closest('#stage'), ground: window.wlc.ground ? window.wlc.ground(195, 250) : 'none', near: window.wlc.ground ? window.wlc.ground(195, 425) : 'none', walk: document.documentElement.className + ' | ' + document.body.className }; }));
 const a = await pose(p); await p.mouse.click(195, 250); await p.waitForTimeout(3500); const c = await pose(p);
 console.log('tap far ground: before', JSON.stringify(a), 'after', JSON.stringify(c), 'goal moved', Math.round(Math.hypot(c.gx - a.gx, c.gz - a.gz)), 'm');
 await p.mouse.click(195, 425); await p.waitForTimeout(2500); const d = await pose(p);
