@@ -4,7 +4,7 @@
 // their text is appended after a "=== <url> ===" line. Six pages at a time.
 const fs = require("fs"), crypto = require("crypto");
 const { chromium } = require("playwright");
-const MORE = /contact|hours|opening|find-?us|location|visit|about|epikoinonia|επικοινων|ωράρι|ωρες|ώρες/i;
+const MORE = /contact|hours|opening|find-?us|location|visit|about|info|reserv|book|branch|store|restaurant|epikoinonia|επικοινων|ωράρι|ωρες|ώρες|κρατήσ|καταστήμ/i;
 (async () => {
   const lines = fs.readFileSync("scripts/research/render.txt", "utf8").split("\n").map((l) => l.trim()).filter(Boolean);
   const idxPath = "research_check/index.json";
@@ -19,13 +19,25 @@ const MORE = /contact|hours|opening|find-?us|location|visit|about|epikoinonia|ε
     return resp;
   };
   const one = async (line) => {
-    const deep = line.startsWith("+ ");
-    const u = deep ? line.slice(2).trim() : line;
+    const wide = line.startsWith("++ ");
+    const deep = wide || line.startsWith("+ ");
+    const u = wide ? line.slice(3).trim() : deep ? line.slice(2).trim() : line;
     const k = crypto.createHash("sha1").update("r:" + u).digest("hex").slice(0, 12);
     const r = { url: u, file: `text/${k}.txt`, rendered: true };
     const p = await ctx.newPage();
     try {
-      const resp = await open(p, u);
+      let resp;
+      try { resp = await open(p, u); }
+      catch (e) {
+        // one more try on the other scheme or host spelling, for sites that moved to https or dropped www
+        const x = new URL(u); const alt = [];
+        if (x.protocol === "http:") alt.push(u.replace(/^http:/, "https:"));
+        alt.push(x.host.startsWith("www.") ? u.replace("://www.", "://") : u.replace("://", "://www."));
+        let ok = false;
+        for (const a of alt) { try { resp = await open(p, a); ok = true; break; } catch {} }
+        if (!ok) throw e;
+      }
+      if (wide) { await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {}); await p.waitForTimeout(3500); }
       r.status = resp ? resp.status() : null;
       r.final = p.url();
       let t = await p.evaluate(() => document.body.innerText);
@@ -42,7 +54,7 @@ const MORE = /contact|hours|opening|find-?us|location|visit|about|epikoinonia|ε
           const clean = h.split("#")[0];
           if (x.host !== host || seen.has(clean) || !/^https?:/.test(h)) continue;
           if (MORE.test(x.pathname) || MORE.test(txt)) { seen.add(clean); more.push(clean); }
-          if (more.length >= 2) break;
+          if (more.length >= (wide ? 6 : 2)) break;
         }
         r.more = more;
         for (const m of more) {
