@@ -180,8 +180,6 @@ async function start() {
   // no hotel in the link: open on the hotel this phone already chose on the site, if the scene holds it (read on the phone, sent nowhere)
   if (!want) try { const b = JSON.parse(localStorage.getItem('wlc-base-v2') || 'null'); if (b && b.id && things.get(b.id)) want = b.id; } catch { /* nothing saved */ }
   const first = want && things.get(want); if (first) setTimeout(() => showThing(first), 600);
-  // no hotel named and none chosen on this phone: open on the harbour at Kato Paphos, not on the middle of the box
-  else { const start = { x: 640, z: 5050 }; Object.assign(rig.pose, start); Object.assign(rig.goal, start); }
   (window as any).wlc = { hotels, things, show, showThing, reset, startWalk };
 }
 const wait = setInterval(() => { const lb = (window as any).lb; if (lb?.fallback) clearInterval(wait); else if (lb?.e?.city?.meta && lb.labels) { clearInterval(wait); start().catch((e) => console.warn('wlc layer', e)); } }, 200);

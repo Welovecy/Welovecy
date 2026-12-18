@@ -2,9 +2,9 @@
   "v": 1,
   "id": "paphos",
   "name": "Paphos",
-  "title": "Living Paphos",
-  "region": "Paphos",
-  "description": "A miniature Paphos that runs on the real city's data.",
+  "title": "Paphos in 3D",
+  "region": "Paphos, Cyprus",
+  "description": "Find your hotel in Paphos, from the harbour to Coral Bay, and see what is around it: the beach, the bus stop, the pharmacy. Research build by We Love Cyprus.",
   "tz": "Asia/Nicosia",
   "center": {
     "lat": 34.8,
@@ -42,11 +42,11 @@
   },
   "view": {
     "open": {
-      "x": 0,
-      "z": 600,
-      "dist": 5200,
-      "az": 20,
-      "tilt": 30
+      "x": 640,
+      "z": 5050,
+      "dist": 2600,
+      "az": 200,
+      "tilt": 34
     },
     "openPhone": {
       "x": 0,
