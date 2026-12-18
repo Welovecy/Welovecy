@@ -16,17 +16,17 @@ dtm10f saved: (1600, 1800) min/max m: -3.2 634.1
 [   0.5] roads 12807 rails 0 runways 92
 [   0.5] bridges 103 0
 [   0.7] overture buildings 42288 osm buildings 17083 areas 1
-[   1.6] 0 / 600 {}
-[  19.5] 500 / 600 {'fover': 46024, 'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 892038}
-[  21.1] done {'fover': 53801, 'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
+[   1.7] 0 / 600 {}
+[  23.2] 500 / 600 {'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 892038, 'fover': 46024}
+[  25.1] done {'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'fover': 53801, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
 720 640 0.4766015625
 shapes baked: 0 rail routes, 0 bus routes
 converted 669 of 669
-city version d57fc8cb53
+city version 32824c1884
 paphos baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
 
-real	0m41.856s
-user	1m57.207s
-sys	0m4.622s
+real	0m45.203s
+user	2m14.626s
+sys	0m4.421s
 9.3M	web/public/city
 677
