@@ -85,3 +85,5 @@
 .boot{background-color:#0f1a23;background-size:cover;background-position:center}
 .boot h1{font:700 clamp(30px,8vw,44px)/1.05 var(--w-font);letter-spacing:-.02em;text-wrap:balance;max-width:14ch;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){.wl>*{transition:none}}
+
+.wl-ends{display:flex;gap:8px;justify-content:center;margin-top:12px;pointer-events:auto}.wl-ends button{appearance:none;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:rgba(255,255,255,.94);color:#16222e;font:600 14px var(--w-font);box-shadow:0 4px 18px rgba(10,20,30,.28);cursor:pointer}.wl-ends button:active{transform:scale(.97)}.wl.has-sel .wl-ends,.wl.typing .wl-ends{pointer-events:none}

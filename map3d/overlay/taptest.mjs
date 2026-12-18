@@ -25,4 +25,8 @@ const a = await pose(p); await p.mouse.click(195, 250); await p.waitForTimeout(3
 console.log('tap far ground: before', JSON.stringify(a), 'after', JSON.stringify(c), 'goal moved', Math.round(Math.hypot(c.gx - a.gx, c.gz - a.gz)), 'm');
 await p.mouse.click(195, 425); await p.waitForTimeout(2500); const d = await pose(p);
 console.log('tap near ground: goal moved', Math.round(Math.hypot(d.gx - c.gx, d.gz - c.gz)), 'm (should be 0)');
+// 3. the two ends
+p = await b.newPage({ viewport: { width: 390, height: 844 } }); await p.goto(url, { waitUntil: 'commit' }); await ready(p); await p.waitForTimeout(9000);
+const ends = await p.$$('.wl-ends button'); console.log('end buttons', ends.length);
+if (ends.length > 1) { await ends[1].click(); await p.waitForTimeout(6000); console.log('after the second button', JSON.stringify(await pose(p))); await p.screenshot({ path: '../map3d/phone_ends.png' }); await ends[0].click(); await p.waitForTimeout(6000); console.log('after the first button', JSON.stringify(await pose(p))); }
 await b.close();
