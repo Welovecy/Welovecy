@@ -1,3 +1,1064 @@
+Yellow Cafe — Online Menu & Ordering
+GRID
+LIST
 Yellow Cafe
 
-Loading menu…
+restaurant
+
+Open Now · Table Menu
+BREAKFAST
+SIGNATURE BREAKFAST
+English Breakfast
+
+A hearty combination of eggs, bacon, sausage, baked beans, grilled tomatoes, and toast.
+
+€12.90
+SAVORY SELECTIONS
+Classic Club Sandwich
+
+Layers of toasted bread, crispy bacon, lettuce, tomato, and mayonnaise, served with your choice of fries or salad
+
+€14.90
+Salmon Club Sandwich
+
+A brioche bun filled with creamy avocado, hot smoked homemade salmon, fresh rocket, and a hint of mint, accompanied by a side of green salad.
+
+€15.90
+Tuna Malt Sandwich
+
+Crispy Sourdough bread with cheddar cheese, butter, and tuna salad served with a green salad
+
+€15.90
+Classic Eggs Benedict
+
+Poached eggs on an English muffin with Canadian bacon, topped with creamy hollandaise sauce.
+
+€10.90
+Royal Eggs Benedict Salmon
+
+A decadent twist on a classic: brioche layered with hot smoked homemade salmon, fresh avocado slices, hollandaise sauce, and a sprinkle of chopped chives.
+
+€13.90
+Cheese and Chive Omelette on Toast
+
+A fluffy omelette filled with melted cheese and topped with fresh chives, served on toast with guacamole and a crisp green salad on the side.
+
+€11.90
+Omelette Sandwich
+
+Warm ciabatta with cream cheese, omelette & fresh vegetables served with green salad
+
+€12.50
+Grilled Chicken Croissant
+
+Big butter croissant filled with grilled chicken, arugula, roasted peppers & lemon pesto
+
+€10.50
+Chefs brunch tower (for two)
+
+A selection including
+• Haloumi & roasted pepper croissant with pesto
+• Sweet & savory croissant with bacon, honey &brie
+• Pretzel with cream cheese, smoked salmon & dill oil
+• Soft scrambled eggs on brioche
+• Assorted French pastries
+• House made buns
+• Greek yogurt with sugar free granola
+• Greek yogurt with blueberries, coconut flakes& maple drizzle
+
+
+€25.00
+Chefs Healthy brunch tower (for two)
+
+• Egg-white omolette with spinach, feta French fries
+• Smoked salmon mini sandwich with capers, pickled red onion, cherry tomatoes & lemon zest
+• Greek yogurt with sugar free granola
+• Greek yogurt with blueberries, coconut flakes& maple drizzle
+• Hald avocado with oregano & lemon zest
+• Fresh vegetable salad
+• Small herb quinoa salad
+• Sourdough bread slices
+
+
+€25.00
+SWEET MORNINGS
+Berry Vanilla croissant
+
+Big butter croissant filled with vanilla crème patisserie, fresh berries & blueberry jam
+
+€8.50
+Yellow yogurt
+
+Creamy Greek yogurt topped with a medley of fresh seasonal fruits and a mix of healthy nuts, offering a delightful and nutritious start to your day.
+
+€7.80
+Dubai Chocolate Pancake
+
+Pure pistachio, white chocolate, and crispy kadaif with yogurt and honey
+
+€10.50
+Pancake
+
+Fluffy pancakes served with syrup, butter, or a topping of your choice
+
+€7.00
+Banana caramel French toast
+
+Fresh bananas in warm caramel sauce, topped with crunchy oat crumble and a scoop of vanilla ice cream
+
+€7.90
+BOWLS BY YELLOW
+NONE
+Rosemary Roasted Chicken Bowl
+
+Saffron basmati rice, edamame, pickled onion & ginger, carrots, green beans, sesame seeds, citrus dressing & mint yogurt sauce.
+
+€12.90
+Butter-Cooked Prawns Bowl
+
+Curry-flavored basmati rice, edamame, pickled cucumber & jalapeños, carrots, broccoli, fresh avocado, nori seaweed & ginger-citrus sauce
+
+€14.90
+FOOD
+STARTERS
+Nachos & Dips
+
+Crispy tortilla chips served with house sauces
+
+€9.00
+Crispy Halloumi
+
+Crispy halloumi served with lemon and smooth honey aioli.
+
+€11.00
+Grilled Halloumi
+
+Grilled Halloumi served with fresh gremolata
+
+€10.90
+Crispy Chicken Wings
+
+Crispy Chicken wings glazed with honey, soy and aromatic spices.
+
+€10.90
+Crispy Chicken Taco
+
+Crispy Taco, Filled with sous-vide chicken, fresh salad, tomato salsa and sriracha mayo
+
+€11.90
+Mini Burger
+
+Mini brioche burgers with juicy beef patties, burger sauce, pickles, lettuce, and melted cheddar
+
+€11.90
+SALADS
+Caesar salad
+
+Romano lettuce with chicken, bacon, croutons, cherry tomatoes, parmesan flakes και Caesar dressing
+
+€14.90
+Greek Salad
+
+Fresh vegetables, herbs, capers, black olives and traditional feta cheese.
+
+€14.00
+Goat Cheese Salad
+
+Mixed leaves with goat cheese, prosciutto, nectarine, roasted almonds and balsamic dressing
+
+€16.50
+Prawn Salad
+
+Rocket salad with prawns, avocado, sun-dried tomatoes, parmesan and citrus dressing
+
+€16.90
+SANDWICHES AND WRAPS
+Club Sandwich
+
+Grilled chicken breast, lettuce, egg, tomato, bacon and fries.
+
+€14.90
+Caesar Wrap
+
+Wrap with chicken, bacon, lettuce, Caesar sauce and fries.
+
+€14.50
+Falafel Wrap
+
+Crispy falafel wrapped in a warm tortilla with fresh mixed leaves, marinated roasted bell peppers, creamy tahini, lemon yogurt sauce and fries
+
+€12.90
+FROM THE GRILL
+Seared Chicken Breast
+
+Sous-vide chicken fillet, finished on the teppan grill, served with mushroom and rich chicken jus
+
+€16.90
+Chicken Souvlaki
+
+Grilled chicken skewers with fries, green salad and lemon zest.
+
+€15.00
+Pork Souvlaki
+
+Grilled pork skewers with herbs, fries, tzatziki and salad.
+
+€15.00
+Pork Chop
+
+Grilled pork chop with garlic, herbs, lemon and potatoes.
+
+€19.00
+American Smash Burger
+
+Brioche bun, aged beef patty, burger sauce, house pickles, cheddar and fries.
+
+€14.50
+Yellow Burger
+
+Juicy 200g beef patty in a brioche bun with melted cheese, bacon jam, crispy onions, iceberg lettuce and mayo
+
+€15.90
+HOT LINE
+Chef’s Signature Salmon
+
+Pan-seared salmon served with carrot puree beurre blanc and fresh gremolata
+
+€19.90
+Crispy Calamari
+
+Crispy fried calamari with fresh salad and fries.
+
+€17.00
+SHARING PLATTERS
+Yellow Grill Feast (Combo Grill Platter)
+
+Selection of chicken and pork souvlaki, chicken thighs, grilled halloumi, sausages and pancetta, served with fries, pitta bread and tzatziki
+
+€36.00
+Tasty Bites Platter (Combo Finger Food)
+
+Sharing Platter with crispy wings, crispy halloumi, crispy chicken tacos, mini burgers, spring rolls, BBQ sauce and sweet chilli sauce
+
+€29.00
+Charcuterie Board
+
+A fine selection of premium cheeses, cold cuts, nuts and chutney.
+
+€22.00
+Seasonal Fruits Platter
+
+Seasonal fresh fruit selection, beautifully arranged.
+
+€19.00
+PIZZA HEAVEN
+Veggie Pizza
+
+Mozzarella cream base with sun-dried tomatoes, pesto and fresh rocket
+
+€13.90
+Margherita Pizza
+
+Tomato sauce, mozzarella, oregano and fresh tomato.
+
+€11.90
+Yellow Pizza
+
+Truffle cream, fresh mushrooms, mozzarella and prosciutto.
+
+€14.90
+American Pizza
+
+Tomato sauce, mozzarella, chicken, bacon and BBQ sauce.
+
+€14.50
+PASTA
+Carbonara
+
+Creamy pasta with bacon mushrooms and parmesan
+
+€13.90
+Bolognese
+
+Spaghetti with rich slow-cooked bolognese sauce and parmesan
+
+€14.50
+Prawn pasta
+
+Tagliatelle with prawns in creamy bisque sauce and fresh parsley
+
+€16.90
+KIDS MENU
+Chicken Nuggets
+
+Crispy chicken nuggets served with fries or fresh vegetables.
+
+€7.50
+Penne Pasta
+
+Fresh penne pasta with your choice of tomato, cream or rosé sauce.
+
+€7.00
+Kid’s Burger
+
+100g beef patty in a brioche bun served with fries.
+
+€8.00
+SWEETS
+NONE
+The Famous Crepe
+
+Made to order crepe filled with rich Nutella.
+
+€7.00
+Pancakes with Maple Syrup
+
+Made to order pancakes served with maple syrup.
+
+€7.00
+Homemade Cheesecake
+
+Homemade cheesecake with jam, fresh blueberries and icing sugar.
+
+€7.00
+BEVERAGES
+Soft Drinks
+
+€3.70
+Iced Tea
+
+Lemon/Peach
+
+€3.90
+Fruit Juices
+
+Apple, Orange, Lemon, Cranberry, Strawberries, Mandarin
+
+€3.30
+Giagia mas Lemonade
+
+With water or soda (Lemon, Peach. Lemon Strawberry/ Green Apple)
+
+€5.10
+Pink Grapefruit Soda
+
+€4.00
+Energy Drink
+
+€4.50
+HOT
+Espresso
+
+€2.70
+Espresso Double
+
+€3.30
+Espresso Macchiato
+
+€3.70
+Espresso Macchiato Double
+
+€4.30
+Americano
+
+€4.30
+Flat White
+€4.70
+Latte
+
+€4.70
+Mocha
+€4.80
+Cappuccino
+
+€4.80
+Cappuccino Double
+
+€5.30
+Nescafe
+
+€3.70
+Irish Coffee
+
+€5.70
+COLD COFFEE
+Freddo Espresso
+
+€4.30
+Freddo Cappuccino
+
+€4.80
+Frappe
+
+€3.70
+Frappe Baileys
+
+€5.70
+Iced Mocha
+
+€4.70
+Iced Mocha Baileys
+
+€6.30
+Iced Americano
+
+€4.30
+Iced Latte
+
+€4.80
+Frappe Ice Cream
+
+€4.80
+CHOCHOLATES(ICED OR HOT DARK)
+Iced/ Hot Chocolate
+€4.70
+Iced/ Hot White Chocolate
+€4.70
+MILKSHAKES
+Classic Milkshake
+
+40cl
+
+€4.70
+BABY SHAKE
+Baby Shake
+
+25cl
+
+€3.10
+FRESH JUICES
+Fresh Juice
+
+€5.10
+SMOOTHIES
+Matcha Power Smoothie
+
+Pineapple, Spinach, Banana, Apple, Macha Powder
+
+€5.50
+Raspberry Heaven Smoothie
+
+Apple, Raspberry, Mango, Blueberry
+
+€5.50
+Berry Cherry Smoothie
+
+Sweet Cherry, Banana, Strawberry, Black Currant
+
+€5.50
+Purple Smoothie
+
+Berries, Apple Juice, Honey, Yoghurt
+
+€5.50
+SPECIAL FRESH TEA
+English Breakfast St. Andrews Black Tea
+
+The traditional breakfast tea is blended by using the best teas from Ceylon and Kenya. The distinguishing features are its rich flavor and full-bodied taste.
+
+€4.70
+Essence Of Fruit
+
+Super fruits like pomegranate cranberries acai berries are high in antioxidants and have a beneficial effect on the wellbeing
+
+€4.70
+Ginseng Flight Of Dragon
+
+An oriental tale is brought to life by this special blend of green teas fruit flavors flowers and ginseng
+
+€4.70
+Ginger Breeze
+
+This refreshing herbal ginger blend is based on ayurvedic traditions. It invigorates you lending you power and vital energy
+
+€4.70
+Rooibos Cream Caramel
+
+The delicious taste of vanilla combined with cream gives this South Africa rooibos a precious taste
+
+€4.70
+Bavarian Mint
+
+This excellent mint teat tantalizes the palate with refreshingly vibrant flavors
+
+€4.70
+TEA BAGS
+Earl Grey
+€3.10
+English Breakfast Green
+€3.10
+Jasmine
+€3.10
+Mint
+€3.10
+Chamomile
+€3.10
+WATER
+Mineral Water
+
+100cl
+
+€3.30
+Sparkling Water
+
+75cl
+
+€5.10
+COCKTAILS
+CLASSIC COCKTAILS
+Aperol Spritz
+
+Aperol, Prosecco topped with soda
+
+€10.00
+Campari Spritz
+
+Campari, Prosecco topped with Soda
+
+€10.00
+Hugo
+
+Elderflower syrup, mint leaves, topped off with Prosecco
+
+€10.00
+Mojito
+
+White rum, lime wedges, sugar, mint leaves, topped off with soda
+
+€10.00
+Classic Daiquiri
+
+White rum, fresh lime juice, sugar syrup
+
+€10.00
+Margarita
+
+Silver tequila, Cointreau liqueur, fresh lime juice
+
+€10.00
+Long Island
+
+Gin, vodka, rum, Cointreau, Silver tequila, sugar, syrup, fresh lemon juice, topped off with Coca Cola
+
+€10.00
+Old Fashioned
+
+Bourbon whisky, sugar syrup, dash of Angostura bitter
+
+€10.00
+Gin/Whiskey/Rum Sour
+
+Choose your base: whisky, rum, gin. Served with fresh lemon juice, sygar syrup and Angostura bitter
+
+€10.00
+Negroni
+
+Gin, Campari, Sweet Vermouth
+
+€10.00
+Espresso Martini
+
+Vodka Vanilla, sugar syrup, Kahlua coffee liqueur, espresso coffee
+
+€10.00
+Cosmopolitan
+
+Vodka, Cointreau, cranberry juice, FreshLime Juice
+
+€10.00
+Pornstar Martini
+
+Vodka Vanilla, Passoa liqueur, passion fruit puree, fresh lime juice, Prosecco shot on the side
+
+€10.00
+Mai Tai
+
+White Rum, Dark Rum, Spiced Rum, Cointreau, almond syrup, Fresh Lime Juice
+
+€10.00
+SIGNATURE COCKTAIL
+Sunset Bliss
+
+Vodka, Triple Sec, Fresh Lemon Juice, Passion Fruit Puree, topped up Sprite
+
+€11.00
+Tropical Fusion
+
+Gin, Kiwi, Apple flavour and Fresh Lime Juice
+
+€11.00
+Caribbean Breeze
+
+Dark & Spiced rum, Vanilla flavours, Fresh Lime Juice, Passion Fruit puree, topped with Ginger Beer
+
+€11.00
+BEERS & SPIRITS
+BEERS/BOTTLES
+KEO
+
+33cl
+
+€4.50
+Leffe Blonde,Brown
+
+33cl
+
+€5.50
+Corona
+
+33cl
+
+€5.50
+DRAUGHT
+Carlsberg
+
+50cl
+
+€5.00
+Leon
+
+50cl
+
+€5.00
+Stella Artois
+
+50cl
+
+€6.30
+Hoegaarden
+
+50cl
+
+€6.30
+Guinness
+
+50cl
+
+€6.50
+CIDER
+Militsa Strawberry & Lime
+
+Bottle, 33cl
+
+€6.50
+Somersby Apple/Blackberry
+
+Bottle, 33cl
+
+€6.50
+VODKA
+Smirnoff
+
+5cl
+
+€8.00
+Smirnoff
+
+70cl
+
+€110.00
+Ursus
+
+5cl
+
+€8.00
+Belvedere
+
+5cl
+
+€10.00
+Belvedere
+
+70cl
+
+€130.00
+Beluga
+
+5cl
+
+€10.00
+Grey Goose
+
+5cl
+
+€10.00
+GIN
+Gordon's
+
+5cl
+
+€8.00
+Tanqueray
+
+5cl
+
+€8.00
+Tanqueray
+
+70cl
+
+€110.00
+Tanqueray Ten
+
+5cl
+
+€10.00
+Tanqueray Ten
+
+70cl
+
+€130.00
+Monkey 47
+
+5cl
+
+€12.00
+Hendricks
+
+5cl
+
+€10.00
+Bombay Sapphire
+
+5cl
+
+€8.00
+Bombay Sapphire Premier Cru
+
+5cl
+
+€8.00
+RUM
+Captain Morgan
+
+5cl
+
+€8.00
+Captain Morgan Spiced
+
+5cl
+
+€10.00
+Captain Morgan Dark Rum
+
+5cl
+
+€10.00
+Bacardi 4 Y.O
+
+5cl
+
+€8.00
+Bacardi 10 Y.O
+€12.00
+TEQUILA
+Jose Cuervo Especial Silver
+
+5cl
+
+€9.00
+Jose Cuervo Especial Gold
+
+5cl
+
+€9.00
+WHISKEY/SINGLE MALT SCOTCH
+Macallan 12 Years Old
+
+5cl
+
+€15.00
+Cardhu
+
+5cl
+
+€12.00
+Glenfiddich 12YO
+
+5cl
+
+€12.00
+BLENDED SCOTCH
+J&B Rare
+
+5cl
+
+€8.00
+Chivas Regal 12 YO
+
+5cl
+
+€9.00
+Chivas Regal 18 YO
+
+5cl
+
+€14.00
+Johnnie Walker Red
+
+5cl
+
+€8.00
+Johnnie Walker Black Label
+
+5cl
+
+€10.00
+Johnnie Walker Gold Label 15 yr
+
+5cl
+
+€18.00
+Johnnie Walker Blue Label
+
+5cl
+
+€25.00
+Johnnie Walker Black Label
+
+70cl
+
+€130.00
+IRISH
+Jameson
+
+5cl
+
+€9.00
+Jameson Caskmates
+
+5cl
+
+€11.00
+AMERICAN
+Bulleit Bourbon
+
+5cl
+
+€10.00
+Jack Daniels
+
+5cl
+
+€11.00
+COGNAC & BRANDY
+Hennesy VS
+
+5cl
+
+€9.00
+Hennesy XO
+
+5cl
+
+€25.00
+Metaxa 5*
+
+5cl
+
+€8.00
+Metaxa 7*
+
+5cl
+
+€10.00
+APERITIFS
+Aperol
+
+5cl
+
+€8.00
+Campari
+
+5cl
+
+€8.00
+DIGESTIVES
+Ouzo Plomari
+
+5cl
+
+€6.00
+Zivania Loel 5 cl
+€5.00
+Jagermeister
+
+5cl
+
+€8.00
+Ouzo Plomari 20cl
+
+€20.00
+Zivania Loel 20cl
+
+€20.00
+LIQUERS
+Baileys
+
+5cl
+
+€8.00
+Kahlua
+
+5cl
+
+€8.00
+Malibu
+
+5cl
+
+€8.00
+Skinos Mastiha
+
+5cl
+
+€8.00
+Disaronno Amaretto
+
+5cl
+
+€8.00
+WINES
+WHITE WINES
+Yiaskouris Winery, Xinisteri
+
+Bottle 75cl, Limassol, Cyprus
+
+€18.00
+Yiaskouris Winery, Xinisteri, Medium Dry
+
+Glass 15cl, Limassol, Cyprus
+
+€6.00
+Kyperounda Winery, Petritis, Xinisteri
+
+Bottle 75cl, Limassol, Cyprus
+
+€25.00
+Vlassides Winery, Grifos 2, Xinistery-Sauvignon Blanc
+
+Bottle 75cl, Limassol, Cyprus
+
+€28.00
+Martini Prosecco
+
+Veneto, Italy
+
+€31.00
+Malagousia, Mylonas Winery, P.G.I.
+
+Bottle 75cl, Attica, Greece
+
+€31.00
+Boutari Winery, Lefko Gramma, Assyrtiko-Sauvignon Blanc-Malagouzia
+
+Bottle 75cl, Macedonia, Greece
+
+€35.00
+Black Cottage Sauvignon Blanc
+
+75cl
+
+€29.00
+Misty Cove, Sauvignon Blanc
+
+Bottle 75cl, New Zealand
+
+€27.00
+ROSE WINES
+Kyperounda Winery, Rose, Shiraz-Grenache
+
+Bottle 75cl, Limassol, Cyprus
+
+€25.00
+Makarounas Boutique Winery, Minthy, Cabernet Franc
+
+Bottle 75cl, Paphos, Cyprus
+
+€25.00
+Yiaskouris Winery, Mataro – Maratheftiko
+
+Bottle 75cl, Limassol, Cyprus
+
+€18.00
+Mylonas Winery, Malagouzia Rose
+
+Bottle 75cl, Attica, Greece
+
+€31.00
+RED WINES
+Kyperounda Winery, Andesitis, Syrah-Cab. Sauvignon-Grenache-Lefkada
+
+Bottle 75cl, Limassol, Cyprus
+
+€23.00
+Geometria Ayiorgitiko
+
+Bottle 75cl, Peloponnisos, Greece
+
+€29.00
+Vlassides Winery, Shiraz
+
+Bottle 75cl, Limassol, Cyprus
+
+€32.00
+Yiaskouris Winery, Shiraz Oak Aged
+
+Bottle 75cl, Limassol, Cyprus
+
+€32.00
+Yiaskouris Winery, Maratheftiko, Oak Aged
+
+Bottle 75cl, Limassol, Cyprus
+
+€36.00
+Santa Margherita Merlot
+
+Veneto, Italy
+
+€31.00
+Aguaribay, Malbec
+
+Bottle 75cl, Argentina
+
+€34.00
+SPARKLING WINES & CHAMPAGNES
+Prosecco DOC Extra Dry Martini
+
+Bottle 75cl, Veneto, Italy
+
+€27.00
+Prosecco DOC Extra Dry Santa Margherita Rose
+
+Bottle 75cl, Veneto, Italy
+
+€27.00
+BiancoNero, Moschato Amvourgou, Medium Dry
+
+Bottle 75cl, Greece
+
+€34.00
+BiancoNero Rose, Moschato Amvourgou, Medium Dry
+
+Bottle 75cl, Greece
+
+€34.00
+Moet & Chandon, Brut Imperial, Champagne Blend
+
+Bottle 75cl
+
+€110.00
+Moet & Chandon, Brut Rose, Champagne Blend
+
+Bottle 75cl
+
+€130.00
+DESSERT WINE
+Kyperounda Winery Commandaria, Xinisteri
+
+Glass 10cl, Limassol, Cyprus
+
+€9.00
+Beyond
+Hospitality.
+© 2026 NINA TECHNOLOGIES LTD

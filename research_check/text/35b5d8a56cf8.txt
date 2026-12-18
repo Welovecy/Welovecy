@@ -15,6 +15,16 @@ Your basket is empty
 
 Products you add to your basket will appear here
 
+=== https://acane.com.cy/reservations ===
+Home
+Menu
+Reservations
+Contact us
+Continue
+Your basket is empty
+
+Products you add to your basket will appear here
+
 === https://acane.com.cy/contact ===
 Home
 Menu

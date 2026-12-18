@@ -1,10 +1,10 @@
 Connection timed out Error code 522
 Visit cloudflare.com for more information.
-2026-12-18 15:45:12 UTC
+2026-12-18 16:05:20 UTC
 You
 Browser
 Working
-Pittsburgh
+Dallas
 Cloudflare
 Working
 www.arabicacyprus.com
@@ -23,4 +23,4 @@ If you're the owner of this website:
 
 Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources. Additional troubleshooting information here.
 
-Cloudflare Ray ID: a6bf4b15ad2f96e3 • Your IP: Click to reveal • Performance & security by Cloudflare
+Cloudflare Ray ID: a6bf68913ba8b90d • Your IP: Click to reveal • Performance & security by Cloudflare

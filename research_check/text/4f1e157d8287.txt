@@ -106,3 +106,31 @@ Not Found
 The requested URL was not found on this server.
 
 Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the request.
+
+=== https://ayorajaakurat.ink/stores/artists-to-watch ===
+Not Found
+
+The requested URL was not found on this server.
+
+Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the request.
+
+=== https://ayorajaakurat.ink/stores/creators-to-watch ===
+Not Found
+
+The requested URL was not found on this server.
+
+Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the request.
+
+=== https://ayorajaakurat.ink/stores/aapi-artists ===
+Not Found
+
+The requested URL was not found on this server.
+
+Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the request.
+
+=== https://ayorajaakurat.ink/stores/bipoc-artists ===
+Not Found
+
+The requested URL was not found on this server.
+
+Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the request.

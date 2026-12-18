@@ -1,33 +1,44 @@
 Restorolla
-Guest #2433
+Guest #4033
 edit
 HOME
 fastfood
 Make delivery order
 history
 Order history
-YOUR ORDER
-add_shopping_cart
-Open a new order
+DA VINCI
+import_contacts
+Menu
+shopping_cart
+My order
+cancel
+Cancel order
 Contact us
 Terms of service
 Privacy Policy
 Switch language
 exit_to_app
 Login
+qr_code_scanner
+search
+Processing QR code
 
 === https://rolla.zone/doc/contact ===
 Contact us
-Guest #2433
+Guest #4033
 edit
 HOME
 fastfood
 Make delivery order
 history
 Order history
-YOUR ORDER
-add_shopping_cart
-Open a new order
+DA VINCI
+import_contacts
+Menu
+shopping_cart
+My order
+cancel
+Cancel order
 Contact us
 Terms of service
 Privacy Policy

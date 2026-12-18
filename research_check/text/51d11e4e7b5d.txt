@@ -1,10 +1,10 @@
 Origin is unreachable Error code 523
 Visit cloudflare.com for more information.
-2026-12-18 15:41:03 UTC
+2026-12-18 16:01:53 UTC
 You
 Browser
 Working
-Detroit
+Ashburn
 Cloudflare
 Working
 french-shop.cy
@@ -23,4 +23,4 @@ If you're the owner of this website:
 
 Check your DNS Settings. A 523 error means that Cloudflare could not reach your host web server. The most common cause is that your DNS settings are incorrect. Please contact your hosting provider to confirm your origin IP and then make sure the correct IP is listed for your A record in your Cloudflare DNS Settings page. Additional troubleshooting information here.
 
-Cloudflare Ray ID: a6bf45020eec9961 • Your IP: Click to reveal • Performance & security by Cloudflare
+Cloudflare Ray ID: a6bf63827b94dea8 • Your IP: Click to reveal • Performance & security by Cloudflare

@@ -1268,6 +1268,8 @@ Dubai, United Arab Emirates
 Al Ghurair Centre, Al Rigga Road, Deira, Dubai
 
 Get directions ↗
+Use Ctrl + scroll to zoom the map
+OpenFreeMap © OpenMapTiles Data from OpenStreetMap
 Bring Second Cup to your market
 
 Ready to grow with Second Cup? Tell us about yourself and the market you’re interested in, and our team will be in touch.
