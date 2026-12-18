@@ -6,27 +6,27 @@ overture release 2026-12-16.0
 overture clipped ok
 clip extent lon 32.333..32.498 lat 34.718..34.882; frame 32.3125..32.4875 34.7281..34.8719
 42288 buildings inside the frame
-{'road': 12917, 'rail': 0, 'area': 3822, 'water': 38, 'waterway': 645, 'pier': 30, 'tree': 156, 'lamp': 33, 'place': 39, 'poi': 424, 'runway': 92, 'barrier': 119, 'named_building': 450, 'osm_building': 17083, 'part': 2} 3
+{'road': 12917, 'rail': 0, 'area': 3822, 'water': 38, 'waterway': 645, 'pier': 30, 'tree': 156, 'lamp': 33, 'place': 39, 'poi': 424, 'runway': 92, 'barrier': 119, 'named_building': 450, 'osm_building': 17083, 'part': 2} 1
 fetching 25 Terrarium z13 tiles for 1800x1600 grid
 dtm10f saved: (1600, 1800) min/max m: -3.2 634.1
 [   0.2] water 1 25 piers 30
-[   0.4] height grid (513, 577) 1.125 633.9375
-[   0.4] tidal inland polys 0 []
-[   0.4] areas 3814
-[   0.5] roads 12807 rails 0 runways 92
-[   0.5] bridges 103 0
-[   0.7] overture buildings 42288 osm buildings 17083 areas 1
-[   1.7] 0 / 600 {}
-[  23.2] 500 / 600 {'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 892038, 'fover': 46024}
-[  25.1] done {'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'fover': 53801, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
+[   0.3] height grid (513, 577) 1.125 633.9375
+[   0.3] tidal inland polys 0 []
+[   0.3] areas 3814
+[   0.3] roads 12807 rails 0 runways 92
+[   0.3] bridges 103 0
+[   0.5] overture buildings 42288 osm buildings 17083 areas 1
+[   0.9] 0 / 600 {}
+[   9.4] 500 / 600 {'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 891345, 'fover': 46024}
+[  10.2] done {'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'fover': 53801, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
 720 640 0.4766015625
 shapes baked: 0 rail routes, 0 bus routes
 converted 669 of 669
-city version 32824c1884
+city version 37e3281240
 paphos baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
 
-real	0m45.203s
-user	2m14.626s
-sys	0m4.421s
+real	0m27.490s
+user	1m1.290s
+sys	0m3.534s
 9.3M	web/public/city
 677

@@ -1,4 +1,11 @@
 opens on {"x":640,"z":5050,"dist":3172,"gx":640,"gz":5050} | northernmost hotel {"i":"cy-03348","n":"Leptos Coral Beach","x":-3390,"z":-6334}
 with ?h= cy-03348 view goal {"x":-3382,"z":-6444,"dist":851,"gx":-3382,"gz":-6444} metres from the hotel 110
+at the tap point: {
+  el: 'CANVAS#city.',
+  inStage: true,
+  ground: [ 553.1483250777158, 5288.623015690789 ],
+  near: [ 641.3808061911049, 5046.206266169297 ],
+  walk: ' | '
+}
 tap far ground: before {"x":640,"z":5050,"dist":1800,"gx":640,"gz":5050} after {"x":640,"z":5050,"dist":1800,"gx":640,"gz":5050} goal moved 0 m
 tap near ground: goal moved 0 m (should be 0)
