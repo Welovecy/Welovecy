@@ -25,7 +25,7 @@ def main():
     added = 0
     for r in biz + pois:
         p = pins.get(r["i"])
-        if p and not r.get("ll"):
+        if p and not r.get("ll") and r["i"] not in manual:  # a pin removed by hand stays removed
             r["ll"] = p["ll"]; r["ls"] = "ov"; added += 1
     # second pass (match_second.py): fills missing pins and replaces rough ones (street- or town-level) with the matched place
     pins2 = json.load(open("data/work/overture_pins2.json", encoding="utf-8")) if os.path.exists("data/work/overture_pins2.json") else {}
