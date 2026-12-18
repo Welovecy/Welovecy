@@ -158,10 +158,14 @@ async function start() {
   sheet.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, true);
 
   // a tap on the map: on a place, open it; on empty ground, hide or show the card
+  // where a point on the screen meets the ground: follow the line of sight down to the terrain (three passes settle on a slope); null when it points at the sky
+  const ground = (sx: number, sy: number): [number, number] | null => { const c = rig.cam.position, p = v.clone().set((sx / innerWidth) * 2 - 1, 1 - (sy / innerHeight) * 2, 0.5).unproject(rig.cam), dx = p.x - c.x, dy = p.y - c.y, dz = p.z - c.z; if (dy > -1e-4) return null; let h = H(rig.pose.x, rig.pose.z), x = 0, z = 0; for (let i = 0; i < 3; i++) { const t = (h - c.y) / dy; if (t <= 0 || !isFinite(t)) return null; x = c.x + dx * t; z = c.z + dz * t; h = H(x, z); } return isFinite(x) && isFinite(z) ? [x, z] : null; };
   let tx = 0, ty = 0; const stage = document.getElementById('stage')!;
   stage.addEventListener('pointerdown', (e) => { tx = e.clientX; ty = e.clientY; });
   stage.addEventListener('pointerup', (e) => { if (walk || Math.hypot(e.clientX - tx, e.clientY - ty) > 6) return; const mpp = en.mpp ?? 1; let best: Thing | null = null, bd = 30;
     for (const o of all) { if (o === sel || (o.t === 'food' && mpp > 0.6) || (o.t !== 'hotel' && o.t !== 'beach' && mpp > 1.6) || mpp > 4) continue; if (Math.hypot(o.x - rig.pose.x, o.z - rig.pose.z) > rig.pose.dist * 2.2) continue; const q = project(o.x, o.z, o.t === 'hotel' ? 14 : 3); if (!q) continue; const dd = Math.hypot(q[0] - e.clientX, q[1] - e.clientY); if (dd < bd) { bd = dd; best = o; } }
+    // a tap on ground well away from where you are looking (the far shore, a town on the horizon) takes you there, at the height you are at
+    if (!best) { const g = ground(e.clientX, e.clientY); if (g && Math.hypot(g[0] - rig.pose.x, g[1] - rig.pose.z) > rig.pose.dist * 0.45) { orbit = 0; rig.flyTo({ x: g[0], z: g[1] }); return; } }
     if (best) showThing(best); else if (root.classList.contains('has-sel')) root.classList.toggle('sheet-min'); });
 
   input.addEventListener('focus', stop);
@@ -176,6 +180,8 @@ async function start() {
   // no hotel in the link: open on the hotel this phone already chose on the site, if the scene holds it (read on the phone, sent nowhere)
   if (!want) try { const b = JSON.parse(localStorage.getItem('wlc-base-v2') || 'null'); if (b && b.id && things.get(b.id)) want = b.id; } catch { /* nothing saved */ }
   const first = want && things.get(want); if (first) setTimeout(() => showThing(first), 600);
+  // no hotel named and none chosen on this phone: open on the harbour at Kato Paphos, not on the middle of the box
+  else { const start = { x: 640, z: 5050 }; Object.assign(rig.pose, start); Object.assign(rig.goal, start); }
   (window as any).wlc = { hotels, things, show, showThing, reset, startWalk };
 }
 const wait = setInterval(() => { const lb = (window as any).lb; if (lb?.fallback) clearInterval(wait); else if (lb?.e?.city?.meta && lb.labels) { clearInterval(wait); start().catch((e) => console.warn('wlc layer', e)); } }, 200);

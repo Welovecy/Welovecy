@@ -79,9 +79,10 @@ jobs:
           npx playwright install --with-deps chromium >/dev/null 2>&1
           sudo apt-get install -y xvfb >/dev/null 2>&1
           (npm start > ../map3d/server.log 2>&1 &) ; sleep 12
-          P="0,0,700,30,50|0,0,1800,200,45|0,0,5000,0,35|0,-2100,900,40,50|0,2100,900,40,50|-3000,0,1500,60,45"
+          P="640,5050,700,30,50|640,5050,1800,200,45|0,0,9000,0,35|-2925,-6100,900,40,50|2900,4300,1200,40,50|640,5050,420,300,30"
           xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/wide.png "$P" "" 1600 900 http://localhost:8787/ 2>&1 | tee ../map3d/shots.log || true
-          xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/phone.png "0,0,700,30,50|0,0,1800,200,45" "" 390 844 http://localhost:8787/ 2>&1 | tee -a ../map3d/shots.log || true
+          xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/shot.mjs ../map3d/phone.png "640,5050,700,30,50|-2925,-6100,700,30,50" "" 390 844 http://localhost:8787/ 2>&1 | tee -a ../map3d/shots.log || true
+          cp ../map3d/overlay/taptest.mjs tools/dev/ && xvfb-run -a -s "-screen 0 1700x1000x24" node tools/dev/taptest.mjs http://localhost:8787/ 2>&1 | tee ../map3d/taptest.log || true
       - name: Pack the tiles
         if: always()
         run: tar -czf tiles.tgz -C lb/web/public city || true
