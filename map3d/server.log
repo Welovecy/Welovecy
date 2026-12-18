@@ -2,5 +2,6 @@
 > living-boston@0.1.0 start
 > NODE_ENV=production tsx server/src/main.ts
 
-2026-12-18T18:28:44Z info 11 adapters, 11 registry records
-2026-12-18T18:28:44Z info Living Paphos server on http://localhost:8787
+2026-12-18T18:59:56Z info 11 adapters, 11 registry records
+2026-12-18T18:59:56Z info Living Paphos server on http://localhost:8787
+2026-12-18T19:00:08Z warn [weather-now] fetch failed (failure 1, retry in 112s)
