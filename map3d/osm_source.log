@@ -1,4 +1,5 @@
-total 1024
-drwxr-xr-x 2 runner runner    4096 Dec 16 16:09 .
-drwxr-xr-x 3 runner runner    4096 Dec 16 16:09 ..
--rw-r--r-- 1 runner runner 1037111 Dec 16 16:09 region.osm.pbf
+total 37176
+drwxr-xr-x 2 runner runner     4096 Dec 18 18:19 .
+drwxr-xr-x 3 runner runner     4096 Dec 18 18:19 ..
+-rw-r--r-- 1 runner runner 38056487 Dec 18 18:20 region.osm.pbf
+-rw-r--r-- 1 runner runner 2472623 Dec 18 18:20 ../map3d/paphos.osm.pbf
