@@ -12,21 +12,21 @@ dtm10f saved: (1600, 1800) min/max m: -3.2 634.1
 [   0.2] water 1 25 piers 30
 [   0.4] height grid (513, 577) 1.125 633.9375
 [   0.4] tidal inland polys 0 []
-[   0.4] areas 3814
+[   0.5] areas 3814
 [   0.5] roads 12807 rails 0 runways 92
 [   0.5] bridges 103 0
 [   0.7] overture buildings 42288 osm buildings 17083 areas 1
-[   1.7] 0 / 600 {}
-[  22.6] 500 / 600 {'fover': 46024, 'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 891345}
-[  24.5] done {'fover': 53801, 'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
+[   1.6] 0 / 600 {}
+[  19.8] 500 / 600 {'fover': 46024, 'bv': 547261, 'mv': 470022, 'trees': 22219, 'lamps': 4442, 'gbase': 536884, 'gover': 892038}
+[  21.4] done {'fover': 53801, 'bv': 560835, 'mv': 482076, 'trees': 24581, 'lamps': 4610, 'gbase': 629570, 'gover': 983045, 'lv': 73512} {'g': 167, 'f': 17, 'b': 165, 'm': 165, 'l': 16, 't': 139}
 720 640 0.4766015625
 shapes baked: 0 rail routes, 0 bus routes
 converted 669 of 669
-city version 9fd64f9d21
+city version 51a2cc98fe
 paphos baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
 
-real	0m46.872s
-user	2m11.827s
-sys	0m4.232s
+real	0m43.121s
+user	1m57.540s
+sys	0m4.599s
 9.3M	web/public/city
 677

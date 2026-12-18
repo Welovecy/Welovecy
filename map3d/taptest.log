@@ -3,9 +3,12 @@ with ?h= cy-03348 view goal {"x":-3382,"z":-6444,"dist":851,"gx":-3382,"gz":-644
 at the tap point: {
   el: 'CANVAS#city.',
   inStage: true,
-  ground: [ 553.1483226810203, 5288.623022275656 ],
-  near: [ 641.3808040927416, 5046.206271934503 ],
+  ground: [ 553.1483213828483, 5288.623025842354 ],
+  near: [ 641.3808029561617, 5046.20627505723 ],
   walk: ' | '
 }
 tap far ground: before {"x":640,"z":5050,"dist":1800,"gx":640,"gz":5050} after {"x":553,"z":5289,"dist":1800,"gx":553,"gz":5289} goal moved 254 m
 tap near ground: goal moved 0 m (should be 0)
+end buttons 2
+after the second button {"x":-2925,"z":-6100,"dist":1500,"gx":-2925,"gz":-6100}
+after the first button {"x":640,"z":5050,"dist":1500,"gx":640,"gz":5050}
