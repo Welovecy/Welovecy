@@ -14,7 +14,7 @@ Larnaca
 Paphos
 Famagusta
 ACADEMIAS
-closed
+open
 	Iosif Hadjiosif 35, Strovolos 2028, Cyprus
 
 	77777777
@@ -48,7 +48,7 @@ open
 
 	11:00 - 22:30
 AYIOS ATHANASIOS
-closed
+open
 	Anoikodomiseos 25, Agios Athanasios 4104, Cyprus
 
 	77777777
@@ -57,7 +57,7 @@ closed
 
 	12:00 - 22:30
 CORAL BAY
-closed
+open
 	Agiou Georgiou Street, Coral Bay Plaza Building, Πέγεια 8575, Cyprus
 
 	77777777
@@ -66,7 +66,7 @@ closed
 
 	12:00 - 22:30
 DALI
-closed
+open
 	Archiepiskopou Makariou III 56b, Dali 2540, Cyprus
 
 	77777777
@@ -75,7 +75,7 @@ closed
 
 	12:00 - 22:30
 DEUTERAS
-closed
+open
 	Αρχιεπισκόπου Μακαρίου ΄Γ 44, Deftera 2450, Cyprus
 
 	77777777
@@ -84,7 +84,7 @@ closed
 
 	12:00 - 22:30
 EMBA
-closed
+open
 	Akamantidos Street 5, Emba 8020, Cyprus
 
 	77777777
@@ -93,7 +93,7 @@ closed
 
 	12:00 - 22:30
 FOUR SEASONS
-closed
+open
 	Amathountos 104, Agios Tychon 4532, Cyprus
 
 	77777777
@@ -102,14 +102,14 @@ closed
 
 	12:00 - 22:30
 KATO PAPHOS
-closed
+open
 	Poseidonos Ave 5, Paphos 8042, Cyprus
 
 	77777777
 
 	12:00 - 22:30
 KENNEDY
-closed
+open
 	John Kennedy 69, Nicosia 1076, Cyprus
 
 	77777777
@@ -118,7 +118,7 @@ closed
 
 	12:00 - 22:30
 KINGS AVENUE MALL
-closed
+open
 	2, Tombs of the Kings Avenue, Kings Avenue Mall, Paphos, 8078, Cyprus
 
 	77777777
@@ -130,20 +130,20 @@ open
 
 	77777777
 
-	17:00 - 22:30
+	12:00 - 22:30
 
 	11:00 - 22:30
 KOKKINOTRIMITHIA
-closed
+open
 	19B, Grigori Afxentiou, Kokkinotrimithia, Nicosia 2660, Cyprus
 
 	77777777
 
-	17:00 - 22:30
+	12:00 - 22:30
 
-	17:00 - 22:30
+	12:00 - 22:30
 LAKATAMIA
-closed
+open
 	Archiepiskopou Makariou III 209, Lakatamia 2311, Cyprus
 
 	77777777
@@ -152,7 +152,7 @@ closed
 
 	12:00 - 22:30
 LARNACA DROSIA
-closed
+open
 	Georgiou Griva Digeni 51, Larnaca 6045, Cyprus
 
 	77777777
@@ -161,7 +161,7 @@ closed
 
 	12:00 - 22:30
 LATSIA
-closed
+open
 	Archbishop Makarios III 28B, Latsia 2220, Cyprus
 
 	77777777
@@ -170,7 +170,7 @@ closed
 
 	12:00 - 22:30
 MAKARIOU
-closed
+open
 	Arch. Makarios III Avenue 141, Limassol 3021, Cyprus
 
 	77777777
@@ -188,7 +188,7 @@ open
 
 	11:00 - 22:30
 MY MALL
-closed
+open
 	Vertical Port Rd 285, Limassol 3150, Cyprus
 
 	77777777
@@ -200,9 +200,9 @@ open
 
 	77777777
 
-	11:00 - 21:00
+	10:00 - 21:00
 OROKLINI
-closed
+open
 	Okeanias 8, Larnaca 7041, Cyprus
 
 	77777777
@@ -211,7 +211,7 @@ closed
 
 	12:00 - 22:30
 ORPHANIDES
-closed
+open
 	Theodorou Potamianou 47, Kato Polemidia 4155, Cyprus
 
 	77777777
@@ -220,16 +220,16 @@ closed
 
 	12:00 - 22:30
 PALOURIOTISA
-closed
+open
 	Markou Drakou 10, Nicosia 1040, Cyprus
 
 	77777777
 
-	18:00 - 22:30
+	12:00 - 22:30
 
-	18:00 - 22:30
+	12:00 - 22:30
 PAPHOS DIKASTIRIA
-closed
+open
 	Nikolaou I. Nikolaidi Ave 10, Dikastiria 8010, Cyprus
 
 	77777777
@@ -238,7 +238,7 @@ closed
 
 	12:00 - 22:30
 PARALIMNI
-closed
+open
 	Protara 16, Paralimni 5288, Cyprus
 
 	77777777
@@ -247,7 +247,7 @@ closed
 
 	12:00 - 22:30
 PHINIKOUDES
-closed
+open
 	Athenon 19, Larnaca, Cyprus
 
 	77777777
@@ -261,7 +261,7 @@ closed
 
 	11:00 - 22:30
 STROVOLOS
-closed
+open
 	70A, Stadiou & Kykladon Street, Strovolos, Nicosia 2057, Cyprus
 
 	77777777
@@ -270,7 +270,7 @@ closed
 
 	12:00 - 22:30
 XYLOFAGOU
-closed
+open
 	Μιχαλάκη Βραχίμη 16, Xylofagou 7520, Cyprus
 
 	77777777
@@ -279,7 +279,7 @@ closed
 
 	12:00 - 22:30
 YERMASOYIA
-closed
+open
 	Georgiou 'A 10A, Germasogeia 4047, Cyprus
 
 	77777777
@@ -288,7 +288,7 @@ closed
 
 	12:00 - 22:30
 YEROSKIPOU
-closed
+open
 	Sotiri Papalazarou 12, Yeroskipou 8200, Cyprus
 
 	77777777
@@ -297,7 +297,7 @@ closed
 
 	17:00 - 22:30
 YPSONAS
-closed
+open
 	Ilia Kannaourou 35, Ypsonas 4187, Cyprus
 
 	77777777
