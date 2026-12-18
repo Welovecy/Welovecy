@@ -40,8 +40,9 @@ export function InstallPrompt() {
         setMode(m); ev("Install shown", m);
       }, 4000);
     };
-    const onBip = (e: Event) => { e.preventDefault(); setBip(e as BIP); if (second) ready("android"); };
-    const onInstalled = () => { set(KEY, "done"); setMode(null); ev("Installed", "android"); };
+    // kept on the window too, so a page can offer the same one-tap install at its own moment (the daily quiz result)
+    const onBip = (e: Event) => { e.preventDefault(); setBip(e as BIP); (window as unknown as { __wlcBip?: BIP }).__wlcBip = e as BIP; if (second) ready("android"); };
+    const onInstalled = () => { set(KEY, "done"); setMode(null); (window as unknown as { __wlcBip?: BIP }).__wlcBip = undefined; ev("Installed", "android"); };
     window.addEventListener("beforeinstallprompt", onBip);
     window.addEventListener("appinstalled", onInstalled);
     if (iosSafari && second) ready("ios");

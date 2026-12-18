@@ -7,6 +7,8 @@ export type Kind = "fact" | "tf" | "fun" | "pic";
 export interface QItem {
   id: string; k: Kind; cat: string; d: 1 | 2 | 3; q: string; o: string[]; a: number; why: string; href: string; link: string;
   src?: { t: string; u: string }; on?: string; img?: string;
+  /** Dated changes, so the daily ten of a day already played never change: `from` = first day in the daily pool, `was` = the level it had up to and including a day. */
+  from?: string; was?: { until: string; d: 1 | 2 | 3 }[];
 }
 
 export const CATS: Record<string, string> = {
@@ -68,19 +70,52 @@ export const edition = (day: number) => day - FIRST_DAY + 1;
 
 // ---------- choosing questions ----------
 const DAILY_MIX: [1 | 2 | 3, number][] = [[1, 4], [2, 4], [3, 2]];
+const dayOf = (iso: string) => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5);
+/** The level a question had on a day. */
+export function levelOn(q: QItem, day: number): 1 | 2 | 3 {
+  for (const w of [...(q.was ?? [])].sort((a, b) => (a.until < b.until ? -1 : 1))) if (day <= dayOf(w.until)) return w.d;
+  return q.d;
+}
+/** The days on which the daily pool changes: the first day, then every dated change in the bank. */
+export function bankEpochs(bank: QItem[]): number[] {
+  const s = new Set<number>([FIRST_DAY]);
+  for (const q of bank) {
+    if (q.k !== "fact") continue;
+    if (q.from && dayOf(q.from) > FIRST_DAY) s.add(dayOf(q.from));
+    for (const w of q.was ?? []) if (dayOf(w.until) + 1 > FIRST_DAY) s.add(dayOf(w.until) + 1);
+  }
+  return [...s].sort((a, b) => a - b);
+}
 /**
  * The day's ten: four easy, four medium, two hard, easy first. Each level is dealt from one fixed order, so a
  * question does not come back until every other one of its level has had its day (a week at least).
+ * The bank is read as it stood on that day (see `from` and `was`), so adding or regrading a question changes
+ * tomorrow onwards and never a day already played. When the pool changes, the new order starts with the
+ * questions that have waited longest.
  */
 export function dailySet(bank: QItem[], day: number): QItem[] {
-  const out: QItem[] = [];
-  for (const [d, k] of DAILY_MIX) {
-    const tier = bank.filter((q) => q.k === "fact" && q.d === d).sort((a, b) => (a.id < b.id ? -1 : 1));
-    if (!tier.length) continue;
+  const eps = bankEpochs(bank), memo = new Map<string, QItem[]>();
+  const epochOf = (dd: number) => { let e = eps[0]; for (const x of eps) if (x <= dd) e = x; return e; };
+  const orderFor = (d: 1 | 2 | 3, k: number, e: number): QItem[] => {
+    const key = `${d}:${e}`, hit = memo.get(key); if (hit) return hit;
+    const tier = bank.filter((q) => q.k === "fact" && (!q.from || dayOf(q.from) <= e) && levelOn(q, e) === d).sort((a, b) => (a.id < b.id ? -1 : 1));
+    let order: QItem[];
+    if (e === FIRST_DAY) order = shuffled(tier, rng(d * 7919));
+    else {
+      const base = shuffled(tier, rng(d * 7919 + e)), last = new Map<string, number>(), back = Math.min(Math.ceil(tier.length / k), 30);
+      for (let dd = Math.max(e - back, FIRST_DAY), n = 0; dd < e; dd++) for (const q of tierOn(d, k, dd)) last.set(q.id, n++);
+      order = [...base.filter((q) => !last.has(q.id)), ...base.filter((q) => last.has(q.id)).sort((a, b) => last.get(a.id)! - last.get(b.id)!)];
+    }
+    memo.set(key, order); return order;
+  };
+  const tierOn = (d: 1 | 2 | 3, k: number, dd: number): QItem[] => {
+    const e = epochOf(dd), order = orderFor(d, k, e); if (!order.length) return [];
     // one fixed order per level, walked a few at a time and round again
-    const order = shuffled(tier, rng(d * 7919)), start = (((day - FIRST_DAY) * k) % order.length + order.length) % order.length;
-    for (let x = 0; x < k; x++) out.push(order[(start + x) % order.length]);
-  }
+    const start = (((dd - e) * k) % order.length + order.length) % order.length;
+    return Array.from({ length: k }, (_, x) => order[(start + x) % order.length]);
+  };
+  const out: QItem[] = [];
+  for (const [d, k] of DAILY_MIX) out.push(...tierOn(d, k, day).map((q) => (q.d === d ? q : { ...q, d })));
   const r = rng(day * 2654435761);
   return out.map((q) => deal(q, r));
 }

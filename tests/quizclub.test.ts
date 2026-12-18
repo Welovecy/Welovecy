@@ -153,3 +153,44 @@ describe("taking progress to another browser", () => {
     expect(mergeStores(m, emptyStore())).toEqual(m);
   });
 });
+
+// ---- dated bank (18 Dec 2026): a change to the bank never alters a day already played
+import { bankEpochs as _epochs, levelOn as _levelOn } from "../src/lib/quiz";
+describe("dated quiz bank", () => {
+  const B = bank as unknown as QItem[];
+  // the bank as it stood on the first day: no later questions, every level as it was then
+  const asFirst = B.filter((q) => !q.from).map((q) => { const { was, from, ...r } = q; void was; void from; return { ...r, d: _levelOn(q, FIRST_DAY) } as QItem; });
+  const ids = (qs: QItem[]) => qs.map((q) => q.id).join(",");
+  it("every day before the first change is dealt exactly as the bank stood then", () => {
+    const eps = _epochs(B), firstChange = eps[1] ?? FIRST_DAY + 30;
+    for (let d = FIRST_DAY; d < firstChange; d++) {
+      const now = dailySet(B, d), then = dailySet(asFirst, d);
+      expect(ids(now)).toBe(ids(then));
+      expect(now.map((q) => q.o.join("|") + q.a)).toEqual(then.map((q) => q.o.join("|") + q.a));
+    }
+  });
+  it("No. 1 and No. 2 are the ten that were played", () => {
+    expect(ids(dailySet(B, FIRST_DAY))).toContain("yiasas");
+    expect(dailySet(B, FIRST_DAY).find((q) => q.id === "yiasas")!.d).toBe(1);
+  });
+  it("after a change a question still waits its turn: no early repeats across the join", () => {
+    const eps = _epochs(B); if (eps.length < 2) return;
+    for (const e of eps.slice(1)) {
+      const seen = new Map<string, number>();
+      for (let d = e - 14; d < e + 14; d++) {
+        if (d < FIRST_DAY) continue;
+        const set = dailySet(B, d);
+        expect(new Set(set.map((q) => q.id)).size).toBe(10);
+        expect(set.map((q) => q.d)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3]);
+        for (const q of set) { if (seen.has(q.id)) expect(d - seen.get(q.id)!, `${q.id} on day ${d - FIRST_DAY + 1}`).toBeGreaterThanOrEqual(6); seen.set(q.id, d); }
+      }
+    }
+  });
+  it("a question with a later `from` leaves today alone and joins from its day", () => {
+    const day = FIRST_DAY + 40, iso = new Date((day + 1) * 864e5).toISOString().slice(0, 10);
+    const extra: QItem = { ...B.find((q) => q.k === "fact" && q.d === 3)!, id: "zz-new", from: iso };
+    expect(ids(dailySet([...B, extra], day))).toBe(ids(dailySet(B, day)));
+    let found = false; for (let d = day + 1; d < day + 30 && !found; d++) found = dailySet([...B, extra], d).some((q) => q.id === "zz-new");
+    expect(found).toBe(true);
+  });
+});

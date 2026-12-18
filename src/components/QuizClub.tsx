@@ -65,6 +65,55 @@ function TakeWithYou({ store }: { store: Store | null }) {
   );
 }
 
+/**
+ * A reason to come back, on the daily result (18 Dec 2026: about 800 phones played No. 1 and a dozen returned the next day).
+ * Says when the next ten arrive and what a second day does to the streak, with the one action that keeps the quiz within
+ * reach on this phone: install where the browser offers it, the steps on iPhone Safari, the phone's own browser from
+ * inside Facebook. One height in every state, so nothing moves once the browser is known.
+ */
+type Bip = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: "accepted" | "dismissed" }> };
+function Tomorrow({ day, streak, store }: { day: number; streak: number; store: Store | null }) {
+  const [ctx, setCtx] = useState<"" | "app" | "install" | "ios" | "inapp" | "none">("");
+  const [steps, setSteps] = useState(false);
+  const [said, setSaid] = useState("");
+  useEffect(() => {
+    const ua = navigator.userAgent, w = window as unknown as { __wlcBip?: Bip };
+    const standalone = window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true;
+    const c = standalone ? "app" : /FBAN|FBAV|FB_IAB|Instagram/i.test(ua) ? "inapp" : w.__wlcBip ? "install"
+      : /iphone|ipad|ipod/i.test(ua) && /safari/i.test(ua) && !/crios|fxios|edgios|opios/i.test(ua) ? "ios" : "none";
+    setCtx(c); ev("Quiz return", { how: `shown-${c}` });
+  }, []);
+  const install = async () => {
+    const w = window as unknown as { __wlcBip?: Bip }, b = w.__wlcBip; if (!b) return;
+    ev("Quiz return", { how: "install" });
+    try { await b.prompt(); const { outcome } = await b.userChoice; if (outcome === "accepted") { setCtx("app"); try { localStorage.setItem("wlc-install", "done"); } catch { /* private mode */ } } } catch { /* the browser said no */ }
+  };
+  const open = () => {
+    ev("Quiz return", { how: "open" });
+    const url = `${SITE}/quiz${store && store.plays ? `?take=${packStore(store)}` : ""}`;
+    window.location.href = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? `x-safari-${url}` : `intent://${url.replace(/^https:\/\//, "")}#Intent;scheme=https;end`;
+    setTimeout(() => setSaid("If nothing opened, use Copy my progress link below."), 1500);
+  };
+  const line = ctx === "app" ? "It will be on your home screen." : streak > 1 ? `Play it and that's ${streak + 1} days in a row.` : "Play it and your streak starts: two days in a row.";
+  return (
+    <div className="qz-tmrw">
+      <div className="qz-tmrw-t">
+        <b>No. {edition(day) + 1} is tomorrow</b>
+        <span>{line} New ten in <Countdown /></span>
+      </div>
+      <div className="qz-tmrw-b">
+        {ctx === "install" ? <button type="button" className="btn btn-primary" onClick={install}>Add to my home screen</button> : null}
+        {ctx === "ios" ? <button type="button" className="btn btn-primary" aria-expanded={steps} onClick={() => { setSteps((v) => !v); ev("Quiz return", { how: "steps" }); }}>Keep it on my phone</button> : null}
+        {ctx === "inapp" ? <button type="button" className="btn btn-primary" onClick={open}>Open in my browser to keep it</button> : null}
+        {ctx === "app" ? <span className="qz-tmrw-ok">On your home screen</span> : null}
+        {ctx === "none" ? <span className="qz-tmrw-ok">Same ten for everyone, every day</span> : null}
+      </div>
+      {ctx === "ios" && steps ? <p className="qz-tmrw-s">In Safari, tap <b>•••</b>, then <b>Share</b>, then <b>Add to Home Screen</b>. Your streak moves across with the progress link below.</p> : null}
+      {said ? <p className="qz-said" aria-live="polite">{said}</p> : null}
+    </div>
+  );
+}
+
 // ---------------------------------------------------------------- the hub
 export function QuizHub() {
   const [s, setS] = useState<Store | null>(null);
@@ -304,8 +353,8 @@ function Result({ mode, setup, answers, earned, store, again, said, setSaid }: {
           <a className="btn btn-ghost" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`} target="_blank" rel="noopener noreferrer" onClick={() => ev("Quiz share", { mode, how: "facebook", score })}>Post to Facebook</a>
         </div>
         <p className="qz-said" aria-live="polite">{said}</p>
-        {mode === "daily" ? <p className="qz-nextday">Next ten in <Countdown /></p> : null}
       </div>
+      {mode === "daily" ? <Tomorrow day={setup.day} streak={streak} store={store} /> : null}
       {next.length ? (
         <div className="qz-nextup">
           <h3 className="qz-h">{missed.length ? "The ones that got away" : "From today's questions"}</h3>

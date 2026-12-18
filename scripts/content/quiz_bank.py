@@ -157,7 +157,7 @@ fact("bathing", "beaches", 2, "In the 2025 EU report, how many of Cyprus's 123 m
 fact("lara-rule", "beaches", 2, "On the turtle beaches of Lara, what is banned all year round?", ["Driving on the sand", "Swimming", "Walking", "Taking photos"], "In summer there are also no umbrellas, sunbeds or tents.", K("turtles"), "/destinations/akamas", "Akamas")
 fact("efharisto", "words", 1, "“Efharisto” means…", ["Thank you", "Please", "Hello", "Goodbye"], "Efharisto is thank you.", K("language"), "/know-before-you-go", "Know before you go")
 fact("parakalo", "words", 1, "“Parakalo” means…", ["Please", "Thank you", "Good night", "Cheers"], "Parakalo is please.", K("language"), "/know-before-you-go", "Know before you go")
-fact("yiasas", "words", 1, "“Yia sas” is a way to say…", ["Hello", "Sorry", "How much?", "Good morning"], "Yia sas is hello.", K("language"), "/know-before-you-go", "Know before you go")
+fact("yiasas", "words", 2, "“Yia sas” is a way to say…", ["Hello", "Sorry", "How much?", "Good morning"], "Yia sas is hello.", K("language"), "/know-before-you-go", "Know before you go")
 fact("church-dress", "life", 1, "Visiting a church or monastery, what should be covered?", ["Shoulders and knees", "Your head only", "Your hands", "Nothing in particular"], "Dress modestly, with shoulders and knees covered.", K("church-dress"), "/know-before-you-go", "Know before you go")
 
 # ---------- From our guides ----------
@@ -238,6 +238,17 @@ for q in Q:
     assert len(set(q["o"])) == len(q["o"]), q["id"]
     assert q["k"] == "fun" or (q["src"]["u"].startswith("http") and q["on"]), q["id"]
     assert "—" not in json.dumps(q, ensure_ascii=False), q["id"]
+# Dated changes (from 18 Dec 2026). The daily ten are dealt from the bank as it stood on each day (dailySet in
+# src/lib/quiz.ts), so a change made here alters the days after it and never a day already played.
+#   "was":  the level a question had up to and including a day, when it is regraded
+#   "from": the first day a new question joins the daily ten (always a day after today)
+# yiasas: graded easy, but the most-missed easy question of No. 1 (151 misses; the other easy ones had 26 to 105).
+DATED = {
+    "yiasas": {"was": [{"until": "2026-12-18", "d": 1}]},
+}
+for q in Q:
+    if q["id"] in DATED: q.update(DATED[q["id"]])
+assert all(k in {q["id"] for q in Q} for k in DATED), "DATED names a question that is not in the bank"
 (ROOT / "data/quiz.json").write_text(json.dumps(Q, ensure_ascii=False, indent=1) + "\n")
 by = {}
 for q in Q: by[q["k"]] = by.get(q["k"], 0) + 1

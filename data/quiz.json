@@ -2247,7 +2247,7 @@
   "id": "yiasas",
   "k": "fact",
   "cat": "words",
-  "d": 1,
+  "d": 2,
   "q": "“Yia sas” is a way to say…",
   "o": [
    "Hello",
@@ -2263,7 +2263,13 @@
    "t": "Visit Cyprus: languages and religions",
    "u": "https://www.visitcyprus.com/useful-info/languages-religions/"
   },
-  "on": "2026-12-17"
+  "on": "2026-12-17",
+  "was": [
+   {
+    "until": "2026-12-18",
+    "d": 1
+   }
+  ]
  },
  {
   "id": "church-dress",
