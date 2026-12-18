@@ -109,7 +109,7 @@ async function start() {
   const stopWalk = (back = true) => { if (!walk) return; walk = null; nav.hidden = true; root.classList.remove('walking'); choose(''); if (back) { root.classList.remove('sheet-min'); rig.flyTo({ dist: 620, tilt: 50 }); } };
   navX.onclick = () => stopWalk();
   const startWalk = (t: string, r: number[], name: string) => { const cum = [0]; for (let i = 2; i + 1 < r.length; i += 2) cum.push(cum[cum.length - 1] + Math.hypot(r[i] - r[i - 2], r[i + 1] - r[i - 1])); const len = cum[cum.length - 1]; if (len < 20) return;
-    walk = { r, len, t: 0, T: Math.min(46, Math.max(12, len / 12)), cum, name, eye: false }; choose(t); nav.hidden = false; root.classList.add('sheet-min', 'walking'); rig.fly = null; rig.follow = null; };
+    walk = { r, len, t: 0, T: Math.min(10, Math.max(4, len / 45)) /* quick: four to ten seconds, however long the route (it was 12 to 46) */, cum, name, eye: false }; choose(t); nav.hidden = false; root.classList.add('sheet-min', 'walking'); rig.fly = null; rig.follow = null; };
   en.onFrame.push((dt: number) => {
     if (idle && !rig.fly && !walk) { rig.pose.az += dt * 1.6; rig.goal.az = rig.pose.az; }
     if (orbit > 0 && !rig.fly && !walk) { const st = Math.min(orbit, dt * 14); orbit -= st; rig.pose.az += st; rig.goal.az = rig.pose.az; }
@@ -139,7 +139,7 @@ async function start() {
     const rows = el('div', 'wl-rows'); let reach = 140, mapped = 0;
     for (const t of ['beach', 'stop', 'pharmacy', 'market']) { const nr = h.near[t], s = nr && things.get(nr[0]); if (!nr || !s) continue; const rt = nr[3], walkable = nr[1] <= 20, line = rt && rt.r.length >= 8 ? rt.r.slice(2, -2) : null;
       const b = el('button', 'wl-row') as HTMLButtonElement; b.type = 'button'; b.dataset.t = t; b.style.setProperty('--c', COL[t]);
-      const mid = el('div'); mid.append(el('b', '', s.n), el('span', '', WORD[t] + (rt ? ` · ${metres(nr[2])} along paths${rt.st ? ' · steps' : ''}` : ' · estimate'))); b.append(el('i'), mid, el('em', '', walkable ? `${nr[1]} min` : metres(nr[2])));
+      const mid = el('div'); mid.append(el('b', '', s.n), el('span', '', WORD[t] + (!walkable ? ' · further than a walk' : rt ? ` · ${metres(nr[2])} along paths${rt.st ? ' · steps' : ''}` : ' · estimate'))); b.append(el('i'), mid, el('em', '', walkable ? `${nr[1]} min` : metres(nr[2])));
       b.onclick = () => { if (line && walkable) startWalk(t, line, s.n); else rig.flyTo({ x: (h.x + s.x) / 2, z: (h.z + s.z) / 2, dist: Math.max(380, Math.hypot(s.x - h.x, s.z - h.z) * 2.4) }); };
       rows.append(b); if (walkable) { pin(s.n, s.x, s.z, COL[t]); reach = Math.max(reach, Math.hypot(s.x - h.x, s.z - h.z)); if (line) { addRoute(t, line); mapped++; } } }
     const btns = el('div', 'wl-btns'); btns.append(link('wl-btn p', 'Open hotel page', page(h)), link('wl-btn', 'Everything around', `${SITE}/listing/${h.i}/around${TAG}`));
