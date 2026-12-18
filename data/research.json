@@ -1326,6 +1326,743 @@
    },
    "sd": "2026-12-15",
    "hand": "not in a research batch: written by hand from data/work/venues_local.json; keep when the importer runs"
+  },
+  "cy-02076": {
+   "w": "https://bonanza.cy/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 17:30 to 00:30",
+   "src": {
+    "t": "Bonanza Bar & Grill: own website",
+    "u": "https://bonanza.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02108": {
+   "w": "https://urbanocoffee11.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 07:00 to 00:00, Saturday to Sunday 09:00 to 00:00",
+   "src": {
+    "t": "Urbano Coffee 11: own website",
+    "u": "https://urbanocoffee11.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02125": {
+   "w": "https://www.jamieoliver.com/italian/cyprus/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 12:00 to 22:30",
+   "src": {
+    "t": "Jamie's Italian: own website",
+    "u": "https://www.jamieoliver.com/italian/cyprus/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02332": {
+   "w": "https://www.luxlounge.eu/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 18:00 to 00:00, Friday to Saturday 18:00 to 02:00, Sunday 18:00 to 00:00",
+   "src": {
+    "t": "Lux: own website",
+    "u": "https://www.luxlounge.eu/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02360": {
+   "w": "https://rabbithop.cy/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Friday 09:00 to 00:00, Saturday to Sunday 17:00 to 01:00",
+   "src": {
+    "t": "Rabbit Hop Beer Shop: own website",
+    "u": "https://rabbithop.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02444": {
+   "w": "https://www.dapaolorestaurant.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 18:30 to 23:30",
+   "src": {
+    "t": "Da Paolo Cafe - Pizza: own website",
+    "u": "https://www.dapaolorestaurant.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02522": {
+   "w": "https://pyxidafishtavern.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 12:00 to 23:00",
+   "src": {
+    "t": "Pyxida Fish Restaurant: own website",
+    "u": "https://pyxidafishtavern.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02554": {
+   "w": "https://www.topikamezebar.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday closed, Tuesday to Thursday 19:00 to 00:00, Friday to Saturday 19:00 to 00:30, Sunday closed",
+   "src": {
+    "t": "Topika Meze Bar: own website",
+    "u": "https://www.topikamezebar.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01305": {
+   "w": "https://bardusoleil.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 10:00 to 01:00, Friday to Saturday 10:00 to 02:00, Sunday 10:00 to 01:00",
+   "src": {
+    "t": "Bar Du Soleil: own website",
+    "u": "https://bardusoleil.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01786": {
+   "w": "https://swanpub.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday 16:00 to 00:30, Tuesday closed, Wednesday to Thursday 16:00 to 00:30, Friday 16:00 to 01:30, Saturday 12:00 to 01:00, Sunday 12:00 to 00:30",
+   "src": {
+    "t": "The Swan Restaurant: own website",
+    "u": "https://swanpub.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01895": {
+   "w": "https://www.jamieoliverkitchen.com.cy/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 09:30 to 22:30, Friday to Saturday 09:30 to 23:00, Sunday 09:30 to 22:30",
+   "src": {
+    "t": "Jamie Oliver Kitchen: own website",
+    "u": "https://www.jamieoliverkitchen.com.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00798": {
+   "w": "https://quickstopcy.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday 11:00 to 03:00, Tuesday to Wednesday 11:00 to 02:00, Thursday 11:00 to 03:00, Friday to Saturday 11:00 to 05:00, Sunday 11:00 to 03:00",
+   "src": {
+    "t": "Quick Stop Snack: own website",
+    "u": "https://quickstopcy.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00805": {
+   "w": "https://sea-joy-reservations.lovable.app/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 09:00 to 00:00, Friday to Saturday 09:00 to 00:30, Sunday 09:00 to 00:00",
+   "src": {
+    "t": "Sea Joy: own website",
+    "u": "https://sea-joy-reservations.lovable.app/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00863": {
+   "w": "https://famelia.com.cy/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 12:00 to 23:00",
+   "src": {
+    "t": "Famelia: own website",
+    "u": "https://famelia.com.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00888": {
+   "w": "https://maqamalsultan.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 09:00 to 23:00",
+   "src": {
+    "t": "Maqam Al-Sultan: own website",
+    "u": "https://maqamalsultan.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00905": {
+   "w": "https://noesislarnaca.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 10:00 to 02:00",
+   "src": {
+    "t": "Noesis Restaurant & Lounge Bar: own website",
+    "u": "https://noesislarnaca.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00924": {
+   "w": "https://southcoast.com.cy/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Friday 06:30 to 18:30, Saturday to Sunday 06:30 to 20:30",
+   "src": {
+    "t": "South Coast: own website",
+    "u": "https://southcoast.com.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01074": {
+   "w": "https://bellelene.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 09:00 to 22:30",
+   "src": {
+    "t": "Bellelene Restaurant: own website",
+    "u": "https://bellelene.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01080": {
+   "w": "https://laverandarestaurant.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday 15:00 to 22:15, Tuesday to Saturday 12:30 to 22:15, Sunday 12:30 to 22:30",
+   "src": {
+    "t": "La Veranda Restaurant: own website",
+    "u": "https://laverandarestaurant.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01117": {
+   "w": "https://ellacuisinebar.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 07:00 to 00:00",
+   "src": {
+    "t": "Ella Cuisine: own website",
+    "u": "https://ellacuisinebar.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02790": {
+   "w": "https://mastros.com.cy/?doing_wp_cron=1797608632.4006590843200683593750",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 08:00 to 17:00",
+   "src": {
+    "t": "Mastros: own website",
+    "u": "https://mastros.com.cy/?doing_wp_cron=1797608632.4006590843200683593750"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02817": {
+   "w": "https://clusterscy.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday closed, Tuesday to Friday 16:30 to 00:00, Saturday to Sunday 12:30 to 00:00",
+   "src": {
+    "t": "Clusters Bar & Grill: own website",
+    "u": "https://clusterscy.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02839": {
+   "w": "https://thessalonikitavern.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Saturday 13:00 to 22:00, Sunday 12:30 to 20:00",
+   "src": {
+    "t": "Thessaloniki Tavern: own website",
+    "u": "https://thessalonikitavern.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03116": {
+   "w": "https://pitstoppub.net/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 10:00 to 02:00, Sunday 15:00 to 02:00",
+   "src": {
+    "t": "Pit Stop Snack Bar: own website",
+    "u": "https://pitstoppub.net/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03197": {
+   "w": "https://demokritostavern.cy/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 17:00 to 00:00",
+   "src": {
+    "t": "Demokritos: own website",
+    "u": "https://demokritostavern.cy/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03272": {
+   "w": "https://myrratavern.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 18:30 to 23:00, Sunday closed",
+   "src": {
+    "t": "Myrra Tavern: own website",
+    "u": "https://myrratavern.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03273": {
+   "w": "https://www.nolacy.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 09:00 to 21:30, Friday to Saturday 09:00 to 22:00, Sunday 09:00 to 21:30",
+   "src": {
+    "t": "Nola Cafe Restaurant: own website",
+    "u": "https://www.nolacy.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03310": {
+   "w": "https://www.rumandjam.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Thursday 10:00 to 01:00, Friday to Sunday 09:00 to 02:00",
+   "src": {
+    "t": "Rum & Jam: own website",
+    "u": "https://www.rumandjam.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03313": {
+   "w": "https://sailatcastle.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 08:00 to 01:30",
+   "src": {
+    "t": "Sail Castle Greek- Indian Restaurant: own website",
+    "u": "https://sailatcastle.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03387": {
+   "w": "https://dolcevitacy.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 11:00 to 23:00",
+   "src": {
+    "t": "Dolce Vita: own website",
+    "u": "https://dolcevitacy.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03611": {
+   "w": "https://www.kanalli.pro/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 11:30 to 21:30",
+   "src": {
+    "t": "Kanalli Fish Tavern: own website",
+    "u": "https://www.kanalli.pro/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02234": {
+   "w": "https://www.tavernaiparxo.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 12:00 to 23:00",
+   "src": {
+    "t": "Yparcho Family Tavern: own website",
+    "u": "https://www.tavernaiparxo.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01315": {
+   "w": "https://centuryhouseofbilliardscom.simplybook.it/v2/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 10:00 to 02:00",
+   "src": {
+    "t": "Century House of Billiards: own website",
+    "u": "https://centuryhouseofbilliardscom.simplybook.it/v2/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01394": {
+   "w": "https://igoniacy.wixsite.com/igonia",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 11:00 to 02:00",
+   "src": {
+    "t": "Mparaki I Gonia: own website",
+    "u": "https://igoniacy.wixsite.com/igonia"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00902": {
+   "w": "https://napolipizzacy.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 16:30 to 22:30, Saturday to Sunday 12:00 to 22:30",
+   "src": {
+    "t": "Napoli Pizzeria: own website",
+    "u": "https://napolipizzacy.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02480": {
+   "w": "https://kivotostounoe.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Tuesday 09:00 to 02:00, Wednesday closed, Thursday to Sunday 09:00 to 02:00",
+   "src": {
+    "t": "Kivotos Tou Noe: own website",
+    "u": "https://kivotostounoe.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01655": {
+   "w": "https://wagmicoffee.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 07:30 to 22:00",
+   "src": {
+    "t": "Wagmi Coffee: own website",
+    "u": "https://wagmicoffee.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00754": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 07:00 to 21:00",
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00755": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 08:30 to 22:30",
+   "src": {
+    "t": "Costa Coffee Metropolis Mall: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01217": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 07:00 to 21:30, Saturday to Sunday 07:30 to 21:30",
+   "src": {
+    "t": "Costa Coffee Germasogia: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01333": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 06:30 to 21:30, Saturday to Sunday 07:30 to 21:30",
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01334": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 08:30 to 22:00, Saturday to Sunday 09:00 to 22:00",
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02093": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 06:30 to 20:00, Saturday to Sunday 07:30 to 20:00",
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02623": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Friday 06:30 to 21:30, Saturday to Sunday 07:00 to 21:30",
+   "src": {
+    "t": "Costa Coffee Stavrou: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02742": {
+   "w": "https://www.costacoffee.com.cy/our-stores",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 08:30 to 21:30, Friday to Sunday 08:30 to 22:00",
+   "src": {
+    "t": "Costa Coffee: own website",
+    "u": "https://www.costacoffee.com.cy/our-stores"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02560": {
+   "w": "https://www.wagamama.com.cy/restaurants/nicosia/nicosia-themistokli-dervi",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Tuesday 12:00 to 22:30, Wednesday 12:00 to 23:00, Thursday to Sunday 12:00 to 22:30",
+   "src": {
+    "t": "Wagamama Restaurant: own website",
+    "u": "https://www.wagamama.com.cy/restaurants/nicosia/nicosia-themistokli-dervi"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02754": {
+   "w": "https://www.wagamama.com.cy/restaurants/nicosia/nicosia-mall",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Daily 12:00 to 22:00",
+   "src": {
+    "t": "Wagamama Nicosia Mall: own website",
+    "u": "https://www.wagamama.com.cy/restaurants/nicosia/nicosia-mall"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00906": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-larnaca/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
+   "src": {
+    "t": "Ocean Basket: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-larnaca/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01084": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-dhekelia/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
+   "src": {
+    "t": "Ocean Basket Dhekelia: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-dhekelia/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01256": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-germasogeia/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
+   "src": {
+    "t": "Ocean Basket Germasogeia: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-germasogeia/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01578": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-my-mall/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 11:30 to 22:00",
+   "src": {
+    "t": "Ocean Basket: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-my-mall/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02692": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-mall-of-cyprus/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 11:30 to 22:00",
+   "src": {
+    "t": "Ocean Basket Mall of Cyprus: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-mall-of-cyprus/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-02750": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-nicosia-mall/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 11:30 to 22:00",
+   "src": {
+    "t": "Ocean Basket Mall of Nicosia: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-nicosia-mall/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03278": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-paphos-limanaki/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
+   "src": {
+    "t": "Ocean Basket: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-paphos-limanaki/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03397": {
+   "w": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-coral-bay/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Thursday 12:00 to 22:00, Friday to Saturday 12:00 to 22:30, Sunday 12:00 to 22:00",
+   "src": {
+    "t": "Ocean Basket Pafos: own website",
+    "u": "https://cyprus.oceanbasket.com/our-restaurants/ocean-basket-coral-bay/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01118": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 06:00 to 22:00",
+   "src": {
+    "t": "Clock Cafe Kalavasos: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01214": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 06:00 to 00:00, Sunday 07:00 to 00:00",
+   "src": {
+    "t": "Clock Cafe: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01322": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 07:00 to 21:00, Sunday 08:00 to 20:00",
+   "src": {
+    "t": "Clock Cafe Agiou Nicolaou: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01323": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 06:00 to 22:45",
+   "src": {
+    "t": "Clock Cafe Anexartisias: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01325": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 06:00 to 23:00, Sunday 07:00 to 23:00",
+   "src": {
+    "t": "Clock Cafe Omonoias: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01481": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 06:00 to 00:00, Sunday 07:00 to 00:00",
+   "src": {
+    "t": "Clock Cafe Molos: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01852": {
+   "w": "https://clockcafe.com.cy/locations",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 06:00 to 00:00, Sunday 07:00 to 00:00",
+   "src": {
+    "t": "Clock Cafe Polemidia: own website",
+    "u": "https://clockcafe.com.cy/locations"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-00833": {
+   "w": "https://aldente.com.cy/restaurants/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Daily 09:30 to 22:30",
+   "src": {
+    "t": "Aldente Larnaca Mall: own website",
+    "u": "https://aldente.com.cy/restaurants/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-01052": {
+   "w": "https://www.thetamediterranean.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday closed, Tuesday to Thursday 18:00 to 01:00, Friday to Sunday 12:00 to 01:00",
+   "src": {
+    "t": "Theta Mediterranean: own website",
+    "u": "https://www.thetamediterranean.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03283": {
+   "w": "https://oullahalali.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Tuesday closed, Wednesday to Thursday 19:00 to 22:30, Friday to Saturday 19:00 to 23:00, Sunday 19:00 to 22:30",
+   "src": {
+    "t": "Oulla Halali Sou Tavern: own website",
+    "u": "https://oullahalali.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03392": {
+   "w": "https://www.greenhillpaphos.com/",
+   "wt": "website",
+   "by": "name",
+   "hrs": "Monday to Saturday 18:00 to 00:00, Sunday closed",
+   "src": {
+    "t": "Green Hill Cafe-Lounge Bar: own website",
+    "u": "https://www.greenhillpaphos.com/"
+   },
+   "sd": "2026-12-18"
+  },
+  "cy-03474": {
+   "w": "https://deloucafe.wordpress.com/",
+   "wt": "website",
+   "by": "phone",
+   "hrs": "Monday to Saturday 08:30 to 16:30, Sunday closed",
+   "src": {
+    "t": "Delou Cafe: own website",
+    "u": "https://deloucafe.wordpress.com/"
+   },
+   "sd": "2026-12-18"
   }
  }
 }
