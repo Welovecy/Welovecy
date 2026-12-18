@@ -20,8 +20,8 @@ await p.close();
 p = await b.newPage({ viewport: { width: 390, height: 844 } }); await p.goto(url, { waitUntil: 'commit' }); await ready(p);
 await p.waitForTimeout(9000); await p.mouse.click(195, 700); await p.waitForTimeout(500); // let the opening move finish, and one touch to stop the slow turn
 await p.evaluate(() => (window.lb.e.rig.follow = null, window.lb.e.rig.snap({ x: 640, z: 5050, dist: 1800, az: 200, tilt: 35 }))); await p.waitForTimeout(3000);
-const a = await pose(p); await p.mouse.click(195, 300); await p.waitForTimeout(3500); const c = await pose(p);
+const a = await pose(p); await p.mouse.click(195, 250); await p.waitForTimeout(3500); const c = await pose(p);
 console.log('tap far ground: before', JSON.stringify(a), 'after', JSON.stringify(c), 'goal moved', Math.round(Math.hypot(c.gx - a.gx, c.gz - a.gz)), 'm');
-await p.mouse.click(195, 520); await p.waitForTimeout(2500); const d = await pose(p);
+await p.mouse.click(195, 425); await p.waitForTimeout(2500); const d = await pose(p);
 console.log('tap near ground: goal moved', Math.round(Math.hypot(d.gx - c.gx, d.gz - c.gz)), 'm (should be 0)');
 await b.close();

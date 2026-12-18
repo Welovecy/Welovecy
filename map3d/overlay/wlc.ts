@@ -165,7 +165,7 @@ async function start() {
   stage.addEventListener('pointerup', (e) => { if (walk || Math.hypot(e.clientX - tx, e.clientY - ty) > 6) return; const mpp = en.mpp ?? 1; let best: Thing | null = null, bd = 30;
     for (const o of all) { if (o === sel || (o.t === 'food' && mpp > 0.6) || (o.t !== 'hotel' && o.t !== 'beach' && mpp > 1.6) || mpp > 4) continue; if (Math.hypot(o.x - rig.pose.x, o.z - rig.pose.z) > rig.pose.dist * 2.2) continue; const q = project(o.x, o.z, o.t === 'hotel' ? 14 : 3); if (!q) continue; const dd = Math.hypot(q[0] - e.clientX, q[1] - e.clientY); if (dd < bd) { bd = dd; best = o; } }
     // a tap on ground well away from where you are looking (the far shore, a town on the horizon) takes you there, at the height you are at
-    if (!best) { const g = ground(e.clientX, e.clientY); if (g && Math.hypot(g[0] - rig.pose.x, g[1] - rig.pose.z) > rig.pose.dist * 0.45) { orbit = 0; rig.flyTo({ x: g[0], z: g[1] }); return; } }
+    if (!best) { const g = ground(e.clientX, e.clientY); if (g && Math.hypot(g[0] - rig.pose.x, g[1] - rig.pose.z) > rig.pose.dist * 0.25) { orbit = 0; rig.flyTo({ x: g[0], z: g[1] }); return; } }
     if (best) showThing(best); else if (root.classList.contains('has-sel')) root.classList.toggle('sheet-min'); });
 
   input.addEventListener('focus', stop);
