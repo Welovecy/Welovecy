@@ -1,0 +1,11 @@
+opens on {"x":0,"z":600,"dist":6344,"gx":0,"gz":600} | northernmost hotel {"i":"cy-00371","n":"Amore","x":-4662,"z":-4775}
+with ?h= cy-00371 view goal {"x":-4676,"z":-4580,"dist":1500,"gx":-4676,"gz":-4580} metres from the hotel 196
+at the tap point: {
+  el: 'CANVAS#city.',
+  inStage: true,
+  ground: [ -161.50161998194028, 1019.2922492172348 ],
+  near: [ -80.29841229838598, 796.1882697193854 ],
+  walk: ' | '
+}
+tap far ground: before {"x":-82,"z":800,"dist":1800,"gx":-82,"gz":800} after {"x":-162,"z":1019,"dist":1800,"gx":-162,"gz":1019} goal moved 233 m
+tap near ground: goal moved 0 m (should be 0)

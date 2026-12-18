@@ -2,7 +2,7 @@
 > living-boston@0.1.0 bake
 > sh tools/bake.sh
 
-overture release 2026-11-18.0
+overture release 2026-12-16.0
 overture clipped ok
 clip extent lon 33.981..34.086 lat 34.957..35.075; frame 33.9917..34.1233 34.9585..35.0665
 16870 buildings inside the frame
@@ -17,15 +17,15 @@ dtm10f saved: (1200, 1400) min/max m: -2.3 173.4
 [   0.2] bridges 30 0
 [   0.3] overture buildings 16870 osm buildings 3916 areas 1
 [   0.4] 0 / 352 {}
-[   6.3] done {'bv': 240488, 'mv': 209589, 'trees': 38863, 'lamps': 1488, 'gbase': 278074, 'gover': 506193, 'fover': 28061, 'lv': 35013} {'g': 80, 'f': 10, 'b': 77, 'm': 77, 'l': 10, 't': 73}
+[   6.4] done {'bv': 240526, 'mv': 209601, 'trees': 38863, 'lamps': 1488, 'gbase': 278074, 'gover': 506193, 'fover': 28061, 'lv': 35037} {'g': 80, 'f': 10, 'b': 77, 'm': 77, 'l': 10, 't': 73}
 560 480 0.6216183035714286
 shapes baked: 0 rail routes, 0 bus routes
 converted 327 of 327
-city version b46498fe0c
+city version 11634084fe
 protaras baked into /home/runner/work/Welovecy/Welovecy/lb/web/public/city
 
-real	0m20.078s
-user	0m48.838s
-sys	0m2.117s
+real	0m18.822s
+user	0m49.411s
+sys	0m2.299s
 4.5M	web/public/city
 335

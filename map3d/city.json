@@ -1,10 +1,10 @@
 {
   "v": 1,
   "id": "protaras",
-  "name": "Protaras Riviera",
-  "title": "Protaras Riviera in 3D",
-  "region": "Protaras Riviera, Cyprus",
-  "description": "Find your hotel on the Protaras Riviera and see what is around it: the beach, the bus stop, the pharmacy. A first release by We Love Cyprus.",
+  "name": "Protaras",
+  "title": "Living Protaras",
+  "region": "Protaras",
+  "description": "A miniature Protaras that runs on the real city's data.",
   "tz": "Asia/Nicosia",
   "center": {
     "lat": 35.0125,
@@ -43,17 +43,17 @@
   "view": {
     "open": {
       "x": 0,
-      "z": 150,
-      "dist": 2600,
-      "az": 215,
-      "tilt": 52
+      "z": 600,
+      "dist": 5200,
+      "az": 20,
+      "tilt": 30
     },
     "openPhone": {
       "x": 0,
-      "z": 150,
-      "dist": 3000,
-      "az": 215,
-      "tilt": 54
+      "z": 600,
+      "dist": 6800,
+      "az": 20,
+      "tilt": 32
     }
   },
   "places": [
@@ -79,12 +79,8 @@
     ]
   ],
   "text": {
-    "standing": "A guide to where you are staying. Walking times and building heights are estimates. Not for navigation."
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
   },
   "units": "metric",
-  "seasons": "evergreen",
-  "by": {
-    "name": "We Love Cyprus",
-    "url": "https://www.welovecy.com"
-  }
+  "seasons": "evergreen"
 }

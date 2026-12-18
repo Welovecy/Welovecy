@@ -1,4 +1,4 @@
 total 1024
-drwxr-xr-x 2 runner runner    4096 Dec 16 16:09 .
-drwxr-xr-x 3 runner runner    4096 Dec 16 16:09 ..
--rw-r--r-- 1 runner runner 1037111 Dec 16 16:09 region.osm.pbf
+drwxr-xr-x 2 runner runner    4096 Dec 18 19:41 .
+drwxr-xr-x 3 runner runner    4096 Dec 18 19:41 ..
+-rw-r--r-- 1 runner runner 1037111 Dec 18 19:41 region.osm.pbf
