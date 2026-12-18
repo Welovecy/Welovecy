@@ -12,7 +12,7 @@ type Route = { r: number[]; st: number };
 type Near = Record<string, [string, number, number, Route?] | null>;
 type Thing = { i: string; n: string; x: number; z: number; t: string; k: string };
 type Hotel = Thing & { tw: string; near: Near; fp: number[] | null };
-const SITE = 'https://www.welovecy.com', TAG = '?utm_source=3d&utm_medium=map&utm_campaign=protaras-3d';
+const SITE = 'https://www.welovecy.com', TAG = '?utm_source=3d&utm_medium=map&utm_campaign=paphos-3d';
 const COL: Record<string, string> = { hotel: '#0A64A6', beach: '#0C7F86', stop: '#E8850C', pharmacy: '#1E7A46', market: '#6B5BD2', food: '#C2452D' };
 const WORD: Record<string, string> = { beach: 'Nearest beach', stop: 'Nearest bus stop', pharmacy: 'Nearest pharmacy', market: 'Nearest supermarket' };
 const KIND: Record<string, string> = { beach: 'Beach', stop: 'Bus stop', pharmacy: 'Pharmacy', market: 'Supermarket' };
@@ -27,7 +27,7 @@ async function start() {
   const en = lb.e, rig = en.rig, H = (x: number, z: number) => Math.max(0, en.city.height(x, z));
   const d = await (await fetch('/city/wlc.json')).json();
   // the name on the door is Protaras Riviera, so only hotels in its own places are offered (Ayia Napa is another municipality and gets its own release)
-  const hotels: Hotel[] = d.hotels.filter((h: any[]) => h[5] === 'Protaras' || h[5] === 'Paralimni').map((h: any[]) => ({ i: h[0], n: h[1], x: h[2], z: h[3], k: h[4], tw: h[5], near: h[6], fp: h[7] ?? null, t: 'hotel' }));
+  const hotels: Hotel[] = d.hotels.filter((h: any[]) => !!h[5]).map((h: any[]) => ({ i: h[0], n: h[1], x: h[2], z: h[3], k: h[4], tw: h[5], near: h[6], fp: h[7] ?? null, t: 'hotel' }));
   const things = new Map<string, Thing>(); for (const h of hotels) things.set(h.i, h);
   for (const t of ['beach', 'stop', 'pharmacy', 'market']) for (const s of d[t]) things.set(s[0], { i: s[0], n: s[1], x: s[2], z: s[3], t, k: KIND[t] });
   for (const s of d.food ?? []) things.set(s[0], { i: s[0], n: s[1], x: s[2], z: s[3], t: 'food', k: s[4] });
@@ -54,7 +54,7 @@ async function start() {
   const input = el('input') as HTMLInputElement; input.type = 'search'; input.placeholder = 'Find your hotel'; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Find your hotel, a beach or a place to eat');
   const clear = el('button', 'wl-x', '×') as HTMLButtonElement; clear.type = 'button'; clear.setAttribute('aria-label', 'Clear'); clear.hidden = true;
   const sug = el('ul', 'wl-sug'); sug.hidden = true; bar.append(input, clear); top.append(bar, sug);
-  const title = el('div', 'wl-title'); title.append(el('h1', '', 'Protaras Riviera'), el('p', '', 'Find your hotel. See what is around it.'), el('small', '', 'First release. We are still improving it, and more regions are coming.'));
+  const title = el('div', 'wl-title'); title.append(el('h1', '', 'Paphos'), el('p', '', 'Find your hotel. See what is around it.'), el('small', '', 'First release. We are still improving it, and more regions are coming.'));
   const sheet = el('div', 'wl-sheet'), pins = el('div');
   const cred = el('div', 'wl-cred'); cred.innerHTML = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Overture<br>Built on <a href="https://github.com/RealMithrandir/living-boston" target="_blank" rel="noopener">Living Boston</a>';
   const nav = el('div', 'wl-nav'); nav.hidden = true; const navT = el('b'), navS = el('span'), navBar = el('i'), navX = el('button', '', 'Stop') as HTMLButtonElement; navX.type = 'button'; const navP = el('div', 'wl-prog'); navP.append(navBar); const navL = el('div'); navL.append(navT, navS); nav.append(navL, navX, navP);
