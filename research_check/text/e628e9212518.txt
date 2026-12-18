@@ -1,0 +1,8 @@
+smoothiefactory.com.cy
+Performing security verification
+
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+
+Ray ID: a6bf4298d9a32c5f
+Performance and Security by Cloudflare
+Privacy

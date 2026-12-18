@@ -1,0 +1,8 @@
+pepperonipizza.com.cy
+Performing security verification
+
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+
+Ray ID: a6bf495a4b13a497
+Performance and Security by Cloudflare
+Privacy
