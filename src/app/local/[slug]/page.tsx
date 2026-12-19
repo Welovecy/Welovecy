@@ -5,6 +5,7 @@ import { AppHead } from "@/components/Bits";
 import { ogMeta } from "@/lib/og";
 import { ShareButton } from "@/components/ShareButton";
 import { directionsTo } from "@/lib/geo";
+import { gettingHere } from "@/lib/gettingHere";
 import { LOCAL, addedText, getLocal, hostOf, localHref, photosOf, telHref, whatOf } from "@/lib/local";
 
 export const dynamicParams = false;
@@ -27,6 +28,7 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
   if (!b) notFound();
   const what = whatOf(b);
   const photos = photosOf(b), pt = b.partner;
+  const way = b.ll ? gettingHere(b.ll) : null;
   const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", name: b.n, description: b.about, telephone: b.phone || undefined, url: b.web || undefined, areaServed: b.area, address: { "@type": "PostalAddress", addressLocality: b.area, addressCountry: "CY" }, image: photos.map((p) => `https://www.welovecy.com${p.f}`) };
   return (
     <>
@@ -79,16 +81,28 @@ export default async function LocalBusiness({ params }: { params: Promise<{ slug
             ))}
           </section>
         ) : null}
+        {way && b.ll ? (
+          <section className="ios-sec" aria-labelledby="lb-way">
+            <h2 id="lb-way" className="ios-h">Getting here</h2>
+            <dl className="ios-group lb-facts">
+              {b.addr ? <div><dt>Address</dt><dd>{b.addr}</dd></div> : null}
+              {b.find ? <div><dt>What to look for</dt><dd>{b.find}</dd></div> : null}
+              {way.stop ? <div><dt>Nearest bus stop</dt><dd><Link prefetch={false} href={`/buses/stop/${way.stop.id}`}>{way.stop.n}</Link>, about {way.stop.mins} min on foot (estimate)</dd></div> : null}
+              {way.drives.map((x) => <div key={x.from}><dt>From {x.from}</dt><dd>About {x.mins} min by car (estimate)</dd></div>)}
+            </dl>
+            <p className="lb-way-btn"><a className="btn btn-primary" href={directionsTo(b.ll)} target="_blank" rel="noopener noreferrer" data-ev="Map">Open directions</a></p>
+          </section>
+        ) : null}
         <section className="ios-sec" aria-labelledby="lb-facts">
           <h2 id="lb-facts" className="ios-h">Good to know</h2>
           <dl className="ios-group lb-facts">
             <div><dt>What they do</dt><dd>{what}</dd></div>
             <div><dt>Where</dt><dd>{b.area}</dd></div>
-            {b.hours ? <div><dt>{b.src ? "Hours, as on their website" : "Hours, as they gave them"}</dt><dd>{b.hours}. Call to check before you go.</dd></div> : null}
+            {b.hours ? <div><dt>{b.hoursFrom ? `Hours, as listed on ${b.hoursFrom}` : b.src ? "Hours, as on their website" : "Hours, as they gave them"}</dt><dd>{b.hours}. Call to check before you go.</dd></div> : null}
             {b.reviews ? <div><dt>Reviews</dt><dd><a href={b.reviews} target="_blank" rel="noopener noreferrer">See their reviews page ↗</a></dd></div> : null}
           </dl>
         </section>
-        <p className="ios-foot">{pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : b.src ? `Details from the business's own website, read on ${addedText(b.src.on)}.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
+        <p className="ios-foot">{pt && b.src ? `${b.n} is an advertising partner of We Love Cyprus. We wrote this page from their own website, read on ${addedText(b.src.on)}, and the photos are theirs.` : pt ? `${b.n} is an advertising partner of We Love Cyprus. The words and photos on this page are theirs.` : b.src ? `Details from the business's own website, read on ${addedText(b.src.on)}.` : `Details supplied by the owner and added on ${addedText(b.added)}.`} We Love Cyprus has not visited or tested this business.</p>
         <p className="lb-own"><Link prefetch={false} href="/list-your-business">Run this business? Update your page ›</Link></p>
         <p className="lb-own"><Link prefetch={false} href="/local">All local businesses ›</Link></p>
       </div>

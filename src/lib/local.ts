@@ -16,9 +16,13 @@ export interface LocalBiz {
   area: string; d?: string;
   /** where it is, when the business or Dami has given us its own map pin: a Directions button, nothing else (no "what's around") */
   ll?: [number, number];
+  /** street address as the business gives it, and one line on what to look for when you arrive (only from their own page or from us after a visit) */
+  addr?: string; find?: string;
   phone: string; web: string; reviews: string;
   /** as the owner wrote them: shown as text, never read as open or closed */
   hours: string;
+  /** where the hours were read, when it was not the owner or their own website ("Google Maps, 19 December"): the row then says so */
+  hoursFrom?: string;
   about: string;
   photos: { f: string; wh: number[] }[];
   added: string;
