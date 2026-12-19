@@ -1,8 +1,5 @@
-https://kids.cy/en/hubs/leisure?per_page=all
-https://kids.cy/en/hubs/leisure?per=all
-https://kids.cy/en/hubs/leisure?limit=all
-https://kids.cy/en/hubs/leisure?size=100
-https://kids.cy/en/hubs/leisure?page=2
-https://kids.cy/en/hubs/leisure?page_size=all
-https://kids.cy/en/hubs/leisure?show=all
-https://kids.cy/en/hubs/leisure?pp=all
+https://kids.cy/en/hubs/leisure?per=all&page=1
+https://kids.cy/en/hubs/leisure?per=all&page=2
+https://kids.cy/en/hubs/leisure?per=all&page=3
+https://kids.cy/en/hubs/leisure?per=all&page=4
+https://kids.cy/en/hubs/leisure?per=all&page=5
