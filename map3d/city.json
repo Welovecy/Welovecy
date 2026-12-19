@@ -1,57 +1,57 @@
 {
   "v": 1,
-  "id": "paphos",
-  "name": "Paphos",
-  "title": "Paphos in 3D",
-  "region": "Paphos, Cyprus",
-  "description": "Find your hotel in Paphos, from the harbour to Coral Bay, and see what is around it: the beach, the bus stop, the pharmacy. Research build by We Love Cyprus.",
+  "id": "ayianapa",
+  "name": "Ayia Napa",
+  "title": "Ayia Napa in 3D",
+  "region": "Ayia Napa, Cyprus",
+  "description": "Find your hotel in Ayia Napa, from Ayia Thekla and Makronissos to Nissi Beach, the harbour and the road to Cape Greco, and see what is around it: the beach, the bus stop, the pharmacy. A first release by We Love Cyprus.",
   "tz": "Asia/Nicosia",
   "center": {
-    "lat": 34.8,
-    "lon": 32.4
+    "lat": 34.99,
+    "lon": 33.99
   },
   "bounds": {
-    "south": 34.7281,
-    "west": 32.3125,
-    "north": 34.8719,
-    "east": 32.4875
+    "south": 34.9271,
+    "west": 33.9132,
+    "north": 35.0529,
+    "east": 34.0668
   },
   "air": {
-    "lat": 34.72,
-    "lon": 32.49,
+    "lat": 34.88,
+    "lon": 33.62,
     "nm": 40
   },
   "airport": {
-    "icao": "LCPH",
-    "iata": "PFO",
-    "name": "Paphos",
-    "lat": 34.718,
-    "lon": 32.4857,
-    "groundM": 12,
+    "icao": "LCLK",
+    "iata": "LCA",
+    "name": "Larnaca",
+    "lat": 34.8751,
+    "lon": 33.6249,
+    "groundM": 2,
     "geoidM": 0,
     "runways": [
       [
-        "11",
-        34.7223014831543,
-        32.471900939941406,
-        "29",
-        34.71379852294922,
-        32.49959945678711
+        "04",
+        34.864185,
+        33.612255,
+        "22",
+        34.883202,
+        33.635498
       ]
     ]
   },
   "view": {
     "open": {
-      "x": 640,
-      "z": 5050,
-      "dist": 2600,
+      "x": 977,
+      "z": 799,
+      "dist": 2400,
       "az": 200,
       "tilt": 34
     },
     "openPhone": {
-      "x": 640,
-      "z": 5050,
-      "dist": 3200,
+      "x": 977,
+      "z": 799,
+      "dist": 3000,
       "az": 200,
       "tilt": 36
     }
@@ -72,7 +72,7 @@
       {
         "x": 0,
         "z": 0,
-        "dist": 17600,
+        "dist": 13200,
         "az": 0,
         "tilt": 50
       }

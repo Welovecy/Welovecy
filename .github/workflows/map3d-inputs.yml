@@ -3,7 +3,7 @@ name: 3D map bake inputs (open data only)
 # repeated without the network. Open data only: nothing from the Department of Lands and Surveys passes through here.
 on:
   push:
-    branches: ["map3d", "map3d-paphos"]
+    branches: ["map3d", "map3d-paphos", "map3d-ayianapa"]
     paths: ["map3d/inputs_run.txt"]
 permissions:
   contents: write
@@ -30,6 +30,14 @@ jobs:
           v/bin/python tools/bake/fetch_overture.py .geo/$C/overture 2>&1 | tee ../map3d/inputs/log.txt
           v/bin/python tools/bake/fill_dtm.py .geo/$C/ras 2>&1 | tee -a ../map3d/inputs/log.txt
           cp .geo/$C/overture/*.parquet .geo/$C/ras/dtm10f.npy ../map3d/inputs/
+          if [ ! -s ../map3d/inputs/region.osm.pbf ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+            for u in https://download.geofabrik.de/europe/cyprus-latest.osm.pbf https://download.openstreetmap.fr/extracts/europe/cyprus-latest.osm.pbf; do
+              curl -4 -fSL --retry 2 --connect-timeout 20 -A "welovecy-map-research (hello@welovecy.com)" -o cy.osm.pbf "$u" && break || rm -f cy.osm.pbf
+            done
+            BB=$(node -e "const b=JSON.parse(require('fs').readFileSync('../map3d/city.json')).bounds;console.log([b.west-0.02,b.south-0.02,b.east+0.02,b.north+0.02].map(v=>v.toFixed(4)).join(','))")
+            osmium extract -b "$BB" cy.osm.pbf -o ../map3d/inputs/region.osm.pbf --overwrite
+          fi
           ls -la ../map3d/inputs | tee -a ../map3d/inputs/log.txt
       - name: Save
         run: |

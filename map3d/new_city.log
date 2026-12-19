@@ -1,9 +1,0 @@
-
-> living-boston@0.1.0 new-city
-> node tools/new-city.mjs paphos Paphos 34.8000 32.4000 8
-
-cities/paphos/ written: 34.7281..34.8719 N, 32.3125..32.4875 E, time zone Asia/Nicosia
- - airport: Paphos International Airport (LCPH), 12 km away, 1 runways. "geoidM" is 0: look up the geoid height there for exact aircraft heights.
- - map: the OpenStreetMap extract for Cyprus, from Geofabrik. Check it in bake.json.
- - the airport is outside the bounds: widen them if you want it drawn.
-next: CITY=paphos npm run bake, then CITY=paphos npm run dev. The guide is docs/NEW_CITY.md.

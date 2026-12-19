@@ -12,7 +12,7 @@ type Route = { r: number[]; st: number };
 type Near = Record<string, [string, number, number, Route?] | null>;
 type Thing = { i: string; n: string; x: number; z: number; t: string; k: string };
 type Hotel = Thing & { tw: string; near: Near; fp: number[] | null };
-const SITE = 'https://www.welovecy.com', TAG = '?utm_source=3d&utm_medium=map&utm_campaign=paphos-3d';
+const SITE = 'https://www.welovecy.com', TAG = '?utm_source=3d&utm_medium=map&utm_campaign=ayianapa-3d';
 const COL: Record<string, string> = { hotel: '#0A64A6', beach: '#0C7F86', stop: '#E8850C', pharmacy: '#1E7A46', market: '#6B5BD2', food: '#C2452D' };
 const WORD: Record<string, string> = { beach: 'Nearest beach', stop: 'Nearest bus stop', pharmacy: 'Nearest pharmacy', market: 'Nearest supermarket' };
 const KIND: Record<string, string> = { beach: 'Beach', stop: 'Bus stop', pharmacy: 'Pharmacy', market: 'Supermarket' };
@@ -54,9 +54,9 @@ async function start() {
   const input = el('input') as HTMLInputElement; input.type = 'search'; input.placeholder = 'Find your hotel'; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Find your hotel, a beach or a place to eat');
   const clear = el('button', 'wl-x', '×') as HTMLButtonElement; clear.type = 'button'; clear.setAttribute('aria-label', 'Clear'); clear.hidden = true;
   const sug = el('ul', 'wl-sug'); sug.hidden = true; bar.append(input, clear); top.append(bar, sug);
-  const title = el('div', 'wl-title'); title.append(el('h1', '', 'Paphos'), el('p', '', 'Find your hotel. See what is around it.'), el('small', '', 'First release. We are still improving it, and more regions are coming.'));
+  const title = el('div', 'wl-title'); title.append(el('h1', '', 'Ayia Napa'), el('p', '', 'Find your hotel. See what is around it.'), el('small', '', 'First release. We are still improving it, and more regions are coming.'));
   // the scene is long: two ways in for a visitor who has not named a hotel
-  { const ends = el('div', 'wl-ends'); for (const [label, x, z] of [['Paphos harbour', 640, 5050], ['Coral Bay', -2925, -6100]] as [string, number, number][]) { const bt = el('button', '', label) as HTMLButtonElement; bt.type = 'button'; bt.onclick = () => { stop(); orbit = 0; rig.flyTo({ x, z, dist: 1500, tilt: 40 }); }; ends.append(bt); } title.append(ends); }
+  { const ends = el('div', 'wl-ends'); for (const [label, x, z] of [['Harbour', 977, 799], ['Nissi Beach', -1844, 266]] as [string, number, number][]) { const bt = el('button', '', label) as HTMLButtonElement; bt.type = 'button'; bt.onclick = () => { stop(); orbit = 0; rig.flyTo({ x, z, dist: 1500, tilt: 40 }); }; ends.append(bt); } title.append(ends); }
   const sheet = el('div', 'wl-sheet'), pins = el('div');
   const cred = el('div', 'wl-cred'); cred.innerHTML = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Overture<br>Buildings: Department of Lands and Surveys<br>Built on <a href="https://github.com/RealMithrandir/living-boston" target="_blank" rel="noopener">Living Boston</a>';
   const nav = el('div', 'wl-nav'); nav.hidden = true; const navT = el('b'), navS = el('span'), navBar = el('i'), navX = el('button', '', 'Stop') as HTMLButtonElement; navX.type = 'button'; const navP = el('div', 'wl-prog'); navP.append(navBar); const navL = el('div'); navL.append(navT, navS); nav.append(navL, navX, navP);
