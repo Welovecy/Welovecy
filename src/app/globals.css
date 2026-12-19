@@ -2610,6 +2610,8 @@ html[data-mode="plan"] .hask-mode .mm-plan,html[data-mode="here"] .hask-mode .mm
 .lb-btns .btn{flex:1 1 260px;justify-content:center;text-align:center;white-space:nowrap}
 .lb-about{margin:0;padding:0 16px;font-size:17px;line-height:1.55}
 .lb-facts{margin:0}
+.lb-way-btn{margin:12px 0 0}
+.lb-way-btn .btn{width:100%;justify-content:center}
 .lb-facts > div{padding:12px 16px;display:grid;gap:2px}
 .lb-facts > div + div{border-top:1px solid var(--line)}
 .lb-facts dt{font-size:13px;color:var(--muted)}

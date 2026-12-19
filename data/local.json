@@ -172,6 +172,95 @@
    "photos": [],
    "added": "2026-12-18",
    "sid": "b3c2b4e7-5fbf-4dd2-990c-27878514b822"
+  },
+  {
+   "slug": "choco-king",
+   "n": "Choco King Experience",
+   "kind": "Shop or maker",
+   "what": "Chocolate maker, patisserie and café",
+   "area": "Paralimni",
+   "d": "protaras",
+   "ll": [
+    35.049339,
+    33.977835
+   ],
+   "addr": "Georgiou Gourounia 152, Shop 02, Paralimni 5284",
+   "phone": "+357 23 820950",
+   "web": "https://www.chocokingcy.com/",
+   "reviews": "",
+   "hours": "Monday to Thursday and Saturday 07:00 to 20:00, Sunday 09:00 to 20:00, closed on Christmas Day",
+   "hoursFrom": "Google Maps, 19 December 2026",
+   "about": "Cyprus has its own chocolate maker, and this is its front door. Choco King has made chocolate from the cocoa bean up since 1989. Its shop in Paralimni puts all of it in one room: a chocolaterie, a patisserie and a café.",
+   "photos": [
+    {
+     "f": "/img/local/choco-king/1.jpg",
+     "wh": [
+      800,
+      544
+     ]
+    },
+    {
+     "f": "/img/local/choco-king/2.jpg",
+     "wh": [
+      800,
+      941
+     ]
+    },
+    {
+     "f": "/img/local/choco-king/3.jpg",
+     "wh": [
+      640,
+      800
+     ]
+    }
+   ],
+   "added": "2026-12-19",
+   "sid": "",
+   "src": {
+    "t": "Choco King",
+    "u": "https://www.chocokingcy.com/",
+    "on": "2026-12-19"
+   },
+   "partner": {
+    "since": "2026-12-19",
+    "story": [
+     "Most chocolate brands buy ready-made chocolate and reshape it. Choco King starts at stage zero. Cocoa beans and cocoa butter come from chosen farms in Ghana and the Ivory Coast, and each batch spends three whole days in the refiner before it is chocolate. They call themselves Cyprus' Original Chocolate Makers: the only Cypriot brand, they say, that makes craft chocolate from bean to bar.",
+     "Three house recipes sit behind everything on the counter. A dark chocolate at 70% cocoa, a milk at 40% and a white at 35%.",
+     "The founder, Stavros Soteriou, studied food technology in Helsinki and worked for chocolate houses in Sweden, Finland and Belgium. In 1989 he came home to start an original Cypriot brand. The team still works in small batches, by hand.",
+     "The chocolate is made at their central laboratory in Deryneia. The shop on Georgiou Gourounia in Paralimni is where you taste it."
+    ],
+    "offers": [
+     {
+      "t": "Bonbons",
+      "d": "Their premium line: filled chocolates made by hand, in small batches"
+     },
+     {
+      "t": "Chocolate bars",
+      "d": "Made with their own dark, milk and white chocolate"
+     },
+     {
+      "t": "Spreads and hot chocolate bombs",
+      "d": "Made with Choco King's own craft chocolate"
+     },
+     {
+      "t": "Patisserie and café",
+      "d": "Chocolate desserts and cakes, with coffee, at the Paralimni shop"
+     },
+     {
+      "t": "Weddings and christenings",
+      "d": "Chocolate gifts made for the day"
+     },
+     {
+      "t": "Corporate and branded gifts",
+      "d": "Customised gift boxes, and chocolates with your own branding"
+     },
+     {
+      "t": "Delivered across Cyprus",
+      "d": "Order online for door to door delivery by courier on weekdays",
+      "href": "https://www.chocokingcy.com/"
+     }
+    ]
+   }
   }
  ]
 }
