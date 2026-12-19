@@ -1,315 +1,423 @@
 {
- "https://www.visitcyprus.com/wp-content/uploads/2015/12/Cyprus_Venice_Cultural_Routes_2011_EN.pdf": {
-  "url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/Cyprus_Venice_Cultural_Routes_2011_EN.pdf",
-  "file": "text/756e36b48d75.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "756e36b48d75-009.jpg",
-   "756e36b48d75-010.jpg",
-   "756e36b48d75-011.jpg",
-   "756e36b48d75-012.jpg",
-   "756e36b48d75-013.jpg",
-   "756e36b48d75-014.jpg",
-   "756e36b48d75-015.jpg",
-   "756e36b48d75-016.jpg",
-   "756e36b48d75-017.jpg",
-   "756e36b48d75-018.jpg",
-   "756e36b48d75-019.jpg",
-   "756e36b48d75-020.jpg",
-   "756e36b48d75-021.jpg",
-   "756e36b48d75-022.jpg",
-   "756e36b48d75-023.jpg",
-   "756e36b48d75-024.jpg"
-  ],
-  "chars": 1641267
+ "render:https://kids.cy/en/hubs/leisure?term=dlya_postarshe": {
+  "url": "https://kids.cy/en/hubs/leisure?term=dlya_postarshe",
+  "file": "text/7a1e3a8ae9cc.txt",
+  "rendered": true,
+  "status": 500,
+  "final": "https://kids.cy/en/hubs/leisure?term=dlya_postarshe",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "chars": 141
  },
- "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf": {
-  "url": "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
-  "file": "text/1e646f4b28f2.txt",
-  "status": 200,
-  "type": "application/pdf",
-  "pages": [
-   "1e646f4b28f2-009.jpg",
-   "1e646f4b28f2-010.jpg",
-   "1e646f4b28f2-011.jpg",
-   "1e646f4b28f2-012.jpg",
-   "1e646f4b28f2-013.jpg",
-   "1e646f4b28f2-014.jpg",
-   "1e646f4b28f2-015.jpg",
-   "1e646f4b28f2-016.jpg",
-   "1e646f4b28f2-017.jpg",
-   "1e646f4b28f2-018.jpg",
-   "1e646f4b28f2-019.jpg",
-   "1e646f4b28f2-020.jpg",
-   "1e646f4b28f2-021.jpg",
-   "1e646f4b28f2-022.jpg",
-   "1e646f4b28f2-023.jpg",
-   "1e646f4b28f2-024.jpg"
-  ],
-  "chars": 239114
- },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/",
-  "file": "text/acd388a570ea.txt",
+ "render:https://kids.cy/en/hubs/leisure": {
+  "url": "https://kids.cy/en/hubs/leisure",
+  "file": "text/b5038a212148.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/tombs-of-the-kings/",
+  "final": "https://kids.cy/en/hubs/leisure",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/28b8f12309e9ac4afaade20e5d04ffc2.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
+   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
+   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
+   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/"
   ],
-  "chars": 3399
+  "chars": 2451
  },
- "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/",
-  "file": "text/3ee99812e8d5.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=zhivotnye": {
+  "url": "https://kids.cy/en/hubs/leisure?term=zhivotnye",
+  "file": "text/a3f0b34f633f.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/halloumi-cheese/",
+  "final": "https://kids.cy/en/hubs/leisure?term=zhivotnye",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/144aba6c568fde2fce1a77afef2ebf5c.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35799306140",
+   "tel:+35726967967",
+   "tel:+35799429324",
+   "tel:+35725586333",
+   "tel:+35799667388",
+   "tel:+35724991243",
+   "tel:+35725622305",
+   "tel:+35799533032",
+   "tel:+35796373013",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/profile.php?id=100063056447982",
+   "https://www.instagram.com/apesiahills_farm/",
+   "https://www.facebook.com/people/Argonaftis-Donkey-Farm-Kelokedara/100066499252455/",
+   "https://www.instagram.com/argonaftisdonkeyfarm/",
+   "https://www.facebook.com/people/Farm-House-Aradippou/100083233657311/"
   ],
-  "chars": 3348
+  "chars": 3173
  },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/",
-  "file": "text/c6eb7287ba33.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=na_ulitse": {
+  "url": "https://kids.cy/en/hubs/leisure?term=na_ulitse",
+  "file": "text/e4464942526f.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/",
+  "final": "https://kids.cy/en/hubs/leisure?term=na_ulitse",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/4047dc2f08c422a43c6430815243ead6.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://facebook.com/larnakamunicipality",
+   "https://facebook.com/AyiaNapaMunicipality/"
   ],
-  "chars": 4183
+  "chars": 3242
  },
- "render:https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
-  "file": "text/d2c854f6689b.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=plyazhi_more": {
+  "url": "https://kids.cy/en/hubs/leisure?term=plyazhi_more",
+  "file": "text/90db438e82b0.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
+  "final": "https://kids.cy/en/hubs/leisure?term=plyazhi_more",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/ca9456ad89fef6c66a71b99b32dfe05e.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/"
   ],
-  "chars": 2583
+  "chars": 2981
  },
- "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/",
-  "file": "text/77ef68529d4c.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=razvlecheniya": {
+  "url": "https://kids.cy/en/hubs/leisure?term=razvlecheniya",
+  "file": "text/1cf493135311.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/loukoumades-honey-donuts/",
+  "final": "https://kids.cy/en/hubs/leisure?term=razvlecheniya",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/23f6a067599ae98276b159b7685c0abf.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35770006767",
+   "tel:+35796155155",
+   "tel:+35799981709",
+   "tel:+35799449482",
+   "tel:70001199",
+   "tel:+35799559948",
+   "tel:+35725722378",
+   "tel:+35799114091",
+   "tel:+35725932073",
+   "tel:+35723723111",
+   "tel:+35799232440",
+   "tel:+35795163984",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/people/Alias-Park/100081312185905/",
+   "https://www.facebook.com/profile.php?id=348011615970867",
+   "https://www.instagram.com/boobaboom_park/",
+   "https://www.facebook.com/100083150861583",
+   "https://www.instagram.com/booba_cyprus/"
   ],
-  "chars": 2136
+  "chars": 3281
  },
- "render:https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
-  "file": "text/34423a0e722f.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=muzei": {
+  "url": "https://kids.cy/en/hubs/leisure?term=muzei",
+  "file": "text/dd2e2c75f8c5.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
+  "final": "https://kids.cy/en/hubs/leisure?term=muzei",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/f8a458e18503c86603dc02339a944feb.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/org-profiles/paradox-museum/logo-dark-480.webp",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35725051758",
+   "tel:+35726332332",
+   "tel:+35723722720",
+   "tel:+35726955801",
+   "tel:+35722462943",
+   "tel:+35722128157",
+   "tel:+35799892677",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.instagram.com/bee.and.embroidery.museum/",
+   "https://www.facebook.com/KatoDrysBeeEmbroideryMuseum/"
   ],
-  "chars": 4516
+  "chars": 3285
  },
- "render:https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/",
-  "file": "text/470f8ea6d31a.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=akvaparki": {
+  "url": "https://kids.cy/en/hubs/leisure?term=akvaparki",
+  "file": "text/e9b994085460.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks/cyprus-coffee/",
+  "final": "https://kids.cy/en/hubs/leisure?term=akvaparki",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/92c3523de61d06eebdc515f2babb64b9.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35723832633",
+   "tel:+35726913638",
+   "tel:+35725714235",
+   "tel:+35723724444",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/AnastasiaAquamania/"
   ],
-  "chars": 2666
+  "chars": 2237
  },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/",
-  "file": "text/f9048ed3f73d.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=priroda": {
+  "url": "https://kids.cy/en/hubs/leisure?term=priroda",
+  "file": "text/a940c2f6e004.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/birthplace-of-aphrodite-petra-tou-romiou/",
+  "final": "https://kids.cy/en/hubs/leisure?term=priroda",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/e303e2027514497aaa0603a129a3eb42.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35723721284",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/"
   ],
-  "chars": 2982
+  "chars": 3305
  },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/",
-  "file": "text/08e2de16ab16.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=priklyucheniya": {
+  "url": "https://kids.cy/en/hubs/leisure?term=priklyucheniya",
+  "file": "text/f2bb08ae047b.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/",
+  "final": "https://kids.cy/en/hubs/leisure?term=priklyucheniya",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/ae265ec8d02add74bcb0f72e47ec001b.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35797772177",
+   "tel:+35799621096",
+   "tel:+35796661737",
+   "tel:+35797754144",
+   "tel:25088888",
+   "tel:+35777770417",
+   "tel:+35799673768",
+   "tel:+35726991177",
+   "tel:+35799236222",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/p/Horse-Leisure-Club-HLC-100057547355719/",
+   "https://www.facebook.com/pages/Island-Cove-Adventure-Mini-Golf/1056847907804154",
+   "https://www.facebook.com/people/Lapatsa-Riding-School/61556377255718/",
+   "https://instagram.com/lapatsaridingschool"
   ],
-  "chars": 4016
+  "chars": 3160
  },
- "render:https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/": {
-  "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
-  "file": "text/b9ba7d06f6eb.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=kino_shou": {
+  "url": "https://kids.cy/en/hubs/leisure?term=kino_shou",
+  "file": "text/a33be6f67233.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
+  "final": "https://kids.cy/en/hubs/leisure?term=kino_shou",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/7539a1b30386b8951ffea14c91e802dc.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35724819022",
+   "tel:+35725377277",
+   "tel:+35722276660",
+   "tel:+35725871410",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/"
   ],
-  "chars": 3348
+  "chars": 3137
  },
- "render:https://www.visitcyprus.com/useful-info/time-working-hours-holidays/": {
-  "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/",
-  "file": "text/0d37717e4f2e.txt",
+ "render:https://kids.cy/en/hubs/leisure?term=poest": {
+  "url": "https://kids.cy/en/hubs/leisure?term=poest",
+  "file": "text/8d154fec3248.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/",
+  "final": "https://kids.cy/en/hubs/leisure?term=poest",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35799838444",
+   "tel:+35725633634",
+   "tel:22380543",
+   "tel:+35799071351",
+   "tel:+35725253171",
+   "tel:+35796161672",
+   "tel:+35799470644",
+   "tel:+35723725410",
+   "tel:+35799801900",
+   "tel:+35725312942",
+   "tel:+35723724140",
+   "tel:+35724724200",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/pages/Tavern-Agios-Epifanios-Anarita/1430841500507421",
+   "https://www.facebook.com/artbubblecafe/",
+   "https://www.instagram.com/baloo.limassol/",
+   "https://www.facebook.com/people/Dasoudi-Restaurant/100043535682902/",
+   "https://www.facebook.com/people/Dione-Restaurant/100054667050446/"
   ],
-  "chars": 5677
+  "chars": 3133
  },
- "render:https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/": {
-  "url": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/",
-  "file": "text/093292cc0b84.txt",
+ "render:https://kids.cy/en/categories/facilities": {
+  "url": "https://kids.cy/en/categories/facilities",
+  "file": "text/c36ea1637c83.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://www.visitcyprus.com/places-to-go/villages/lefkara-village-3/",
+  "final": "https://kids.cy/en/categories/facilities",
   "imgs": [
-   "https://cdn-cookieyes.com/assets/images/revisit.svg",
-   "https://cdn-cookieyes.com/assets/images/close.svg",
-   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
-   "https://www.visitcyprus.com/wp-content/uploads/2024/04/visitcyprus-logo.png",
-   "https://www.visitcyprus.com/wp-content/uploads/2015/11/d043ec6f29e114ac52b8083afc5702cc.jpg"
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/photos/razvivayushchie/thousand-days-project-2026-10-06-480.webp",
+   "https://kids.cy/_v/photos/facilities/padel-k-academy-2026-10-05-480.webp",
+   "https://kids.cy/_v/photos/razvlecheniya/07-ice-rink-480.webp",
+   "https://kids.cy/_v/photos/facilities/nicosia-gymnastic-center-2026-09-23-480.webp"
   ],
   "links": [
-   "tel:+35722691100"
+   "tel:+35799932975",
+   "tel:+35724660400",
+   "tel:+35770001928",
+   "tel:+35795162147",
+   "tel:+35722487897",
+   "tel:+35725585242",
+   "mailto:hello@kids.cy"
   ],
   "social": [
-   "https://www.facebook.com/VisitCyprus.cy/",
-   "https://www.instagram.com/visitcypruscom/"
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/people/86Seven-Fitness-Boutique/100063608615303/",
+   "https://instagram.com/86seven_fitness_boutique",
+   "https://instagram.com/acceptus_gym"
   ],
-  "chars": 2819
+  "chars": 2757
+ },
+ "render:https://kids.cy/en/categories/science_nature": {
+  "url": "https://kids.cy/en/categories/science_nature",
+  "file": "text/80c129ecd674.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/categories/science_nature",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/photos/repetitory/07-tehnologii-kodig-robo-2026-09-23-480.webp",
+   "https://kids.cy/_v/illustrations/it_robotics/biologiya-480.webp",
+   "https://kids.cy/_v/illustrations/it_robotics/spidkubing-480.webp",
+   "https://kids.cy/_v/illustrations/it_robotics/razrabotka_igr-480.webp"
+  ],
+  "links": [
+   "tel:+35722439620",
+   "tel:+35722455072",
+   "tel:+35796138686",
+   "tel:22662884",
+   "tel:+35799307961",
+   "tel:+35799267594",
+   "tel:+35726332532",
+   "tel:+4917622359263",
+   "mailto:hello@kids.cy"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/23seascouts/",
+   "https://www.instagram.com/23seascouts/",
+   "https://www.instagram.com/northstaradventureschool/"
+  ],
+  "chars": 3750
+ },
+ "render:https://kids.cy/en/hubs/leisure?term=masterskie_i_remesla": {
+  "url": "https://kids.cy/en/hubs/leisure?term=masterskie_i_remesla",
+  "file": "text/e4daec2ded03.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/hubs/leisure?term=masterskie_i_remesla",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
+   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
+   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
+   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
+  ],
+  "links": [
+   "tel:+35799568726",
+   "tel:+35799893354",
+   "tel:+35726270822",
+   "tel:+35799683605",
+   "tel:+35799647903",
+   "tel:+35794041571",
+   "tel:+35726101955",
+   "tel:+35724201777",
+   "mailto:hello@kids.cy"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/CyHerbia/"
+  ],
+  "chars": 2844
  }
 }
