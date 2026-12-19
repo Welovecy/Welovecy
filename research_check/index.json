@@ -1,186 +1,10 @@
 {
- "render:https://kids.cy/en/hubs/leisure?page_size=all": {
-  "url": "https://kids.cy/en/hubs/leisure?page_size=all",
-  "file": "text/e96adc0f877a.txt",
+ "render:https://kids.cy/en/hubs/leisure?per=all&page=1": {
+  "url": "https://kids.cy/en/hubs/leisure?per=all&page=1",
+  "file": "text/7daf9e06b827.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?page_size=all",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?size=100": {
-  "url": "https://kids.cy/en/hubs/leisure?size=100",
-  "file": "text/822349c98c27.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?size=100",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?limit=all": {
-  "url": "https://kids.cy/en/hubs/leisure?limit=all",
-  "file": "text/62868b4c6881.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?limit=all",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?per_page=all": {
-  "url": "https://kids.cy/en/hubs/leisure?per_page=all",
-  "file": "text/0d57bbbde2b4.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per_page=all",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?show=all": {
-  "url": "https://kids.cy/en/hubs/leisure?show=all",
-  "file": "text/fde3a60c6f19.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?show=all",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?pp=all": {
-  "url": "https://kids.cy/en/hubs/leisure?pp=all",
-  "file": "text/810e05c2ccdf.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?pp=all",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/photos/razvlecheniya/08-driving-range-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/crunch-kids-venue-2026-10-13-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/09-toddler-soft-play-480.webp",
-   "https://kids.cy/_v/photos/razvlecheniya/12-role-play-town-480.webp",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/"
-  ],
-  "chars": 2451
- },
- "render:https://kids.cy/en/hubs/leisure?page=2": {
-  "url": "https://kids.cy/en/hubs/leisure?page=2",
-  "file": "text/9a92773763d3.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?page=2",
-  "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/_v/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara-480.webp",
-   "https://kids.cy/_v/articles/troodos-with-kids/gory-troodosa-v-dymke-480.webp",
-   "https://kids.cy/_v/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy-480.webp",
-   "https://kids.cy/_v/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist-480.webp"
-  ],
-  "links": [
-   "tel:+35799838444",
-   "tel:+35725633634",
-   "tel:+35770006767",
-   "mailto:hello@kids.cy"
-  ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.facebook.com/pages/Tavern-Agios-Epifanios-Anarita/1430841500507421",
-   "https://facebook.com/larnakamunicipality"
-  ],
-  "chars": 3231
- },
- "render:https://kids.cy/en/hubs/leisure?per=all": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all",
-  "file": "text/62caddc9e5f9.txt",
-  "rendered": true,
-  "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all",
+  "final": "https://kids.cy/en/hubs/leisure?per=all&page=1",
   "imgs": [
    "https://kids.cy/christmas/logo/santa-112.avif",
    "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
@@ -223,5 +47,199 @@
    "https://www.facebook.com/artbubblecafe/"
   ],
   "chars": 17516
+ },
+ "render:https://kids.cy/en/hubs/leisure?per=all&page=3": {
+  "url": "https://kids.cy/en/hubs/leisure?per=all&page=3",
+  "file": "text/4dd3789c5b63.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/hubs/leisure?per=all&page=3",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
+   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
+   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
+   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+  ],
+  "links": [
+   "tel:+35724304115",
+   "tel:+35799991111",
+   "tel:+35725934907",
+   "tel:+35795163550",
+   "tel:+35725933200",
+   "tel:+35799598589",
+   "tel:+35725934250",
+   "tel:+35799433287",
+   "tel:+35799633286",
+   "tel:+35722350085",
+   "tel:22942742",
+   "tel:+35797877343",
+   "tel:+35797606424",
+   "tel:+35799284323",
+   "tel:+35799236222",
+   "tel:+35724819022",
+   "tel:24653333",
+   "tel:+35799634215",
+   "tel:+35724304576",
+   "tel:99139190"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/parkokolossiou/",
+   "https://www.instagram.com/kolossipark/",
+   "https://www.facebook.com/people/Kouklia-snake-park/100066879680410/",
+   "https://www.facebook.com/people/Lapatsa-Riding-School/61556377255718/",
+   "https://instagram.com/lapatsaridingschool",
+   "https://www.facebook.com/people/LaserMania-Mobile-Laser-Tag-GellyBall/100063816349027/",
+   "https://www.facebook.com/loufafunpark/",
+   "https://www.instagram.com/loullas_farm/",
+   "https://www.facebook.com/p/Lumina-botanical-gardens-100054345348134/"
+  ],
+  "chars": 17701
+ },
+ "render:https://kids.cy/en/hubs/leisure?per=all&page=4": {
+  "url": "https://kids.cy/en/hubs/leisure?per=all&page=4",
+  "file": "text/331054750367.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/hubs/leisure?per=all&page=4",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
+   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
+   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
+   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+  ],
+  "links": [
+   "tel:+35726432155",
+   "tel:+35726623444",
+   "tel:+35724424646",
+   "tel:+35722485313",
+   "tel:+35799869111",
+   "tel:+35725051758",
+   "tel:+35723724744",
+   "tel:+35725377277",
+   "tel:25864100",
+   "tel:+35725755555",
+   "tel:+35799351262",
+   "tel:+35799411311",
+   "tel:+35722525255",
+   "tel:+35724145375",
+   "tel:+35725325999",
+   "tel:+35723740555",
+   "tel:+35722320000",
+   "tel:+35726200501",
+   "tel:+35794045449",
+   "tel:25305833"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.instagram.com/paliomonastiro/",
+   "https://www.facebook.com/people/Paliomonastiro-Weddings-Events/100092261260521/",
+   "https://www.facebook.com/PetreonSculpturePark",
+   "https://www.facebook.com/planetvrexperience",
+   "https://www.instagram.com/planetvr.me/",
+   "https://www.instagram.com/playhousenicosia/",
+   "https://facebook.com/PorkysRestaurantProtaras",
+   "https://www.facebook.com/protarasfunpark/",
+   "https://www.instagram.com/protaras_luna_park/"
+  ],
+  "chars": 17856
+ },
+ "render:https://kids.cy/en/hubs/leisure?per=all&page=5": {
+  "url": "https://kids.cy/en/hubs/leisure?per=all&page=5",
+  "file": "text/262c186f081f.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/hubs/leisure?per=all&page=5",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
+   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
+   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
+   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+  ],
+  "links": [
+   "tel:+35799868945",
+   "tel:+35726306295",
+   "tel:+35799739950",
+   "tel:+35799198592",
+   "tel:+35726352401",
+   "tel:+35725100044",
+   "tel:+35770001218",
+   "tel:+35796548500",
+   "tel:+35799034604",
+   "tel:+35796944888",
+   "tel:+35799900753",
+   "tel:+35794086525",
+   "tel:+35723724444",
+   "tel:70088003",
+   "tel:+35777787898",
+   "tel:+35799411885",
+   "tel:+35799596280",
+   "tel:+35726306216",
+   "tel:+35724201777",
+   "mailto:hello@kids.cy"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.instagram.com/volta_cyprus/",
+   "https://www.facebook.com/voltacyprus/",
+   "https://www.instagram.com/votanikoparkocy/",
+   "https://www.facebook.com/p/Vrien-Paradise-PlayPark-CafeBrunch-61558770422414/",
+   "https://www.instagram.com/vriencafe/",
+   "https://www.instagram.com/willowswonderlandcy/",
+   "https://www.facebook.com/people/Willows-Wonderland/61568647026165/"
+  ],
+  "chars": 7289
+ },
+ "render:https://kids.cy/en/hubs/leisure?per=all&page=2": {
+  "url": "https://kids.cy/en/hubs/leisure?per=all&page=2",
+  "file": "text/b06e7e056e73.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://kids.cy/en/hubs/leisure?per=all&page=2",
+  "imgs": [
+   "https://kids.cy/christmas/logo/santa-112.avif",
+   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
+   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
+   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
+   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+  ],
+  "links": [
+   "tel:+35770001314",
+   "tel:+35726220033",
+   "tel:+35799425588",
+   "tel:+35725000140",
+   "tel:+35795123627",
+   "tel:+35724433335",
+   "tel:+35799843086",
+   "tel:+35797843307",
+   "tel:+35723740860",
+   "tel:+35722300994",
+   "tel:+35799893354",
+   "tel:+35799543215",
+   "tel:+35725622305",
+   "tel:+35725305419",
+   "tel:+35770009000",
+   "tel:+35722865854",
+   "tel:+35770006767",
+   "tel:+35725713305",
+   "tel:+35777777204",
+   "tel:+35722304711"
+  ],
+  "social": [
+   "https://www.instagram.com/kids_cyprus/",
+   "https://www.facebook.com/coralbaykarting/",
+   "https://www.instagram.com/cozycornerpafos/",
+   "https://www.facebook.com/CyHerbia/",
+   "https://www.facebook.com/DasoudiPark/",
+   "https://www.facebook.com/people/Dasoudi-Restaurant/100043535682902/",
+   "https://www.facebook.com/people/Dione-Restaurant/100054667050446/",
+   "https://www.facebook.com/dolfinslunapark/",
+   "https://www.facebook.com/people/Farm-House-Aradippou/100083233657311/",
+   "https://www.facebook.com/FigTreeBay.Protaras/"
+  ],
+  "chars": 17559
  }
 }
