@@ -1,245 +1,2135 @@
 {
- "render:https://kids.cy/en/hubs/leisure?per=all&page=1": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all&page=1",
-  "file": "text/7daf9e06b827.txt",
+ "render:https://anteliabeepark.com/el/": {
+  "url": "https://anteliabeepark.com/el/",
+  "file": "text/8dba68ef101c.txt",
+  "rendered": true,
+  "status": 520,
+  "final": "https://anteliabeepark.com/el/",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 973
+ },
+ "render:https://altspace-vr.com/": {
+  "url": "https://altspace-vr.com/",
+  "file": "text/7a4951ab6a28.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all&page=1",
+  "final": "https://altspace-vr.com/",
   "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
-   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
-   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
-   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+   "https://altspace-vr.com/hero-vr.webp",
+   "https://altspace-vr.com/assets/vr-arena-kids-Dvqy53Im.png",
+   "https://altspace-vr.com/assets/event-space-OWk-vf66.jpg",
+   "https://altspace-vr.com/assets/mobile-vr-Big6uM7A.jpg",
+   "https://altspace-vr.com/assets/game-tactics-DKuBzuCD.jpg",
+   "https://altspace-vr.com/assets/game-party-D4XfhoiO.png",
+   "https://altspace-vr.com/assets/game-horror-CI88APkh.png"
   ],
   "links": [
-   "tel:+35797772177",
-   "tel:+35722318111",
-   "tel:+35723721284",
-   "tel:+35799838444",
-   "tel:+35725633634",
-   "tel:+35770006767",
-   "tel:+35726332332",
-   "tel:25826562",
-   "tel:+35796155155",
-   "tel:+35799981709",
-   "tel:+35799449482",
-   "tel:+35799083404",
-   "tel:+35725635226",
-   "tel:+35723722720",
-   "tel:+35723832633",
-   "tel:+35799306140",
-   "tel:+35726967967",
-   "tel:+35799621096",
-   "tel:+35726913638",
-   "tel:70001199"
+   "https://wa.me/35797415424",
+   "tel:+35797415424"
   ],
   "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.facebook.com/pages/Tavern-Agios-Epifanios-Anarita/1430841500507421",
-   "https://facebook.com/larnakamunicipality",
-   "https://www.facebook.com/people/Alias-Park/100081312185905/",
-   "https://www.facebook.com/AnastasiaAquamania/",
-   "https://www.facebook.com/profile.php?id=100063056447982",
-   "https://www.instagram.com/apesiahills_farm/",
-   "https://www.facebook.com/people/Argonaftis-Donkey-Farm-Kelokedara/100066499252455/",
-   "https://www.instagram.com/argonaftisdonkeyfarm/",
-   "https://www.facebook.com/artbubblecafe/"
+   "https://www.instagram.com/alt.space.cy?igsh=YXI0aTZ4dGJseHRi&utm_source=qr"
   ],
-  "chars": 17516
+  "more": [],
+  "chars": 3973
  },
- "render:https://kids.cy/en/hubs/leisure?per=all&page=3": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all&page=3",
-  "file": "text/4dd3789c5b63.txt",
+ "render:https://www.i-host.gr/reservations/new?restaurant=2088&lang=el&channel=website": {
+  "url": "https://www.i-host.gr/reservations/new?restaurant=2088&lang=el&channel=website",
+  "file": "text/35b6aa457b18.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all&page=3",
+  "final": "https://www.i-host.gr/reservations/new?restaurant=2088&lang=el&channel=website",
   "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
-   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
-   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
-   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+   "https://www.i-host.gr/Content/img/widget/flags/gr.svg",
+   "https://www.i-host.gr/Content/img/widget/flags/en.svg",
+   "https://www.i-host.gr/Content/img/widget/flags/de.svg",
+   "https://www.i-host.gr/Content/img/widget/flags/pl.svg",
+   "https://www.i-host.gr/Content/img/widget/flags/hr.svg",
+   "https://www.i-host.gr/Content/img/widget/menu.png"
   ],
   "links": [
-   "tel:+35724304115",
-   "tel:+35799991111",
-   "tel:+35725934907",
-   "tel:+35795163550",
-   "tel:+35725933200",
-   "tel:+35799598589",
-   "tel:+35725934250",
-   "tel:+35799433287",
-   "tel:+35799633286",
-   "tel:+35722350085",
-   "tel:22942742",
-   "tel:+35797877343",
-   "tel:+35797606424",
-   "tel:+35799284323",
-   "tel:+35799236222",
-   "tel:+35724819022",
-   "tel:24653333",
-   "tel:+35799634215",
-   "tel:+35724304576",
-   "tel:99139190"
+   "mailto:picniccnicosia@gmail.com"
+  ],
+  "social": [],
+  "more": [],
+  "chars": 968
+ },
+ "render:http://artbubble.cafe/": {
+  "url": "http://artbubble.cafe/",
+  "file": "text/24624957b7bb.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.artbubble.cafe/",
+  "imgs": [
+   "https://www.artbubble.cafe/logo.svg",
+   "https://www.artbubble.cafe/appstore.svg",
+   "https://www.artbubble.cafe/googleplay.svg"
+  ],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 372
+ },
+ "render:http://www.ariansvideogames.com/": {
+  "url": "http://www.ariansvideogames.com/",
+  "file": "text/c771f5317055.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://ariansvideogames.com/",
+  "imgs": [
+   "https://ariansvideogames.com/wp-content/uploads/2019/10/10176051_10154796268445147_3154058439795188322_n.jpg"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/",
+   "https://www.instagram.com/"
+  ],
+  "more": [
+   "https://ariansvideogames.com/contact/"
+  ],
+  "chars": 759
+ },
+ "render:http://www.avgoustinospottery.com/": {
+  "url": "http://www.avgoustinospottery.com/",
+  "file": "text/d810b30fec6c.txt",
+  "rendered": true,
+  "status": 401,
+  "final": "https://www.avgoustinospottery.com/",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 83
+ },
+ "render:https://adonisbathswaterfalls.com/": {
+  "url": "https://adonisbathswaterfalls.com/",
+  "file": "text/d50b02227b74.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://adonisbathswaterfalls.com/",
+  "imgs": [],
+  "links": [
+   "mailto:adoniswaterfalls95@gmail.com",
+   "tel:0035796321335",
+   "tel:+35799699320",
+   "tel:0035799233117"
   ],
   "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.facebook.com/parkokolossiou/",
-   "https://www.instagram.com/kolossipark/",
-   "https://www.facebook.com/people/Kouklia-snake-park/100066879680410/",
-   "https://www.facebook.com/people/Lapatsa-Riding-School/61556377255718/",
-   "https://instagram.com/lapatsaridingschool",
-   "https://www.facebook.com/people/LaserMania-Mobile-Laser-Tag-GellyBall/100063816349027/",
-   "https://www.facebook.com/loufafunpark/",
-   "https://www.instagram.com/loullas_farm/",
-   "https://www.facebook.com/p/Lumina-botanical-gardens-100054345348134/"
+   "https://www.facebook.com/AdonisBathsWaterfalls/",
+   "https://www.instagram.com/adonisbaths_official/"
   ],
-  "chars": 17701
+  "more": [
+   "https://adonisbathswaterfalls.com/about/"
+  ],
+  "chars": 4349
  },
- "render:https://kids.cy/en/hubs/leisure?per=all&page=4": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all&page=4",
-  "file": "text/331054750367.txt",
+ "render:https://www.bubblebubble.eu": {
+  "url": "https://www.bubblebubble.eu",
+  "file": "text/c9f34db2f508.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bubblebubble.eu/\nCall log:\n  - navigating to \"https://www.bubblebubble.eu/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:http://www.battlefieldlivecy.com/": {
+  "url": "http://www.battlefieldlivecy.com/",
+  "file": "text/8287c8e7daa6.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all&page=4",
+  "final": "https://www.battlefieldlivecy.com/",
   "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
-   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
-   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
-   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+   "https://static.wixstatic.com/media/e619df_27eb5e7460514636a49db7da439c0b57f000.jpg/v1/fill/w_1280,h_900,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/e619df_27eb5e7460514636a49db7da439c0b57f000.jpg",
+   "https://static.wixstatic.com/media/1e47b2_cd5df08585b64f40a575e620ed3bf997.jpg/v1/fill/w_1280,h_900,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e47b2_cd5df08585b64f40a575e620ed3bf997.jpg",
+   "https://static.wixstatic.com/media/e619df_4e7ab5c66f6248c2be7f33fe43caa860~mv2.jpg/v1/fill/w_49,h_86,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/e619df_4e7ab5c66f6248c2be7f33fe43caa860~mv2.jpg",
+   "https://static.wixstatic.com/media/e619df_86fc2b7f254d49d98cf5461f68dfd4a9f000.jpg/v1/fill/w_139,h_78,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/e619df_86fc2b7f254d49d98cf5461f68dfd4a9f000.jpg",
+   "https://static.wixstatic.com/media/e619df_dab8ad01367c45f8b82dd381ec9443dd~mv2.jpg/v1/fill/w_147,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/e619df_dab8ad01367c45f8b82dd381ec9443dd~mv2.jpg",
+   "https://static.wixstatic.com/media/e0678ef25486466ba65ef6ad47b559e1.png/v1/fill/w_30,h_30,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e0678ef25486466ba65ef6ad47b559e1.png"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/BattlefieldLiveCyprus/"
+  ],
+  "more": [],
+  "chars": 1124
+ },
+ "render:https://aphroditecruisesprotaras.com/": {
+  "url": "https://aphroditecruisesprotaras.com/",
+  "file": "text/3033cb40bf3c.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://aphroditecruisesprotaras.com/",
+  "imgs": [
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/aphrodite-logo-main.png",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/aphrodite-logo-mobile.png",
+   "https://w.bookcdn.com/weather/picture/30_16409_1_1_ecf0f1_250_bdc3c7_9da2a6_ffffff_1_2071c9_ffffff_0_6.png?scode=124&domid=w209&anc_id=32578",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/day-sailing.jpg",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/image-gal.jpg",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/114453397_835481576985405_828091412056573894_n.jpg",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/FB_IMG_1534943667356.jpg",
+   "https://aphroditecruisesprotaras.com/wp-content/uploads/036-scaled.jpg"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/aphroditecruisesI/",
+   "https://www.instagram.com/aphrodite1.cruises/"
+  ],
+  "more": [
+   "https://aphroditecruisesprotaras.com/contact-aphrodite-cruises/",
+   "https://aphroditecruisesprotaras.com/index.php/contact-aphrodite-cruises/"
+  ],
+  "chars": 4712
+ },
+ "render:http://cvar.severis.org/": {
+  "url": "http://cvar.severis.org/",
+  "file": "text/b8b35bf9c880.txt",
+  "rendered": true,
+  "status": 403,
+  "final": "https://cvar.severis.org/",
+  "imgs": [
+   "https://cvar.severis.org/favicon.ico"
+  ],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 264
+ },
+ "render:https://costasargyroumuseum.org/": {
+  "url": "https://costasargyroumuseum.org/",
+  "file": "text/9801bd14fae2.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://costasargyroumuseum.org/",
+  "imgs": [
+   "https://costasargyroumuseum.org/storage/app/media/logos/logo.png",
+   "https://costasargyroumuseum.org/themes/custom/assets/img/el.svg",
+   "https://costasargyroumuseum.org/themes/custom/assets/img/en.svg",
+   "https://costasargyroumuseum.org/storage/app/media/logos/hero_logo.png"
+  ],
+  "links": [],
+  "social": [
+   "https://www.instagram.com/costasargyroumuseum/",
+   "https://www.facebook.com/kamuseum"
+  ],
+  "more": [
+   "https://costasargyroumuseum.org/contact-us"
+  ],
+  "chars": 3289
+ },
+ "render:http://www.turtlewatchingcruise.com/": {
+  "url": "http://www.turtlewatchingcruise.com/",
+  "file": "text/3e0cd70ee801.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://turtlewatchingcruise.com/",
+  "imgs": [
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/turtle-logo.png",
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/call-icon.png",
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/location-icon.png",
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/icon.png",
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/icon-1.png",
+   "https://turtlewatchingcruise.com/wp-content/uploads/2025/01/icon-2.png",
+   "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/df/99/default-avatar-2020-40.jpg?w=100&h=-1&s=1",
+   "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/eb/e3/default-avatar-2020-59.jpg?w=100&h=-1&s=1",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent.fjai2-7.fna.fbcdn.net%2Fv%2Ft39.30808-1%2F279013749_10221613703161035_4235805789825944184_n.jpg%3Fstp%3Dcp0_dst-jpg_s40x40_tt6%26_nc_cat%3D108%26ccb%3D1-7%26_nc_sid%3De99d92%26_nc_ohc%3DTBy9g7juMR8Q7kNvwHg5MgE%26_nc_oc%3DAdmqlJwH-9LRm7fEBug7rEpFtK_zxybl0XZaeD9eo8Jlam5BffUTYhj5Ey1E8i4459edWtaV6AshmcmLDvUe5eh7%26_nc_zt%3D24%26_nc_ht%3Dscontent.fjai2-7.fna%26_nc_gid%3D_zHF3tFxQTRWwgR6MDapmA%26oh%3D00_AfeQ71rFd_BSBaLSJa6JiDGQ02tsY9JfbuwqdmHuv1sz2w%26oe%3D690B48E0",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjWd6Co1KjC7_EwrbUcKpn-bxpXthZOG9neMUNfB3hT138AZFw0%3Ds64-c-rp-mo-ba12-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjX1CgLTrb92POrSnGftDsjhNdGt177gTyT1rBzvJVEY0LQ_SvOv%3Ds64-c-rp-mo-br100"
   ],
   "links": [
-   "tel:+35726432155",
-   "tel:+35726623444",
-   "tel:+35724424646",
-   "tel:+35722485313",
-   "tel:+35799869111",
-   "tel:+35725051758",
-   "tel:+35723724744",
-   "tel:+35725377277",
-   "tel:25864100",
-   "tel:+35725755555",
-   "tel:+35799351262",
-   "tel:+35799411311",
-   "tel:+35722525255",
-   "tel:+35724145375",
-   "tel:+35725325999",
-   "tel:+35723740555",
-   "tel:+35722320000",
-   "tel:+35726200501",
-   "tel:+35794045449",
-   "tel:25305833"
+   "mailto:atlantisturtlewatching@gmail.com",
+   "tel:00357-96661737"
   ],
   "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.instagram.com/paliomonastiro/",
-   "https://www.facebook.com/people/Paliomonastiro-Weddings-Events/100092261260521/",
-   "https://www.facebook.com/PetreonSculpturePark",
-   "https://www.facebook.com/planetvrexperience",
-   "https://www.instagram.com/planetvr.me/",
-   "https://www.instagram.com/playhousenicosia/",
-   "https://facebook.com/PorkysRestaurantProtaras",
-   "https://www.facebook.com/protarasfunpark/",
-   "https://www.instagram.com/protaras_luna_park/"
+   "https://www.facebook.com/TurtleWatchingCruise/",
+   "https://www.instagram.com/turtle_watching_cruise_paphos/?hl=en",
+   "https://www.facebook.com/liat.acoca/posts/pfbid0aGPeNMpaEe2rcyMWn8htsap5ei1uELSdvSPPC6xBztoTnxTqHJZz9U2kKfKQwr2ul",
+   "https://www.facebook.com/deborah.cooke.3781/posts/pfbid02i65L3Gth6z1sBQmi9BEq9mUCCFmJAL3ZJ1TWozDdXGGgzLxhrMddvYJwnqF1yzbjl"
   ],
-  "chars": 17856
+  "more": [
+   "https://turtlewatchingcruise.com/contact-us/",
+   "https://turtlewatchingcruise.com/tours/turtle-watch-eco-tour/"
+  ],
+  "chars": 6284
  },
- "render:https://kids.cy/en/hubs/leisure?per=all&page=5": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all&page=5",
-  "file": "text/262c186f081f.txt",
+ "render:https://paintballcyprus.com/": {
+  "url": "https://paintballcyprus.com/",
+  "file": "text/9e4928d32149.txt",
+  "rendered": true,
+  "status": 403,
+  "final": "https://paintballcyprus.com/",
+  "imgs": [
+   "https://paintballcyprus.com/favicon.ico"
+  ],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 267
+ },
+ "render:http://www.polis-municipality-cyprus.com": {
+  "url": "http://www.polis-municipality-cyprus.com",
+  "file": "text/c18f31a19874.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all&page=5",
+  "final": "https://polis-municipality-cyprus.com/",
   "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
-   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
-   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
-   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/06/murder-mystery-novels-Travel-News.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/03/Drum-Pallets-Travel-News-1-768x529.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/02/3D-BIM-Coordinator-Hotel-News.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/03/Iowa-Concrete-Batching-Plants-Travel-News-1-300x210.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/02/best-clear-whey-protein-Travel-News-1-289x300.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/02/How-to-get-SEO-clients-on-Linkedin-Hotel-News-297x300.png",
+   "https://polis-municipality-cyprus.com/wp-content/uploads/2026/02/Jacksonville-SEO-Hotel-News-285x300.png"
   ],
-  "links": [
-   "tel:+35799868945",
-   "tel:+35726306295",
-   "tel:+35799739950",
-   "tel:+35799198592",
-   "tel:+35726352401",
-   "tel:+35725100044",
-   "tel:+35770001218",
-   "tel:+35796548500",
-   "tel:+35799034604",
-   "tel:+35796944888",
-   "tel:+35799900753",
-   "tel:+35794086525",
-   "tel:+35723724444",
-   "tel:70088003",
-   "tel:+35777787898",
-   "tel:+35799411885",
-   "tel:+35799596280",
-   "tel:+35726306216",
-   "tel:+35724201777",
-   "mailto:hello@kids.cy"
+  "links": [],
+  "social": [],
+  "more": [
+   "https://polis-municipality-cyprus.com/hotels-hotel-news-and-linkedin/"
   ],
-  "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.instagram.com/volta_cyprus/",
-   "https://www.facebook.com/voltacyprus/",
-   "https://www.instagram.com/votanikoparkocy/",
-   "https://www.facebook.com/p/Vrien-Paradise-PlayPark-CafeBrunch-61558770422414/",
-   "https://www.instagram.com/vriencafe/",
-   "https://www.instagram.com/willowswonderlandcy/",
-   "https://www.facebook.com/people/Willows-Wonderland/61568647026165/"
-  ],
-  "chars": 7289
+  "chars": 79966
  },
- "render:https://kids.cy/en/hubs/leisure?per=all&page=2": {
-  "url": "https://kids.cy/en/hubs/leisure?per=all&page=2",
-  "file": "text/b06e7e056e73.txt",
+ "render:http://cyprusland.com.cy": {
+  "url": "http://cyprusland.com.cy",
+  "file": "text/ff599abedf78.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://cyprusland.com.cy/\nCall log:\n  - navigating to \"http://cyprusland.com.cy/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:https://orosmaxaira.com/?utm_source=bing&utm_medium=local&utm_campaign=BingPlaces": {
+  "url": "https://orosmaxaira.com/?utm_source=bing&utm_medium=local&utm_campaign=BingPlaces",
+  "file": "text/acc3ad2ae612.txt",
   "rendered": true,
   "status": 200,
-  "final": "https://kids.cy/en/hubs/leisure?per=all&page=2",
+  "final": "https://orosmaxaira.com/?utm_source=bing&utm_medium=local&utm_campaign=BingPlaces",
   "imgs": [
-   "https://kids.cy/christmas/logo/santa-112.avif",
-   "https://kids.cy/articles/what-to-do-heat-or-rain-cyprus/vhod-v-krytyy-centr-dozhd-i-zhara.jpg",
-   "https://kids.cy/articles/troodos-with-kids/gory-troodosa-v-dymke.jpg",
-   "https://kids.cy/articles/turtles-in-cyprus/dve-morskie-cherepahi-pod-vodoy.jpg",
-   "https://kids.cy/articles/unusual-kids-experiences-cyprus/parusnye-lodki-optimist.jpg"
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://orosmaxaira.com/images/home/logo.svg",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fhero-jars.webp&w=640&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fhero-bee-comb.webp&w=828&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-featured.webp&w=640&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-1.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-2.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-3.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-4.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fdeal-5.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fcat-honey.webp&w=384&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fcat-bee-products.webp&w=384&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fcat-cosmetics.webp&w=384&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fcat-gifts.webp&w=384&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Ffamily-photo.webp&w=640&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts-bg.jpg&w=1920&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts%2Funheated-honey.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts%2Fthyme-honey.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts%2Fmead.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts%2Froyal-jelly.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fproducts%2Fhand-cream.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=https%3A%2F%2Forosmaxaira.com%2Fapi%2Fmedia%2Ffile%2FOros-Maxaira-35-1.webp&w=3840&q=75",
+   "https://orosmaxaira.com/_next/image/?url=https%3A%2F%2Forosmaxaira.com%2Fapi%2Fmedia%2Ffile%2Freduce-our-footprint.webp&w=3840&q=75",
+   "https://orosmaxaira.com/_next/image/?url=https%3A%2F%2Forosmaxaira.com%2Fapi%2Fmedia%2Ffile%2FCYpria-project-Logo-1.webp&w=3840&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2Fiso-badge.webp&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Fhome%2F22000.jpg&w=256&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Ffunding%2Fthaleia.png&w=1080&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Ffunding%2Fcyprus.png&w=640&q=75",
+   "https://orosmaxaira.com/_next/image/?url=%2Fimages%2Ffunding%2Feu.png&w=1920&q=75"
   ],
   "links": [
-   "tel:+35770001314",
-   "tel:+35726220033",
-   "tel:+35799425588",
-   "tel:+35725000140",
-   "tel:+35795123627",
-   "tel:+35724433335",
-   "tel:+35799843086",
-   "tel:+35797843307",
-   "tel:+35723740860",
-   "tel:+35722300994",
-   "tel:+35799893354",
-   "tel:+35799543215",
    "tel:+35725622305",
-   "tel:+35725305419",
-   "tel:+35770009000",
-   "tel:+35722865854",
-   "tel:+35770006767",
-   "tel:+35725713305",
-   "tel:+35777777204",
-   "tel:+35722304711"
+   "mailto:info@orosmaxaira.com"
   ],
   "social": [
-   "https://www.instagram.com/kids_cyprus/",
-   "https://www.facebook.com/coralbaykarting/",
-   "https://www.instagram.com/cozycornerpafos/",
-   "https://www.facebook.com/CyHerbia/",
-   "https://www.facebook.com/DasoudiPark/",
-   "https://www.facebook.com/people/Dasoudi-Restaurant/100043535682902/",
-   "https://www.facebook.com/people/Dione-Restaurant/100054667050446/",
-   "https://www.facebook.com/dolfinslunapark/",
-   "https://www.facebook.com/people/Farm-House-Aradippou/100083233657311/",
-   "https://www.facebook.com/FigTreeBay.Protaras/"
+   "https://www.facebook.com/orosmaxaira",
+   "https://www.instagram.com/oros_maxaira/"
   ],
-  "chars": 17559
+  "more": [
+   "https://orosmaxaira.com/epikoinonia/"
+  ],
+  "chars": 7065
+ },
+ "render:http://www.adventurerooms.com.cy/": {
+  "url": "http://www.adventurerooms.com.cy/",
+  "file": "text/770e12ffe138.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.adventurerooms.com.cy/",
+  "imgs": [
+   "https://static.wixstatic.com/media/1a0b46_10d5d95c1bbb49ba9662e927b54bd98f~mv2.png/v1/fill/w_183,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2023%20Logo%20Trasparent%20tints%20Dark%20Background%20-%20no%20country%20text.png",
+   "https://static.wixstatic.com/media/1a0b46_96de4dcb034747f99f289c245c705005f000.jpg/v1/fill/w_1280,h_900,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/1a0b46_96de4dcb034747f99f289c245c705005f000.jpg",
+   "https://static.wixstatic.com/media/1a0b46_aca878d8a16447c3b785a46d52535e1c~mv2.jpg/v1/fill/w_636,h_608,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a0b46_aca878d8a16447c3b785a46d52535e1c~mv2.jpg",
+   "https://static.wixstatic.com/media/1a0b46_c2682b55082f43c4a80fc1b578999e7d~mv2.jpg/v1/fill/w_541,h_511,al_c,q_80,enc_avif,quality_auto/1a0b46_c2682b55082f43c4a80fc1b578999e7d~mv2.jpg",
+   "https://static.wixstatic.com/media/1a0b46_49a0238824854b1a8b0362314f4e232af000.jpg/v1/fill/w_122,h_69,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1a0b46_49a0238824854b1a8b0362314f4e232af000.jpg",
+   "https://static.wixstatic.com/media/1a0b46_88c028fe0b3a48008f065df0ee2aa130~mv2.png/v1/fill/w_140,h_124,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/tripadvisor%2520badge_edited.png",
+   "https://static.wixstatic.com/media/ce6ec7c11b174c0581e20f42bb865ce3.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ce6ec7c11b174c0581e20f42bb865ce3.png",
+   "https://static.wixstatic.com/media/fdcfaba150fc427da298a00cb09d91c1.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdcfaba150fc427da298a00cb09d91c1.png"
+  ],
+  "links": [
+   "tel:99199908",
+   "tel:+35722318111",
+   "tel:+35799199908",
+   "mailto:hello@adventurerooms.com.cy"
+  ],
+  "social": [
+   "https://www.facebook.com/AdventureRoomsCy/",
+   "https://www.instagram.com/adventureroomscy/?hl=en"
+  ],
+  "more": [
+   "https://www.adventurerooms.com.cy/about-us",
+   "https://www.adventurerooms.com.cy/working-hours"
+  ],
+  "chars": 4549
+ },
+ "render:http://www.stneophytos.org.cy/": {
+  "url": "http://www.stneophytos.org.cy/",
+  "file": "text/e502cf144ddf.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "http://www.stneophytos.org.cy/",
+  "imgs": [
+   "http://www.stneophytos.org.cy/images/epikefalida.png",
+   "http://www.stneophytos.org.cy/templates/imagneof/images/angel-left.png",
+   "http://www.stneophytos.org.cy/templates/imagneof/images/angel-right.png",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_2171%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_2187%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0655%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/9556b.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/018%209573b.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC00734.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/IMG_184.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/2561027281_57386cc9b3.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/20100031.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/018agios_neophytos.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0656%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0649%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/5801162.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/00001.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/IMG_0073.JPG",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0648%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/2551875520_36062202af.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/IMG_0121.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_2097%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0767%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/9455b.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0669%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0657%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC08737.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/DSC_0772%20Copy.jpg",
+   "http://www.stneophytos.org.cy/images/homeslideshow/20150023.jpg",
+   "http://www.stneophytos.org.cy/images/tepak_logo.jpg",
+   "http://www.stneophytos.org.cy/images/Europeana%20logo_English.png",
+   "http://www.stneophytos.org.cy/images/locloud-logo.png",
+   "http://www.stneophytos.org.cy/index.php/component/acymailing/captcha/acyformname-formAcymailing67841/val-1190?no_html=1",
+   "http://www.stneophytos.org.cy/images/com_fwgallery/files/276//th_img-1114.jpg"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "http://www.stneophytos.org.cy/index.php/epikoinonia"
+  ],
+  "chars": 2061
+ },
+ "render:https://www.mcw.gov.cy/mcw/da/da.nsf/All/CB2E60AEDED0A248C225719B0038B505": {
+  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf/All/CB2E60AEDED0A248C225719B0038B505",
+  "file": "text/5c038b8c3861.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/DMLindex_gr?OpenDocument",
+  "imgs": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/clear.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/plus.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cyimggr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dagr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dalogogr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cygr1.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/lastgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/catgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/searchbut.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/welcomegr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/0.107A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/22.474E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/106.4A54?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/187.4312?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/229.46E8?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/313.495A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/latestnewsflashgr.gif",
+   "https://www.culture.gov.cy/icons/ecblank.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/search_button.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/0.2C0?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/20.425E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/26.3DEA?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/33.28BC?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/41.2AE0?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/51.3A6A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/52.19F2?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner2/0.132?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/toparrow.gif"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLcontactus_gr/DMLcontactus_gr?OpenDocument",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/The%20Department%20of%20Antiquities,%20Ministry%20of%20Transport,%20Communications%20and%20Works,%20announces%20the%20opening%20of%20the%20temporary%20exhibition%20%E2%80%9CNea%20Paphos:%2050%20Years%20of%20Polish%20Excavations,%201965-2015%E2%80%9D%20at%20the%20Cyprus%20Museum,%20on%20the%2025th%20May%202015%20at%2019.00.%20The%20exhibition%20is%20organised%20within%20the%20framework%20of%20the%20celebrations%20of%20International%20Museum%20Day%20and%20the%20European%20Night%20of%20Museums."
+  ],
+  "chars": 4303
+ },
+ "render:http://www.daytonaraceway.com.cy/": {
+  "url": "http://www.daytonaraceway.com.cy/",
+  "file": "text/0b0a0a7b59a1.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "http://www.daytonaraceway.com.cy/",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 0
+ },
+ "render:https://www.mcw.gov.cy/mcw/da/da.nsf": {
+  "url": "https://www.mcw.gov.cy/mcw/da/da.nsf",
+  "file": "text/682511c266f9.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/DMLindex_gr?OpenDocument",
+  "imgs": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/clear.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/plus.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cyimggr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dagr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dalogogr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cygr1.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/lastgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/catgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/searchbut.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/welcomegr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/0.107A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/22.474E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/106.4A54?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/187.4312?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/229.46E8?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/313.495A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/latestnewsflashgr.gif",
+   "https://www.culture.gov.cy/icons/ecblank.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/search_button.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/0.2C0?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/20.425E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/26.3DEA?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/33.28BC?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/41.2AE0?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/51.3A6A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/52.19F2?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner2/0.132?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/toparrow.gif"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLcontactus_gr/DMLcontactus_gr?OpenDocument",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/The%20Department%20of%20Antiquities,%20Ministry%20of%20Transport,%20Communications%20and%20Works,%20announces%20the%20opening%20of%20the%20temporary%20exhibition%20%E2%80%9CNea%20Paphos:%2050%20Years%20of%20Polish%20Excavations,%201965-2015%E2%80%9D%20at%20the%20Cyprus%20Museum,%20on%20the%2025th%20May%202015%20at%2019.00.%20The%20exhibition%20is%20organised%20within%20the%20framework%20of%20the%20celebrations%20of%20International%20Museum%20Day%20and%20the%20European%20Night%20of%20Museums."
+  ],
+  "chars": 4303
+ },
+ "render:http://www.cyprus-horseriding.com/": {
+  "url": "http://www.cyprus-horseriding.com/",
+  "file": "text/434c47fdea7b.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cyprus-horseriding.com/\nCall log:\n  - navigating to \"http://www.cyprus-horseriding.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:http://www.ecophysiscy.com/": {
+  "url": "http://www.ecophysiscy.com/",
+  "file": "text/1c50933b1916.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://ecophysiscy.com/index.php/en/",
+  "imgs": [
+   "https://ecophysiscy.com/images/modules/logo3.png",
+   "https://ecophysiscy.com/media/mod_falang/images/el_gr.gif",
+   "https://ecophysiscy.com/media/mod_falang/images/ru_ru.gif",
+   "https://ecophysiscy.com/media/mod_falang/images/en.gif",
+   "https://ecophysiscy.com/images/slideshow/melisokomos.jpg",
+   "https://ecophysiscy.com/images/slideshow/mellisa.jpg",
+   "https://ecophysiscy.com/images/slideshow/pita_kipselis.jpg",
+   "https://ecophysiscy.com/images/slideshow/selida-mpomponieres2.jpg",
+   "https://ecophysiscy.com/modules/mod_djimageslider/themes/default/images/prev.png",
+   "https://ecophysiscy.com/modules/mod_djimageslider/themes/default/images/next.png",
+   "https://ecophysiscy.com/images/activities_main/1.jpg",
+   "https://ecophysiscy.com/images/activities_main/2.jpg",
+   "https://ecophysiscy.com/images/activities_main/5_1.jpg",
+   "https://ecophysiscy.com/images/activities_main/4.jpg",
+   "https://ecophysiscy.com/images/activities_main/1_IMG_6223_censored.jpg",
+   "https://ecophysiscy.com/images/activities_main/3_1.jpg",
+   "https://ecophysiscy.com/images/modules/director_photo_new.jpg",
+   "https://ecophysiscy.com/images/Activities_in_the_countryside_with_bees_Sep-Oct2024.png",
+   "https://ecophysiscy.com/images/%CE%95%CE%BF%CF%81%CF%84%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AD%CF%82_%CE%B4%CF%81%CE%B1%CF%83%CF%84%CE%B7%CF%81%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82_1118%CE%94%CE%B5%CE%BA%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%852022__.jpg",
+   "https://ecophysiscy.com/images/icon1.png",
+   "https://ecophysiscy.com/images/icon2.png",
+   "https://ecophysiscy.com/images/icon3.png"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/ecophysis.cyprus",
+   "https://www.instagram.com/ecophysis/"
+  ],
+  "more": [
+   "https://ecophysiscy.com/index.php/en/2015-02-03-12-47-56",
+   "https://ecophysiscy.com/index.php/en/2015-02-03-12-42-59/eventdetail/10061/-/lefkara-eliminator-2019"
+  ],
+  "chars": 6439
+ },
+ "render:https://www.nicosia.org.cy/en-GB/discover/museums/hadjigeorgakis-kornesios/": {
+  "url": "https://www.nicosia.org.cy/en-GB/discover/museums/hadjigeorgakis-kornesios/",
+  "file": "text/ce08a4d34252.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.nicosia.org.cy/el/home",
+  "imgs": [
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/logo.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/search.png",
+   "https://www.nicosia.org.cy/uploads/xmas/og/880e7d6e3c.jpg",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-1.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-service-card-sm.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-2.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-4.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-3.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-ellipse-01.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-ellipse-02.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-1.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-9.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-5.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-10.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-6.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-11.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-7.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-8.png",
+   "https://www.nicosia.org.cy/uploads/Announcements/md/81d165ead1.jpg",
+   "https://www.nicosia.org.cy/uploads/Announcements/2026/md/b34c05c02b.JPG",
+   "https://www.nicosia.org.cy/uploads/Announcements/2026/md/205e4ee39c.jpeg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/ce43c225af.jpg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/d88d27ed51.png",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/2161048943.jpeg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/304dc724b2.jpg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/1232fd94cd.jpg",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/logo-white.png"
+  ],
+  "links": [
+   "tel:+1(375)-9850-6987",
+   "mailto:wrapcoders@gmail.com"
+  ],
+  "social": [
+   "https://www.facebook.com/nicosiamunicipality/",
+   "https://www.instagram.com/nicosiamunicipality/"
+  ],
+  "more": [
+   "https://www.nicosia.org.cy/el/contact-municipality",
+   "https://www.nicosia.org.cy/el/contact-citizen-service"
+  ],
+  "chars": 7596
+ },
+ "render:http://govrgames.com/": {
+  "url": "http://govrgames.com/",
+  "file": "text/1d089011f0d4.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://govrgames.com/",
+  "imgs": [
+   "https://govrgames.com/wp-content/uploads/2022/04/govr-e1649756705921.png",
+   "https://govrgames.com/wp-content/uploads/2022/06/Image-1.png",
+   "https://govrgames.com/wp-content/uploads/elementor/thumbs/billboard_waterpark-scaled-q5moemcmvkpljwynzxoy3a0b6iz5948xk98r90p4lw.jpg",
+   "https://govrgames.com/wp-content/uploads/elementor/thumbs/Image-3-pqcksju6rr6widnzvhoaa74e2ejmkcaf417tgb7vro.png",
+   "https://govrgames.com/wp-content/uploads/elementor/thumbs/Laser-Tag-ps1dl0dqq7lrifeuw6zk4oopnqtq5hrsaaqbaox85w.jpg",
+   "https://govrgames.com/wp-content/uploads/elementor/thumbs/Image-5-pqckslpv5f9h5ll9kihjf6nb96aczqhvsaisev53f8.png",
+   "https://govrgames.com/wp-content/uploads/2023/04/image00012-1024x1024.jpeg",
+   "https://govrgames.com/wp-content/uploads/2023/04/image00011.jpeg",
+   "https://govrgames.com/wp-content/uploads/2023/04/IMG-20220713-191022-1024x1024.jpg",
+   "https://govrgames.com/wp-content/uploads/2022/06/Image-7.png",
+   "https://govrgames.com/wp-content/uploads/2023/04/image00008-1024x1024.jpeg",
+   "https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2023_L.png",
+   "https://govrgames.com/",
+   "https://govrgames.com/wp-content/uploads/2023/04/1-139-1024x1024.jpg",
+   "https://govrgames.com/wp-content/uploads/2022/06/Image-9.png",
+   "https://govrgames.com/wp-content/uploads/2022/04/2787_Review-Us-Digital-Downloads_print_white_horizontal-1.png",
+   "https://www.momondo.dk/discover/badge/mm/mm-tg017.png"
+  ],
+  "links": [
+   "tel:35723300771",
+   "mailto:info@govrgames.com"
+  ],
+  "social": [
+   "https://www.facebook.com/govrgames",
+   "https://www.instagram.com/govrgames/"
+  ],
+  "more": [
+   "https://govrgames.com/about/",
+   "https://govrgames.com/contact-us/"
+  ],
+  "chars": 4071
+ },
+ "render:http://www.kakopetria.org.cy": {
+  "url": "http://www.kakopetria.org.cy",
+  "file": "text/8661cd22142f.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.kakopetria.org.cy/",
+  "imgs": [
+   "https://www.kakopetria.org.cy/uploads/images/MleCMS/gr.png",
+   "https://www.kakopetria.org.cy/uploads/images/MleCMS/en.png",
+   "https://www.kakopetria.org.cy/images/spacer.gif",
+   "https://www.kakopetria.org.cy/images/logo_GR.gif",
+   "https://www.kakopetria.org.cy/images/banner1.jpg",
+   "https://www.kakopetria.org.cy/images/banner2.jpg",
+   "https://www.kakopetria.org.cy/images/banner3.jpg",
+   "https://www.kakopetria.org.cy/images/banner4.jpg",
+   "https://www.kakopetria.org.cy/images/fbGR.gif",
+   "https://www.kakopetria.org.cy/images/agrokypros.jpg",
+   "https://www.kakopetria.org.cy/uploads/images/flash/falls.png",
+   "https://www.kakopetria.org.cy/uploads/images/flash/flash3.jpg",
+   "https://www.kakopetria.org.cy/uploads/images/flash/flash1.jpg",
+   "https://www.kakopetria.org.cy/uploads/images/flash/flash4.jpg",
+   "https://www.kakopetria.org.cy/uploads/images/flash/flash5.jpg",
+   "https://www.kakopetria.org.cy/uploads/images/flash/flash6.jpg",
+   "https://www.kakopetria.org.cy/images/orange_arrow.gif",
+   "https://www.kakopetria.org.cy/images/pic1.jpg",
+   "https://www.kakopetria.org.cy/images/pic2.jpg",
+   "https://www.kakopetria.org.cy/images/pic3.jpg",
+   "https://www.kakopetria.org.cy/images/pic4.jpg",
+   "https://www.kakopetria.org.cy/images/pic5.jpg",
+   "https://www.kakopetria.org.cy/images/pic6.jpg",
+   "https://www.kakopetria.org.cy/images/bottom_pic.jpg",
+   "https://www.kakopetria.org.cy/images/photo_album_GR.png",
+   "https://www.kakopetria.org.cy/images/3dtour_GR.png",
+   "https://www.kakopetria.org.cy/images/videos_GR.png",
+   "https://www.kakopetria.org.cy/images/tourist_servicesGR.gif",
+   "https://www.kakopetria.org.cy/images/banner_vateri.jpg",
+   "https://www.kakopetria.org.cy/gr/services-lgr/logoKepo.png",
+   "https://www.kakopetria.org.cy/images/bottom_curve.gif"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/%CE%9A%CE%BF%CE%B9%CE%BD%CE%BF%CF%84%CE%B9%CE%BA%CF%8C-%CE%A3%CF%85%CE%BC%CE%B2%CE%BF%CF%8D%CE%BB%CE%B9%CE%BF-%CE%9A%CE%B1%CE%BA%CE%BF%CF%80%CE%B5%CF%84%CF%81%CE%B9%CE%AC%CF%82-234362397100223/"
+  ],
+  "more": [
+   "https://www.kakopetria.org.cy/gr/contact-tgr.html",
+   "https://www.kakopetria.org.cy/gr/info-lgr.html"
+  ],
+  "chars": 2413
+ },
+ "render:http://www.kermiabeach.com": {
+  "url": "http://www.kermiabeach.com",
+  "file": "text/21beb11ddd8b.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.kermiabeach.com/",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 58
+ },
+ "render:https://maps.app.goo.gl/Vqkvi8aC96rNNzmPA": {
+  "url": "https://maps.app.goo.gl/Vqkvi8aC96rNNzmPA",
+  "file": "text/c612d287c382.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.google.com/maps/place/KYKLAMINON+%2F+KYK%CE%9B%CE%91%CE%9C%CE%99%CE%9D%CE%9F%CE%9D/@34.7263806,33.2042333,17.25z/data=!4m6!3m5!1s0x14e0c925d4a146bd:0x8a6b8f49a3bbe61!8m2!3d34.7259609!4d33.2046984!16s%2Fg%2F11mslpp60v?entry=tts&g_ep=EgoyMDI2MDUwMi4wIPu8ASoASAFQAw%3D%3D&skid=edbc9ae4-c709-4294-bf84-ae6d2602bcd0",
+  "imgs": [
+   "https://www.google.com/images/branding/mapslogo/1x/GoogleMaps_Logo_WithLightOutline.png",
+   "https://www.google.com/images/branding/mapslogo/1x/GoogleMaps_Logo_WithDarkOutline.png",
+   "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1IJZBlyk9wnyACo2nfJe-ZX2g2kiO80DGc2MmHQp7oPeivU5l_xxUipXg3IR3P_ZsJGbja4NHMHFM_K12fxZdYOqsOtK_iS3Y3-HJMxhY15TlGPm3-aNWZxkGMGwaTCGd3AFjWTS0Txk=w32-h32-p-k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1IJZBlyk9wnyACo2nfJe-ZX2g2kiO80DGc2MmHQp7oPeivU5l_xxUipXg3IR3P_ZsJGbja4NHMHFM_K12fxZdYOqsOtK_iS3Y3-HJMxhY15TlGPm3-aNWZxkGMGwaTCGd3AFjWTS0Txk=w408-h272-k-no",
+   "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oNJPDZ1pEECZzbzWiJBl3w&cb_client=search.gws-prod.grass&w=211&h=120&yaw=101.193634&pitch=0&thumbfov=100",
+   "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqkDXdrUsLgUVbgrww2YSLM60Vci6h2a-vWo_dNKIq2FRQFiM7iukAzhL-sR9k7gFe-SsPrdyvpZpou2Cu_1X7Rk1Lt3yh2vmGqJg3QfMc2BX2WPaTbUmqO0mSBoHS0dA_mB3sw4eERHA=w140-h185-k-no",
+   "https://lh3.googleusercontent.com/a-/ALV-UjU-XUkNrYpiji--q4qF08XKzxmDTLTe_MFD4K-8R_Q042kEfYE=w36-h36-p-rp-mo-ba12-br100",
+   "https://lh3.googleusercontent.com/a-/ALV-UjXoiImv8S2dqiRQX6QgkxuQY3L1TRWM1kbQE22NNRSDLVybxpC1=w36-h36-p-rp-mo-ba12-br100",
+   "https://lh3.googleusercontent.com/a/ACg8ocJc-yxy8yfi4VJjJbMDivW90QTRlHt7nhqa93IgWgwtRI0pYQ=w36-h36-p-rp-mo-ba12-br100",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19405!3i13009!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19405!3i13010!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19407!3i13009!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19406!3i13009!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19407!3i13010!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287",
+   "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i19406!3i13010!4i128!2m2!1e1!3i1018!3m9!2sen!3sus!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!23i100760230!23i100760287"
+  ],
+  "links": [
+   "tel:+35797877343"
+  ],
+  "social": [],
+  "more": [
+   "https://www.google.com/intl/en/about/products?tab=lh"
+  ],
+  "chars": 6663
+ },
+ "render:https://lapatsaridingschool.com/": {
+  "url": "https://lapatsaridingschool.com/",
+  "file": "text/02d99084c49b.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://lapatsaridingschool.com/\nCall log:\n  - navigating to \"https://lapatsaridingschool.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:https://www.lasertroncy.com/": {
+  "url": "https://www.lasertroncy.com/",
+  "file": "text/6b6ebbc3467e.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.lasertroncy.com/",
+  "imgs": [
+   "https://static.wixstatic.com/media/0e85a8_b3d488d7ab1948679161d74745cf7929~mv2.png",
+   "https://static.wixstatic.com/media/0e85a8_03aa4b3fd29544b99b89976a792bd26f~mv2.webp",
+   "https://static.wixstatic.com/media/0e85a8_07470a8394c04dcb95318abe11c7e0ac~mv2.webp",
+   "https://static.wixstatic.com/media/0e85a8_100dd08589e7492fb46e182295c4c610~mv2.webp",
+   "https://static.wixstatic.com/media/0e85a8_6617c9f310c04a349839b56f654405b1~mv2.webp",
+   "https://static.wixstatic.com/media/0e85a8_3597f581103f44aaa5e186d1bebe31b9~mv2.webp",
+   "https://static.wixstatic.com/media/0e85a8_d630527afd224aef881134c7867c984a~mv2.webp"
+  ],
+  "links": [
+   "tel:+35796007100"
+  ],
+  "social": [
+   "https://www.instagram.com/lasertron_cy",
+   "https://www.facebook.com/lasertroncy"
+  ],
+  "more": [],
+  "chars": 4325
+ },
+ "render:http://www.lehlasertag.com/": {
+  "url": "http://www.lehlasertag.com/",
+  "file": "text/0d300911a898.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.lehlasertag.com/",
+  "imgs": [
+   "https://www.lehlasertag.com/wp-content/uploads/go-x/u/abf859c3-c664-4396-bc66-e62287f13de1/image-455x414.png",
+   "https://www.lehlasertag.com/wp-content/uploads/go-x/u/226c0348-678c-4516-a072-3e05e63d96e7/l0,t0,w512,h512/image-455x455.jpg",
+   "https://www.lehlasertag.com/wp-content/uploads/go-x/u/478cb314-97bb-408a-921c-b8cc788253f3/l0,t256,w1024,h1024/image-455x455.png",
+   "https://www.lehlasertag.com/wp-content/uploads/go-x/u/60a5fd14-c10c-4841-ba4f-bdd785347573/l256,t0,w1024,h1024/image-455x455.png"
+  ],
+  "links": [
+   "mailto:lehlasertag@yahoo.com",
+   "tel:+35797431565"
+  ],
+  "social": [
+   "https://www.facebook.com/LEHLasertag",
+   "https://www.instagram.com/lehlasertag/"
+  ],
+  "more": [
+   "https://www.lehlasertag.com/book-now/"
+  ],
+  "chars": 3673
+ },
+ "render:http://esc2vr.club/": {
+  "url": "http://esc2vr.club/",
+  "file": "text/0acc9d05d61d.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://esc2vr.club/",
+  "imgs": [
+   "https://esc2vr.club/wp-content/themes/esc2vr/assets/img/logo.svg",
+   "https://esc2vr.club/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg",
+   "https://esc2vr.club/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/ru_RU.svg",
+   "https://esc2vr.club/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/el.svg",
+   "https://esc2vr.club/wp-content/uploads/2026/01/250.svg",
+   "https://esc2vr.club/wp-content/uploads/2026/08/12-%D0%B8%D0%B3%D1%80-1.png",
+   "https://esc2vr.club/wp-content/uploads/2026/01/4.svg",
+   "https://esc2vr.club/wp-content/uploads/2026/11/holidays.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/11/corporate.webp",
+   "https://public.booking.funbutler.com/assets/img/shared/funbutler_logo.png",
+   "https://public.booking.funbutler.com/assets/img/shared/funbutler_logo_white.png",
+   "https://esc2vr.club/wp-content/uploads/2026/09/VR-ARENA.png",
+   "https://esc2vr.club/wp-content/uploads/2026/09/ESCAPE-ROOM.png",
+   "https://esc2vr.club/wp-content/uploads/2026/09/VR-PORTAL.png",
+   "https://esc2vr.club/wp-content/uploads/2026/04/926272fc-e57d-4bd7-809f-e126e7c7e271.png",
+   "https://esc2vr.club/wp-content/uploads/2026/03/orcs.png",
+   "https://esc2vr.club/wp-content/uploads/2026/03/birthdayparty_2-1-1.png",
+   "https://esc2vr.club/wp-content/uploads/2026/03/Cover-16_9-1.png",
+   "https://esc2vr.club/wp-content/uploads/2026/03/birthdayparty_2-1.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/12/14.png.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/12/5.png.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/12/1.png.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/12/15.png.webp",
+   "https://esc2vr.club/wp-content/uploads/2026/11/sugar_strike_cover-2.png",
+   "https://esc2vr.club/wp-content/themes/esc2vr/assets/img/logo-footer.svg",
+   "https://booking.funbutler.com/assets/img/shared/funbutler_logo.png",
+   "https://booking.funbutler.com/assets/img/shared/funbutler_logo_white.png",
+   "https://pixel.wp.com/g.gif?v=ext&blog=259334557&post=281&tz=0&srv=esc2vr.club&j=1%3A16.5&host=esc2vr.club&ref=&fcp=1191&rand=0.5555801493794246"
+  ],
+  "links": [
+   "mailto:Esc2vr.booking@gmail.com",
+   "tel:+35724022050"
+  ],
+  "social": [
+   "https://www.facebook.com/share/1CMCqW9Nqy/?mibextid=wwXIfr",
+   "https://www.instagram.com/esc2vrclub?igsh=ZW1sYjRsem9sZnc5"
+  ],
+  "more": [
+   "https://esc2vr.club/about/",
+   "https://esc2vr.club/contacts/"
+  ],
+  "chars": 7796
+ },
+ "render:http://www.cyprusisland.net/cyprus-golf/island-cove-mini-golf": {
+  "url": "http://www.cyprusisland.net/cyprus-golf/island-cove-mini-golf",
+  "file": "text/6ff77a3ef12f.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.cyprusisland.net/cyprus-golf/island-cove-mini-golf",
+  "imgs": [
+   "https://www.cyprusisland.net/sites/default/files/about_cyprus_Logo.jpg",
+   "https://www.cyprusisland.net/sites/default/files/field/image/gpoint%20280x80.jpg",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_900x500/public/attractions/island-cove-mini-golf.jpg.webp?itok=onHq37UE",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/attractions/island-cove-mini-golf.jpg.webp?itok=SkzwiGlq",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/attractions/island-cove-paphos.jpg.webp?itok=gKZ4xT4n",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/attractions/mini-golf-paphos.jpg.webp?itok=odFwztiR",
+   "https://mt3.googleapis.com/vt?x=38675&y=26012&z=16",
+   "https://mt0.googleapis.com/vt?x=38676&y=26012&z=16",
+   "https://mt2.googleapis.com/vt?x=38675&y=26011&z=16",
+   "https://mt3.googleapis.com/vt?x=38676&y=26011&z=16",
+   "https://mt0.googleapis.com/vt?x=38675&y=26013&z=16",
+   "https://mt1.googleapis.com/vt?x=38676&y=26013&z=16",
+   "https://mt2.googleapis.com/vt?x=38674&y=26012&z=16",
+   "https://mt1.googleapis.com/vt?x=38677&y=26012&z=16",
+   "https://mt1.googleapis.com/vt?x=38674&y=26011&z=16",
+   "https://mt0.googleapis.com/vt?x=38677&y=26011&z=16",
+   "https://mt3.googleapis.com/vt?x=38674&y=26013&z=16",
+   "https://mt2.googleapis.com/vt?x=38677&y=26013&z=16",
+   "https://www.cyprusisland.net/sites/all/libraries/leaflet/images/marker-shadow.png",
+   "https://www.cyprusisland.net/sites/all/libraries/leaflet/images/marker-icon.png",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/adonis_baths.jpg?itok=5x59O1is",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/vryses-pegeiotisson-paphos.jpg?itok=WSQFYYBx",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/Akamas-Peninsula.JPG?itok=KMyuRmQm",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/akrotiri_peninsula_limassol_cyprus.jpg?itok=CXzAVI_H",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/Amathus-Archaeological-Site.jpg?itok=vDcQMbNF",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/amphitheatre-diving-site-paphos.jpg?itok=9Xo-_Kty",
+   "https://i.ytimg.com/vi/qbHJs381bKU/hqdefault.jpg",
+   "https://i.ytimg.com/vi/ZU4QDKt34NQ/hqdefault.jpg",
+   "https://i.ytimg.com/vi/wCNmQPhcmzU/hqdefault.jpg",
+   "https://i.ytimg.com/vi/IhQnSpQl5SM/hqdefault.jpg",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/cuisine/fasolada.jpg?itok=VabKIdDF",
+   "https://www.cyprusisland.net/sites/default/files/field/image/paphoswoodworking-logo.JPG",
+   "https://www.cyprusisland.net/sites/default/files/field/image/pafos-home-vet-logo_0.png",
+   "https://www.cyprusisland.net/sites/default/files/field/image/240x110placeholder_2_1.jpg",
+   "https://www.cyprusisland.net/sites/default/files/field/image/ssk-logo.jpg",
+   "https://images.dmca.com/Badges/dmca-badge-w100-5x1-01.png?ID=9c4c469c-03e9-466f-bc9b-4d83ddb54e60"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/AboutCyprus",
+   "https://instagram.com/about.cyprus",
+   "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.cyprusisland.net%2Fcyprus-golf%2Fisland-cove-mini-golf"
+  ],
+  "more": [
+   "https://www.cyprusisland.net/",
+   "https://www.cyprusisland.net/why-visit-cyprus"
+  ],
+  "chars": 23573
+ },
+ "render:https://lockedtown.com/": {
+  "url": "https://lockedtown.com/",
+  "file": "text/7aaf46734473.txt",
+  "rendered": true,
+  "status": 403,
+  "final": "https://lockedtown.com/",
+  "imgs": [
+   "https://lockedtown.com/favicon.ico"
+  ],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 262
+ },
+ "render:http://littleden.cy/": {
+  "url": "http://littleden.cy/",
+  "file": "text/374d288abf70.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://littleden.cy/",
+  "imgs": [
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689d9f0ffc9f41df429bdc20_IconOnly_Transparent_NoBuffer-p-500.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a6b_81f9ae4e27a79b502b5894e9ee455b42_Instagram-social-icon.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a6d_8f7300ff4608dd615ef824ab0add9109_Facebook-social-icon.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68921af02e2e9ebb49cbbc0b_883e3e822b440adaa33b5743888a6612_HeroiconsDevicePhoneMobile.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edad3eb2825c1043a8_3D625FEC-3DAE-47AD-A663-79F000014B57.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ed4bfe3cb9120d559b_9D9D8160-A478-4236-8E6D-11A0CA5C2206.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edda3281675193a94f_E0587458-4ECE-4C9B-9EEA-FAFB94F9BF75.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ec335faa68c394965f_E83BD6AA-0487-4941-A3E0-48A20F08E6E9.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ed30f8f1331f42b220_CAF8A82D-A765-4E7B-8631-CAA5E18F5052.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534ec99215259efb41f09_F0FCF6A1-DE44-4D6B-8BF2-1DE66BBDDF45.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edf1e9894dbb0e4d92_D0DE5CB1-CBA8-465A-93A7-3E1202D242CE.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/69e534edd663ab30785e0bed_BC0680F8-2056-4EAD-B726-33F21552C159.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689223adaf739e1f3b76ade1_ca64c25532ba8f18e9bbc2059bcd4a6e.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/689220486e6bc64e6d76498e_2030d464618e5752f6428cae07bed61e.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68921af02e2e9ebb49cbbc07_61b873ec5894075fd829e68cf46530cb_HeroiconsSparkles.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f7f5455d1278bd2447a9_043aea0521fe18ccf51ff15f11ec48a5_Arrow-Primary.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68922531af739e1f3b77524a_0e0877967fa10d156d1288189b44e38c-p-1600.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6892827f969bcbebf3fe3f3d_classes%20pic-p-1600.jpg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/68928229051701d30eda3f82_b-day%20pic-p-1600.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6899036d8b1172255f02aab3_address-location-icon.png",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ed29a42084d46c9a70_5ab22513d55ac486f0b10b0483814aa0_envelope-3.svg",
+   "https://cdn.prod.website-files.com/6891f4aad4c221413799c4ef/6891f9ab9569fa3e1bbeae76_e29fa28038526ca439f064d8086fd858_Arrow-Dark.svg"
+  ],
+  "links": [
+   "tel:+35796793543"
+  ],
+  "social": [
+   "https://www.instagram.com/littleden_cy/",
+   "https://www.facebook.com/profile.php?id=61574337760793",
+   "https://www.instagram.com/p/DaKj_MujbMW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+   "https://www.facebook.com/profile.php?id=61578978520964"
+  ],
+  "more": [
+   "https://littleden.cy/classes"
+  ],
+  "chars": 1567
+ },
+ "render:http://lockdownpaphos.com/": {
+  "url": "http://lockdownpaphos.com/",
+  "file": "text/53d1be973bf8.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://lockdownpaphos.com/index.html",
+  "imgs": [
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/published/1494001615.jpg?1636294890",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/logo-lockdown_orig.jpg",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/wizard-school-log-no-background_orig.png",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/tombs-logo_orig.png",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/img-4041_orig.png",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/mondaymadness_orig.jpg",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/d78d493c-78ec-47b3-90bc-f705c53083db_orig.png",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/published/e4f7ebfe-31f1-4c17-b01a-500e0daa3504.png?250",
+   "https://lockdownpaphos.com/uploads/3/5/4/9/35499827/editor/special-offers.png?1794146471"
+  ],
+  "links": [
+   "mailto:nervecentre@lockdownpaphos.com"
+  ],
+  "social": [
+   "https://www.instagram.com/lockdownpaphos/",
+   "https://facebook.com/LockdownPaphos"
+  ],
+  "more": [
+   "https://lockdownpaphos.com/book-now.html"
+  ],
+  "chars": 5391
+ },
+ "render:https://www.linkedin.com/in/medusa-cruises-boat-trips-0ab7b919a/": {
+  "url": "https://www.linkedin.com/in/medusa-cruises-boat-trips-0ab7b919a/",
+  "file": "text/4e9f51acd228.txt",
+  "rendered": true,
+  "status": 999,
+  "final": "https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEhfAhnWMUOIAAAAaKM0_nArHqXwlLlgdjggdUEAgv3ciS3G4PLGboErwDeIc0kAG0hZTUFxA0HALwqejaIFvceVKRZvPJ0vJzfddpce7HnZKKU_bHRrorLP4cnYq9YiQcX9cM=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmedusa-cruises-boat-trips-0ab7b919a",
+  "imgs": [],
+  "links": [],
+  "social": [],
+  "more": [],
+  "chars": 413
+ },
+ "render:http://www.uptown-sq.com/": {
+  "url": "http://www.uptown-sq.com/",
+  "file": "text/821e2c147842.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://uptown-sq.com/",
+  "imgs": [
+   "https://uptown-sq.com/wp-content/uploads/2021/10/uptwn_w.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-21.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/jospertxt.png",
+   "https://uptown-sq.com/wp-content/uploads/2022/02/delivery-logo-WHITE-01-1536x789.png",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-265.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-267.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/11/09.jpg",
+   "https://uptown-sq.com/wp-content/uploads/2022/03/CHESTERS-INDOORS-PHOTO-WEB.jpg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-15.svg",
+   "https://uptown-sq.com/wp-content/uploads/2025/11/IMG_3573-cut-original-1379x1536.jpg",
+   "https://uptown-sq.com/wp-content/uploads/2022/06/ZEN-Logo-NEW-FINAL-1024x242.png",
+   "https://uptown-sq.com/wp-content/uploads/2025/11/MG_5341-scaled.jpg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-227.svg",
+   "https://uptown-sq.com/wp-content/uploads/2022/02/estilo-indoors-2.jpg",
+   "https://uptown-sq.com/wp-content/uploads/2026/12/Estilo-Logo-01.png",
+   "https://uptown-sq.com/wp-content/uploads/2021/11/city_black.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-266.svg",
+   "https://uptown-sq.com/wp-content/uploads/2021/10/Group-24.svg",
+   "https://uptown-sq.com/wp-content/uploads/2026/11/New-Years-Eve-Pop-up-Cover-NEW.webp"
+  ],
+  "links": [
+   "tel:+35725025555",
+   "tel:+35725028080",
+   "mailto:info@uptown-sq.com"
+  ],
+  "social": [
+   "https://www.facebook.com/UPTOWNSQUARE/",
+   "https://www.instagram.com/uptownsquaregroup?igsh=MWptM3gwMDExNnp6bg%3D%3D"
+  ],
+  "more": [
+   "https://uptown-sq.com/corporate-catering/"
+  ],
+  "chars": 7975
+ },
+ "render:https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/EF5FF96FE92AF159422576E30021F7FD?OpenDocument": {
+  "url": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/EF5FF96FE92AF159422576E30021F7FD?OpenDocument",
+  "file": "text/ac3ee76af76e.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/EF5FF96FE92AF159422576E30021F7FD?OpenDocument",
+  "imgs": [
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/clear.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/plus.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/cyimgen.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/daen.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/dalogoen.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/cyen3.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/lasten.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/caten.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/searchbut.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/museumsen.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/el.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/printersmall.jpg",
+   "https://www.culture.gov.cy/icons/ecblank.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/e8af1825026cfe8bc22573e000446396/ef5ff96fe92af159422576e30021f7fd/MainText/0.84?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/e8af1825026cfe8bc22573e000446396/ef5ff96fe92af159422576e30021f7fd/MainText/0.27EE?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/e8af1825026cfe8bc22573e000446396/ef5ff96fe92af159422576e30021f7fd/MainText/3.3556?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/e8af1825026cfe8bc22573e000446396/ef5ff96fe92af159422576e30021f7fd/MainText/6.4CA?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/e8af1825026cfe8bc22573e000446396/ef5ff96fe92af159422576e30021f7fd/MainText/7.3790?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/back2.gif",
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/toparrow.gif"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.culture.gov.cy/dmculture/DA/DA.nsf/DMLcontactus_en/DMLcontactus_en?OpenDocument"
+  ],
+  "chars": 4708
+ },
+ "render:https://www.paintball-z.com/": {
+  "url": "https://www.paintball-z.com/",
+  "file": "text/56439476b34b.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.paintball-z.com/",
+  "imgs": [
+   "https://www.paintball-z.com/static/assets/img/IMG_5943.png",
+   "https://www.paintball-z.com/static/assets/img/slider_1.jpg",
+   "https://www.paintball-z.com/static/assets/img/slider_2.jpg",
+   "https://www.paintball-z.com/static/assets/img/slider_3.jpg",
+   "https://www.paintball-z.com/static/assets/img/ee8693_ca50358a3d734db3b278624828b4f510~mv2.webp",
+   "https://www.paintball-z.com/static/assets/img/twin.jpg",
+   "https://www.paintball-z.com/static/assets/img/coffee-2495096_640.jpg",
+   "https://media.istockphoto.com/id/938926722/photo/paintball-player.jpg?s=612x612&w=0&k=20&c=vt9IPgQ1mANPGaCb-25Ik7s2VltDieuj1h8Ajl_IYXk=",
+   "https://media.istockphoto.com/id/887782430/photo/teamwork.jpg?s=612x612&w=0&k=20&c=DcUu6eiRwOYSKeBSGqWc_0toHfKP5AuTQkvxoBu75TI=",
+   "https://media.istockphoto.com/id/938927812/photo/follow-me.jpg?s=612x612&w=0&k=20&c=63AmQJAw3eCkZ2gzlw2HSYNsVeCRtuisSxeYy8cvmnE=",
+   "https://media.istockphoto.com/id/908009166/photo/cover-me.jpg?s=612x612&w=0&k=20&c=AZzYAfAEoKAJ8pyVnu6giHEP5Tibg47Sbcn9KRBvJlo="
+  ],
+  "links": [
+   "tel:+35799929712"
+  ],
+  "social": [],
+  "more": [],
+  "chars": 1928
+ },
+ "render:http://www.agiosathanasios.org.cy": {
+  "url": "http://www.agiosathanasios.org.cy",
+  "file": "text/86d9daee48ac.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at http://www.agiosathanasios.org.cy/\nCall log:\n  - navigating to \"http://www.agiosathanasios.org.cy/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:https://www.nemosubmarine.com/": {
+  "url": "https://www.nemosubmarine.com/",
+  "file": "text/96da2dd5dfda.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://nemosubmarine.com/",
+  "imgs": [
+   "https://nemosubmarine.com/wp-content/uploads/2017/07/kallyas-logo.png",
+   "https://nemosubmarine.com/wp-content/uploads/2017/07/nemo2.jpg",
+   "https://nemosubmarine.com/wp-content/uploads/2017/08/boat-marker.png",
+   "https://nemosubmarine.com/wp-content/uploads/2017/08/ticket-marker.png",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38958!3i25962!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=89838",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38958!3i25961!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=109567",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38957!3i25962!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=74238",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38957!3i25961!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=93967",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38958!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=70109",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38955!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=96102",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38959!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=105135",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38960!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=57195",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38960!3i25962!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=76924",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38956!3i25962!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=39212",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38956!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=57",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38955!3i25962!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=4186",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38957!3i25963!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=35083",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38959!3i25961!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=13522",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38955!3i25961!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=23915",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38956!3i25961!4i256!2m3!1e0!2sm!3i807574748!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=58941",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38960!3i25961!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=96653",
+   "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i16!2i38959!3i25962!4i256!2m3!1e0!2sm!3i807574712!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyAnMMyMgt19IenlVjQM-ve3ejl9IJLhSiU&token=124864",
+   "https://maps.gstatic.com/mapfiles/transparent.png",
+   "https://nemosubmarine.com/wp-content/uploads/2017/07/nemo.png"
+  ],
+  "links": [
+   "mailto:info@nemosubmarine.com"
+  ],
+  "social": [
+   "http://facebook.com/ayianapasubmarine/",
+   "https://www.instagram.com/nemosubmarine/"
+  ],
+  "more": [
+   "https://nemosubmarine.com/book-now/",
+   "https://nemosubmarine.com/book-now"
+  ],
+  "chars": 7241
+ },
+ "render:http://Facebook.com/pg/riverlandbiofarm": {
+  "url": "http://Facebook.com/pg/riverlandbiofarm",
+  "file": "text/12cbb7c0e24d.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.facebook.com/riverlandbiofarm",
+  "imgs": [
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/907240371_1449827114023130_1073830483901920393_n.avif?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=JQacql5M2AAQ7kNvwGnE97k&_nc_oc=AdrWZVAHFGtZeRN2CZUEPdQzOPYoMu8ko7UYSs460rOHQU3VgjItz_HGgaVkScPSllI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQUv7o_kVn4Wkj9bWoCrYKmKAuD0aD-EBM5sSdC41ODzXQ&oe=6B2BDF60",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/907240371_1449827114023130_1073830483901920393_n.avif?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=JQacql5M2AAQ7kNvwGnE97k&_nc_oc=AdrWZVAHFGtZeRN2CZUEPdQzOPYoMu8ko7UYSs460rOHQU3VgjItz_HGgaVkScPSllI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQUKSyiFaJN8CUjkCWk4EXj7vKNC75pdjogzFiBmlYa6MA&oe=6B2BDF60",
+   "https://static.xx.fbcdn.net/rsrc.php/yL/r/VLNVMYsRNQ9.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/yH/r/tL0h0V4PmET.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/y-/r/aa_l5zrpN2S.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/ya/r/3o9J8sZvP-9.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/y2/r/U8mmifbPI69.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/yi/r/slRk63CkQm-.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/yf/r/xHO_YGUAcdB.webp",
+   "https://static.xx.fbcdn.net/rsrc.php/yU/r/Ng23ZhjhWNZ.webp",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/948958615_18473004163184718_7184408258067102263_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=gPIP3JhnrWoQ7kNvwEDummX&_nc_oc=AdpHUdu7Lty2w0ZMhXaGbb2IplZqFwFgWpKVYK4IZmRnLVTjxPAvb7oo0umqULYwRYY&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQVUBw3OW0rM7h84VpmvQvzyp74F5hOsVis3OTNfkxBppA&oe=6B2BFA97",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/946640519_18473004094184718_8850585415252885386_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=ncN54TaEaUIQ7kNvwEQW1Cs&_nc_oc=AdoV_Cx00o1-1gERIu0qe4SyWjR6bSCVJG-KLdCWN1K8ErF3DnfLyNT0VCKjchA4Dos&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQW7I-X85-m-4XtQvpXeBe9ArFjcFtne-MjAsZikpAT8vw&oe=6B2BF418",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/945687153_18473004073184718_4291724844282823241_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=lp8Qmq9eMY0Q7kNvwHYBYgZ&_nc_oc=AdpkUqjD4B5JMDLp_7bWChvPuJCNwwYm9oaHTYJi-Ao4feDfNq5wNfZ0IKvuAbNiYQI&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQVsH3FYNE-Pt3NZX2XOkxheiFHxICw3guI9FZATNiGkAw&oe=6B2BDD03",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/945690254_18473004064184718_3805124998252968549_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=mWV0IT0CwioQ7kNvwFvTEN6&_nc_oc=Adr3N6-hi57OW_QzMTNNn96jP6tV9b-pdih9REG6ubcuwe02Vj8i56mLvcxF8TZkPRw&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQUldAkxFrKRv0v5iM8S1uDSgijhHCTWUiP6NnKl0aMT2Q&oe=6B2BE75B",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/946853618_18473004145184718_1043298035534296806_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=OzVU2TY0fVcQ7kNvwEBvEIA&_nc_oc=AdrwagjyqKAZfBxeQazhTJ3zWEwKem4UgqnTkT8ESPTchB9snqL7yLM4RPjSkq7zj6c&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQUzIQXIosaEV185U61qkCBbpTUaKYGS_hEElGpW8bCH7Q&oe=6B2BFF46",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/945415298_18473004184184718_3639802547497926257_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=FKCZRB7xVjQQ7kNvwEYdw_V&_nc_oc=AdqUKZOqd77HxI5G_txl8Bo6OYh_kJ84l6vKzb89qCXy4Z99sFiP7oo6QXyTyJgYbbo&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQW_HGncydRYJxBUCW37XfwOJAgOEukjZMDVyU-0vUKKXg&oe=6B2C0375",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/945554132_18473004187184718_9155779659338992325_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=CvPqGlOWL_sQ7kNvwGFHIKU&_nc_oc=AdpNVZxkWpYMIN7r5_zDnMKiRk7a229I4KFd2Ugz57gv65cXjDo4_zjSpWWp43Ge6cw&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQU0QedfWsUlGzEyueEqZ310Dqj1HwrfEWzaZ23eV8S8vw&oe=6B2BEAEC",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/946454387_18473004124184718_7135298592492055606_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=cuh8Wt2xtU4Q7kNvwHHxUzd&_nc_oc=AdqTLkgBIhTCmjwr_ENnYHiBeybHoGUP_kMngPSQ2vltcgOQcYcdq1oP66jaIFt6jDo&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQV9yCqRB6R92hExReUNaoEqsVnK2-6005BMieK882nGrQ&oe=6B2BEB65",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/945585007_18473004058184718_6611031635167493071_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s160x160&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=09d16d&_nc_ohc=PlYbDdJVEdgQ7kNvwGB4IaD&_nc_oc=Adp9fT_sOYSNqfDHDtheRfVzS0TsPLsKSac-3ojtQ1nUolzVCuDTkaGhiAtif3-sYsI&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=FmQPcet92KsprhbYREb0bg&_nc_ss=7f30f&oh=00_AQVRK0vOgQqW3AlwS8m6SEiNO5oTdScvb5WlYR8YqygbQQ&oe=6B2BF99A",
+   "https://static.xx.fbcdn.net/images/emoji.php/v9/t92/1/16/1f9d7_200d_2640.png",
+   "https://static.xx.fbcdn.net/images/emoji.php/v9/t1e/1/16/1f33f.png",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/945585007_18473004058184718_6611031635167493071_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PlYbDdJVEdgQ7kNvwGB4IaD&_nc_oc=Adp9fT_sOYSNqfDHDtheRfVzS0TsPLsKSac-3ojtQ1nUolzVCuDTkaGhiAtif3-sYsI&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=7wGKCT4nVtEU5hQIirxaHA&_nc_ss=7f30f&oh=00_AQWgvyGmLBoVEmQLEvOCqXoLgnp13pRjV6x3vr8uXP6aSg&oe=6B2BF99A",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/945690254_18473004064184718_3805124998252968549_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mWV0IT0CwioQ7kNvwFvTEN6&_nc_oc=Adr3N6-hi57OW_QzMTNNn96jP6tV9b-pdih9REG6ubcuwe02Vj8i56mLvcxF8TZkPRw&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=7wGKCT4nVtEU5hQIirxaHA&_nc_ss=7f30f&oh=00_AQUnv_TOffYhjWn7el-Bwce8OLcj6MOHJirv3Y_NnRnv-g&oe=6B2BE75B",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/945687153_18473004073184718_4291724844282823241_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lp8Qmq9eMY0Q7kNvwHYBYgZ&_nc_oc=AdpkUqjD4B5JMDLp_7bWChvPuJCNwwYm9oaHTYJi-Ao4feDfNq5wNfZ0IKvuAbNiYQI&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=7wGKCT4nVtEU5hQIirxaHA&_nc_ss=7f30f&oh=00_AQXw_7NFzq0qufvBxBZjSEFjggQiC_pT5WxvCRrSTp1yjg&oe=6B2BDD03",
+   "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/945415267_18473004136184718_8892349429029961118_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5lJf9-WtLLEQ7kNvwHOmX2d&_nc_oc=AdrJpIZNY_RApLP_PPu1YbWjVBMEbHprNumdKA99cYsOsViteDVKXcBKWevt5CElZ9s&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=7wGKCT4nVtEU5hQIirxaHA&_nc_ss=7f30f&oh=00_AQV9IAt9jEpLJttZABf0idXBvbXjseafSpokO5AtC1RtFQ&oe=6B2BE26F",
+   "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/946853618_18473004145184718_1043298035534296806_n.jpg?stp=dst-jpegr_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OzVU2TY0fVcQ7kNvwEBvEIA&_nc_oc=AdrwagjyqKAZfBxeQazhTJ3zWEwKem4UgqnTkT8ESPTchB9snqL7yLM4RPjSkq7zj6c&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=7wGKCT4nVtEU5hQIirxaHA&_nc_ss=7f30f&oh=00_AQUlIX7E-i_S5s_b2B4iqSvfhlv8F9t0w13gI9rXsPOHkg&oe=6B2BFF46"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/login/device-based/regular/login/?login_attempt=1&next=%2Friverlandbiofarm",
+   "https://www.facebook.com/recover/initiate?ars=royal_blue_bar",
+   "https://www.facebook.com/photo/?fbid=484542980551553&set=a.484542953884889",
+   "https://www.facebook.com/photo/?fbid=484542977218220&set=a.484542950551556&__tn__=%3C",
+   "https://www.facebook.com/riverlandbiofarm/followers/",
+   "https://www.facebook.com/riverlandbiofarm/following/",
+   "https://www.facebook.com/riverlandbiofarm/about",
+   "https://www.facebook.com/riverlandbiofarm/reels_tab",
+   "https://www.facebook.com/riverlandbiofarm/photos",
+   "https://www.facebook.com/riverlandbiofarm"
+  ],
+  "more": [
+   "https://www.facebook.com/riverlandbiofarm/about"
+  ],
+  "chars": 1693
+ },
+ "render:http://www.premiercinemas.com.cy/": {
+  "url": "http://www.premiercinemas.com.cy/",
+  "file": "text/e5b192e4dc53.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.premiercinemas.com.cy/",
+  "imgs": [
+   "https://www.premiercinemas.com.cy/assets/website/img/premier_cinemas_logo_25.png",
+   "https://www.premiercinemas.com.cy/assets/website/img/nicosia_mall.png",
+   "https://www.premiercinemas.com.cy/assets/website/img/premier_cinemas_logo_b_25.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5564/thumb-12-09-2026-17-20-6aa589d4cdec9.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5591/thumb-15-09-2026-10-39-6aa920577397c.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5523/thumb-9-09-2026-13-30-6aa15f5a3c23c.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5764/thumb-15-12-2026-17-38-6b217b0cb288d.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5298/thumb-20-07-2026-16-11-6a5e48bfdacfd.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5579/thumb-13-09-2026-10-37-6aa67cf0ce0e4.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5732/thumb-2-11-2026-09-25-6ae856f804e25.jpeg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5563/thumb-12-09-2026-17-17-6aa5894632025.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/18-09-2026-13-33-6aad3da79f162.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5740/post-23-11-2026-20-00-6b049b6d72d77.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5728/post-29-10-2026-15-12-6ae36259b0e61.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5742/post-23-11-2026-20-19-6b049fcddd34c.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5723/post-29-10-2026-14-59-6ae35f58a1b9f.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5748/post-25-11-2026-15-04-6b06f91187215.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5736/post-12-11-2026-15-07-6af5d61b9bf44.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5739/post-23-11-2026-18-33-6b0486e852776.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5716/post-29-10-2026-14-41-6ae35b3573fd1.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5705/post-29-10-2026-14-12-6ae35469036ed.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/18-05-2026-12-40-6a0b08d735792.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5711/post-29-10-2026-14-29-6ae3584c051e3.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5084/post-19-03-2026-12-41-69bbeef6d056c.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5706/post-29-10-2026-14-19-6ae355db70643.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5626/post-24-09-2026-13-05-6ab52002bea98.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5751/post-1-12-2026-16-29-6b0ef5ea5f595.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5697/post-27-10-2026-15-12-6ae0bf4cd045d.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5744/post-24-11-2026-14-35-6b05a0a34c4da.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5747/post-24-11-2026-14-52-6b05a4a14f3cc.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5766/post-17-12-2026-15-17-6b23fd02bafc6.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5685/post-27-10-2026-14-14-6ae0b1d0308a9.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5729/post-29-10-2026-15-13-6ae362b23854c.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5662/post-20-10-2026-11-54-6ad7567d27cdc.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5686/post-27-10-2026-14-21-6ae0b3662f9f7.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5765/post-17-12-2026-15-12-6b23fbea07399.jpg",
+   "https://www.premiercinemas.com.cy/images/usrImage/5-08-2026-21-38-6a73ad516f786.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/13-09-2026-09-56-6aa67349e3ea0.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/5-08-2026-21-41-6a73ae1599035.png",
+   "https://www.premiercinemas.com.cy/images/usrImage/13-09-2026-10-16-6aa677eaefc93.png"
+  ],
+  "links": [
+   "tel:77787780",
+   "tel:22276660",
+   "mailto:info@premiercinemas.com.cy"
+  ],
+  "social": [
+   "https://www.facebook.com/premiercinemas.com.cy",
+   "https://www.instagram.com/premiercinemas/"
+  ],
+  "more": [
+   "https://www.premiercinemas.com.cy/discover-premier/premier-reserved-seats.html",
+   "https://www.premiercinemas.com.cy/contact-us/"
+  ],
+  "chars": 5263
+ },
+ "render:http://www.paradisecyprus.net/": {
+  "url": "http://www.paradisecyprus.net/",
+  "file": "text/f0fab31c9468.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.paradisecyprus.net/",
+  "imgs": [
+   "https://static.wixstatic.com/media/a29563_4513ce83c57d4221b90cc9682bb6351e~mv2_d_1632_1224_s_2.jpg/v1/fill/w_1280,h_1080,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a29563_4513ce83c57d4221b90cc9682bb6351e~mv2_d_1632_1224_s_2.jpg",
+   "https://static.wixstatic.com/media/05e3dc_7c5c286e957d4aa6a00be967bebac2e3.png/v1/fill/w_60,h_6,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/05e3dc_7c5c286e957d4aa6a00be967bebac2e3.png",
+   "https://static.wixstatic.com/media/a29563_9721f5879a684110a750a3107d000f49~mv2.jpg/v1/fill/w_588,h_401,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_0575_01%20(2)_JPG.jpg",
+   "https://static.wixstatic.com/media/a29563_e900edb2399b4279ae68c330dde17d5d~mv2.jpg/v1/fill/w_562,h_373,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_0556%20(2)_JPG.jpg"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.paradisecyprus.net/restaurants",
+   "https://www.paradisecyprus.net/contact"
+  ],
+  "chars": 4411
+ },
+ "render:http://www.mcw.gov.cy/mcw/da/da.nsf/All/29D729EB7E4EE76FC2257199002074B8?OpenDocument=": {
+  "url": "http://www.mcw.gov.cy/mcw/da/da.nsf/All/29D729EB7E4EE76FC2257199002074B8?OpenDocument=",
+  "file": "text/cdccab82dd14.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/DMLindex_gr?OpenDocument",
+  "imgs": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/clear.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/plus.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cyimggr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dagr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/dalogogr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/cygr1.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/lastgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/catgr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/searchbut.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/welcomegr.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/0.107A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/22.474E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/106.4A54?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/187.4312?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/229.46E8?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/MainText/313.495A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/latestnewsflashgr.gif",
+   "https://www.culture.gov.cy/icons/ecblank.gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/search_button.gif?OpenImageResource",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/0.2C0?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/20.425E?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/26.3DEA?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/33.28BC?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/41.2AE0?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/51.3A6A?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner1/52.19F2?OpenElement&FieldElemFormat=jpg",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/a54ead5201a8a7f1c2256fb3003c05ae/613c2002976bfea1c22578bc0038cd81/banner2/0.132?OpenElement&FieldElemFormat=gif",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/toparrow.gif"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLcontactus_gr/DMLcontactus_gr?OpenDocument",
+   "https://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/The%20Department%20of%20Antiquities,%20Ministry%20of%20Transport,%20Communications%20and%20Works,%20announces%20the%20opening%20of%20the%20temporary%20exhibition%20%E2%80%9CNea%20Paphos:%2050%20Years%20of%20Polish%20Excavations,%201965-2015%E2%80%9D%20at%20the%20Cyprus%20Museum,%20on%20the%2025th%20May%202015%20at%2019.00.%20The%20exhibition%20is%20organised%20within%20the%20framework%20of%20the%20celebrations%20of%20International%20Museum%20Day%20and%20the%20European%20Night%20of%20Museums."
+  ],
+  "chars": 4303
+ },
+ "render:https://www.templar-museum.com/": {
+  "url": "https://www.templar-museum.com/",
+  "file": "text/91af3ecfec51.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.templar-museum.com/",
+  "imgs": [
+   "https://static.parastorage.com/services/linguist-flags/1.1005.0/assets/flags/round/GBR.png",
+   "https://static.parastorage.com/services/linguist-flags/1.1005.0/assets/flags/round/GRC.png",
+   "https://static.parastorage.com/services/linguist-flags/1.1005.0/assets/flags/round/RUS.png",
+   "https://static.wixstatic.com/media/009530_80b79186ee004067a5048fa99d69f2e6~mv2.jpg/v1/fill/w_1280,h_736,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/009530_80b79186ee004067a5048fa99d69f2e6~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_4fd98f31a39a4fd7adad87e5bffbd5a2~mv2.png/v1/fill/w_559,h_468,al_l,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/009530_4fd98f31a39a4fd7adad87e5bffbd5a2~mv2.png",
+   "https://static.wixstatic.com/media/009530_ab7073fcddf74f82b930d1249d78fe51~mv2.jpg/v1/fill/w_477,h_537,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/009530_ab7073fcddf74f82b930d1249d78fe51~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_eeeb4d90175a45f8a815048ac0669530~mv2.png/v1/crop/x_276,y_217,w_804,h_467,q_90,enc_avif,quality_auto/009530_eeeb4d90175a45f8a815048ac0669530~mv2.png",
+   "https://static.wixstatic.com/media/009530_0291c4cceb6946b4b560cc144e33aa41~mv2.jpg/v1/fill/w_474,h_631,al_c,lg_1,q_80,enc_avif,quality_auto/009530_0291c4cceb6946b4b560cc144e33aa41~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_fed0f0965738455bb03830eed8ddb0c3~mv2.jpg/v1/fill/w_804,h_552,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/009530_fed0f0965738455bb03830eed8ddb0c3~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_f18ce956531f4d76b7c7e4918ce89513~mv2.jpeg/v1/fill/w_83,h_111,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/009530_f18ce956531f4d76b7c7e4918ce89513~mv2.jpeg",
+   "https://static.wixstatic.com/media/009530_40b64ec3b4fa489488c64ce1d5942066~mv2.jpg/v1/crop/x_288,y_124,w_646,h_629,q_85,blur_2,enc_avif,quality_auto/009530_40b64ec3b4fa489488c64ce1d5942066~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_0ab5054ad53b4e0a83c930322e557ddf~mv2.jpg/v1/fill/w_526,h_351,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/716670316_122222062184291886_958735403170279109_n.jpg",
+   "https://static.wixstatic.com/media/009530_f1e74b97eef04f5890de06222310d218~mv2.jpg/v1/fill/w_373,h_210,fp_0.50_0.50,q_90,enc_avif,quality_auto/009530_f1e74b97eef04f5890de06222310d218~mv2.jpg",
+   "https://static.wixstatic.com/media/009530_7d9ab8c54e0d4fae899311b0537e331af000.jpg/v1/fill/w_374,h_210,fp_0.50_0.50,q_90,enc_avif,quality_auto/009530_7d9ab8c54e0d4fae899311b0537e331af000.jpg",
+   "https://static.wixstatic.com/media/e5513b_b25fcc0cda7844afa7468811864a88a7~mv2.png/v1/fill/w_171,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Picture1.png",
+   "https://static.wixstatic.com/media/009530_7bd5f5b6821a4053ba9b6bba4fcff1c9~mv2.jpg/v1/fill/w_201,h_199,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/QR%20code%20museum.jpg"
+  ],
+  "links": [
+   "mailto:info@mysite.com"
+  ],
+  "social": [],
+  "more": [
+   "https://www.templar-museum.com/book-online",
+   "https://www.templar-museum.com/contact-5"
+  ],
+  "chars": 6549
+ },
+ "render:http://ayianapa-protaras.com/": {
+  "url": "http://ayianapa-protaras.com/",
+  "file": "text/b60546161d01.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://ayianapa-protaras.com/\nCall log:\n  - navigating to \"http://ayianapa-protaras.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:http://www.shakesandlattes.co/": {
+  "url": "http://www.shakesandlattes.co/",
+  "file": "text/09e67bb4c251.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.shakesandlattes.co/",
+  "imgs": [
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/9071182f-4adb-4368-b462-fc85f8563578/S%26L+logo+Desktop.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/1755084097729-6BQ9QRICFB6UULJKX0X3/image-asset.jpeg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/3ddb155c-7f4b-4f0b-854d-f096a070ebd0/S%26L+WhatsApp+Channel.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/66c2a7b5-0434-42f8-8251-b64906dfc0a7/NEW+VIBER+LINK.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/30e5bc35-cbcf-4617-9826-eee99c9ebc08/S%26L+Telegram+Channel.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/33936d3d-6776-4813-a4a0-de693cc484dc/S%26L_bgLight.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6605425a9976ed36f2bdf7c6/f3c90193-e60a-44af-99a5-625d3098ff40/SHAKE+AND+LATTES_LOGO_LANDSCAPE+VERSION_SMALL.png?format=1500w"
+  ],
+  "links": [
+   "mailto:bookings@shakesandlattes.co?",
+   "tel:+35796471945"
+  ],
+  "social": [
+   "http://instagram.com/shakesandlattes",
+   "http://www.facebook.com/shakesandlattes"
+  ],
+  "more": [],
+  "chars": 4298
+ },
+ "render:https://savvaspottery.com/": {
+  "url": "https://savvaspottery.com/",
+  "file": "text/89fa36c2aa3b.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://savvaspottery.com/",
+  "imgs": [
+   "https://savvaspottery.com/wp-content/uploads/2023/07/Logo_savvas_pottery_-_51_KB___1_-removebg-preview-1-300x102.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/iStock-1453039143-1.jpg",
+   "https://savvaspottery.com/wp-content/uploads/revslider/slider--home1/slider-home1-51.png",
+   "https://savvaspottery.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/cala-w6ftFbPCs9I-unsplash-2-1320x1320.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/raka-diraka-_jxyzXck9uY-unsplash-1-scaled-1320x1320.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/04/iStock-1080218880-1-1320x1320.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/micheile-henderson-ZrgviVNKfVc-unsplash-2-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/29060181_1613780618658879_1636195039089110944_o-1024x576.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-48-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//162_6283-removebg-preview-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-33-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-25-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-19-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-3-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//ipiccy_image-5-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//1026-114-1-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//1026-114-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//Amphora_Apollon2-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//1015-108-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03//1005-114-460x460.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/Savvas-mastros-1.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/Savvas-9443_filtered-2-1320x1980.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/Savvas-mastros-1320x1320.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-1-3-scaled-1320x1929.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/ipiccy_image-7.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/7510522.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/ipiccy_image-9.png",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/120108-6_filtered-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-1-3-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-1-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-1-1-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/IMG_5726-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-1-1-1-2-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2024/03/pottery-lessons-2-scaled.jpg",
+   "https://savvaspottery.com/wp-content/uploads/2023/09/why-choose-us4-home1.webp",
+   "https://savvaspottery.com/wp-content/uploads/2023/09/choose-us1-home1.webp"
+  ],
+  "links": [
+   "mailto:craftxtore@gmail.com",
+   "tel:0080642118",
+   "tel: 0035799647903"
+  ],
+  "social": [
+   "https://www.instagram.com/p/Cn9Q0ActjFG/?img_index=1",
+   "https://www.instagram.com/p/CRZiUwnqcCS/",
+   "https://www.instagram.com/p/BYy53ZzH3sp/",
+   "https://www.instagram.com/p/Btv4rnlF6tu/?img_index=1",
+   "https://www.instagram.com/p/ByaHB03i5cc/",
+   "https://www.instagram.com/p/B8wPl68hFV1/",
+   "https://www.facebook.com/savvaspottery/",
+   "https://www.instagram.com/savvaspottery/"
+  ],
+  "more": [
+   "https://savvaspottery.com/about-us/",
+   "https://savvaspottery.com/contact-us/"
+  ],
+  "chars": 4939
+ },
+ "render:http://www.sayiousadventurepark.com/": {
+  "url": "http://www.sayiousadventurepark.com/",
+  "file": "text/0b737599b798.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.sayiousadventurepark.com/",
+  "imgs": [
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/2ccbd0e3-01bd-4dfb-969d-8315da4a2abc/Sayious_andreas_white+inner+circle.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/9d00790c-c40a-40f5-a196-7c4ab98788d8/header+enduro+ride+tour.jpg?format=1500w",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjVMQZ-B6zX2UOpvUGa9bdv8grt5PN_8UqGkhqQZE2ACzTVc3AHe%3Ds64-c-rp-mo-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocKzgxPlUI4rVtETZyvh9aSQUnlnoQ4q42kdEHhqlWZaajPMWQ%3Ds64-c-rp-mo-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjV3ME6R9Ik4CBYyuKi75-1bsPVKodBfMDtsmILdFWDlpKVaFc8a%3Ds64-c-rp-mo-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocIi67LQuvgu57mfQ-FS--zeFELyiPctPa_j27GtlbcNLeMoSKg%3Ds64-c-rp-mo-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocJg0V55-1LhdwMB7RyRXHkE9-3nVg-NYjab6-W3W1bsQrmrRA%3Ds64-c-rp-mo-ba12-br100",
+   "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa%2FACg8ocJaoeITZw5DtBfj10qldljCHq42mdA7Lo-gK-FUiPIhjDDoBQ%3Ds64-c-rp-mo-br100",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/0e78e350-de1a-4bc0-9354-3bf0f36a8a4d/easy+enduro3.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/6cb37c4c-087c-463f-8d62-83fc4038c1e1/IMG_5261.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/69f0b11c-abca-4a74-8b0e-a0272435ebbd/9D3A9973.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/24829d35-4131-4719-a878-a4e69f21745b/Screenshot+2026-10-04+at+15.38.05.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/69148e7f-cffe-4296-a1bd-95259930a424/food+truck+avatar+3.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/6818c439-73c4-48e7-ac48-3a7b76780dc8/AndreasWEB.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/747dfbb0-8ba7-4f13-9917-b9c36c5c0d0a/10+-+Pampos+3+rev1.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/31591638-e736-44e0-955d-f323ff374cf4/11+-+KakoS+3+rev3.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/fc279350-2771-4ae2-a725-84949807b3bb/06+-+Nikolas+1.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/30b9bda0-f74e-4b10-a530-a4a852353b77/05+-+Michael+2+rev1.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/0e20cce4-067c-4956-a8da-0fe132e8c592/08+-+Orestis+rev1.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/8123144e-af2f-4ceb-afc0-d4678632e83c/01+-+Josh.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/6d3aa720-6389-4c0d-8ffb-3d896ddb4ce2/dad1975.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/e2019221-21e5-47f1-9e1f-37eeb82c02ae/dad1997.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/6c29b17a-e8ae-40fe-b9b9-e0972776f8b0/Helping%2Bdad.jpg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/8d10dc3b-e838-4d9a-ad33-c8b2ea6f4ff7/nikKAKstuck1997.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/8603a74e-734e-4b56-9925-548791b4e6f4/RBR%2Bfinisher.png",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/5ee2ad50-d468-4dc9-be03-2ee7d070d3e6/kak1997.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/975209b9-3c5b-468e-ad90-5e175806a7ef/nik1997.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/af825842-6491-4afc-aac8-c5b217e629f2/nicolas%2B1996.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/0694277d-0927-4960-8266-81cccd47f1db/bossKAK1989.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/6810cceb-e85f-4e38-adcf-adbebcc593bd/C43A1223%2B495.jpg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/7e26abff-5603-4a44-9e31-d04bb909a298/571A4260+416.jpg",
+   "https://images.squarespace-cdn.com/content/v1/67e7a9aa99b7ef0dec08ffd9/a1a11eda-6292-4216-ab2e-2da97b986378/DSC_8223.jpg"
+  ],
+  "links": [
+   "mailto:info@sayious.com"
+  ],
+  "social": [
+   "https://www.instagram.com/p/DNiu7HVMJpA/",
+   "https://www.instagram.com/p/DNC__z0t-ot/",
+   "https://www.instagram.com/p/DM8Hx2PNELM/",
+   "https://www.instagram.com/p/DMUp1FqtvQH/",
+   "https://www.facebook.com/SayiousAdventurePark/",
+   "https://www.instagram.com/sayiousadventurepark"
+  ],
+  "more": [
+   "https://www.sayiousadventurepark.com/more-info",
+   "https://www.sayiousadventurepark.com/store"
+  ],
+  "chars": 10711
+ },
+ "render:https://www.nicosia.org.cy/en-GB/discover/museums/shacolas-tower-museum-observatory/": {
+  "url": "https://www.nicosia.org.cy/en-GB/discover/museums/shacolas-tower-museum-observatory/",
+  "file": "text/6e7ab32b7f24.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.nicosia.org.cy/el/home",
+  "imgs": [
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/logo.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/search.png",
+   "https://www.nicosia.org.cy/uploads/xmas/og/880e7d6e3c.jpg",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-1.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-service-card-sm.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-2.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-4.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/cat-3.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-ellipse-01.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/shape/shape-ellipse-02.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-1.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-9.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-5.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-10.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-6.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-11.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-7.png",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/icon/service-8.png",
+   "https://www.nicosia.org.cy/uploads/Announcements/md/81d165ead1.jpg",
+   "https://www.nicosia.org.cy/uploads/Announcements/2026/md/b34c05c02b.JPG",
+   "https://www.nicosia.org.cy/uploads/Announcements/2026/md/205e4ee39c.jpeg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/ce43c225af.jpg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/d88d27ed51.png",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/2161048943.jpeg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/304dc724b2.jpg",
+   "https://www.nicosia.org.cy/uploads/Events/2026/md/1232fd94cd.jpg",
+   "https://www.nicosia.org.cy/themes/nicosia/assets/images/logo-white.png"
+  ],
+  "links": [
+   "tel:+1(375)-9850-6987",
+   "mailto:wrapcoders@gmail.com"
+  ],
+  "social": [
+   "https://www.facebook.com/nicosiamunicipality/",
+   "https://www.instagram.com/nicosiamunicipality/"
+  ],
+  "more": [
+   "https://www.nicosia.org.cy/el/contact-municipality",
+   "https://www.nicosia.org.cy/el/contact-citizen-service"
+  ],
+  "chars": 7596
+ },
+ "render:https://www.limassolmunicipal.com.cy/": {
+  "url": "https://www.limassolmunicipal.com.cy/",
+  "file": "text/7d9ddb26c38a.txt",
+  "rendered": true,
+  "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.limassolmunicipal.com.cy/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:https://www.pattichismuseum.cy/en/home/": {
+  "url": "https://www.pattichismuseum.cy/en/home/",
+  "file": "text/073e38f3e8b3.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.pattichismuseum.cy/en/home/",
+  "imgs": [
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/full-logo_no-bg_light-480.webp",
+   "https://www.pattichismuseum.cy/media/ui/flag-en.png",
+   "https://www.pattichismuseum.cy/media/ui/flag-el.png",
+   "https://www.pattichismuseum.cy/media/ui/flag-de.png",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/1-480.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/2-480.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/4-480.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/3.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/6.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/9.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/8.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/5.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/10.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2023/04/7.jpg",
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/UV-Vis-NIR-Spectrophotometer-9-800.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/Double-Pan-Balance-1960-Main-648.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/Jacketed-Mixing-Vessel-with-Vacuum-1-800.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/Single-Piston-Capsule-Filling-Machine-3-800.webp",
+   "https://www.pattichismuseum.cy/media/uploads/2022/04/full-logo-01-480.webp"
+  ],
+  "links": [
+   "mailto:contact@pattichismuseum.cy"
+  ],
+  "social": [
+   "https://www.facebook.com/PattichisMuseum/",
+   "https://www.instagram.com/pattichis_museum/"
+  ],
+  "more": [
+   "https://www.pattichismuseum.cy/en/exhibits/books/",
+   "https://www.pattichismuseum.cy/en/about/"
+  ],
+  "chars": 8198
+ },
+ "render:https://cycruises.com/": {
+  "url": "https://cycruises.com/",
+  "file": "text/f60d58f0d124.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cycruises.com/\nCall log:\n  - navigating to \"https://cycruises.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:http://www.talacats.com/": {
+  "url": "http://www.talacats.com/",
+  "file": "text/b513d8bdda3c.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.talacats.com/",
+  "imgs": [
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/website+logo3-1920w.png?Expires=1799375268&Signature=L8ZhNabIrQr4mimOHDwVhPPjjzh4RT-h-Zf~CNLu9KA5EmEQUeBBxzJ0KifrKQiZzJ8T~dtPhHTYnYMr6FBC11OxtbrFnJyXDpVzvwy~2O3ChvOxMmhdi95fYskNsikQQ3d-DS01QCwPwN7EuI29ZoHici1ONRJDPPST4YqDBWeJ2zsZqYUPveLsTOIVTtpeLaF8ZQ7y9NIaACZ6Vc6GGPdRDIWfC5yRXbpQD2qfPIpQHSo93h9AQr5iUZy-GIr1SIz3ZEbkGoodWa-s2DmNiVhOTbRnXXVjc60NsJ~N3GA7HZkmEDAwqctQziXTTQSeCKeMaWEerHXQQTzJbjz~vQ__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://www.paypalobjects.com/en_US/i/scr/pixel.gif",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/WhatsApp+Image+2026-01-10+at+12.21.42_2bc340b6-1920w.jpg?Expires=1799375268&Signature=k3btC2a6j9AtSanjYE4-Je4DULz6-ZS300LCETrOLEkiakNYHEvRHD5bHeqtIeZZ5zQFa5RIJX2kJ5RH3HYttL720ZUU-TZbTuwCHFVMDdr5WpFHYr7ciTw0R9P3EzMyJ3oOiOIrOVk~FamPr8OUhAsC~NKS3fU2cDj6JtcrOvRuTyP21zE0EtPmj~7SDPVPoDXIZf2M6RlppBGzC7MIlEYYn3N2IELSS0h8NL5QUxT0QxX2gCJcihvzuwNx7pyHLmcTiDUfiCEOw2m5hZBaNg7QFVNXvGHItR3jmJca3pWn0iJ493nhnUTaMVMBXJkivxBRNGBt4V13xGOpiH4Tgg__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/down3-ec84374b-1920w.jpg?Expires=1799375268&Signature=iMiRmc1ZGEEJrp~REZ9faJuuWHELOrKhfWWhkQkW6gx6~i19-ja6PCuvGlZ9yCmUu1cIlKZJsds388J75BiKkXyPYpMo1M~jyZUOVSEwn2H00OHGGcOszXr~ndsWnPB2xRCm-C2KOADwlCzFPOD6e9j6eEgCyO5ckVwoT-~Pb5uJIFnZBSoyVqwW93Ro0TBoei97MBromX6qx3~rhtjYtY8AOxyRDkzvBVutVptBvDdB-T3SvA8Pqea4A2PaF9UMGJtfMWLjywr7IEAPCH27dSyXD5osIy~waRzOvOXyi7yf9N9rKslKDxDXSveSuF6ggkh5t6qNrDC5RFM3gV47xA__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/71677669_2107858259515919_1848647481471008768_n-4342c537-1920w.jpg?Expires=1799375268&Signature=LLsLgde2GfG7MufXiFwAa~mN3fegSEhIeSyLYV-7tZgMk9npQY9vaP-3LToV6r0ugkqjGTdJTPKuJX53OG4~QbizJE~4Lbki-gTvLzip5VsjOLUkqgn2Mi5541QJEwj0pmsAhdqAy4uo8FgoqZCgxw0i0pbWhA1n2uPLpbngr8Rv4qhLNSNbCiPNnBoXM-PTq~jnQaQufe9emxi-BbbBRRum-r7kSQM27VPUiej~1kU8C46l8Bp9RyRO5yq73PhSXadmZW5qheCqfVgHBcLFbAZt-QfEZf2B~C0hci3LcXXH7wsKR-P1NoSvcMpqW3bxp5eBl7UDFj3TuqpVcdbTTw__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/cages-3eb00654-1920w.jpg?Expires=1799375268&Signature=hJ3AYEqCyLDEWmx3~KBkppAZEdgwAknxhcechSJJa99pOdfYo2qsGEbsWFTYLpKcZkgSULURtiOfReDVcjE9IRZ7TJ1yUGj4HZfTM6KIZw4m6VWKeeIdUNOmiyNvjeg~LDNHb34vi2ZscM0gBW8opG6ONWD7ud4Xq5W3SPLbKOVHu7eXOudicr5E920Dxz2ocu3Ck0AQ7m3o3QMzllcGN9bXeKJichyLNd7M02d3e3hiiUNQo40a5HbkI-p9-N0WKSN3lJ5X~sqAjcgoyb7~iyA4rTNmrTZLfmNN~3IVQLa4JC9t7KXmeLWHzP3HTqzu2uBIy2aR6PC7rgnIxXrMew__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/rury-1920w.jpg?Expires=1799375268&Signature=I1yNJ6Y~4gH6qovM~c8KfWbRrPd3fIu4B2NP~17pm4DG-2RDebhT0ByVCv-O7EHEkcU5Vl1moewvHxavDFOD1-Uw0CnQ1CmLzKHCElwL7VYCByQ8Ps7LpERBnFzJv~JGJuDnSDREbBITPiTahKnNBTbc0lv28Fe5j5Gy9-Q1LL6xW5duIVCopw8IZag3Z4Jal4GR1pObRabkhI0pDKBZXv-bxDQiplyqw3I6j0i3kxtUD-SqOYBAX30VghJUTCDZn2GB4Us6S4PNFYGEh1E~ch7cfRLHnfW0SJDx~p8gs6ivvefXorOH8ficxK-Xav9JeX~gFW4O~mnSnF-7MSOsow__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/suzanne-1920w.jpg?Expires=1799375268&Signature=ASymcr-S0ARwTEiPNCl-32b08DzjPuIWLUH4XVGKEF7BpS8VLzk-5lRMnI01-mnNy-dszBi-ulLugGMvxT0B2uZCrGAYtB950blz-Gac6SKwQsDpIRzDRRMNhMdAmekEzu7CtgR8Ru2ZXFMX5zhtZzluDWs5tOR5C-YcZEot0F44Kxa2S2x320dsmzgLuR9um1bu~TM1twURyCsc~8ZCSTU691ooW5tgZhGi1DmULCvmhCXjUQmPnGxXzb6WdzFmOm7pFdGgrxONk0cKRAzmRe1CYgIlRXksiKR~sVHzakq5KYNYhqmMBJjwXPml2oFmdT9aOgqVXklSIBBStiz-2A__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/map+new-1920w.jpg?Expires=1799375268&Signature=V559WgDt8418COtM1tavHB99E8So5Q~GnLa~bR07osxPQcExsF8-c-hAMPxEQ8D-EpRrbfV-0kGB6t0kaleeqvB9QTGhxH8v5KDlxNEg2AIkpoiHoApNYx3aa6zWkvKK9ZS5Nh6DOpm79zcsBvAL3dGzQwPM4QwQPSszPKbtcGCSR3LYn8O9xN2PUDZt7hBzid8TmIcllibWoyyyyvIXZf35mlSf2eE6FjbXu6ymFdEmD--j4OsgsJDvN5DijdalVwDntVrhW1vfDolbEsJNfr34zu1bUiAVhLO7edjUBb0D59s6u56fMLYICGAndTbuRVQCABtHmKqKrm~6shYQQw__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://le-cdn.website-editor.net/s/c6fb8347b3b7469382caca4a7fe390d1/dms3rep/multi/opt/website+logo4-65f63a6c-1920w.png?Expires=1799375268&Signature=c5VpJMBGUvBY72PqwEcxcY0WmtgWgnvI75H6cllpQ72dXxBMC9rklqqXO0iwzKAbaC0x4FsKXEHwjCumgtAiMOXXq40~Zr1uLclnGz92gn~9lQQmUfWDNCvnnmJFbe2xxpm78UoosOfA9wc62DWwLjQSv4nnxJEKIK2l94DVG2s-0FtfxrAifIod3EIlZ~dfa-yvM2FYfYGq5KvE8ZKNB615VhbknKlMgRXSA8QSL4i3c0Zl-XAZlSdr~2mUdPkg77foIwInNWlVIqzLD86~84b-nGTLibOS15c6QHXtp6P1iHxw2jyfo4LGAM2UebqXRzgoXcOeEva70jsCnb1j9A__&Key-Pair-Id=K2NXBXLF010TJW",
+   "https://dd-cdn.multiscreensite.com/1und1/1und1-logo8.svg"
+  ],
+  "links": [
+   "mailto:info@talacats.com"
+  ],
+  "social": [
+   "https://www.facebook.com/talamonasterycats/",
+   "https://facebook.com/talamonasterycats",
+   "https://instagram.com/talacats"
+  ],
+  "more": [
+   "https://www.talacats.com/what-we-do",
+   "https://www.talacats.com/contact"
+  ],
+  "chars": 5094
+ },
+ "render:http://www.tagarenascity.com.cy/": {
+  "url": "http://www.tagarenascity.com.cy/",
+  "file": "text/c91f130baf60.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://tagarenascity.com.cy/",
+  "imgs": [
+   "https://tagarenascity.com.cy/wp-content/plugins/webtoffee-cookie-consent/lite/frontend/images/revisit.svg",
+   "https://tagarenascity.com.cy/wp-content/plugins/webtoffee-cookie-consent/lite/frontend/images/close.svg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2022/01/tagarena_logo.png",
+   "https://tagarenascity.com.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg",
+   "https://tagarenascity.com.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg",
+   "https://tagarenascity.com.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/ru.svg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2022/12/commingsoon-1-1536x393.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/Gun1.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/gun2.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/gun3.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/gun4.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/gun5.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/starwarss.svg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/abandon-1024x435.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/warz-1024x417.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/mediaval-1024x406.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/11/stars.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/12/eleni.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/12/andreas.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/12/maria.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/Nexus-FEC-team-01-6-1.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/Nexus-FEC-team-01-7.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE-2.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/Nexus-FEC-team-01-5.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE-1-1.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE-3.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE-1-2.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/IMAGE-2-1.jpg",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/why-1-1024x795.png",
+   "https://partycity.com.cy/wp-content/uploads/2020/02/logo.svg",
+   "https://partycity.com.cy/wp-content/uploads/2025/12/WC-logo-.png",
+   "https://partycity.com.cy/wp-content/uploads/2025/12/TagArenasCity-LOGO2-300x107.png",
+   "https://partycity.com.cy/wp-content/uploads/2024/07/mountain_logo_color.svg",
+   "https://partycity.com.cy/wp-content/uploads/2024/07/venue-city-logo-color.svg",
+   "https://partycity.com.cy/wp-content/uploads/2025/12/PF-Fire-Gold-Final-no-bg-300x61.png",
+   "https://tagarenascity.com.cy/wp-content/uploads/2024/08/webarts_logowhite2.svg"
+  ],
+  "links": [
+   "tel:700%2088%20003",
+   "mailto:info@tagarenascity.com.cy"
+  ],
+  "social": [
+   "https://www.facebook.com/tagarenascity",
+   "https://www.instagram.com/tagarenascitycy/"
+  ],
+  "more": [
+   "https://tagarenascity.com.cy/mybooking/"
+  ],
+  "chars": 6889
+ },
+ "render:http://www.spartipark.com/": {
+  "url": "http://www.spartipark.com/",
+  "file": "text/581e490f60eb.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://spartipark.com/en/",
+  "imgs": [
+   "https://spartipark.com/wp-content/plugins/qtranslate-x/flags/gb.png",
+   "https://spartipark.com/wp-content/plugins/qtranslate-x/flags/ru.png",
+   "https://spartipark.com/wp-content/plugins/qtranslate-x/flags/gr.png",
+   "https://spartipark.com/wp-content/uploads/2017/10/cyprus-icon.jpg",
+   "https://spartipark.com/wp-content/uploads/2023/12/OLD-sparti-logo.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/map-300x104.png",
+   "https://spartipark.com/en/",
+   "https://spartipark.com/wp-content/uploads/2017/11/saf2-1.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-04.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-09.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-10.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/11/boy-extreeme-2-adventure-park-cyprus.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-16.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/11/girl-on-blue-line-cyprus-rope-park.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-20.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-12.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-07.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-01.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/11/violet-extreeme.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/10/photo-06-1.jpg",
+   "https://spartipark.com/wp-content/uploads/2017/11/facebook.png",
+   "https://spartipark.com/wp-content/plugins/wpfront-scroll-top/images/icons/41.png"
+  ],
+  "links": [
+   "mailto:info@spartipark.com"
+  ],
+  "social": [
+   "https://www.facebook.com/parkSPARTI"
+  ],
+  "more": [
+   "http://spartipark.com/en/",
+   "http://spartipark.com/en"
+  ],
+  "chars": 20207
+ },
+ "render:http://www.leventismuseum.org.cy/": {
+  "url": "http://www.leventismuseum.org.cy/",
+  "file": "text/83885bf97e90.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://leventismuseum.org.cy/",
+  "imgs": [
+   "https://cdn-cookieyes.com/assets/images/revisit.svg",
+   "https://cdn-cookieyes.com/assets/images/close.svg",
+   "https://cdn-cookieyes.com/assets/images/poweredbtcky.svg",
+   "https://leventismuseum.org.cy/wp-content/uploads/elementor/thumbs/2Language_Leventeio_Logo-qp7xuyyylt3ztqou95i4x2jt2o1z5d7ujvxbgmgkzq.png",
+   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg",
+   "https://leventismuseum.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.svg"
+  ],
+  "links": [
+   "mailto:info@leventismuseum.org.cy%20?subject=Contact%20from%20website"
+  ],
+  "social": [
+   "https://www.facebook.com/leventismuseum/",
+   "https://www.instagram.com/leventismuseum/"
+  ],
+  "more": [
+   "https://leventismuseum.org.cy/contact-us/"
+  ],
+  "chars": 5236
+ },
+ "render:https://limassolkartingcentre.com/": {
+  "url": "https://limassolkartingcentre.com/",
+  "file": "text/01636578d304.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://limassolkartingcentre.com/",
+  "imgs": [
+   "https://img1.wsimg.com/isteam/ip/f7cd0e1d-ad80-42ed-8b84-2374eb6e9af1/blob-b01b822.png/:/rs=w:148,h:51,cg:true,m/cr=w:148,h:51/qt=q:95",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:365,h:274,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:365,h:365,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:1536,h:2304,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:1536,h:1152,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/f7cd0e1d-ad80-42ed-8b84-2374eb6e9af1/DSC_0154.jpg/:/cr=t:1.91%25,l:0%25,w:100%25,h:36.36%25/rs=w:515,h:234,cg:true"
+  ],
+  "links": [
+   "mailto:need4speed@cytanet.com.cy"
+  ],
+  "social": [
+   "https://www.facebook.com/tn4sgke",
+   "https://www.instagram.com/theneed4speed_limassol_karting?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+  ],
+  "more": [],
+  "chars": 4795
+ },
+ "render:https://www.cyprusisland.net/cyprus-beaches/mackenzie-beach": {
+  "url": "https://www.cyprusisland.net/cyprus-beaches/mackenzie-beach",
+  "file": "text/7b0e389e1151.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.cyprusisland.net/cyprus-beaches/mackenzie-beach-larnaca",
+  "imgs": [
+   "https://www.cyprusisland.net/sites/default/files/about_cyprus_Logo.jpg",
+   "https://www.cyprusisland.net/sites/default/files/field/image/gpoint%20280x80.jpg",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_900x500/public/beaches/Mackenzie-beach-Larnaca-Cyprus.jpg.webp?itok=q_V6XDAf",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/beaches/Mackenzie-beach-Larnaca-Cyprus.jpg.webp?itok=x-pHKv8V",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/beaches/McKenzie_Beach_Larnaca.jpg.webp?itok=xOiay5YS",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/beaches/mackenzie-beach.jpg.webp?itok=JnGyFNv2",
+   "https://www.cyprusisland.net/sites/default/files/styles/slider_thumbnail/public/beaches/mackenzie-beach-larnaca.jpg.webp?itok=Ikqn8Pan",
+   "https://mt2.googleapis.com/vt?x=38891&y=25983&z=16",
+   "https://mt1.googleapis.com/vt?x=38891&y=25982&z=16",
+   "https://mt1.googleapis.com/vt?x=38890&y=25983&z=16",
+   "https://mt3.googleapis.com/vt?x=38892&y=25983&z=16",
+   "https://mt3.googleapis.com/vt?x=38891&y=25984&z=16",
+   "https://mt0.googleapis.com/vt?x=38890&y=25982&z=16",
+   "https://mt2.googleapis.com/vt?x=38892&y=25982&z=16",
+   "https://mt2.googleapis.com/vt?x=38890&y=25984&z=16",
+   "https://mt0.googleapis.com/vt?x=38892&y=25984&z=16",
+   "https://www.cyprusisland.net/sites/all/libraries/leaflet/images/marker-shadow.png",
+   "https://www.cyprusisland.net/sites/all/libraries/leaflet/images/marker-icon.png",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/villages/prodromos-village.jpg?itok=46iA23kM",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/prodromos-dam-winter.jpg?itok=I526WWSN",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/prodromos.jpg?itok=_i-ZoELp",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/monasteries-churches/agiou-onoufriou-prodromos.jpg?itok=SjOM32CP",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/prodromos-dam_0.jpg?itok=f5K5I2HD",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/prodromos-nature.jpg?itok=OlKRl5wy",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/adonis_baths.jpg?itok=5x59O1is",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/vryses-pegeiotisson-paphos.jpg?itok=WSQFYYBx",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/Akamas-Peninsula.JPG?itok=KMyuRmQm",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/akrotiri_peninsula_limassol_cyprus.jpg?itok=CXzAVI_H",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/Amathus-Archaeological-Site.jpg?itok=vDcQMbNF",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/attractions/amphitheatre-diving-site-paphos.jpg?itok=9Xo-_Kty",
+   "https://i.ytimg.com/vi/qbHJs381bKU/hqdefault.jpg",
+   "https://i.ytimg.com/vi/ZU4QDKt34NQ/hqdefault.jpg",
+   "https://i.ytimg.com/vi/wCNmQPhcmzU/hqdefault.jpg",
+   "https://i.ytimg.com/vi/IhQnSpQl5SM/hqdefault.jpg",
+   "https://www.cyprusisland.net/sites/default/files/styles/resize_500x300/public/cuisine/fasolada.jpg?itok=VabKIdDF",
+   "https://www.cyprusisland.net/sites/default/files/field/image/paphoswoodworking-logo.JPG",
+   "https://www.cyprusisland.net/sites/default/files/field/image/pafos-home-vet-logo_0.png",
+   "https://www.cyprusisland.net/sites/default/files/field/image/240x110placeholder_2_1.jpg",
+   "https://www.cyprusisland.net/sites/default/files/field/image/ssk-logo.jpg",
+   "https://images.dmca.com/Badges/dmca-badge-w100-5x1-01.png?ID=9c4c469c-03e9-466f-bc9b-4d83ddb54e60"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/AboutCyprus",
+   "https://instagram.com/about.cyprus",
+   "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.cyprusisland.net%2Fcyprus-beaches%2Fmackenzie-beach-larnaca"
+  ],
+  "more": [
+   "https://www.cyprusisland.net/",
+   "https://www.cyprusisland.net/why-visit-cyprus"
+  ],
+  "chars": 27175
+ },
+ "render:http://www.trappedinlimassol.com.cy/": {
+  "url": "http://www.trappedinlimassol.com.cy/",
+  "file": "text/ebfeaa7e58a8.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.trappedinlimassol.com.cy/",
+  "imgs": [
+   "https://static.wixstatic.com/media/a0f689_fc55a276e11f414ca2b7115435c95cd2~mv2.jpg/v1/fill/w_1016,h_1536,al_c,q_85,enc_avif,quality_auto/a0f689_fc55a276e11f414ca2b7115435c95cd2~mv2.jpg",
+   "https://static.wixstatic.com/media/a0f689_1c3aafa63a994baca66ccbe351315f22~mv2.png/v1/fill/w_980,h_552,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/hero.png",
+   "https://static.wixstatic.com/media/a0f689_be98e7c1336f45ea9a8082ca2a967110~mv2.png/v1/fill/w_980,h_397,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/escape%20rooms.png",
+   "https://static.wixstatic.com/media/a0f689_a71f890cce554fd2919cb7f2e33c498c~mv2.png/v1/crop/x_0,y_7,w_2172,h_700/fill/w_980,h_316,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/giati%20trapped.png",
+   "https://static.wixstatic.com/media/a0f689_488d7f76d5f04f698257bd4cae7dbabb~mv2.png/v1/fill/w_980,h_326,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/footer%202.png"
+  ],
+  "links": [
+   "tel:+35795515002"
+  ],
+  "social": [
+   "https://facebook.com/sharer/sharer.php?u=https://www.trappedinlimassol.com.cy"
+  ],
+  "more": [],
+  "chars": 696
+ },
+ "render:http://placeincyprus.com/": {
+  "url": "http://placeincyprus.com/",
+  "file": "text/ea771c3a542d.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://placeincyprus.com/",
+  "imgs": [
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:240/h:62/q:mauto/f:best/https://placeincyprus.com/wp-content/uploads/2026/07/PLACE-IN-4000-x-2000-px-400-x-100-px-800-x-200-px-4.png",
+   "https://cdn.gtranslate.net/flags/svg/en.svg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:SkS8.4145/w:357/h:268/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/12/Kings-Seaview-Tower-Render-interior.jpg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:357/h:268/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/12/15-1.jpg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:357/h:268/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/12/1-2-1.jpg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:584/h:438/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/12/10.jpg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:584/h:438/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/12/1.jpg",
+   "https://ml3l7thw0hie.i.optimole.com/cb:HG9g.3981/w:584/h:438/q:mauto/rt:fill/g:ce/f:best/https://placeincyprus.com/wp-content/uploads/2026/10/3-11.jpg",
+   "https://cdn.gtranslate.net/flags/svg/ar.svg",
+   "https://cdn.gtranslate.net/flags/svg/zh-CN.svg",
+   "https://cdn.gtranslate.net/flags/svg/nl.svg",
+   "https://cdn.gtranslate.net/flags/svg/fr.svg",
+   "https://cdn.gtranslate.net/flags/svg/de.svg",
+   "https://cdn.gtranslate.net/flags/svg/it.svg",
+   "https://cdn.gtranslate.net/flags/svg/pl.svg",
+   "https://cdn.gtranslate.net/flags/svg/pt.svg",
+   "https://cdn.gtranslate.net/flags/svg/ru.svg",
+   "https://cdn.gtranslate.net/flags/svg/es.svg",
+   "https://cdn.gtranslate.net/flags/svg/el.svg"
+  ],
+  "links": [
+   "tel://+35797641821",
+   "mailto:info@placeincyprus.com"
+  ],
+  "social": [
+   "https://www.facebook.com/profile.php?id=61589205687840",
+   "https://instagram.com/placeincyprus"
+  ],
+  "more": [
+   "https://placeincyprus.com/about-us/",
+   "https://placeincyprus.com/contact/"
+  ],
+  "chars": 11592
+ },
+ "render:http://www.alpha-divers.com/": {
+  "url": "http://www.alpha-divers.com/",
+  "file": "text/52c5149a6a11.txt",
+  "rendered": true,
+  "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.alpha-divers.com/\nCall log:\n  - navigating to \"http://www.alpha-divers.com/\", waiting until \"domcontentloaded\"\n"
+ },
+ "render:https://www.neoplaza.com.cy": {
+  "url": "https://www.neoplaza.com.cy",
+  "file": "text/72bab0fa8408.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.neoplaza.com.cy/",
+  "imgs": [
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/08/neoplaza-logo.svg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/08/single-line-logo-neo-plaza.svg",
+   "https://www.neoplaza.com.cy/wp-content/plugins/wpforms/assets/images/submit-spin.svg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/ERMES-OUTLET-logo-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/logo-next-outlet-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/mikesport-logo-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/TOPTRENDS_LOGO-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/benetton-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/KEM_logo-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/prince-oliver-150x150.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2022/10/cosmosblack-150x150.png",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/thumbnail_McDonalds.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/thumbnail_kfc.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/10/nero.png",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2023/11/NeoPlaza_XmasTree_Post_1-1-1.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2023/11/parousiasi.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2023/11/apoel-image.jpg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/08/logo-white-neoplaza.svg",
+   "https://www.neoplaza.com.cy/wp-content/uploads/2021/08/webarts-logo.svg",
+   "https://www.neoplaza.com.cy/https://pixel.wp.com/g.gif?v=ext&blog=225449264&post=117&tz=2&srv=neoplaza.com.cy&hp=atomic&ac=3&amp=0&j=1%3A12.9-a.11&host=www.neoplaza.com.cy&ref=&fcp=785&rand=0.6560032061234018"
+  ],
+  "links": [],
+  "social": [],
+  "more": [
+   "https://www.neoplaza.com.cy/about.html",
+   "https://www.neoplaza.com.cy/contact-us.html"
+  ],
+  "chars": 5950
+ },
+ "render:http://Yellowsubmarinecy.com/": {
+  "url": "http://Yellowsubmarinecy.com/",
+  "file": "text/f7a55808a325.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "http://yellowsubmarinecy.com/",
+  "imgs": [
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/yellow_user_ico.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/logo.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/call_circle_ico.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/facebook_circle_ico.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/youtube_circle_ico.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/insta_circle_ico.svg",
+   "http://yellowsubmarinecy.com/storage/temp/public/3c0/e63/897/hero_shape__7680.png",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/pricing_ico_1.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/pricing_ico_2.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/pricing_ico_3.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/pricing_ico_4.svg",
+   "https://img.youtube.com/vi/nBKXKC2qIrI/0.jpg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/play_btn.svg",
+   "http://yellowsubmarinecy.com/storage/temp/public/159/e1a/ccc/gallery_thumb_1__923.png",
+   "http://yellowsubmarinecy.com/storage/temp/public/ed8/a8d/903/gallery_thumb_2__924.png",
+   "http://yellowsubmarinecy.com/storage/temp/public/9a5/6fd/914/gallery_thumb_3__874.png",
+   "http://yellowsubmarinecy.com/storage/temp/public/116/cb1/47b/bg__7666.jpg",
+   "http://yellowsubmarinecy.com/storage/temp/public/7c8/027/470/f_thumb_2__1424.jpg",
+   "http://yellowsubmarinecy.com/storage/temp/public/588/188/582/f_thumb_3__1424.jpg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/c_ico_1.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/c_ico_2.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/c_ico_3.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/footer_logo.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/footer_ico_2.svg",
+   "http://yellowsubmarinecy.com/themes/yellowsub/assets/img/footer_ico_1.svg"
+  ],
+  "links": [
+   "tel:+357 99 59 62 80",
+   "mailto:lisabarlow63@yahoo.com"
+  ],
+  "social": [
+   "https://www.facebook.com/p/Yellow-Submarine-Cyprus-100044451743063/",
+   "https://www.instagram.com/the_yellow_submarine_ayia_napa?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+  ],
+  "more": [],
+  "chars": 3583
+ },
+ "render:https://www.teafortwocyprus.com/": {
+  "url": "https://www.teafortwocyprus.com/",
+  "file": "text/353fa6c3460f.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://www.teafortwocyprus.com/",
+  "imgs": [
+   "https://static.wixstatic.com/media/9aba24_df372548c9e94f558c3da28be7ceaf38~mv2.jpg/v1/fill/w_60,h_51,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tea%20For%20Two%20Logo%20HR.jpg",
+   "https://static.wixstatic.com/media/9aba24_0442992011e54323a458a053270073b4~mv2.jpg/v1/fill/w_1280,h_455,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9aba24_0442992011e54323a458a053270073b4~mv2.jpg",
+   "https://static.wixstatic.com/media/9aba24_fa3c5310690843718a7fd4b6a0820baa~mv2.jpg/v1/crop/x_0,y_211,w_3993,h_2244/fill/w_640,h_367,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08761.jpg",
+   "https://static.wixstatic.com/media/9aba24_48dd4cf0143f443c80d181428f38df5f~mv2.jpg/v1/crop/x_0,y_186,w_4199,h_2433/fill/w_633,h_367,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08741.jpg",
+   "https://static.wixstatic.com/media/9aba24_43f20d004a9140f995832554f42c1a45~mv2.jpg/v1/crop/x_792,y_0,w_3165,h_3165/fill/w_612,h_367,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_0568.jpg",
+   "https://static.wixstatic.com/media/9aba24_42d802b86e134759a8fcccfec189f1d2f000.jpg/v1/fill/w_330,h_583,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/9aba24_42d802b86e134759a8fcccfec189f1d2f000.jpg",
+   "https://static.wixstatic.com/media/9aba24_4a09d23dcecf4aaca6fec2fef0f3d27c~mv2.jpg/v1/fill/w_67,h_75,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/9aba24_4a09d23dcecf4aaca6fec2fef0f3d27c~mv2.jpg",
+   "https://static.wixstatic.com/media/9aba24_e5607721807f4451ab980111b1cd0c31~mv2.jpg/v1/fill/w_59,h_75,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/9aba24_e5607721807f4451ab980111b1cd0c31~mv2.jpg",
+   "https://static.wixstatic.com/media/9aba24_c4a56998fb834dc0a33c91b977cb6495~mv2.jpg/v1/fill/w_50,h_75,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/9aba24_c4a56998fb834dc0a33c91b977cb6495~mv2.jpg",
+   "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/alt_text_label_Facebook.png",
+   "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+   "https://static.wixstatic.com/media/11062b_1ec89d4635e8499a99e06e11c7afc9aa~mv2.png/v1/fill/w_24,h_24,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_1ec89d4635e8499a99e06e11c7afc9aa~mv2.png",
+   "https://static.wixstatic.com/media/9aba24_71ffaa14132745efb198ffd996dec00e~mv2.jpg/v1/crop/x_895,y_0,w_2204,h_2667/fill/w_409,h_495,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08766.jpg"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/TeaforTwoPaphos/",
+   "https://www.instagram.com/teafortwocyprus/"
+  ],
+  "more": [
+   "https://www.teafortwocyprus.com/about",
+   "https://www.teafortwocyprus.com/allergeninfo"
+  ],
+  "chars": 14558
+ },
+ "render:https://makerspace.onek.org.cy/": {
+  "url": "https://makerspace.onek.org.cy/",
+  "file": "text/41a7af3e2890.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://makerspace.onek.org.cy/",
+  "imgs": [
+   "https://makerspace.onek.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png",
+   "https://makerspace.onek.org.cy/wp-content/plugins/sitepress-multilingual-cms/res/flags/el.png",
+   "https://makerspace.onek.org.cy/wp-content/uploads/logoONEKmakerspace-new.png",
+   "https://makerspace.onek.org.cy/wp-content/uploads/Illustration-makeithappen-02-705x147.jpg",
+   "https://www.juicer.io/source-icons/facebook-icon-b8ce6c80218204102784a8b3109a1e5bbc4c5d82b6c2fb5810bc82e5055ee877.svg",
+   "https://juicer.io/logo-without-text.svg",
+   "https://www.juicer.io/api/posts/433406168/images.jpg?external_id=780531606062576&s=2195bb4394defaccb299e8d076fd2620d28fef5e",
+   "https://graph.facebook.com/165026794279730/picture?access_token=731223346944897|60a6e07aa819da333bd8c77f653b5baa",
+   "https://www.juicer.io/api/posts/433070390/images.jpg?external_id=774241750024895&s=36036c5f9b3e1591a7c78b39fd4039991855979d",
+   "https://www.juicer.io/api/posts/432260742/images.jpg?external_id=758037098312027&s=0c057f0b85578ab2555e669e9a23806169ce3b5f",
+   "https://www.juicer.io/api/posts/432007126/images.jpg?external_id=753677108748026&s=07906df01bb0224683694d0da78e984ff3342597",
+   "https://www.juicer.io/api/posts/432007127/images.jpg?external_id=751572968958440&s=4df940fe47486d7c283e4e3018eace90b555935b",
+   "https://www.juicer.io/api/posts/432007128/images.jpg?external_id=748125989303138&s=df202da92fee2320b04e1d678d644578597637cc",
+   "https://www.juicer.io/api/posts/432007129/images.jpg?external_id=746711069444630&s=91096c5ff8aee19dbd137a23168ff2657b77e154",
+   "https://www.juicer.io/api/posts/432007130/images.jpg?external_id=743872079728529&s=9f03aa29d396bfee443365e6f09dd1f7f4be0060"
+  ],
+  "links": [],
+  "social": [
+   "https://www.facebook.com/makerspacelarnaka/posts/780531606062576",
+   "https://www.facebook.com/makerspacelarnaka/posts/774241750024895",
+   "https://www.facebook.com/makerspacelarnaka/posts/753677108748026",
+   "https://www.facebook.com/makerspacelarnaka/posts/751572968958440",
+   "https://www.facebook.com/makerspacelarnaka/posts/748125989303138",
+   "https://www.facebook.com/makerspacelarnaka/posts/746711069444630",
+   "https://www.facebook.com/makerspacelarnaka/posts/743872079728529"
+  ],
+  "more": [
+   "https://makerspace.onek.org.cy/epikoinonia/"
+  ],
+  "chars": 3333
+ },
+ "render:http://vrpointai.com/": {
+  "url": "http://vrpointai.com/",
+  "file": "text/51fc0d6e16eb.txt",
+  "rendered": true,
+  "status": 200,
+  "final": "https://vrpointai.com/",
+  "imgs": [
+   "https://img1.wsimg.com/isteam/ip/94efadbe-43d3-4232-99cf-1aa2409b9079/Sign%20Green%20No%20Background.png/:/rs=w:50,h:36,cg:true,m/cr=w:50,h:36/qt=q:95",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:600,h:387,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:600,h:325,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:600,h:300,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:388,h:388,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/static/transparent_placeholder.png/:/rs=w:960,h:1280,cg:true,m,i:true/qt=q:1/ll=n:true",
+   "https://img1.wsimg.com/isteam/ip/94efadbe-43d3-4232-99cf-1aa2409b9079/BIRTHDAY_Neon_225-c7276e8.png/:/cr=t:14.23%25,l:0%25,w:100%25,h:45.45%25/rs=w:515,h:234,cg:true"
+  ],
+  "links": [
+   "tel:99900753",
+   "https://wa.me/35799900753",
+   "tel:+35799900753"
+  ],
+  "social": [
+   "https://www.facebook.com/vrpointai",
+   "https://www.instagram.com/vr.point.ai"
+  ],
+  "more": [
+   "https://vrpointai.com/gaming",
+   "https://vrpointai.com/book/ola/services/60"
+  ],
+  "chars": 8478
  }
 }
