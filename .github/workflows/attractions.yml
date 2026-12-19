@@ -14,11 +14,11 @@ jobs:
           python-version: "3.12"
       - run: pip install osmium==4.0.2
       - run: python3 scripts/geo/attractions_extract.py attractions.json
-      - name: Push to the osm-attractions branch
+      - name: Push to the osm-family branch
         run: |
           git config user.name "We Love Cyprus data bot"
           git config user.email "welovecy@users.noreply.github.com"
-          git checkout -B osm-attractions
+          git checkout -B osm-family
           git add -f attractions.json
           git commit -m "Attractions extract [skip ci]"
-          git push -f origin osm-attractions
+          git push -f origin osm-family
