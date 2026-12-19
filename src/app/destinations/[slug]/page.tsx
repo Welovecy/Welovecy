@@ -1,6 +1,6 @@
 import { areaShort } from "@/lib/seo";
 import { See3d } from "@/components/See3d";
-import { map3dHome } from "@/lib/map3d";
+import { map3dHome, map3dScene } from "@/lib/map3d";
 import { fit } from "@/lib/fit";
 import { ogMeta } from "@/lib/og";
 import type { Metadata } from "next";
@@ -105,7 +105,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div className="wrap dwrap">
           <Crumbs items={[["Home", "/"], ["Destinations", "/destinations"], [d.name]]} />
           <p className="dlead">{profile.intro}</p>
-          {d.id === "protaras" ? <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub="Find your hotel and see what is around it" from="destination" /> : d.id === "paphos" ? <See3d plain href="/3d/paphos?utm_source=site&utm_medium=3d&utm_campaign=paphos-3d" title="Paphos in 3D" name="Paphos in 3D" sub="The harbour to Coral Bay. Find your hotel and see what is around it" from="destination-paphos" /> : null}
+          {d.id === "protaras" ? <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub="Find your hotel and see what is around it" from="destination" /> : map3dScene(d.id) ? <See3d plain href={map3dScene(d.id)!.href} title={map3dScene(d.id)!.name} name={map3dScene(d.id)!.name} sub={d.id === "paphos" ? "The harbour to Coral Bay. Find your hotel and see what is around it" : "Find your hotel and see what is around it"} from={`destination-${d.id}`} /> : null}
           <a href="#s-weather" className="wx-link"><WeatherNow d={d.id} name={d.name} compact /></a>
           <LocalityChooser d={d} profile={profile} />
           <div className="actions">

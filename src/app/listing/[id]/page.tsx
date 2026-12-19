@@ -2,7 +2,7 @@ import { AddToDay } from "@/components/AddToDay";
 import { StayFactsRows } from "@/components/StayFactsRows";
 import { PlanStay } from "@/components/PlanStay";
 import { See3d } from "@/components/See3d";
-import { map3dFor } from "@/lib/map3d";
+import { map3dFor, map3dPlain } from "@/lib/map3d";
 import { planPool } from "@/lib/plannerPool";
 import { AskAbout } from "@/components/AskAbout";
 import { fit } from "@/lib/fit";
@@ -119,7 +119,7 @@ export default async function ListingPage({ params }: P) {
         <SeasonBanner k={b.i} built={cyMonth()} />
         <ActionBar dir={bizDirections(b)} around={b.ll ? `${href}/around` : undefined} tel={tel} web={b.w} save={{ key: href, n: b.n, href, sub: bizSub(b) }} ask={stay ? `What's near ${b.n}?` : `Tell me about ${b.n}`} />
         {stay ? <StayFactsRows id={b.i} /> : null}
-        {map3dFor(b.i) ? <See3d href={map3dFor(b.i)!} title="See it in 3D" sub={`${b.n} and what is around it`} from="listing" id={b.i} name={b.n} /> : null}
+        {map3dFor(b.i) ? <See3d href={map3dFor(b.i)!} title="See it in 3D" sub={`${b.n} and what is around it`} from="listing" id={b.i} name={b.n} plain={map3dPlain(b.i)} /> : null}
         {b.ll ? <FromYou ll={b.ll} skip={b.i} stayAs={base} /> : null}
         {stay ? <PlanStay name={b.n} dest={d.id} destName={d.name} around={b.ll ? `${href}/around` : undefined} /> : null}
       </div>
