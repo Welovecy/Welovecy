@@ -26,6 +26,18 @@
       "dest": "/3d/protaras/index.html"
     },
     {
+      "src": "/3d/paphos/?",
+      "dest": "/3d/paphos/index.html"
+    },
+    {
+      "src": "/city-paphos/(.+)",
+      "headers": {
+        "Content-Encoding": "gzip",
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/city-paphos/$1.gz"
+    },
+    {
       "src": "/3d/protaras/(day|dusk)\\.jpg",
       "headers": {
         "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000"
