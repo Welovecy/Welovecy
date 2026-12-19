@@ -1,0 +1,14 @@
+overture release 2026-12-16.0
+overture clipped ok
+clip extent lon 33.902..34.076 lat 34.962..35.063; frame 33.9132..34.0668 34.9271..35.0529
+32964 buildings inside the frame
+fetching 20 Terrarium z13 tiles for 1600x1400 grid
+dtm10f saved: (1400, 1600) min/max m: -2.5 173.4
+total 16644
+drwxr-xr-x 2 runner runner    4096 Dec 19 10:40 .
+drwxr-xr-x 4 runner runner    4096 Dec 19 10:39 ..
+-rw-r--r-- 1 runner runner 3809823 Dec 19 10:39 building.parquet
+-rw-r--r-- 1 runner runner 8960128 Dec 19 10:39 dtm10f.npy
+-rw-r--r-- 1 runner runner     274 Dec 19 10:39 log.txt
+-rw-r--r-- 1 runner runner 1480529 Dec 19 10:40 region.osm.pbf
+-rw-r--r-- 1 runner runner 2772676 Dec 19 10:39 water.parquet
