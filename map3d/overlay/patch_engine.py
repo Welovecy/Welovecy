@@ -93,10 +93,10 @@ def entry(s):
     a = "</div>\n<noscript>"
     assert a in s and "<style>" in s, "index.html: loading screen moved"
     # one product, not two: the browser cross-fades from the site page into this one (same-origin view transition), the loading
-    # screen wears a still of this very scene at the camera's starting point (day or dusk by the Cyprus clock), so the real scene
+    # screen wears a still of this very scene at the camera's starting point (day or dusk by the Cyprus clock; each scene keeps its own two stills beside its page), so the real scene
     # fades in over its own picture, and a hotel's name is on the screen from the first frame (handed over by the door on the site)
     s = s.replace("<style>", "<style>@view-transition{navigation:auto}", 1)
-    js = "<script>(function(){try{var b=document.querySelector('.boot'),h=+new Date().toLocaleString('en-GB',{timeZone:'Asia/Nicosia',hour:'numeric',hour12:false});b.style.backgroundImage='linear-gradient(rgba(12,20,28,.30),rgba(12,20,28,.74)),url(/3d/protaras/'+(h>=7&&h<16?'day':'dusk')+'.jpg)';var s=JSON.parse(sessionStorage.getItem('wlc-3d')||'null'),id=new URLSearchParams(location.search).get('h');if(s&&s.n&&id&&s.id===id)b.querySelector('h1').textContent=s.n;}catch(e){}})();</script>"
+    js = "<script>(function(){try{var b=document.querySelector('.boot'),h=+new Date().toLocaleString('en-GB',{timeZone:'Asia/Nicosia',hour:'numeric',hour12:false});b.style.backgroundImage='linear-gradient(rgba(12,20,28,.30),rgba(12,20,28,.74)),url(/3d/'+(location.pathname.split('/')[2]||'protaras')+'/'+(h>=7&&h<16?'day':'dusk')+'.jpg)';var s=JSON.parse(sessionStorage.getItem('wlc-3d')||'null'),id=new URLSearchParams(location.search).get('h');if(s&&s.n&&id&&s.id===id)b.querySelector('h1').textContent=s.n;}catch(e){}})();</script>"
     return s.replace(a, "</div>\n" + js + "\n<noscript>", 1)
 def markings(s):
     a = "vec3 wl=vec3(.93,.91,.86), yl=vec3(.86,.66,.2);"
@@ -118,7 +118,70 @@ def rim(s):
     assert a in s, "env.ts: edge fade moved"
     # the engine fades the last 3 to 5 km of a scene into haze; our resorts sit near the edges (Paphos harbour, Coral Bay, Ayia Thekla)
     return s.replace(a, "e-=(noise(wp.xz*.00017)-.5)*500.; f=max(f,1.-smoothstep(-200.,900.,e)); /* CYPRUS edge: a short fade at the rim, so resorts near the edge of a scene (Paphos harbour, Coral Bay, Ayia Thekla) stay clear */")
+def extract(s):
+    if "CYPRUS piers" in s: return s
+    a = "        if not (hw or rw or ww or ae or mm == 'breakwater' or t.get('barrier') in ('city_wall', 'wall')): continue"
+    b = "        if hw in ROAD:"
+    c = "        if 'place' in t and 'name' in t: L['place'].append((x, y, t['place'], t['name'], t.get('population', '')))"
+    assert a in s and b in s and c in s, "osm_extract.py: way branch moved"
+    # CYPRUS piers: most jetties here are mapped as a single line, which the engine drops. A line pier becomes a deck 3 m wide
+    # (a breakwater or groyne 5 m): the position is mapped, the width is our estimate.
+    s = s.replace(a, a.replace("mm == 'breakwater'", "mm in ('breakwater', 'pier', 'groyne')"))
+    s = s.replace(b, "        if mm in ('pier', 'groyne', 'breakwater') and not (hw or rw or ww or ae):  # CYPRUS piers\n            if g.length > 6: L['pier'].append((g.buffer(1.5 if mm == 'pier' else 2.5, cap_style='flat'), mm, t.get('floating', '')))\n            continue\n" + b, 1)
+    # the name on screen is the one visitors know: the English name where the map has one
+    return s.replace(c, c.replace("t['name'], t.get", "{'Peyia': 'Pegeia', 'Agia Napa': 'Ayia Napa', 'Pafos': 'Paphos', 'Yeroskipou': 'Geroskipou', 'Kato Pafos': 'Kato Paphos', 'Agia Thekla': 'Ayia Thekla'}.get(t.get('name:en') or t.get('int_name') or t['name'], t.get('name:en') or t.get('int_name') or t['name']), t.get"))  # and the spelling the guide uses
+def reach(s):
+    if "CYPRUS reach" in s: return s
+    a = "if (/swiftshader|llvmpipe|softpipe|basic render|software/.test(g)) return 'software';"
+    assert a in s, "device.ts: tier guess moved"
+    s = s.replace(a, a.replace("'software'", "'mini'"))  # a software renderer gets the lightest tier, with the guide link as its way out, not a dead end
+    # CYPRUS reach: the engine's detail ranges were set for a city of towers seen from far off. Our scenes are small (5 to 11 MB of tiles
+    # against budgets of 80 MB and up), and at the old ranges the opening view on every device was past the full-detail distance:
+    # box buildings, no trees, no pools. Full buildings now reach about 3.6 km on the lightest tier and 5.4 km on most phones.
+    for tier, old, new in (('high', 'city: 1,', 'city: 1.25,'), ('medium', 'city: 0.72,', 'city: 1.1,'), ('low', 'city: 0.5,', 'city: 0.9,'), ('mini', 'city: 0.36,', 'city: 0.6,')):
+        m = re.search(r"  " + tier + r": \{[^\n]*\n", s); assert m and old in m.group(0), "device.ts: settings moved (" + tier + ")"
+        s = s.replace(m.group(0), m.group(0).replace(old, new))
+    return s.replace("export const SETTINGS", "/* CYPRUS reach */ export const SETTINGS", 1)
+def pools(s):
+    if "CYPRUS pool" in s: return s
+    a = "  bool veg=(m>=1&&m<=6)||m==8||m==18||m==24||m==25;"
+    b = "  vec3 c=lit(alb,N,vW,1.);"
+    assert a in s and b in s, "ground.ts: material lines moved"
+    # illustrative water: a pool is mapped as an outline only. Light moving over a pale floor by day; lit from below after dark, as resort pools are.
+    s = s.replace(a, a + "\n  /* CYPRUS pool */ float pool=0., prp=.5; if(m==26){ pool=1.; float near=smoothstep(1.8,.3,px); vec2 q=vW.xz*.85; prp=noise(q+vec2(uTime*.33,uTime*.21))*.6+noise(q*2.4-vec2(uTime*.27,-uTime*.30))*.4; alb=mix(vec3(.20,.72,.88),vec3(.46,.92,.98),mix(.5,prp,near)); alb=mix(alb,vec3(.88,.98,1.),near*smoothstep(.66,.80,prp)*.5); }")
+    return s.replace(b, b + "\n  if(pool>.5){ c+=uSunCol*.09*smoothstep(.72,.86,prp)*smoothstep(1.8,.3,px); emit+=vec3(.06,.52,.62)*uLamps*(.55+.3*prp); }")
+def floors(s):
+    if "CYPRUS floors" in s: return s
+    a = "int st=int(vA.x+.5);"
+    b = "  if(tint==2){ wall=vec3(.13,.21,.30);"
+    assert a in s and b in s, "buildings.ts: attribute decode moved"
+    # the style byte carries the surveyed number of floors in its high bits (0 = not surveyed): window rows then follow the real storeys
+    s = s.replace(a, "/* CYPRUS floors */ float fq=floor(vA.x/16.+.01); int st=int(vA.x-fq*16.+.5);")
+    return s.replace(b, "  if(fq>.5){ float f2=floor(vA.z+.5)/fq; if(f2>2.4&&f2<5.4) fh=f2; }\n" + b)
+def roofkit(s):
+    if "CYPRUS roof" in s: return s
+    a = "    if(pitched<.5&&st!=0&&st!=8){ float g=h21(floor(vP.xz/5.)+r*91.); alb=mix(alb,alb*.72,step(.94,g)*smoothstep(3.,.8,px)); } ao=1.;"
+    assert a in s, "buildings.ts: flat roof line moved"
+    # illustrative, not surveyed: the solar water heater that stands on almost every flat roof here (a dark panel facing south, a white tank
+    # behind it), drawn only when close enough to tell them apart. Placed by rule, so not where any real heater stands.
+    return s.replace(a, "    /* CYPRUS roof */ if(pitched<.5&&st!=8){ vec2 cg=floor(vP.xz/4.6), cf=fract(vP.xz/4.6)-.5; float g=h21(cg+r*91.); float near=smoothstep(.85,.22,px);\n      if(st!=5&&st!=6&&g>.78&&near>.01){ vec2 d=cf-(vec2(h21(cg+3.1),h21(cg+7.7))-.5)*.34; float pan=step(abs(d.x),.19)*step(abs(d.y-.07),.12), tank=step(abs(d.x),.16)*step(abs(d.y+.13),.05), shd=step(abs(d.x-.03),.19)*step(abs(d.y+.20),.03); alb=mix(alb,alb*.62,shd*near); alb=mix(alb,vec3(.09,.12,.18),pan*near); alb=mix(alb,vec3(.96,.96,.94),tank*near); }\n      if(st!=0) alb=mix(alb,alb*.76,step(.955,g)*smoothstep(3.,.8,px)); } ao=1.;")
+def night(s):
+    if "CYPRUS night" in s: return s
+    a = "  vec3 c=lit(alb,N,vW,ao);"
+    b = "  c+=emit*1.15;"
+    c = "    ao=mix(.52,1.,smoothstep(-1.,9.,v)); if(glass>.5) ao=mix(ao,1.,.3);"
+    assert a in s and b in s and c in s, "buildings.ts: lighting lines moved"
+    # after dark: pale flat roofs under moonlight read as bright blue slabs, so roofs sit back; windows carry more of the picture;
+    # and walls catch a little warm light near the ground, as they do on any lit street (illustrative, like the windows themselves)
+    s = s.replace(a, a + "\n  /* CYPRUS night */ if(st!=5&&st!=8&&up>.32){ c=mix(c,vec3(dot(c,vec3(.3,.4,.3)))*vec3(.95,.96,1.),.6*uLamps); c*=mix(1.,.36,uLamps); }")
+    s = s.replace(b, "  c+=emit*(st!=5&&st!=6&&st!=8?1.65:1.15);")
+    d = "occ=office?off*.56+.06:home*.42+.03;"
+    assert d in s, "buildings.ts: occupancy moved"
+    s = s.replace(d, "occ=office?off*.56+.06:home*.60+.04;")  # resort evenings: more rooms lit than a northern suburb
+    return s.replace(c, c + "\n    if(st!=6&&st!=8) emit+=alb*vec3(1.,.64,.36)*uLamps*.10*smoothstep(7.,.4,v);")
 # tree_colours (olive and pine greens) has never run on the live scene: a second def named trees replaced it. Switch it on only as a looked-at change.
 edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/water.ts", water)
 edit("web/src/engine/env.ts", rim)
+edit("tools/bake/osm_extract.py", extract)
+edit("web/src/engine/device.ts", reach); edit("web/src/engine/ground.ts", pools); edit("web/src/engine/buildings.ts", floors); edit("web/src/engine/buildings.ts", roofkit); edit("web/src/engine/buildings.ts", night)
 print("engine patched")
