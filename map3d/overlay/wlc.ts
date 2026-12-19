@@ -56,7 +56,7 @@ async function start() {
   const sug = el('ul', 'wl-sug'); sug.hidden = true; bar.append(input, clear); top.append(bar, sug);
   const title = el('div', 'wl-title'); title.append(el('h1', '', 'Protaras Riviera'), el('p', '', 'Find your hotel. See what is around it.'), el('small', '', 'First release. We are still improving it, and more regions are coming.'));
   const sheet = el('div', 'wl-sheet'), pins = el('div');
-  const cred = el('div', 'wl-cred'); cred.innerHTML = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Overture<br>Built on <a href="https://github.com/RealMithrandir/living-boston" target="_blank" rel="noopener">Living Boston</a>';
+  const cred = el('div', 'wl-cred'); cred.innerHTML = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Overture<br>Buildings: Department of Lands and Surveys<br>Built on <a href="https://github.com/RealMithrandir/living-boston" target="_blank" rel="noopener">Living Boston</a>';
   const nav = el('div', 'wl-nav'); nav.hidden = true; const navT = el('b'), navS = el('span'), navBar = el('i'), navX = el('button', '', 'Stop') as HTMLButtonElement; navX.type = 'button'; const navP = el('div', 'wl-prog'); navP.append(navBar); const navL = el('div'); navL.append(navT, navS); nav.append(navL, navX, navP);
   const view = el('div', 'wl-view'); const vBtn = (s: string, f: () => void) => { const b = el('button', '', s) as HTMLButtonElement; b.type = 'button'; b.onclick = f; view.append(b); return b; };
   root.append(pins, title, cred, view, top, nav, sheet);
