@@ -2,6 +2,42 @@
  "about": "Island-wide pump prices from the Consumer Protection Service's Fuel Retail Price Observatory, as published weekly by the Cyprus News Agency. Add the newest week at the top of weeks. Station-by-station prices are not public yet.",
  "weeks": [
   {
+   "date": "2026-12-10",
+   "fuels": {
+    "u95": {
+     "avg": 1.49,
+     "min": 1.435,
+     "max": 1.672,
+     "prev": 1.506,
+     "prevDate": "2026-12-08"
+    },
+    "diesel": {
+     "avg": 1.89,
+     "min": 1.829,
+     "max": 2.009,
+     "prev": 1.912,
+     "prevDate": "2026-12-08"
+    },
+    "heating": {
+     "avg": 1.401,
+     "min": 1.364,
+     "max": 1.623,
+     "prev": 1.413,
+     "prevDate": "2026-12-08"
+    }
+   },
+   "src": [
+    {
+     "t": "Consumer Protection Service, Fuel Retail Price Observatory, via Cyprus News Agency (Politis, 10 December 2026; averages for unleaded and diesel published to the cent)",
+     "u": "https://www.politis.com.cy/politis-news/oikonomia/1081751/kypros-13i-fthinoteri-stin-ee-sto-diesel-6i-stin-amolivdi-95"
+    },
+    {
+     "t": "The same figures in Sigmalive (10 December 2026)",
+     "u": "https://www.sigmalive.com/news/oikonomia/1341232/ptotiki-poria-sta-kausima-oi-simerines-times-stin-kypro-kai-i-thesi-stin-ee"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "fuels": {
     "u95": {
