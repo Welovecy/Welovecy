@@ -12,7 +12,7 @@ def buildings(s):
     if "CYPRUS palette" in s: return s
     a = "  else { wall=pick(vec3(.56,.55,.53),vec3(.64,.60,.55),vec3(.40,.38,.37),vec3(.58,.40,.31),r); roof=vec3(.52,.51,.49); fh=3.4; ww=2.1; wf=.6; wfh=.62; glass=.35; }"
     assert a in s, "buildings.ts: style table moved"
-    b = a + "\n  /* CYPRUS palette */ if(st!=5&&st!=6&&st!=8){ wall=pick(vec3(.90,.88,.82),vec3(.86,.82,.74),vec3(.93,.92,.88),vec3(.82,.77,.68),r); if(r3>.86) wall=vec3(.80,.66,.52); roof=pick(vec3(.78,.76,.72),vec3(.71,.69,.66),vec3(.83,.82,.79),vec3(.67,.63,.58),r2); if(H<9.&&r2>.62) roof=vec3(.62,.37,.27); glass=0.; }"
+    b = a + "\n  /* CYPRUS palette */ if(st!=5&&st!=6&&st!=8){ wall=pick(vec3(.90,.88,.82),vec3(.86,.82,.74),vec3(.93,.92,.88),vec3(.82,.77,.68),r); if(r3>.86) wall=vec3(.80,.66,.52); roof=pick(vec3(.78,.76,.72),vec3(.71,.69,.66),vec3(.83,.82,.79),vec3(.67,.63,.58),r2); if(tint==4) roof=mix(vec3(.62,.37,.27),vec3(.71,.46,.34),r2); /* terracotta only where the roof is pitched */ glass=0.; }"
     return s.replace(a, b)
 def tree_colours(s):
     a = "vec3 g=mix(vec3(.115,.170,.070),vec3(.185,.225,.095),r2); if(con) g=mix(vec3(.060,.112,.072),vec3(.092,.140,.084),r2);"
@@ -112,6 +112,13 @@ def facades(s):
     assert a in s, "buildings.ts: window shading moved"
     # illustrative, not surveyed: a floor slab line and the shade under it on each storey, the look of balconied resort buildings
     return s.replace(a, a + "\n      /* CYPRUS facade */ if(st!=5&&st!=6&&st!=8&&H>6.5&&px<1.4){ float bf=fract(fv+.5); float slab=smoothstep(.11,.07,bf)*smoothstep(0.,.02,bf); alb=mix(alb,min(alb*1.14+.03,vec3(1.)),slab*.85); alb*=1.-.24*smoothstep(.36,.11,bf)*(1.-slab); }")
+def rim(s):
+    if "CYPRUS edge" in s: return s
+    a = "e-=(noise(wp.xz*.00017)-.5)*2600.; f=max(f,1.-smoothstep(-200.,3000.,e));"
+    assert a in s, "env.ts: edge fade moved"
+    # the engine fades the last 3 to 5 km of a scene into haze; our resorts sit near the edges (Paphos harbour, Coral Bay, Ayia Thekla)
+    return s.replace(a, "e-=(noise(wp.xz*.00017)-.5)*500.; f=max(f,1.-smoothstep(-200.,900.,e)); /* CYPRUS edge: a short fade at the rim, so resorts near the edge of a scene (Paphos harbour, Coral Bay, Ayia Thekla) stay clear */")
 # tree_colours (olive and pine greens) has never run on the live scene: a second def named trees replaced it. Switch it on only as a looked-at change.
 edit("web/src/main.ts", main_ts); edit("web/src/engine/ground.ts", markings); edit("web/src/engine/ground.ts", kerbs); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/buildings.ts", facades); edit("web/src/engine/buildings.ts", bounce); edit("web/src/live/layers.ts", layers); edit("web/src/engine/ground.ts", ground); edit("web/src/engine/buildings.ts", buildings); edit("web/src/engine/trees.ts", trees); edit("web/src/engine/water.ts", shore); edit("web/index.html", loader); edit("web/src/main.ts", fallback); edit("web/index.html", entry); edit("web/src/engine/water.ts", water)
+edit("web/src/engine/env.ts", rim)
 print("engine patched")
