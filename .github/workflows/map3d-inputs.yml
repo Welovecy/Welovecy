@@ -36,7 +36,13 @@ jobs:
               curl -4 -fSL --retry 2 --connect-timeout 20 -A "welovecy-map-research (hello@welovecy.com)" -o cy.osm.pbf "$u" && break || rm -f cy.osm.pbf
             done
             BB=$(node -e "const b=JSON.parse(require('fs').readFileSync('../map3d/city.json')).bounds;console.log([b.west-0.02,b.south-0.02,b.east+0.02,b.north+0.02].map(v=>v.toFixed(4)).join(','))")
-            osmium extract -b "$BB" cy.osm.pbf -o ../map3d/inputs/region.osm.pbf --overwrite
+            if [ -s cy.osm.pbf ]; then osmium extract -b "$BB" cy.osm.pbf -o ../map3d/inputs/region.osm.pbf --overwrite; else
+              QB=$(node -e "const b=JSON.parse(require('fs').readFileSync('../map3d/city.json')).bounds;console.log([b.south-0.02,b.west-0.02,b.north+0.02,b.east+0.02].map(v=>v.toFixed(4)).join(','))")
+              Q="[out:xml][timeout:300];(node($QB);way($QB);relation($QB););(._;>;);out meta;"
+              for t in 1 2 3; do for h in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+                echo "trying $h"; curl -4 -fsSL --retry 2 --max-time 400 -A "welovecy-map-research (hello@welovecy.com)" --data-urlencode "data=$Q" -o region.osm "$h" && [ -s region.osm ] && break 2; done; sleep 30; done
+              ls -la region.osm && osmium cat region.osm -o ../map3d/inputs/region.osm.pbf --overwrite
+            fi
           fi
           ls -la ../map3d/inputs | tee -a ../map3d/inputs/log.txt
       - name: Save
