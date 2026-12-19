@@ -40,6 +40,8 @@ async function start() {
   let base0: any[] | null = null;
   const names = (hide: Set<string> = new Set()) => { base0 = base0 ?? [...(lb.labels.list ?? [])]; const L = base0.filter((p: any) => !p.wl), seen = new Set(hotels.map((h) => fold(h.n)));
     const keep = L.filter((p: any) => !seen.has(fold(String(p.n))) || p.cls === 'city' || p.cls === 'town' || p.cls === 'hood');
+    // one name per place: a town can arrive twice, once as a mapped place and once as the built-up area named after it (the mapped place wins)
+    { const placed = new Set(keep.filter((p: any) => ['city', 'town', 'sub'].includes(p.cls)).map((p: any) => fold(String(p.n)))), got = new Set<string>(); for (let i = 0; i < keep.length; i++) { const p: any = keep[i]; if (!['city', 'town', 'hood', 'sub'].includes(p.cls)) continue; const k = fold(String(p.n)); if ((p.cls === 'hood' && placed.has(k)) || got.has(k)) keep.splice(i--, 1); else got.add(k); } }
     for (const o of all) { if (hide.has(o.i)) continue; if (o.t === 'hotel') keep.push({ n: o.n, x: o.x, z: o.z, rank: 30, cls: 'mark', lo: 0, hi: 1.4, pad: 24, wl: 1 }); else if (o.t === 'beach') keep.push({ n: o.n, x: o.x, z: o.z, rank: 22, cls: 'water', lo: 0, hi: 5, wl: 1 }); else if (o.t === 'food') keep.push({ n: o.n, x: o.x, z: o.z, rank: 60, cls: 'st', lo: 0, hi: 0.42, pad: 10, wl: 1 }); }
     lb.labels.set(keep); };
   names(); setTimeout(() => { base0 = null; names(); }, 4000);
@@ -124,7 +126,7 @@ async function start() {
   let orbit = 0;
   vBtn('Look around', () => { stop(); if (walk) return; orbit = 360; rig.flyTo({ dist: Math.min(rig.pose.dist, 520), tilt: 38 }); });
   // Living: the real hour's light (dusk, lit windows, street lamps) and illustrative vehicles. The practical map stays the default.
-  let living = true; const note = el('div', 'wl-live', 'Living view: real time of day. Vehicles and planting are illustrative, not live or surveyed.'); root.append(note); let noteT = setTimeout(() => { note.hidden = true; }, 9000);
+  let living = true; const note = el('div', 'wl-live', 'Living view: the real time of day. Lights, vehicles, planting and roof details are illustrative, not live or surveyed.'); root.append(note); let noteT = setTimeout(() => { note.hidden = true; }, 9000);
   const setTraffic = (on: boolean) => { const tr = LAYERS.find((l: any) => l.id === 'traffic'); if (tr) { tr.on = on; try { (lb.app as any).layerChange(); } catch { /* layer menu not built */ } } }; setTraffic(true); setTimeout(() => setTraffic(living), 3000);
   const lvBtn = vBtn('Living', () => { living = !living; lvBtn.classList.toggle('on', living); note.hidden = !living; clearTimeout(noteT); if (living) noteT = setTimeout(() => { note.hidden = true; }, 9000); lb.clock.setLight(living ? null : 10.5); setTraffic(living);
     try { (window as any).va?.('event', { name: 'Map3d living', data: { on: living } }); } catch { /* no analytics here */ } }); lvBtn.classList.add('on');
@@ -143,7 +145,7 @@ async function start() {
       b.onclick = () => { if (line && walkable) startWalk(t, line, s.n); else rig.flyTo({ x: (h.x + s.x) / 2, z: (h.z + s.z) / 2, dist: Math.max(380, Math.hypot(s.x - h.x, s.z - h.z) * 2.4) }); };
       rows.append(b); if (walkable) { pin(s.n, s.x, s.z, COL[t]); reach = Math.max(reach, Math.hypot(s.x - h.x, s.z - h.z)); if (line) { addRoute(t, line); mapped++; } } }
     const btns = el('div', 'wl-btns'); btns.append(link('wl-btn p', 'Open hotel page', page(h)), link('wl-btn', 'Everything around', `${SITE}/listing/${h.i}/around${TAG}`));
-    sheet.append(rows, btns, el('p', 'wl-note', (mapped ? 'Tap a place to walk the route. Routes follow paths on OpenStreetMap at an easy pace: check steps and crossings on the day. ' : 'Walking times are estimates from distance. ') + (h.fp ? '' : 'This building is not outlined on the map yet. ') + 'Building heights are estimates.'));
+    sheet.append(rows, btns, el('p', 'wl-note', (mapped ? 'Tap a place to walk the route. Routes follow paths on OpenStreetMap at an easy pace: check steps and crossings on the day. ' : 'Walking times are estimates from distance. ') + (h.fp ? '' : 'This building is not outlined on the map yet. ') + 'Most building outlines and heights are from the 2014 land survey; newer buildings are estimates.'));
     names(new Set([h.i, ...Object.values(h.near).filter((n) => n && n[1] <= 20).map((n) => n![0])])); choose(''); frame(h.x, h.z, Math.min(1500, Math.max(520, reach * 2.8))); };
   const showThing = (o: Thing) => { if (o.t === 'hotel') return show(o as Hotel); open(o); pin(o.n, o.x, o.z, COL[o.t] ?? COL.food, true); sheet.replaceChildren(head(o, o.k));
     const btns = el('div', 'wl-btns one'); btns.append(link('wl-btn p', o.t === 'stop' ? 'Bus times at this stop' : 'Open its page', page(o))); sheet.append(btns, el('p', 'wl-note', o.t === 'food' ? 'From the official register of licensed venues. We do not hold its opening hours here: check before you go.' : 'From the We Love Cyprus guide.')); frame(o.x, o.z, 420); };
