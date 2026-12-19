@@ -1,0 +1,40 @@
+name: 3D map bake inputs (open data only)
+# Saves the open inputs of the bake (Overture water and buildings, open elevation) to this branch, so a bake can be
+# repeated without the network. Open data only: nothing from the Department of Lands and Surveys passes through here.
+on:
+  push:
+    branches: ["map3d", "map3d-paphos"]
+    paths: ["map3d/inputs_run.txt"]
+permissions:
+  contents: write
+jobs:
+  inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Engine and uv
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          git clone https://github.com/RealMithrandir/living-boston lb
+          cd lb && git checkout -q "$(cat ../map3d/engine_commit.txt)"
+      - name: Fetch
+        working-directory: lb
+        run: |
+          C=$(node -e "console.log(JSON.parse(require('fs').readFileSync('../map3d/city.json')).id)")
+          mkdir -p cities/$C .geo/$C/overture .geo/$C/ras ../map3d/inputs
+          cp ../map3d/city.json cities/$C/city.json
+          uv venv -q --python 3.12 v && uv pip install -q --python v/bin/python -r tools/bake/requirements.txt
+          export CITY=$C PYTHONPATH=tools/bake
+          v/bin/python tools/bake/fetch_overture.py .geo/$C/overture 2>&1 | tee ../map3d/inputs/log.txt
+          v/bin/python tools/bake/fill_dtm.py .geo/$C/ras 2>&1 | tee -a ../map3d/inputs/log.txt
+          cp .geo/$C/overture/*.parquet .geo/$C/ras/dtm10f.npy ../map3d/inputs/
+          ls -la ../map3d/inputs | tee -a ../map3d/inputs/log.txt
+      - name: Save
+        run: |
+          git config user.name "We Love Cyprus data bot"
+          git config user.email "welovecy@users.noreply.github.com"
+          git add -f map3d/inputs
+          git commit -m "3D map bake inputs [skip ci]" || true
+          git push origin HEAD:${GITHUB_REF_NAME} || (git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME})
