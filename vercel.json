@@ -38,7 +38,7 @@
       "dest": "/city-$1/$2.gz"
     },
     {
-      "src": "/3d/protaras/(day|dusk)\\.jpg",
+      "src": "/3d/(protaras|paphos|ayianapa)/(day|dusk)\\.jpg",
       "headers": {
         "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000"
       },

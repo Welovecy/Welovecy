@@ -105,7 +105,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div className="wrap dwrap">
           <Crumbs items={[["Home", "/"], ["Destinations", "/destinations"], [d.name]]} />
           <p className="dlead">{profile.intro}</p>
-          {d.id === "protaras" ? <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub="Find your hotel and see what is around it" from="destination" /> : map3dScene(d.id) ? <See3d plain href={map3dScene(d.id)!.href} title={map3dScene(d.id)!.name} name={map3dScene(d.id)!.name} sub={d.id === "paphos" ? "The harbour to Coral Bay. Find your hotel and see what is around it" : "Find your hotel and see what is around it"} from={`destination-${d.id}`} /> : null}
+          {d.id === "protaras" ? <See3d href={map3dHome()} title="Protaras Riviera in 3D" sub="Find your hotel and see what is around it" from="destination" /> : map3dScene(d.id) ? <See3d scene={d.id} href={map3dScene(d.id)!.href} title={map3dScene(d.id)!.name} name={map3dScene(d.id)!.name} sub={d.id === "paphos" ? "The harbour to Coral Bay. Find your hotel and see what is around it" : "Find your hotel and see what is around it"} from={`destination-${d.id}`} /> : null}
           <a href="#s-weather" className="wx-link"><WeatherNow d={d.id} name={d.name} compact /></a>
           <LocalityChooser d={d} profile={profile} />
           <div className="actions">
